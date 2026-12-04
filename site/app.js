@@ -1,16 +1,15 @@
 // Infection Atlas website. MIT License, Copyright (c) 2026 Jaideep Rao M.
 (function () {
-  let lang = 'en'; try { lang = localStorage.getItem('ia-lang') || 'en'; } catch (e) {}
+  let lang = 'en';
   const T = k => (I18N[lang] && I18N[lang][k] !== undefined ? I18N[lang][k] : I18N.en[k]);
   let OB = null, EV = null, META = null, map = null, layer = null, curState = null;
   const $ = id => document.getElementById(id);
   const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
   function applyText() {
-    document.documentElement.lang = lang === 'te' ? 'te' : 'en';
+    document.documentElement.lang = lang;
     ['tag', 'nav-map', 'nav-causes', 'nav-about', 'howto', 'howto2', 'howto-map', 'howto-causes', 'group', 'disease', 'from', 'to', 'peryear', 'countries', 'syndrome', 'state', 'studies', 'about-h']
       .forEach(k => { const el = $('t-' + k); if (el) el.textContent = T(k); });
-    $('lang').textContent = lang === 'en' ? 'తెలుగు' : 'English';
     const syn = $('c-syn'); syn.options[0].text = T('fever'); syn.options[1].text = T('diarrhoea');
     if (OB) { fillSelect($('f-group'), OB.groups, true); fillDiseases(); renderMap(); renderPanel(); }
     if (EV) { fillStates(); renderCauses(); }
@@ -127,7 +126,6 @@
     applyText();
   }
 
-  $('lang').addEventListener('click', () => { lang = lang === 'en' ? 'te' : 'en'; try { localStorage.setItem('ia-lang', lang); } catch (e) {} applyText(); });
   window.addEventListener('hashchange', () => show((location.hash || '#map').slice(1)));
   show((location.hash || '#map').slice(1));
   init().catch(e => { $('panel-body').textContent = 'Data could not load: ' + e; });

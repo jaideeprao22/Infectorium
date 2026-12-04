@@ -27,7 +27,7 @@ Checks: in the 422 weekly reports that state their own outbreak count, the parse
 
 ## Website
 
-`site/` is a static site (Leaflet map, English/Telugu for the India pages). `tools/build_site_data.py` turns the CSVs into the JSON the site reads. Deploy on Vercel with the root directory set to `site`.
+`site/` is a static site (Leaflet map). `tools/build_site_data.py` turns the CSVs into the JSON the site reads. Deploy on Vercel with the root directory set to `site`.
 
 ## Layout
 
