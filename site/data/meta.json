@@ -3,7 +3,7 @@
  "countries": {
   "IND": {
    "name": "India",
-   "outbreaks": 28755,
+   "outbreaks": 28109,
    "first_year": 2009,
    "last_report": "2026 week 38",
    "evidence_studies": {
