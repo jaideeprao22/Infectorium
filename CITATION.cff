@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use Infection Atlas, please cite it as below."
+title: "Infection Atlas: open data on infectious disease outbreaks and their causes"
+version: 0.1.0
+date-released: 2026-12-04
+license: MIT
+repository-code: "https://github.com/jaideeprao22/infection-atlas"
+authors:
+  - family-names: "Rao M."
+    given-names: "Jaideep"
+    orcid: "https://orcid.org/0009-0003-7421-8280"
+keywords: [outbreaks, surveillance, IDSP, India, aetiology, open data]

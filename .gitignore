@@ -1,0 +1,5 @@
+countries/IN/pipeline/pdfs/
+countries/IN/pipeline/parsed/
+__pycache__/
+*.pyc
+.DS_Store

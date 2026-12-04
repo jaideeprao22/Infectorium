@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Infection Atlas</title>
+<meta name="description" content="Open data on infectious disease outbreaks and their causes. India first: every IDSP outbreak since 2009, and what Indian studies found when patients were tested.">
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand"><strong>Infection Atlas</strong><span id="t-tag">Outbreaks and their causes, open to all</span></div>
+  <nav>
+    <a href="#map" data-view="map" id="t-nav-map">Outbreak map</a>
+    <a href="#causes" data-view="causes" id="t-nav-causes">What causes it</a>
+    <a href="#about" data-view="about" id="t-nav-about">About &amp; data</a>
+  </nav>
+</header>
+
+<main>
+<section id="view-map" class="view">
+  <div class="howto"><b id="t-howto">How to use</b> <span id="t-howto-map">Choose a disease group, a disease and the years. Circles show how many outbreaks each state reported to India's Integrated Disease Surveillance Programme. Tap a circle to list that state's outbreaks, each with a link to the government report it came from.</span></div>
+  <div class="controls">
+    <label><span id="t-group">Disease group</span><select id="f-group"></select></label>
+    <label><span id="t-disease">Disease</span><select id="f-disease"></select></label>
+    <label><span id="t-from">From</span><select id="f-from"></select></label>
+    <label><span id="t-to">To</span><select id="f-to"></select></label>
+  </div>
+  <div class="row">
+    <div id="map"></div>
+    <aside id="panel"><h3 id="panel-title"></h3><div id="panel-body"></div></aside>
+  </div>
+  <h3 id="t-peryear">Outbreaks per year</h3>
+  <div id="chart" class="chart"></div>
+  <p class="small" id="t-countries">Countries with data: India. More countries are being added; see About &amp; data to contribute.</p>
+</section>
+
+<section id="view-causes" class="view">
+  <div class="howto"><b id="t-howto2">How to use</b> <span id="t-howto-causes">Pick a syndrome and a state. The table shows, for each pathogen, how many Indian studies tested for it and what share of patients tested positive, pooled across studies. Repeat publications of the same data are counted once. Read the studies before using a number for a decision.</span></div>
+  <div class="controls">
+    <label><span id="t-syndrome">Syndrome</span><select id="c-syn"><option value="fever">Fever</option><option value="diarrhoea">Acute diarrhoea</option></select></label>
+    <label><span id="t-state">State</span><select id="c-state"></select></label>
+  </div>
+  <p id="c-summary" class="small"></p>
+  <table id="c-table"><thead></thead><tbody></tbody></table>
+  <h3 id="t-studies">Studies</h3>
+  <table id="c-studies"><thead></thead><tbody></tbody></table>
+</section>
+
+<section id="view-about" class="view">
+  <h2 id="t-about-h">About Infection Atlas</h2>
+  <div id="about-body"></div>
+</section>
+</main>
+
+<footer>
+  <span>Infection Atlas · MIT License · © 2026 Jaideep Rao M.</span>
+  <span>Map tiles © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors. Circles are placed at approximate state centres; this project draws no boundaries.</span>
+</footer>
+<script src="vendor/leaflet/leaflet.js"></script>
+<script src="i18n.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

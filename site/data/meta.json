@@ -1,0 +1,15 @@
+{
+ "built": "2026-12-04",
+ "countries": {
+  "IND": {
+   "name": "India",
+   "outbreaks": 28755,
+   "first_year": 2009,
+   "last_report": "2026 week 38",
+   "evidence_studies": {
+    "fever": 189,
+    "diarrhoea": 364
+   }
+  }
+ }
+}
