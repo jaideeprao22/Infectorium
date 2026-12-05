@@ -1,6 +1,6 @@
 # Infectorium
 
-*Formerly Infection Atlas (launched 4 December 2026).*
+*First released 5 December 2026.*
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
@@ -32,7 +32,7 @@ Together they answer two questions for a district and a month: *what has broken 
 | `diarrhoea_studies_v0.1.csv`, `diarrhoea_results_v0.1.csv` | acute diarrhoea study cohort / pathogen result | 364 cohorts, 645 results |
 | `*_screening_log_*.csv` | PubMed record screened, with the decision | |
 
-Checks: in the 422 weekly reports that state their own outbreak count, the parsed count matches exactly in 90% and is within 2 in 99%. Methods, checks and limits: `docs/Infection Atlas India v0.1 Methods and Data Dictionary.docx`.
+Checks: in the 422 weekly reports that state their own outbreak count, the parsed count matches exactly in 90% and is within 2 in 99%. Methods, checks and limits: `docs/Infectorium India v0.1 Methods and Data Dictionary.docx`.
 
 ## Weekly update
 
