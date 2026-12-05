@@ -5,6 +5,7 @@ abstract: "India's First All-Disease Infection Atlas with an MIT License. Built 
 version: 1.0.0
 date-released: 2026-12-05
 license: MIT
+doi: 10.5281/zenodo.24855381
 url: "https://infectorium.vercel.app"
 repository-code: "https://github.com/jaideeprao22/Infectorium"
 authors:

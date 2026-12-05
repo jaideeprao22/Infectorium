@@ -2,7 +2,7 @@
 
 *First released 5 December 2026.*
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24855381.svg)](https://doi.org/10.5281/zenodo.24855381)
 
 **Open data on infectious disease outbreaks and their causes — starting with India.**
 
@@ -57,7 +57,7 @@ docs/                    methods and data dictionary
 
 ## Cite
 
-Jaideep Rao M. *Infectorium*, version 1.0. 2026. MIT License. https://github.com/jaideeprao22/Infectorium (see `CITATION.cff`).
+Jaideep Rao M. *Infectorium*, version 1.0.0. Zenodo; 2026. MIT License. https://doi.org/10.5281/zenodo.24855381 (see `CITATION.cff`).
 
 ## The globe
 

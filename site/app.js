@@ -57,7 +57,7 @@
       <li>${dl('diarrhoea_studies_v0.1.csv')}, ${dl('diarrhoea_results_v0.1.csv')}, ${dl('diarrhoea_screening_log_v0.1.csv')}</li></ul>
       <p>The globe is adapted from Health Eye on MNR.ONE, by the same author. World outbreak news is read live from the World Health Organization; the satellite pictures come from NASA; weather comes from Open-Meteo. District dots sit at the district town using the GeoNames town list (CC BY 4.0), or at the state centre when a name could not be placed.</p>
       <p>The outbreak table updates every week from the National Centre for Disease Control. Methods, checks and limits are in the methods document in the repository's docs folder.</p>
-      <h3>How to cite</h3><p>Jaideep Rao M. Infectorium, version 1.0. 2026. MIT License. https://github.com/jaideeprao22/Infectorium</p>
+      <h3>How to cite</h3><p>Jaideep Rao M. Infectorium, version 1.0.0. Zenodo; 2026. MIT License. <a href="https://doi.org/10.5281/zenodo.24855381" target="_blank" rel="noopener">https://doi.org/10.5281/zenodo.24855381</a></p>
       <h3>Licence and sources</h3><p>The code, table structure and documents are released under the MIT License. The investigation notes in the outbreak table are quoted from the Integrated Disease Surveillance Programme reports of the Ministry of Health and Family Welfare, Government of India; every row links to its report. Study results are facts reported in the cited papers; every row carries its DOI or PubMed ID.</p>
       <h3>Contribute</h3><p>Researchers can add studies or another country's data: see CONTRIBUTING.md in the repository. To report a wrong outbreak row, open an issue on GitHub.</p>`;
   }
