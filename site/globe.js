@@ -9,7 +9,7 @@
   const FEVER = ['Fever, cause unspecified', 'Vector-borne', 'Enteric fever', 'Zoonotic', 'Encephalitis and meningitis'];
   const $ = id => document.getElementById(id);
   const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-  let C, viewer, OB, pts, whoPts, stateLabels = null, mark = null, started = false;
+  let C, viewer, OB, pts, whoPts, mark = null, started = false;
   let weeks = [], wi = [], order = [], startAt = [], pass = [], pos = [];
   let cur = 0, win = 52, timer = null, speed = 1, base = {}, sky = null, who = [], countries = null;
   const st = { group: '', disease: '', showIdsp: true, showWho: true };
@@ -173,10 +173,8 @@
     }
     render();
   }
-  function setBase(which) {
-    base.sat.show = base.names.show = which === 'sat'; base.night.show = which === 'night'; base.day.show = which === 'day';
-    if (stateLabels) stateLabels.show = which !== 'sat';
-    render();
+  function setBase(night) {
+    base.night.show = night; base.day.show = !night; render();
   }
 
   // ---------- start ----------
@@ -188,15 +186,10 @@
     viewer.scene.globe.baseColor = C.Color.fromCssColorString('#060a12');
     base.day = viewer.imageryLayers.addImageryProvider(gibs('BlueMarble_ShadedRelief_Bathymetry', 'default', 8, 'jpeg', 'Imagery: NASA Blue Marble'));
     base.night = viewer.imageryLayers.addImageryProvider(gibs('VIIRS_Black_Marble', 'default', 8, 'png', 'Imagery: NASA Black Marble'));
-    // Satellite picture and place names, as in Health Eye (Esri World Imagery and its reference layer).
-    const esri = (path, credit) => new C.UrlTemplateImageryProvider({ url: `https://services.arcgisonline.com/ArcGIS/rest/services/${path}/MapServer/tile/{z}/{y}/{x}`, maximumLevel: 18, credit: new C.Credit(credit) });
-    base.sat = viewer.imageryLayers.addImageryProvider(esri('World_Imagery', 'Imagery: Esri, Maxar, Earthstar Geographics'));
-    base.names = viewer.imageryLayers.addImageryProvider(esri('Reference/World_Boundaries_and_Places', 'Place names: Esri'));
-    base.day.show = false; base.night.show = false;
+    base.day.show = false;
     viewer.cesiumWidget.screenSpaceEventHandler.removeInputAction(C.ScreenSpaceEventType.LEFT_DOUBLE_CLICK);
-    viewer.scene.screenSpaceCameraController.minimumZoomDistance = 1500;
-    stateLabels = viewer.entities.add(new C.Entity({ show: false }));
-    OB.states.forEach(s => { const c = OB.centre[s]; if (c) viewer.entities.add({ parent: stateLabels, position: C.Cartesian3.fromDegrees(c[1], c[0], 4000), label: { text: s, font: '600 12px sans-serif', fillColor: C.Color.fromCssColorString('#e2e8f0'), outlineColor: C.Color.BLACK, outlineWidth: 3, style: C.LabelStyle.FILL_AND_OUTLINE, distanceDisplayCondition: new C.DistanceDisplayCondition(3e5, 5.5e6) } }); });
+    viewer.scene.screenSpaceCameraController.minimumZoomDistance = 30000;
+    OB.states.forEach(s => { const c = OB.centre[s]; if (c) viewer.entities.add({ position: C.Cartesian3.fromDegrees(c[1], c[0], 4000), label: { text: s, font: '600 12px sans-serif', fillColor: C.Color.fromCssColorString('#e2e8f0'), outlineColor: C.Color.BLACK, outlineWidth: 3, style: C.LabelStyle.FILL_AND_OUTLINE, distanceDisplayCondition: new C.DistanceDisplayCondition(3e5, 5.5e6) } }); });
     buildPoints();
     // controls
     const fill = (sel, vals, used) => { sel.innerHTML = '<option value="">All</option>' + vals.map((v, i) => (!used || used.has(i) ? `<option value="${i}">${esc(v)}</option>` : '')).join(''); };
@@ -213,7 +206,7 @@
     $('gIdsp').onchange = e => { st.showIdsp = e.target.checked; redraw(); };
     $('gWho').onchange = e => { st.showWho = e.target.checked; if (whoPts) whoPts.show = st.showWho; render(); };
     $('gSky').onchange = e => setSky(e.target.value);
-    $('gBase').onchange = e => setBase(e.target.value);
+    $('gBase').onchange = e => setBase(e.target.value === 'night');
     $('gPanelBtn').onclick = () => $('gPanel').classList.toggle('shut');
     if (window.innerWidth < 760) $('gPanel').classList.add('shut');
     // find a place
