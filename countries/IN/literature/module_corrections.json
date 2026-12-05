@@ -27,6 +27,10 @@
   "42128538": {
    "res": "dengue=9.1% (primary 6.6% plus secondary 2.5%)",
    "note": "dengue result set by hand from the abstract: primary plus secondary infection; past infection (5.5%) left out"
+  },
+  "33154310": {
+   "res": "any_pathogen=56/550; mucorales=15/550; aspergillus=13/550; pneumocystis=12/550; cryptococcus=6/550; candida=4/550; histoplasma=3/550; mixed_infection=20/56 (note: dual infection among the 56 with invasive fungal infection)",
+   "note": "mixed infection denominator set by hand from the abstract: 20 of the 56 patients with invasive fungal infection"
   }
  },
  "set_aside_by_hand": {
@@ -45,6 +49,18 @@
   "25205888": {
    "exclude": "retracted (the Crossref record of the DOI is marked retracted)",
    "note": ""
+  },
+  "17656909": {
+   "exclude": "patients already diagnosed with one cause, no number tested",
+   "note": ""
+  },
+  "24404528": {
+   "exclude": "retracted (the Crossref record of the DOI is marked retracted)",
+   "note": ""
+  },
+  "35356239": {
+   "exclude": "retracted (the Crossref record of the DOI is marked retracted)",
+   "note": ""
   }
  },
  "repeat_cohorts": {
@@ -57,6 +73,8 @@
   "21868185": "repeats PMID 18086624",
   "27293364": "repeats PMID 25027089",
   "41646573": "repeats PMID 41552196",
-  "36387692": "repeats PMID 35098787"
+  "36387692": "repeats PMID 35098787",
+  "32770323": "repeats PMID 31501789",
+  "37198419": "repeats PMID 34331358"
  }
 }

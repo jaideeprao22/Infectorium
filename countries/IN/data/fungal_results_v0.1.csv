@@ -1,0 +1,522 @@
+study_id,pathogen,pathogen_group,subgroup,test,n_positive,n_tested,pct,count_basis,note
+YEI-001,cryptococcus,fungus,,antigen_test,111,114,97.4,reported count,
+YEI-002,cryptococcus,fungus,,,12,792,1.5,reported count,note: cryptococcal meningitis
+YEI-002,mucorales,fungus,,,6,792,0.8,reported count,note: mucormycosis
+YEI-002,aspergillus,fungus,,,1,792,0.1,reported count,note: aspergillosis
+YEI-003,cryptococcus,fungus,,,8,143,5.6,reported count,
+YEI-003,pneumocystis,fungus,,,7,143,4.9,reported count,
+YEI-003,aspergillus,fungus,,,4,143,2.8,reported count,
+YEI-004,aspergillus,fungus,,serology,27,88,30.6,derived from reported %,"antibodies by ID and ELISA, largest of separate test counts (culture, serology); combined count not given"
+YEI-005,other_fungus,fungus,,,5,28,18.0,derived from reported %,name: systemic fungal infection; note: recipients transplanted in India
+YEI-006,aspergillus,fungus,,,23,24,95.8,derived from reported %,
+YEI-007,aspergillus,fungus,,,338,651,51.9,reported count,"note: overall, positive by skin reactivity, precipitins or sputum, separate test counts also given: sputum microscopy/culture"
+YEI-008,other_fungus,fungus,,,522,1618,32.3,reported count,fungal growth on corneal culture and smear
+YEI-009,other_fungus,fungus,,,39,50,78.0,reported count,"systemic mycoses, unspecified; test: pcr"
+YEI-009,other_fungus,fungus,,,35,50,70.0,reported count,"systemic mycoses, unspecified; test: culture"
+YEI-010,aspergillus,fungus,,serology,29,123,23.6,reported count,"immunodiffusion precipitins, largest of separate test counts (culture, serology); combined count not given"
+YEI-011,candida,fungus,,,21,4871,0.4,reported count,
+YEI-012,cryptococcus,fungus,,,10,100,10.0,derived from reported %,
+YEI-012,pneumocystis,fungus,,,7,100,7.0,derived from reported %,
+YEI-013,aspergillus,fungus,,culture,16,40,40.0,derived from reported %,"largest of separate test counts (culture, serology); combined count not given"
+YEI-014,aspergillus,fungus,,serology,9,42,21.4,reported count,"largest of separate test counts (culture, serology); combined count not given"
+YEI-015,other_fungus,fungus,,,60,304,19.7,reported count,"name: any fungal infection, 66 infections"
+YEI-015,aspergillus,fungus,,,46,66,69.7,derived from reported %,typed
+YEI-015,candida,fungus,,,15,66,22.2,approximate: derived from a rounded %,typed
+YEI-015,mucorales,fungus,,,5,66,8.1,approximate: derived from a rounded %,typed
+YEI-016,aspergillus,fungus,,,39,20475,0.2,reported count,note: all autopsies reviewed
+YEI-017,cryptococcus,fungus,,,8,171,4.7,reported count,
+YEI-017,candida,fungus,,,1,171,0.6,reported count,
+YEI-018,any_pathogen,summary,,culture,811,1198,67.7,reported count,
+YEI-018,other_fungus,fungus,,culture,509,1198,42.5,reported count,note: pure fungal infections
+YEI-018,mixed_infection,summary,,culture,114,1198,9.5,reported count,note: mixed fungal with bacterial
+YEI-019,other_fungus,fungus,,,30,221,13.6,reported count,"name: fungal infections, mixed species; note: documented infections, not stated as lab-tested"
+YEI-019,aspergillus,fungus,,,27,30,90.0,derived from reported %,note: of fungal infections
+YEI-020,other_fungus,fungus,,,77,346,22.3,reported count,"name: fungal keratitis, any species"
+YEI-020,aspergillus,fungus,,,108,346,31.16,derived from reported %,"note: A. flavus, denominator not stated"
+YEI-020,candida,fungus,,,75,346,21.62,derived from reported %,"note: yeasts, denominator not stated"
+YEI-021,aspergillus,fungus,,,153,564,27.2,approximate: derived from a rounded %,"note: ABPA diagnosed in 126 patients, separate test counts also given: skin test"
+YEI-022,cryptococcus,fungus,,,39,359,10.9,reported count,"note: definite cryptococcosis, CSF specimens screened"
+YEI-023,candida,fungus,,,25,60,41.7,derived from reported %,"note: candidiasis, whole group"
+YEI-023,cryptococcus,fungus,,,6,60,10.0,derived from reported %,
+YEI-023,pneumocystis,fungus,,,5,60,8.3,derived from reported %,
+YEI-023,aspergillus,fungus,,,5,60,8.3,derived from reported %,
+YEI-023,histoplasma,fungus,,,2,60,3.3,reported count,
+YEI-024,candida,fungus,,,275,7297,3.8,reported count,
+YEI-025,other_fungus,fungus,,,37,263,14.0,derived from reported %,"fungal infection, unspecified; subgroup: women with RTI"
+YEI-026,other_fungus,fungus,,,49,60,81.7,reported count,fungal elements; test: microscopy KOH
+YEI-026,dermatophytes,fungus,,culture,13,60,21.7,reported count,
+YEI-026,other_fungus,fungus,,,19,60,31.7,reported count,non-dermatophytic molds; test: culture
+YEI-027,cryptococcus,fungus,,culture,13,126,10.3,reported count,"India ink, latex antigen"
+YEI-028,cryptococcus,fungus,,,35,378,9.3,reported count,
+YEI-029,candida,fungus,,,45,65,69.2,reported count,"colonization, swabs; test: culture, largest of several results given for this cause; others: candidemia; test: culture"
+YEI-030,aspergillus,fungus,,PCR,32,69,46.4,reported count,"BAL, largest of separate test counts (culture, galactomannan, PCR); combined count not given"
+YEI-031,other_fungus,fungus,,,22,222,9.9,reported count,"fungal isolates, unnamed; denominator: febrile neutropenic episodes"
+YEI-032,other_fungus,fungus,,,54,101,53.5,reported count,onychomycosis; test: KOH mount
+YEI-032,other_fungus,fungus,,,35,101,34.7,reported count,onychomycosis; test: culture
+YEI-032,other_fungus,fungus,,,76,101,75.2,reported count,onychomycosis; test: histopathology PAS
+YEI-033,cryptococcus,fungus,HIV-reactive,,6,13,46.2,reported count,
+YEI-033,other_cause,other,,,2,13,15.4,reported count,Mycobacterium tuberculosis; group: HIV-reactive
+YEI-034,cryptococcus,fungus,,latex agglutination antigen,108,127,85.0,derived from reported %,"largest of separate test counts (India ink, culture, latex agglutination antigen, EIA antigen); combined count not given"
+YEI-035,any_pathogen,summary,,culture,42,84,50.0,reported count,
+YEI-035,candida,fungus,,culture,13,84,15.5,reported count,
+YEI-036,candida,fungus,,,18,50,36.0,reported count,Candida albicans commonest; test: culture
+YEI-037,dermatophytes,fungus,,nested PCR,130,155,83.8,derived from reported %,"largest of separate test counts (nested PCR, KOH microscopy); combined count not given"
+YEI-038,cryptococcus,fungus,,,52,82,63.4,reported count,"note: 359 samples, 30 negative controls"
+YEI-039,other_fungus,fungus,,,20,620,3.2,reported count,"note: fungal sepsis, 230 babies with sepsis"
+YEI-040,other_fungus,fungus,,,1360,5897,23.1,reported count,"note: fungal keratitis, culture-proven"
+YEI-041,candida,fungus,,,67,825,8.1,derived from reported %,
+YEI-041,c_tropicalis,species,,,,,61.19,percentage only,"share of positives typed, typed"
+YEI-041,c_albicans,species,,,,,19.4,percentage only,"share of positives typed, typed"
+YEI-042,aspergillus,fungus,,,29,57,50.9,reported count,"Aspergillus hypersensitivity, skin test, largest of several results given for this cause; others: ABPA, skin-test screening then criteria"
+YEI-043,other_fungus,fungus,,,60,382,15.7,reported count,"note: possible, probable or definite fungal infection episodes"
+YEI-044,other_fungus,fungus,,,2,79,2.5,reported count,note: fungal infection on FNA cytology
+YEI-045,other_fungus,fungus,,,92,118,78.0,derived from reported %,note: fungal otomycosis confirmed
+YEI-046,other_fungus,fungus,,,41,90,45.6,reported count,"note: 36 culture-positive, 5 KOH-only"
+YEI-047,aspergillus,fungus,,,17,200,8.5,reported count,"note: skin-test hypersensitivity, largest of several results given for this cause; others: note: ABPA serologic criteria"
+YEI-048,other_fungus,fungus,,,34,56,60.7,reported count,note: overall culture-positive
+YEI-048,candida,fungus,,,12,34,35.3,reported count,typed
+YEI-048,aspergillus,fungus,,,3,34,8.8,reported count,typed
+YEI-048,other_fungus,fungus,,,4,34,11.8,reported count,"Fusarium, typed"
+YEI-048,mucorales,fungus,,,1,34,2.9,reported count,"typed, Rhizopus, largest of several results given for this cause; others: typed, Absidia corymbifera; typed, Apophysomyces elegans"
+YEI-049,other_fungus,fungus,,,141,518,27.2,reported count,note: fungi in deep tissue of diabetic lower-limb wounds
+YEI-050,other_fungus,fungus,,,6,120,5.0,reported count,note: fungal pneumonia on fibreoptic bronchoscopy
+YEI-051,other_fungus,fungus,,,10,126,7.9,reported count,"ABPM, asthma patients screened by skin test; allergic, not invasive; 9 ABPA, 1 Penicillium"
+YEI-052,candida,fungus,2005-06,,,,20.3,percentage only,
+YEI-052,candida,fungus,2008-09,,,,13.4,percentage only,
+YEI-053,aspergillus,fungus,,,15,215,7.0,reported count,"note: ABPA, separate test counts also given: intradermal skin test; note: hypersensitivity"
+YEI-054,other_fungus,fungus,,,35,201,17.4,reported count,fungal colonisation confirmed
+YEI-054,candida,fungus,,culture,12,201,6.0,reported count,
+YEI-054,aspergillus,fungus,,culture,4,201,2.0,reported count,
+YEI-055,candida,fungus,,,24,323,7.4,derived from reported %,breakdown also given: note: colonised at one or more sites
+YEI-055,c_albicans,species,,,82,337,24.3,derived from reported %,"share of positives typed, typed"
+YEI-055,c_tropicalis,species,,,241,337,71.5,derived from reported %,"share of positives typed, typed"
+YEI-056,other_fungus,fungus,,,35,401,8.7,reported count,all fungal infections at autopsy; Aspergillus commonest
+YEI-056,other_fungus,fungus,,culture,95,401,23.8,approximate: derived from a rounded %,denominator not stated
+YEI-057,mucorales,fungus,,,16,1330,1.2,reported count,note: renal transplant recipients
+YEI-058,other_fungus,fungus,,,188,310,60.6,reported count,fungal corneal ulcers
+YEI-058,other_fungus,fungus,,,78,310,25.0,approximate: derived from a rounded %,typed: Fusarium solani; denominator not stated
+YEI-058,other_fungus,fungus,,,59,310,19.0,derived from reported %,typed: Aspergillus species
+YEI-058,other_fungus,fungus,,,57,310,18.5,approximate: derived from a rounded %,typed: Curvularia
+YEI-058,other_fungus,fungus,,,47,310,15.2,derived from reported %,typed: Penicillium
+YEI-058,other_fungus,fungus,,,5,310,1.6,reported count,"note: yeasts, written as 2.7%"
+YEI-059,candida,fungus,,blood culture,41,91,45.1,reported count,
+YEI-059,c_albicans,species,,,75,96,78.1,reported count,"share of positives typed, typed"
+YEI-059,c_tropicalis,species,,,15,96,15.6,reported count,"share of positives typed, typed"
+YEI-059,candida_other,species,,,6,96,6.2,reported count,"share of positives typed, typed: Candida glabrata"
+YEI-060,other_fungus,fungus,routine wound biopsies,,12,100,12.0,reported count,fungal wound invasion
+YEI-060,other_fungus,fungus,clinically suspected,,16,36,44.4,reported count,fungal wound invasion
+YEI-061,other_fungus,fungus,,pcr; note: Candida and Aspergillus PCR in patients failing prophylaxis,18,29,62.1,reported count,
+YEI-062,any_pathogen,summary,,,100,216,46.3,reported count,
+YEI-062,candida,fungus,,,86,216,40.0,approximate: derived from a rounded %,yeast infection; denominator not stated
+YEI-063,other_fungus,fungus,,histopathology,29,200,14.5,reported count,
+YEI-063,aspergillus,fungus,,,11,29,37.9,derived from reported %,typed
+YEI-064,cryptococcus,fungus,,,,,12.9,percentage only,denominator not stated
+YEI-065,other_fungus,fungus,,microscopy,163,260,62.7,reported count,"largest of separate test counts (microscopy, culture); combined count not given"
+YEI-065,dermatophytes,fungus,,culture,90,140,64.3,reported count,
+YEI-066,other_fungus,fungus,,,22,155,14.2,derived from reported %,"documented invasive fungal infection, episodes"
+YEI-067,other_fungus,fungus,,,21,100,21.0,reported count,"fungal rhinosinusitis, culture-positive"
+YEI-068,aspergillus,fungus,,culture,15,40,37.5,reported count,
+YEI-069,candida,fungus,,,84,190,44.2,reported count,"colonisation or infection, largest of several results given for this cause; others: oropharyngeal candidiasis"
+YEI-070,candida,fungus,probiotic,,37,344,10.8,reported count,"urine, largest of several results given for this cause; others: blood"
+YEI-070,candida,fungus,control,,83,376,22.1,reported count,"urine, largest of several results given for this cause; others: blood"
+YEI-071,candida,fungus,ICU,,,,0.65,percentage only,prevalence over one year
+YEI-071,c_tropicalis,species,,,29,39,74.35,derived from reported %,"share of positives typed, typed"
+YEI-072,candida,fungus,,culture,27,4651,0.6,reported count,
+YEI-073,aspergillus,fungus,,,43,150,28.7,reported count,"note: EORTC any IA category, separate test counts also given: galactomannan"
+YEI-074,aspergillus,fungus,,,9,60,15.0,reported count,"A. flavus; written as nine, largest of several results given for this cause; others: A. fumigatus"
+YEI-074,other_fungus,fungus,,,1,60,1.7,reported count,Penicillium sp.
+YEI-074,other_fungus,fungus,,,4,60,6.7,reported count,"Acremonium, Scedosporium, Cladosporium, Lasiodiplodia"
+YEI-075,candida,fungus,neonates,,132,548,24.1,reported count,pure growth of Candida
+YEI-075,c_parapsilosis,species,,,33,132,25.0,derived from reported %,"share of positives typed, typed"
+YEI-075,c_tropicalis,species,,,29,132,21.97,derived from reported %,"share of positives typed, typed"
+YEI-075,c_albicans,species,,,26,132,19.7,derived from reported %,"share of positives typed, typed"
+YEI-076,other_fungus,fungus,,,38,148,25.7,reported count,Kodamaea ohmeri; test: sequencing
+YEI-077,other_fungus,fungus,,,512,2846,18.0,derived from reported %,"fungi unspecified; share as written, positive cultures"
+YEI-078,other_fungus,fungus,,,32,235,13.6,reported count,fungal growth
+YEI-078,aspergillus,fungus,,,11,25,44.0,reported count,"typed; A. flavus, written 44%"
+YEI-078,other_fungus,fungus,,,8,25,32.0,reported count,typed; Fusarium
+YEI-079,candida,fungus,,,112,510,22.0,reported count,"note: candiduria, urine from catheterized patients"
+YEI-079,c_albicans,species,,,57,112,50.89,derived from reported %,"share of positives typed, typed"
+YEI-080,other_fungus,fungus,,,197,222,88.7,reported count,"Pichia guilliermondii, co-infection with Wuchereria bancrofti"
+YEI-081,aspergillus,fungus,,culture,8,80,10.0,reported count,PCR
+YEI-082,aspergillus,fungus,,,6,33,18.2,derived from reported %,note: ABPA by immunological criteria
+YEI-083,candida,fungus,,,24,262,9.1,derived from reported %,"note: share of bloodstream infection pathogens, denominator not stated as tested"
+YEI-084,other_fungus,fungus,,,18,115,15.7,reported count,"invasive fungal disease, cause not specified"
+YEI-085,mucorales,fungus,,culture,23,38,60.5,reported count,note: 23 culture isolates
+YEI-086,other_fungus,fungus,,,15,46,32.6,reported count,name: subcutaneous mycoses
+YEI-087,other_fungus,fungus,,,96,134,71.6,derived from reported %,name: onychomycosis; test: microscopy and culture
+YEI-088,other_fungus,fungus,leukoplakia,,12,29,41.4,derived from reported %,fungal hyphae
+YEI-088,other_fungus,fungus,lichen planus,,9,25,36.0,derived from reported %,fungal hyphae
+YEI-088,other_fungus,fungus,submucous fibrosis,,4,16,25.0,derived from reported %,fungal hyphae
+YEI-089,other_fungus,fungus,,culture,70,100,70.0,reported count,Malassezia
+YEI-089,other_fungus,fungus,,,50,100,50.0,derived from reported %,"Malassezia sympodialis, typed"
+YEI-089,other_fungus,fungus,,,33,100,32.86,derived from reported %,"Malassezia furfur, typed"
+YEI-089,other_fungus,fungus,,,14,100,14.28,derived from reported %,"Malassezia globosa, typed"
+YEI-089,other_fungus,fungus,,,3,100,2.86,derived from reported %,"Malassezia slooffiae, typed"
+YEI-090,candida,fungus,febrile patients with hematological malignancies,,15,150,10.0,reported count,
+YEI-090,c_tropicalis,species,,,,,46.67,percentage only,"share of positives typed, typed"
+YEI-091,candida,fungus,,culture,68,140,48.6,reported count,
+YEI-092,histoplasma,fungus,,,2,76,2.6,derived from reported %,
+YEI-093,any_pathogen,summary,,culture,215,351,61.3,reported count,
+YEI-093,other_fungus,fungus,,,127,351,36.1,derived from reported %,nondermatophyte molds
+YEI-093,dermatophytes,fungus,,,48,351,13.8,approximate: derived from a rounded %,
+YEI-093,candida,fungus,,,30,351,8.6,derived from reported %,yeasts
+YEI-093,candida_other,species,,,,,6.0,percentage only,"share of positives typed, non-albicans Candida"
+YEI-094,c_albicans,species,,,,,65.0,percentage only,"share of positives typed, typed"
+YEI-094,c_parapsilosis,species,,,,,15.0,percentage only,"share of positives typed, typed"
+YEI-094,candida_other,species,,,,,10.0,percentage only,"share of positives typed, typed"
+YEI-094,candida,fungus,neonates,,62,108,57.4,reported count,
+YEI-095,dermatophytes,fungus,humans,,19,37,51.4,reported count,
+YEI-096,aspergillus,fungus,,,45,145,31.0,reported count,"note: possible, probable and proven IA, 31.0%"
+YEI-097,cryptococcus,fungus,,antigen_test,46,200,23.0,reported count,"largest of separate test counts (antigen_test, culture, microscopy, pcr); combined count not given"
+YEI-098,histoplasma,fungus,,,1,100,1.0,reported count,
+YEI-098,cryptococcus,fungus,,,1,100,1.0,reported count,
+YEI-099,other_fungus,fungus,,,30,100,30.0,reported count,"fungal rhinosinusitis, any"
+YEI-099,mucorales,fungus,,,15,30,50.0,reported count,typed
+YEI-100,any_pathogen,summary,,,115,280,41.1,derived from reported %,note: isolation rate
+YEI-100,candida,fungus,,,186,215,86.5,derived from reported %,typed
+YEI-100,aspergillus,fungus,,,14,215,6.5,derived from reported %,typed
+YEI-100,cryptococcus,fungus,,,7,215,3.3,derived from reported %,typed
+YEI-101,other_fungus,fungus,,,176,239,73.6,reported count,fungal keratitis
+YEI-101,other_cause,other,,,17,239,7.1,reported count,Acanthamoeba
+YEI-102,dermatophytes,fungus,,microscopy,89,150,59.3,derived from reported %,"largest of separate test counts (culture, microscopy); combined count not given"
+YEI-103,histoplasma,fungus,,,3,50,6.0,reported count,note: FNA samples from 46 patients
+YEI-104,candida,fungus,,,100,1376,7.3,reported count,note: candidaemia prevalence 7.26%
+YEI-105,other_fungus,fungus,,,155,180,86.1,reported count,any fungal species
+YEI-106,other_fungus,fungus,,,13,50,26.0,derived from reported %,any fungal infection
+YEI-107,any_pathogen,summary,,,117,312,37.5,reported count,
+YEI-107,other_fungus,fungus,,,58,312,18.6,reported count,any fungus
+YEI-107,other_fungus,fungus,,,36,312,11.5,reported count,Fusarium
+YEI-107,aspergillus,fungus,,,13,312,4.2,reported count,
+YEI-108,other_fungus,fungus,,,5,23,21.7,reported count,Saksenaea erythrospora
+YEI-109,candida,fungus,severe acute pancreatitis,,8,30,26.7,reported count,
+YEI-110,other_fungus,fungus,,pcr,104,133,78.2,reported count,"panfungal PCR positive, any fungus, note: 104 samples"
+YEI-111,other_fungus,fungus,,,25,71,35.2,reported count,any definite fungal aetiology
+YEI-112,dermatophytes,fungus,,,114,150,76.0,derived from reported %,
+YEI-113,candida,fungus,,,50,211,23.7,reported count,note: culture-confirmed
+YEI-114,aspergillus,fungus,,,7,71,9.9,reported count,
+YEI-115,cryptococcus,fungus,,,19,153,12.4,reported count,
+YEI-116,aspergillus,fungus,,galactomannan,79,111,71.2,reported count,"OD cut-off 0.5, largest of separate test counts (galactomannan, galactomannan); combined count not given"
+YEI-117,other_fungus,fungus,,,310,350,88.6,reported count,"any fungus, otomycosis"
+YEI-118,mucorales,fungus,,pcr,27,50,54.0,reported count,"ITS2, largest of separate test counts (pcr, culture); combined count not given"
+YEI-119,other_fungus,fungus,,,37,76,48.7,reported count,"name: fungal rhinosinusitis, any fungus"
+YEI-120,candida,fungus,,,24,42,57.1,reported count,"breakdown also given: site: blood, fungemia"
+YEI-121,candida,fungus,head and neck cancer,,,,50.0,percentage only,whole group
+YEI-121,candida,fungus,radiochemotherapy,,35,55,63.6,derived from reported %,
+YEI-121,candida,fungus,chemotherapy,,20,55,36.3,derived from reported %,
+YEI-122,mucorales,fungus,,,5,15,33.3,reported count,
+YEI-123,candida,fungus,,,7,103,6.8,reported count,"infectious episodes, not samples tested"
+YEI-124,histoplasma,fungus,,,13,52,25.0,reported count,
+YEI-125,mucorales,fungus,,,82,6365,1.3,reported count,note: samples suspected of mucormycosis
+YEI-126,aspergillus,fungus,,culture,34,235,14.5,reported count,"largest of separate test counts (culture, putative IA by AspICU algorithm); combined count not given"
+YEI-127,other_fungus,fungus,,,153,407,37.6,reported count,"name: fungal organisms, not split by species"
+YEI-128,dermatophytes,fungus,,KOH cellophane tape,94,100,94.0,reported count,"largest of separate test counts (KOH scrape, KOH cellophane tape); combined count not given"
+YEI-129,other_fungus,fungus,,,17,74,22.97,derived from reported %,"name: invasive fungal infection, any"
+YEI-130,candida,fungus,,,80,246,32.5,reported count,note: of blood culture positive samples; 424 samples total
+YEI-131,candida,fungus,,blood culture,,,10.0,percentage only,day 7
+YEI-131,other_fungus,fungus,,,,,17.0,percentage only,"name: fungi, lung biopsy culture"
+YEI-132,other_fungus,fungus,,,,,26.7,percentage only,"name: fungal, any; group: immunocompromised"
+YEI-133,aspergillus,fungus,,,9,70,12.9,reported count,note: ABPA by Greenberger criteria
+YEI-134,dermatophytes,fungus,,,38,120,31.7,reported count,
+YEI-135,any_pathogen,summary,,,41,70,58.6,reported count,"note: 10 proven, 31 probable IFI by EORTC/MSG"
+YEI-135,aspergillus,fungus,,galactomannan,63,70,90.0,derived from reported %,note: of invasive aspergillosis patients
+YEI-136,aspergillus,fungus,,sensitization,51,53,96.2,reported count,"immunological, largest of separate test counts (culture, sensitization); combined count not given"
+YEI-137,other_fungus,fungus,,,15,387,3.9,derived from reported %,"name: fungal infections, share of 492 infections, not of patients"
+YEI-138,other_fungus,fungus,,,14,43,32.6,reported count,"name: fungal, not speciated"
+YEI-139,candida,fungus,,,25,54,46.3,reported count,note: invasive candidiasis
+YEI-139,aspergillus,fungus,,,14,54,25.9,reported count,note: invasive aspergillosis
+YEI-139,other_fungus,fungus,,,39,54,72.2,reported count,"name: invasive fungal infection, any"
+YEI-140,any_pathogen,summary,,pcr,22,72,30.6,reported count,
+YEI-141,any_pathogen,summary,HIV-positive,,57,100,57.0,reported count,note: at least one fungal infection
+YEI-141,any_pathogen,summary,HIV-negative,,21,100,21.0,reported count,note: control group
+YEI-142,aspergillus,fungus,,unstated,35,50,70.0,reported count,"note: ABPA diagnosed by IgE serology; asthma-associated allergy, not invasive infection"
+YEI-143,any_pathogen,summary,,microscopy,172,220,78.2,reported count,culture
+YEI-143,dermatophytes,fungus,,,42,113,37.2,reported count,"typed, note: Trichophyton verrucosum most common"
+YEI-144,candida,fungus,,,60,80,75.0,reported count,
+YEI-145,dermatophytes,fungus,,,57,130,43.54,approximate: derived from a rounded %,"note: share of fungal isolates, not of tested patients"
+YEI-146,any_pathogen,summary,,culture,168,284,59.2,reported count,"largest of separate test counts (microscopy, culture, histopathology); combined count not given"
+YEI-147,c_albicans,species,,,,,43.3,percentage only,share of positives typed
+YEI-147,candida_other,species,,,,,26.7,percentage only,"share of positives typed, note: C. non-albicans"
+YEI-147,aspergillus,fungus,,,65,300,21.7,derived from reported %,
+YEI-148,any_pathogen,summary,,,67,725,9.2,reported count,note: invasive fungal infection cases among renal transplant recipients
+YEI-149,any_pathogen,summary,,,250,1438,17.4,reported count,note: positive fungal culture
+YEI-149,candida,fungus,,,151,200,75.5,reported count,note: positive cultures reported as 200
+YEI-149,c_auris,species,,,10,17,58.8,reported count,"share of positives typed, typed; fluconazole-resistant isolates"
+YEI-150,aspergillus,fungus,,,65,106,61.3,derived from reported %,"note: aspergillus sensitization, largest of several results given for this cause; others: note: ABPA"
+YEI-151,candida_other,species,,,82,186,44.1,reported count,"share of positives typed, note: C. krusei candidaemia; group: children"
+YEI-151,candida_other,species,,,14,130,10.8,reported count,"share of positives typed, note: C. krusei candidaemia; group: adults"
+YEI-152,other_fungus,fungus,,,249,311,79.91,approximate: derived from a rounded %,"note: Trichophyton mentagrophytes, typed, share of culture-grown fungi"
+YEI-152,other_fungus,fungus,,,42,311,13.53,derived from reported %,"note: Trichophyton rubrum, typed, share of culture-grown fungi"
+YEI-153,other_fungus,fungus,,,6,38,15.8,reported count,"note: invasive fungal disease episodes, unspecified fungus; group: children with severe aplastic anemia and febrile neutropenia"
+YEI-154,aspergillus,fungus,,,4,8,50.0,reported count,"note: invasive pulmonary aspergillosis, with H1N1 infection; group: transplant recipients, largest of several results given for this cause; others: note: invasive pulmonary aspergillosis, without H1N1 infection; group: transplant recipients"
+YEI-155,aspergillus,fungus,,culture,37,160,23.0,derived from reported %,"largest of separate test counts (PCR, culture); combined count not given"
+YEI-156,candida,fungus,,,7927,602963,1.3,reported count,"note: species shares not extracted, typing denominator not stated"
+YEI-157,dermatophytes,fungus,,KOH microscopy,1073,1200,89.4,derived from reported %,"largest of separate test counts (KOH microscopy, culture); combined count not given"
+YEI-158,any_pathogen,summary,,,56,550,10.2,reported count,
+YEI-158,mucorales,fungus,,,15,550,2.7,reported count,
+YEI-158,aspergillus,fungus,,,13,550,2.4,reported count,
+YEI-158,pneumocystis,fungus,,,12,550,2.2,reported count,
+YEI-158,cryptococcus,fungus,,,6,550,1.1,reported count,
+YEI-158,candida,fungus,,,4,550,0.7,reported count,
+YEI-158,histoplasma,fungus,,,3,550,0.5,reported count,
+YEI-158,mixed_infection,summary,,,20,56,35.7,reported count,note: dual infection among the 56 with invasive fungal infection
+YEI-159,other_fungus,fungus,,,67,121,55.0,approximate: derived from a rounded %,"name: fungal pneumonia, type not stated; note: diagnosis method not stated"
+YEI-160,any_pathogen,summary,,nested PCR,21,50,42.0,reported count,"fungus not named, largest of separate test counts (nested PCR, culture); combined count not given"
+YEI-161,other_fungus,fungus,,,16,48,33.3,reported count,"name: fungal infections, type not stated; note: unclear whether all 48 were tested for fungi"
+YEI-162,candida,fungus,,,32,850,3.8,reported count,note: 32 of 322 culture-positive cases; group: neonates
+YEI-162,c_tropicalis,species,,,14,32,43.8,reported count,"share of positives typed, typed"
+YEI-162,c_albicans,species,,,7,32,21.9,reported count,"share of positives typed, typed"
+YEI-162,candida_other,species,,,6,32,18.8,reported count,"share of positives typed, typed, Candida glabrata"
+YEI-163,cryptococcus,fungus,,,25,401,6.2,derived from reported %,"note: denominator unclear, 365 with aetiological diagnosis or 401 admitted"
+YEI-163,other_fungus,fungus,,,7,401,1.7,derived from reported %,name: fungal brain abscess
+YEI-164,other_fungus,fungus,,PAS stain; note: denominator not stated; PCR sensitivity figures not extracted as positivity,27,62,43.5,derived from reported %,
+YEI-165,c_auris,fungus,,unstated; colonisation,12,32,37.5,reported count,positives among all patients tested
+YEI-166,dermatophytes,fungus,,,270,395,68.4,derived from reported %,typed: Trichophyton rubrum; denominator not stated
+YEI-167,other_fungus,fungus,,,29,2916,1.0,reported count,name: fungal brain abscess
+YEI-168,mucorales,fungus,,,5,65,7.7,reported count,Apophysomyces variabilis
+YEI-169,candida_other,species,,,,,73.0,percentage only,"share of positives typed, non-albicans; typed"
+YEI-170,other_fungus,fungus,,,84,253,33.03,approximate: derived from a rounded %,dermatologic fungal infections; clinical diagnosis
+YEI-171,other_fungus,fungus,,pcr,,,52.0,percentage only,invasive fungal infection
+YEI-172,mucorales,fungus,,microscopy,33,186,17.7,reported count,"largest of separate test counts (microscopy, culture, histopathology); combined count not given"
+YEI-173,other_fungus,fungus,,,10,10,100.0,reported count,"name: fungal hyphae, unspecified; detected on KOH and Giemsa in all cases"
+YEI-174,mucorales,fungus,first wave,,2,157,1.3,derived from reported %,
+YEI-174,mucorales,fungus,second wave,,10,102,10.0,derived from reported %,
+YEI-175,other_fungus,fungus,,,730,3830,19.1,reported count,any fungus; culture-proven endophthalmitis
+YEI-175,aspergillus,fungus,,,285,730,39.0,approximate: derived from a rounded %,
+YEI-175,candida,fungus,,,110,730,15.1,derived from reported %,
+YEI-175,other_fungus,fungus,,,116,730,15.9,derived from reported %,Fusarium
+YEI-176,other_fungus,fungus,,,17,78,21.8,reported count,"name: fungal growth, species not given; test: culture"
+YEI-177,c_albicans,species,,,,,58.3,percentage only,"share of positives typed, typed; share of Candida species, denominator not stated"
+YEI-177,other_fungus,fungus,,,264,1256,21.0,derived from reported %,name: non-Candida yeast
+YEI-178,mucorales,fungus,COVID-19-positive kidney transplant recipients; incidence,,61,1382,4.4,reported count,
+YEI-179,mucorales,fungus,KOH-positive samples; test: stained cytology smear,,6,16,37.5,reported count,
+YEI-179,mucorales,fungus,KOH-negative samples; test: stained cytology smear,,4,16,25.0,reported count,
+YEI-179,mucorales,fungus,repeat samples; test: stained cytology smear,,3,16,18.8,reported count,
+YEI-180,candida,fungus,cirrhosis patients posted for EGD at a tertiary care institute,,100,2762,3.6,reported count,
+YEI-181,mucorales,fungus,,culture,203,322,63.0,reported count,
+YEI-182,aspergillus,fungus,,antigen_test,12,38,31.6,reported count,galactomannan index above 1
+YEI-183,aspergillus,fungus,suspected invasive pulmonary aspergillosis,,22,50,44.0,reported count,pulmonary ward and ICU
+YEI-184,mucorales,fungus,patients admitted with SARS-CoV-2 infection,,38,1546,2.5,reported count,
+YEI-185,other_fungus,fungus,,,24,75,32.0,reported count,"unspecified fungi, counted per ear"
+YEI-186,mucorales,fungus,patients with acute pyelonephritis,,11,93,11.8,reported count,
+YEI-187,candida,fungus,,,12,293,4.1,reported count,"note: all fungal positives, species not separated"
+YEI-188,aspergillus,fungus,patients with respiratory symptoms for more than 4 weeks,,74,174,42.5,reported count,
+YEI-189,mucorales,fungus,COVID-19 patients,,47,333,14.1,reported count,
+YEI-190,aspergillus,fungus,,,74,1161,6.4,approximate: derived from a rounded %,
+YEI-191,any_pathogen,summary,,,1940,19852,9.8,reported count,
+YEI-191,other_fungus,fungus,,,3434,19852,17.3,approximate: derived from a rounded %,"fungi, share of organisms, not of patients; fungal species unstated"
+YEI-192,candida,fungus,,,269,799,33.7,reported count,
+YEI-192,c_albicans,species,,,119,269,44.2,reported count,"share of positives typed, typed"
+YEI-193,mucorales,fungus,,,12,224,5.4,derived from reported %,
+YEI-194,candida,fungus,,,3,283,1.1,reported count,
+YEI-194,mucorales,fungus,,,1,283,0.4,reported count,
+YEI-194,aspergillus,fungus,,,1,283,0.4,reported count,
+YEI-195,other_fungus,fungus,,,160,171,93.6,reported count,name: invasive fungal sinusitis
+YEI-196,mucorales,fungus,,,28,44,63.6,reported count,"note: combined microbiological, pathological and radiological confirmation"
+YEI-197,mucorales,fungus,,pcr,21,33,63.6,derived from reported %,"largest of separate test counts (KOH + CFW smear, culture, pcr); combined count not given"
+YEI-198,any_pathogen,summary,,,122,200,61.0,reported count,note: samples; patient denominator unclear
+YEI-199,other_fungus,fungus,,beta-D-glucan,455,862,52.8,reported count,"largest of separate test counts (beta-D-glucan, culture; denominator not stated); combined count not given"
+YEI-200,any_pathogen,summary,,,28,200,14.0,reported count,
+YEI-200,mucorales,fungus,,,5,28,17.0,derived from reported %,note: share of secondary infections
+YEI-201,dermatophytes,fungus,,,101,183,55.19,derived from reported %,note: Trichophyton mentagrophytes/interdigitale share; base not stated
+YEI-202,mucorales,fungus,,,55,140,39.3,reported count,
+YEI-203,candida,fungus,,,95,3443,2.8,reported count,
+YEI-203,c_tropicalis,species,,,36,95,37.9,reported count,"share of positives typed, typed"
+YEI-203,c_parapsilosis,species,,,17,95,17.9,reported count,"share of positives typed, typed"
+YEI-203,c_auris,species,,,10,95,10.5,reported count,"share of positives typed, typed"
+YEI-204,aspergillus,fungus,,special stains,34,39,87.2,reported count,
+YEI-204,candida,fungus,,special stains,1,39,2.6,reported count,
+YEI-205,other_fungus,fungus,,,18,34,52.9,reported count,"fungal rhinosinusitis, fungal etiology overall"
+YEI-205,other_fungus,fungus,,culture,17,34,50.0,reported count,"fungal rhinosinusitis, largest of separate test counts (culture, microscopy KOH, histopathology, pcr); combined count not given"
+YEI-206,mucorales,fungus,,histopathology,45,45,100.0,reported count,
+YEI-206,aspergillus,fungus,,histopathology,6,45,13.3,reported count,
+YEI-207,other_fungus,fungus,,,8,100,8.0,reported count,"fungi, unspecified"
+YEI-208,other_fungus,fungus,,KOH,79,113,69.9,reported count,"pityriasis versicolor, culture negative"
+YEI-208,other_fungus,fungus,,KOH and culture positive,26,113,23.0,reported count,pityriasis versicolor
+YEI-209,cryptococcus,fungus,,cryptococcal antigen lateral flow,0,204,0.0,reported count,
+YEI-210,candida,fungus,,,83,150,55.3,reported count,note: yeast-positive samples out of samples from 150 enrolled patients
+YEI-210,c_albicans,species,,,36,83,43.4,derived from reported %,"share of positives typed, typed"
+YEI-211,any_pathogen,summary,,,,,45.4,percentage only,"of all clinical samples, denominator not stated"
+YEI-211,candida,fungus,,,,,61.0,percentage only,"typed, share of fungal isolates"
+YEI-212,c_tropicalis,species,,,22,46,47.8,reported count,"share of positives typed, typed"
+YEI-212,c_auris,species,,,8,46,17.4,reported count,"share of positives typed, typed"
+YEI-212,c_albicans,species,,,7,46,15.2,reported count,"share of positives typed, typed"
+YEI-213,other_fungus,fungus,,,15,25,60.0,reported count,"fungi, unnamed; test: culture"
+YEI-213,aspergillus,fungus,,,12,15,80.0,reported count,"typed, A. flavus"
+YEI-214,any_pathogen,summary,,,451,906,49.8,reported count,"fungal positivity, any fungus"
+YEI-214,mucorales,fungus,,,239,906,26.4,reported count,
+YEI-214,candida,fungus,,,175,906,19.3,reported count,
+YEI-214,aspergillus,fungus,,,28,906,3.1,reported count,
+YEI-214,other_fungus,fungus,,,6,906,0.7,reported count,Trichosporon
+YEI-214,other_fungus,fungus,,,1,906,0.11,derived from reported %,Curvularia
+YEI-215,mucorales,fungus,,histopathology,52,94,55.3,reported count,
+YEI-216,other_fungus,fungus,,,6055,15822,38.27,derived from reported %,"name: fungus, all types"
+YEI-217,mucorales,fungus,,direct microscopy,99,113,87.61,derived from reported %,"largest of separate test counts (direct microscopy, culture); combined count not given"
+YEI-218,histoplasma,fungus,,,11,15,73.3,reported count,note: one Rhodotorula mimic
+YEI-219,mucorales,fungus,,,98,200,49.0,derived from reported %,
+YEI-219,aspergillus,fungus,,,14,200,7.0,derived from reported %,
+YEI-219,candida,fungus,,,3,200,1.5,derived from reported %,
+YEI-219,mixed_infection,summary,,,18,200,9.0,derived from reported %,
+YEI-220,mucorales,fungus,,28S rDNA PCR,19,25,76.0,reported count,"largest of separate test counts (smear microscopy, culture, ITS PCR, 28S rDNA PCR); combined count not given"
+YEI-221,mucorales,fungus,,,132,146,90.4,derived from reported %,"typed, share of fungal species"
+YEI-221,aspergillus,fungus,,,4,146,2.7,derived from reported %,typed
+YEI-221,mixed_infection,summary,,,10,146,6.8,derived from reported %,typed
+YEI-222,other_fungus,fungus,,,63,399,15.8,reported count,"possible fungal infection, fungi unnamed"
+YEI-222,other_fungus,fungus,,,28,399,7.0,reported count,"probable fungal infection, fungi unnamed"
+YEI-222,other_fungus,fungus,,,6,399,1.5,reported count,"proven fungal infection, fungi unnamed"
+YEI-223,candida,fungus,,sputum culture,5,42,11.9,reported count,"largest of separate test counts (sputum culture, BAL culture); combined count not given"
+YEI-223,aspergillus,fungus,,IgG antibody,4,42,9.5,reported count,"largest of separate test counts (BAL culture, IgG antibody); combined count not given"
+YEI-224,mucorales,fungus,,,14,250,5.6,reported count,
+YEI-225,dermatophytes,fungus,,,531,700,75.9,reported count,
+YEI-226,candida,fungus,febrile paediatric patients with lymphoreticular malignancy,,,,5.0,percentage only,
+YEI-227,other_fungus,fungus,,,16,200,8.0,reported count,"fungal species, yeasts and mycelial fungi; test: culture"
+YEI-228,mucorales,fungus,,histopathology; three-level grossing protocol subgroup,26,29,89.6,derived from reported %,
+YEI-229,other_fungus,fungus,,,78,700,11.1,reported count,"fungal infections, type not stated; denominator = infective episodes in six months post-IST"
+YEI-230,histoplasma,fungus,,,19,84,22.6,reported count,
+YEI-231,aspergillus,fungus,,pcr,21,30,70.0,reported count,"largest of separate test counts (pcr, histopathology, culture); combined count not given"
+YEI-231,candida,fungus,,pcr,14,30,46.7,reported count,
+YEI-231,mucorales,fungus,,pcr,1,30,3.3,reported count,
+YEI-232,other_fungus,fungus,,,6,277,2.0,approximate: derived from a rounded %,"fungal infections, type not stated"
+YEI-233,candida,fungus,,,56,580,9.7,reported count,
+YEI-233,c_tropicalis,species,,,26,56,46.42,derived from reported %,"share of positives typed, typed"
+YEI-233,c_albicans,species,,,10,56,17.86,derived from reported %,"share of positives typed, typed"
+YEI-234,other_fungus,fungus,,,94,106,88.68,derived from reported %,"fungal infection, any laboratory method"
+YEI-235,other_fungus,fungus,,,19,143,13.3,reported count,"fungal infection, of 110 infected patients"
+YEI-236,mucorales,fungus,,,215,324,66.4,reported count,"proven CAM, separate test counts also given: culture"
+YEI-237,mucorales,fungus,,,45,51,88.2,reported count,
+YEI-238,mucorales,fungus,,histopathology,46,65,70.8,reported count,
+YEI-239,mucorales,fungus,,,25,35,71.4,reported count,
+YEI-240,aspergillus,fungus,,culture,35,198,17.7,reported count,"corneal scrape, largest of separate test counts (culture, culture); combined count not given"
+YEI-241,mucorales,fungus,,,42,45,93.3,reported count,"overall; KOH 97.61%/42, culture 35.71%/42, histopathology 64.28%/42"
+YEI-242,other_fungus,fungus,,,138,390,35.4,reported count,"fungal growth, not speciated, 74 non-Mucorales, of samples"
+YEI-243,mucorales,fungus,,,46,200,23.0,reported count,CAM confirmed by KOH and culture
+YEI-244,mucorales,fungus,,KOH; 322 positive,,,54.1,percentage only,denominator not stated
+YEI-245,other_fungus,fungus,,,35,50,70.0,reported count,"fungal hyphae on KOH, not speciated, 43 of 75 samples"
+YEI-246,dermatophytes,fungus,,microscopy,,,43.19,percentage only,"largest of separate test counts (microscopy, culture); combined count not given"
+YEI-247,other_or_unlisted,other,suspected postCOVID fungal rhinosinusitis; denominator not stated,,,,72.5,percentage only,histopathology
+YEI-248,mucorales,fungus,rhino-orbital mucormycosis patients; possible or probable pulmonary mucormycosis; CT chest and sputum microscopy,,8,50,16.0,reported count,
+YEI-249,mucorales,fungus,,histopathology,7,75,9.3,reported count (tested = group size),note: denominator not stated
+YEI-250,candida,fungus,ICU patients with suspected bloodstream infection,,58,789,7.4,reported count,
+YEI-251,other_fungus,fungus,,,12,22,54.5,reported count,"fungal, unnamed, unit: scans with proven organism"
+YEI-252,other_fungus,fungus,,,26,87,30.0,derived from reported %,"fungal infections, unspecified; group: renal transplant recipients hospitalised with pneumonia; denominator not clearly stated"
+YEI-253,aspergillus,fungus,post-tuberculosis lung abnormality subjects; composite clinical,,12,117,10.3,reported count,radiological and microbiological diagnosis
+YEI-254,other_cause,other,,,16,33,48.5,derived from reported %,bacterial
+YEI-254,other_fungus,fungus,,,9,33,27.3,derived from reported %,"fungal, unspecified"
+YEI-254,mixed_infection,summary,,,8,33,24.2,derived from reported %,
+YEI-255,aspergillus,fungus,,,28,41,68.7,derived from reported %,"of proven aspergillosis; subgroup n not stated; serum galactomannan, cut-off OD 1.0"
+YEI-256,mucorales,fungus,,,9,100,9.0,derived from reported %,
+YEI-256,cryptococcus,fungus,adults with CNS infections,,,,1.0,percentage only,whole group
+YEI-257,aspergillus,fungus,,,42,47,89.4,reported count,note: 5 mixed mucormycosis and aspergillosis; country not stated
+YEI-258,other_fungus,fungus,recurred lesions at prior dermatophytosis site after itraconazole; fungal test,,47,141,33.3,reported count,unspecified fungus
+YEI-259,mucorales,fungus,,culture; of 57 tissue samples sent,34,69,49.0,derived from reported %,"largest of separate test counts (culture; of 57 tissue samples sent, pcr; denominator not stated); combined count not given"
+YEI-260,aspergillus,fungus,invasive pulmonary aspergillosis,,,,1.4,percentage only,
+YEI-260,aspergillus,fungus,chronic necrotizing pulmonary aspergillosis,,,,4.0,percentage only,
+YEI-260,aspergillus,fungus,ABPA,,,,3.2,percentage only,
+YEI-260,aspergillus,fungus,aspergilloma,,,,2.9,percentage only,
+YEI-261,mucorales,fungus,,,20,160,12.5,derived from reported %,note: neurological syndrome; fungal testing not stated
+YEI-262,aspergillus,fungus,,,21,105,20.0,reported count,note: co-existent CAPA in CAPM patients
+YEI-263,mucorales,fungus,,pcr,15,50,30.0,derived from reported %,"largest of separate test counts (pcr, KOH microscopy); combined count not given"
+YEI-264,histoplasma,fungus,,histopathology,22,51,43.1,reported count,
+YEI-265,aspergillus,fungus,,,63,355,17.7,derived from reported %,"note: IgE sensitisation, not infection; COPD subjects"
+YEI-266,candida,fungus,,,94,126,74.6,derived from reported %,single yeast infection
+YEI-266,mixed_infection,summary,,,10,126,7.9,derived from reported %,mixed yeast infections
+YEI-266,c_albicans,species,,,63,114,55.2,derived from reported %,"share of positives typed, typed"
+YEI-266,c_tropicalis,species,,,37,114,32.4,derived from reported %,"share of positives typed, typed"
+YEI-266,candida_other,species,,,10,114,8.8,derived from reported %,"share of positives typed, C. glabrata, typed"
+YEI-267,mucorales,fungus,,histopathology,9,25,36.0,reported count,
+YEI-268,candida,fungus,,,377,401601,0.1,reported count,"note: denominator is patient days, not patients tested"
+YEI-268,c_tropicalis,species,,,116,435,26.7,derived from reported %,"share of positives typed, typed"
+YEI-268,c_auris,species,,,76,435,17.5,derived from reported %,"share of positives typed, typed"
+YEI-269,c_auris,fungus,,,9,147,6.1,reported count,"positives among all patients tested, note: all Candida isolates, laboratory series"
+YEI-270,aspergillus,fungus,,IgG serology,41,128,32.0,reported count,immunoCAP
+YEI-271,any_pathogen,summary,COVID-19-positive,,51,79,64.6,reported count,
+YEI-271,any_pathogen,summary,COVID-19-negative,,163,381,42.8,reported count,
+YEI-272,other_fungus,fungus,,culture; Malassezia furfur most common,51,115,44.3,reported count,
+YEI-273,aspergillus,fungus,,,210,1012,20.75,derived from reported %,"note: CPA, largest of several results given for this cause; others: note: ABPA; note: Aspergillus sensitisation"
+YEI-274,other_fungus,fungus,COVID-19 positive pneumonia,,,,60.0,percentage only,
+YEI-274,other_fungus,fungus,COVID-19 negative pneumonia,,,,36.0,percentage only,
+YEI-275,other_fungus,fungus,,,38,150,25.3,derived from reported %,"name: fungal sinusitis, note: in allergic rhinitis patients"
+YEI-276,aspergillus,fungus,,galactomannan,50,530,9.4,reported count,note: true-positive group of 50; 70 false-positive GM cases not counted as a cause
+YEI-277,dermatophytes,fungus,,culture,169,194,87.1,reported count,"note: Trichophyton mentagrophytes predominant among isolates, largest of separate test counts (microscopy, culture); combined count not given"
+YEI-278,any_pathogen,summary,,vitreous culture,26,48,54.05,derived from reported %,
+YEI-278,other_fungus,fungus,,,10,48,20.0,approximate: derived from a rounded %,"note: share of positive isolates, not of all tested"
+YEI-279,mucorales,fungus,,calcofluor white microscopy and frozen section,11,37,29.7,reported count,note: overall positives stated
+YEI-280,c_auris,species,BDG-negative ICU patients,,2,53,3.77,derived from reported %,share of positives typed
+YEI-281,aspergillus,fungus,,,35,134,26.0,derived from reported %,"note: share of culture results, denominator not stated"
+YEI-282,candida,fungus,,,312,17712,1.8,reported count,note: candidemia cases among sepsis patients
+YEI-282,c_tropicalis,species,,,84,312,26.9,reported count,"share of positives typed, typed"
+YEI-282,c_albicans,species,,,68,312,21.8,reported count,"share of positives typed, typed"
+YEI-282,c_parapsilosis,species,,,58,312,18.6,reported count,"share of positives typed, typed"
+YEI-282,candida_other,species,,,37,312,11.9,reported count,"share of positives typed, name: C. pelliculosa, typed"
+YEI-283,candida,fungus,,,18,67,26.9,reported count,note: isolates from 67 patients
+YEI-283,c_auris,species,,,1,18,5.6,reported count,"share of positives typed, typed"
+YEI-284,other_fungus,fungus,,,21,220,9.5,reported count,fungal endophthalmitis; Fusarium and Aspergillus spp common
+YEI-285,candida,fungus,,,122,170,71.8,reported count,
+YEI-285,c_albicans,species,,,35,122,28.7,reported count,"share of positives typed, typed"
+YEI-286,candida,fungus,,,65,139,46.8,reported count,yeast; 59% stated
+YEI-286,c_tropicalis,species,,,20,65,30.8,reported count,"share of positives typed, typed"
+YEI-286,other_fungus,fungus,,,45,139,32.4,reported count,moulds; 41% stated
+YEI-286,aspergillus,fungus,,,26,45,57.8,reported count,typed
+YEI-287,other_fungus,fungus,,,2,40,5.1,derived from reported %,"fungal growth, not speciated; CKD on dialysis group"
+YEI-288,other_fungus,fungus,,culture; mainly Aspergillus flavus and A. fumigatus,68,224,30.3,derived from reported %,
+YEI-289,aspergillus,fungus,,,156,247,63.2,reported count,ABPA by diagnostic criteria
+YEI-290,dermatophytes,fungus,,,65,70,92.9,reported count,
+YEI-291,dermatophytes,fungus,,microscopy,115,130,88.5,reported count,
+YEI-292,other_fungus,fungus,,,40,99,40.4,reported count,proven or probable invasive fungal infection
+YEI-292,aspergillus,fungus,,,27,40,67.5,reported count,
+YEI-293,aspergillus,fungus,,culture,,,12.8,percentage only,"largest of separate test counts (microscopy, culture); combined count not given"
+YEI-294,candida,fungus,,,79,436,18.1,reported count,
+YEI-294,c_tropicalis,species,,,34,79,43.0,reported count,"share of positives typed, typed"
+YEI-295,candida,fungus,,,118,16040,0.7,reported count,
+YEI-295,c_tropicalis,species,,,38,118,32.2,reported count,"share of positives typed, typed"
+YEI-295,c_albicans,species,,,17,118,14.4,reported count,"share of positives typed, typed"
+YEI-295,c_parapsilosis,species,,,16,118,13.6,reported count,"share of positives typed, typed"
+YEI-296,candida,fungus,,,410,410,100.0,reported count,note: abstract gives 410 Candida isolates from 410 clinical samples
+YEI-297,other_fungus,fungus,,,6,1041,0.6,reported count,"dematiaceous fungi, phaeohyphomycosis; group: kidney transplant recipients"
+YEI-298,other_fungus,fungus,,,104,148,70.0,approximate: derived from a rounded %,"fungal rhinosinusitis, diagnosed"
+YEI-298,mucorales,fungus,,,41,148,27.6,derived from reported %,"Rhizopus arrhizus, most common isolate; denominator not stated"
+YEI-299,any_pathogen,summary,,,59,176,33.5,reported count,"note: all BtIFI including probable, separate test counts also given: culture; culture-proven BtIFI"
+YEI-299,aspergillus,fungus,,,82,176,46.66,derived from reported %,"note: share of pathogens, denominator not stated"
+YEI-299,candida,fungus,,,51,176,28.88,derived from reported %,"note: share of pathogens, denominator not stated"
+YEI-300,aspergillus,fungus,,,107,132,81.1,reported count,"note: CPA by ESCMID-ECMM-ERS criteria, separate test counts also given: ICT, western blot, ELISA, galactomannan"
+YEI-301,other_fungus,fungus,cutaneous infections diagnosed on histopathology; note: pheohyphomycosis most common fungal infection,,,,77.0,percentage only,
+YEI-302,any_pathogen,summary,,,36,180,20.0,derived from reported %,note: fungal culture positivity on sputum; KOH mount also used
+YEI-303,any_pathogen,summary,,,42,136,30.9,reported count,note: KOH or culture positive
+YEI-303,candida,fungus,,culture,24,30,80.0,reported count,typed
+YEI-303,c_albicans,species,,culture,9,24,37.5,reported count (denominator: the study's positive patients),"share of positives typed, typed"
+YEI-303,c_auris,species,,culture,4,24,16.7,reported count (denominator: the study's positive patients),"share of positives typed, typed"
+YEI-304,any_pathogen,summary,,culture; aspergillus most common,36,180,20.0,derived from reported %,not counted
+YEI-305,aspergillus,fungus,,pcr,28,50,56.0,derived from reported %,
+YEI-306,dermatophytes,fungus,,microscopy,110,110,100.0,derived from reported %,"largest of separate test counts (microscopy, culture; country not stated); combined count not given"
+YEI-307,other_fungus,fungus,,,20,138,14.5,reported count,"fungal skin infection, unspecified; group: pregnant women"
+YEI-308,candida,fungus,,,31,63,49.2,reported count,
+YEI-309,candida,fungus,,pcr,26,30,86.7,reported count,"direct blood, largest of separate test counts (pcr, NGS); combined count not given"
+YEI-310,cryptococcus,fungus,,culture,8,60,13.3,reported count,
+YEI-311,other_fungus,fungus,,,21,72,29.2,reported count,"fungal elements, unspecified; cholesteatoma tissue"
+YEI-312,c_auris,species,,,,,19.2,percentage only,"share of positives typed, note: day 4 swabs, largest of several results given for this cause; others: note: day 1 swabs"
+YEI-313,c_auris,species,,,,,4.1,percentage only,share of positives typed
+YEI-314,candida,fungus,,,10,23,43.5,reported count,note: patients with probable or proven IFI; 20 candidaemia episodes
+YEI-314,aspergillus,fungus,,,10,23,43.5,reported count,note: patients with IFI
+YEI-314,mucorales,fungus,,,2,23,8.7,reported count,note: patients with IFI
+YEI-314,other_fungus,fungus,,,1,23,4.3,reported count,name: Geotrichum capitatum; note: patients with IFI
+YEI-315,other_fungus,fungus,,,25,100,25.0,derived from reported %,"name: fungi on microscopy or culture; note: IFD classes probable 51%, possible 24%, proven 12%"
+YEI-316,candida,fungus,,,,,57.1,percentage only,note: percentages of 2500 IFI patients; denominator 178417 ICU admissions
+YEI-316,aspergillus,fungus,,,,,37.0,percentage only,
+YEI-316,mucorales,fungus,,,,,3.4,percentage only,
+YEI-316,other_fungus,fungus,,,,,1.8,percentage only,name: trichosporon
+YEI-316,pneumocystis,fungus,,,,,1.1,percentage only,
+YEI-316,cryptococcus,fungus,,,,,1.2,percentage only,
+YEI-317,candida,fungus,,,68,1207,5.6,reported count,
+YEI-317,c_auris,species,non-ICU,,11,30,36.7,reported count,"share of positives typed, typed"
+YEI-317,c_tropicalis,species,ICU,,13,38,34.2,reported count,"share of positives typed, typed"
+YEI-318,candida,fungus,,,95,985,9.6,reported count,note: denominator is positive blood cultures
+YEI-318,c_tropicalis,species,,,30,95,31.6,reported count,"share of positives typed, typed"
+YEI-318,c_albicans,species,,,16,95,16.8,reported count,"share of positives typed, typed"
+YEI-319,candida,fungus,,,55,1128,4.9,reported count,
+YEI-319,c_parapsilosis,species,,,17,55,30.9,derived from reported %,"share of positives typed, typed"
+YEI-319,c_tropicalis,species,,,15,55,27.3,derived from reported %,"share of positives typed, typed"
+YEI-319,c_albicans,species,,,10,55,18.2,derived from reported %,"share of positives typed, typed"
+YEI-320,aspergillus,fungus,TPE-ABPA overlap,,132,312,42.3,reported count,ABPA by ISHAM 2024 criteria
+YEI-320,aspergillus,fungus,ABPA alone,,103,312,33.0,reported count,
+YEI-321,aspergillus,fungus,,,77,280,27.5,derived from reported %,note: chronic pulmonary aspergillosis in post-TB patients
+YEI-322,aspergillus,fungus,,galactomannan; note: 10 borderline not counted,98,200,49.0,reported count,

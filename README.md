@@ -17,7 +17,7 @@ A 3D globe in the browser: every outbreak India's surveillance programme has rep
 Infectorium puts two kinds of evidence in one place, both coded by place and time:
 
 1. **Outbreaks** – every outbreak a country's surveillance system publishes, one row per outbreak.
-2. **Causes** – what published studies found when patients with a syndrome (fever, acute diarrhoea, acute hepatitis, suspected dengue, chikungunya, Zika or malaria, encephalitis and meningitis, zoonotic infections, vaccine-preventable and rash illnesses, respiratory infections, enteric fever) were tested for pathogens.
+2. **Causes** – what published studies found when patients with a syndrome (fever, acute diarrhoea, acute hepatitis, suspected dengue, chikungunya, Zika or malaria, encephalitis and meningitis, zoonotic infections, vaccine-preventable and rash illnesses, respiratory infections, enteric fever, tuberculosis, sepsis, urinary tract infection, sexually transmitted infections, parasitic and fungal infections) were tested for pathogens.
 
 Together they answer two questions for a district and a month: *what has broken out here before, and what was found when patients like these were tested?*
 
@@ -37,6 +37,12 @@ Together they answer two questions for a district and a month: *what has broken 
 | `vaccinepreventable_studies_v0.1.csv`, `vaccinepreventable_results_v0.1.csv` | vaccine-preventable and rash illness study cohort / cause result (measles, rubella, mumps, chickenpox, diphtheria, pertussis) | 69 cohorts, 92 results |
 | `respiratory_studies_v0.1.csv`, `respiratory_results_v0.1.csv` | respiratory infection study cohort / cause result (influenza types and subtypes as shares of positives typed) | 298 cohorts, 919 results |
 | `entericfever_studies_v0.1.csv`, `entericfever_results_v0.1.csv` | enteric fever study cohort / cause result | 94 cohorts, 256 results |
+| `tuberculosis_studies_v0.1.csv`, `tuberculosis_results_v0.1.csv` | tuberculosis case detection study cohort / result (rifampicin resistance as a share of positives tested) | 464 cohorts, 666 results |
+| `sepsis_studies_v0.1.csv`, `sepsis_results_v0.1.csv` | sepsis and bloodstream infection study cohort / result (organisms as shares of positive cultures where reported so) | 298 cohorts, 742 results |
+| `urinary_studies_v0.1.csv`, `urinary_results_v0.1.csv` | urinary tract infection study cohort / result | 169 cohorts, 477 results |
+| `sti_studies_v0.1.csv`, `sti_results_v0.1.csv` | sexually transmitted and reproductive tract infection study cohort / result | 426 cohorts, 1,050 results |
+| `parasitic_studies_v0.1.csv`, `parasitic_results_v0.1.csv` | parasitic infection study cohort / result (kala-azar, filariasis, intestinal parasites, toxoplasmosis, cysticercosis) | 408 cohorts, 878 results |
+| `fungal_studies_v0.1.csv`, `fungal_results_v0.1.csv` | fungal infection study cohort / result (read by Claude Haiku) | 322 cohorts, 521 results |
 | `*_screening_log_*.csv` | PubMed record screened, with the decision | |
 
 Checks: in the 422 weekly reports that state their own outbreak count, the parsed count matches exactly in 90% and is within 2 in 99%. Methods, checks and limits: `docs/Infectorium India v0.1 Methods and Data Dictionary.docx`.

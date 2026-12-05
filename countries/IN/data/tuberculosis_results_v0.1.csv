@@ -1,0 +1,667 @@
+study_id,pathogen,pathogen_group,subgroup,test,n_positive,n_tested,pct,count_basis,note
+KEI-001,tuberculosis,bacterium,,urinary PCR,34,42,81.0,reported count,"largest of separate test counts (urine culture, urinary PCR, bladder biopsy); combined count not given"
+KEI-002,tuberculosis,bacterium,adults,,8,1000,0.8,reported count,prevalence per 1000
+KEI-002,rifampicin_resistant,resistance,,,,,2.6,percentage only,"share of positives typed, typed"
+KEI-003,tuberculosis,bacterium,,,20,350,5.7,reported count,M. tuberculosis
+KEI-003,ntm,bacterium,,,12,350,3.4,reported count,
+KEI-003,rifampicin_resistant,resistance,,,2,20,10.0,reported count,"share of positives typed, typed, MDR"
+KEI-004,tuberculosis,bacterium,,,161,250,64.4,reported count,cytologically or microbiologically proven
+KEI-004,ntm,bacterium,,,5,250,2.0,reported count,
+KEI-005,tuberculosis,bacterium,,culture,822,1472,55.8,reported count,previously treated
+KEI-005,rifampicin_resistant,resistance,,,76,822,9.2,reported count,"share of positives typed, typed, isoniazid plus rifampicin alone"
+KEI-006,tuberculosis,bacterium,,,96,225,42.7,reported count,"cytomorphologically confirmed, separate test counts also given: smear"
+KEI-007,tuberculosis,bacterium,,smear,100,32663,0.3,reported count,
+KEI-007,tb_clinical,bacterium,,,116,32663,0.4,reported count,smear-negative
+KEI-008,tuberculosis,bacterium,pulmonary,PCR,28,37,75.67,derived from reported %,"largest of separate test counts (PCR, smear); combined count not given"
+KEI-008,tuberculosis,bacterium,extrapulmonary,PCR,82,133,61.7,derived from reported %,"largest of separate test counts (PCR, smear); combined count not given"
+KEI-009,tuberculosis,bacterium,,smear,34,263,12.9,reported count,
+KEI-010,tuberculosis,bacterium,,blood culture,15,93,16.1,reported count,mycobacteraemia
+KEI-011,tb_clinical,bacterium,,histopathology,4,50,8.0,reported count,
+KEI-012,tuberculosis,bacterium,,smear,895,7843,11.4,reported count,
+KEI-013,tuberculosis,bacterium,,,173,260,66.5,derived from reported %,"confirmed GITB, country not stated"
+KEI-014,tuberculosis,bacterium,,,267,2210,12.1,reported count,cough >=2 weeks
+KEI-015,tuberculosis,bacterium,,fluorescent smear,74,100,74.0,derived from reported %,"largest of separate test counts (fluorescent smear, culture, PCR); combined count not given"
+KEI-016,tuberculosis,bacterium,,nPCR,141,400,35.2,reported count,"largest of separate test counts (culture, nPCR); combined count not given"
+KEI-017,tuberculosis,bacterium,,,16,44,36.4,reported count,"episodes of pulmonary infection in renal transplant recipients, country not stated"
+KEI-017,no_pathogen,summary,,,5,44,11.4,reported count,
+KEI-018,tuberculosis,bacterium,,PCR,18,23,78.2,derived from reported %,"fluid and tissue combined, largest of separate test counts (PCR, smear, culture); combined count not given"
+KEI-019,tuberculosis,bacterium,,bleach smear,27,297,9.1,reported count,"largest of separate test counts (direct smear, bleach smear, modified Petroff smear); combined count not given"
+KEI-020,tuberculosis,bacterium,,bleach smear,39,55,70.9,reported count,"largest of separate test counts (conventional ZN smear, bleach smear); combined count not given"
+KEI-020,tb_clinical,bacterium,,cytology,24,55,43.6,reported count,
+KEI-021,tuberculosis,bacterium,,,19,30,63.3,reported count,
+KEI-021,ntm,bacterium,,,3,30,10.0,reported count,M. avium complex
+KEI-022,tuberculosis,bacterium,,,681,3597,18.9,reported count,
+KEI-023,tuberculosis,bacterium,,histopathology,31,50,62.0,reported count,"largest of separate test counts (histopathology, PCR); combined count not given"
+KEI-024,tuberculosis,bacterium,,,211,768,27.5,reported count,patients with cough
+KEI-025,tuberculosis,bacterium,,PCR,28,85,33.0,derived from reported %,"patients clinically suspected of tuberculosis, subgroup size not given"
+KEI-026,tuberculosis,bacterium,,IS6110 PCR,143,172,83.0,derived from reported %,"largest of separate test counts (smear, IS6110 PCR); combined count not given"
+KEI-027,tuberculosis,bacterium,,LJ culture,112,212,52.8,reported count,"largest of separate test counts (LJ culture, phage assay); combined count not given"
+KEI-027,ntm,bacterium,,,8,212,3.8,reported count,
+KEI-028,tuberculosis,bacterium,,,24,715,3.4,reported count,"incident TB over 1 year postpartum, confirmed, probable or presumed"
+KEI-029,tuberculosis,bacterium,,,24,213,11.3,reported count,culture positive
+KEI-029,tb_clinical,bacterium,,,76,213,35.7,reported count,suspected and treated for TB
+KEI-030,tuberculosis,bacterium,,,256,2325,11.0,reported count,
+KEI-030,other_cause,other,,,39,205,19.0,derived from reported %,resistance to any anti-TB drug tested among isolates
+KEI-031,any_pathogen,summary,,MGIT 960 and LJ culture combined,258,500,51.6,reported count,mycobacteria
+KEI-031,tuberculosis,bacterium,,smear,140,500,28.0,reported count,
+KEI-032,tuberculosis,bacterium,,,4383,12750,34.4,reported count,separate test counts also given: smear
+KEI-033,tuberculosis,bacterium,,,74,200,37.0,reported count,
+KEI-033,ntm,bacterium,,,2,200,1.0,reported count,
+KEI-034,tuberculosis,bacterium,HIV-reactive meningitis patients,,2,13,15.4,reported count,
+KEI-034,other_cause,other,,,6,13,46.2,reported count,cryptococcal meningitis
+KEI-035,tuberculosis,bacterium,,,130,2000,6.5,reported count,"any method, separate test counts also given: culture, auramine smear, ZN smear"
+KEI-036,tuberculosis,bacterium,,,98,200,49.0,derived from reported %,"prevalence rate, reference standard unstated, country not stated"
+KEI-037,tuberculosis,bacterium,,sputum culture,46,81,56.8,reported count,"largest of separate test counts (sputum culture, urine culture, urine cfp32 PCR); combined count not given"
+KEI-038,tuberculosis,bacterium,,multiplex PCR,112,145,77.24,derived from reported %,"largest of separate test counts (multiplex PCR, smear, LJ culture, MGIT culture); combined count not given"
+KEI-039,rifampicin_resistant,resistance,new,,5,92,5.4,derived from reported %,"share of positives typed, typed, MDR"
+KEI-039,rifampicin_resistant,resistance,retreatment,,17,104,16.4,derived from reported %,"share of positives typed, typed, MDR"
+KEI-039,ntm,bacterium,,,36,196,18.5,derived from reported %,of isolates
+KEI-040,tuberculosis,bacterium,,solid or liquid culture,36,178,20.2,reported count,"largest of separate test counts (solid or liquid culture, direct ZN smear, direct auramine smear); combined count not given"
+KEI-041,tb_clinical,bacterium,,,5,53,9.4,reported count,"clinical, CT, biopsy"
+KEI-042,rifampicin_resistant,resistance,new,,118,493,24.0,approximate: derived from a rounded %,"share of positives typed, typed, MDR"
+KEI-042,rifampicin_resistant,resistance,treatment failures,,95,231,41.0,derived from reported %,"share of positives typed, typed, MDR"
+KEI-043,tuberculosis,bacterium,,smear,83,102,81.4,reported count,"modified fluorescent, largest of separate test counts (smear, smear); combined count not given"
+KEI-043,tb_clinical,bacterium,,other,60,102,58.8,reported count,cytology
+KEI-044,tuberculosis,bacterium,,pcr,65,93,69.9,reported count,"largest of separate test counts (culture, pcr); combined count not given"
+KEI-044,rifampicin_resistant,resistance,,,12,47,25.5,reported count,"share of positives typed, typed"
+KEI-045,tuberculosis,bacterium,,culture,15,42,35.7,reported count,"largest of separate test counts (smear, culture); combined count not given"
+KEI-046,tuberculosis,bacterium,,smear,335,1762,19.0,derived from reported %,"single smear, largest of separate test counts (smear, smear); combined count not given"
+KEI-047,tb_clinical,bacterium,,,246,500,49.2,reported count,not confirmed by biopsy or definitive tests
+KEI-048,any_pathogen,summary,,,104,1062,9.8,reported count,other: mycobacteria grown on culture
+KEI-048,ntm,bacterium,mycobacterial isolates,,6,104,5.8,reported count,rapid growers
+KEI-049,tuberculosis,bacterium,most likely TBM,pcr,12,27,44.4,reported count,
+KEI-049,tuberculosis,bacterium,unconfirmed TBM,pcr,5,27,18.5,reported count,
+KEI-050,tuberculosis,bacterium,,,32,60,53.3,reported count,
+KEI-050,tb_clinical,bacterium,,,14,60,23.3,reported count,note: treated for TB on EUS-FNA and clinical features
+KEI-050,other_or_unlisted,other,,,6,60,10.0,reported count,other_cause: sarcoidosis
+KEI-050,other_or_unlisted,other,,,4,60,6.7,reported count,other_cause: Hodgkin's disease
+KEI-051,tuberculosis,bacterium,HIV-negative,pcr,49,84,58.3,derived from reported %,"largest of separate test counts (pcr, smear, culture); combined count not given"
+KEI-051,tuberculosis,bacterium,HIV-positive,pcr,10,18,55.6,derived from reported %,"largest of separate test counts (pcr, smear, culture); combined count not given"
+KEI-052,tuberculosis,bacterium,males,,2156,100000,2.2,reported count,
+KEI-052,tuberculosis,bacterium,females,,933,100000,0.9,reported count,
+KEI-053,tuberculosis,bacterium,,culture,39,75,52.0,reported count,"bronchial washings, largest of separate test counts (smear, culture); combined count not given"
+KEI-053,tb_clinical,bacterium,,,60,75,80.0,reported count,note: final diagnosis of smear-negative PTB
+KEI-054,tuberculosis,bacterium,,BAL culture,,,90.9,percentage only,"largest of separate test counts (BAL, BAL culture, sputum culture); combined count not given"
+KEI-055,tuberculosis,bacterium,,IS6110 nested PCR,35,84,41.67,derived from reported %,"largest of separate test counts (smear, TRC4 PCR, IS6110 nested PCR); combined count not given"
+KEI-056,tuberculosis,bacterium,,protein b PCR,49,60,81.7,reported count,clinically suspected TBM
+KEI-057,tuberculosis,bacterium,,fluorescent smear,16,260,6.2,reported count,"largest of separate test counts (fluorescent smear, modified cold stain, Gabbett's stain); combined count not given"
+KEI-058,tuberculosis,bacterium,,BACTEC 460TB,22,29,75.9,reported count,"largest of separate test counts (BACTEC 460TB, LJ); combined count not given"
+KEI-059,tuberculosis,bacterium,,culture,49,164,29.9,reported count,"either method, largest of separate test counts (culture, smear); combined count not given"
+KEI-060,tuberculosis,bacterium,,,72,204,35.29,derived from reported %,
+KEI-061,tuberculosis,bacterium,,multiplex PCR,78,92,84.78,derived from reported %,clinically suspected TBM
+KEI-062,tuberculosis,bacterium,,culture,150,547,27.4,reported count,
+KEI-062,tb_clinical,bacterium,,,283,547,51.7,reported count,composite reference standard
+KEI-063,tb_clinical,bacterium,,,109,133,82.0,reported count,"laparoscopy and biopsy, country unclear: Pakistan or India"
+KEI-064,tuberculosis,bacterium,,,10,45,22.2,reported count,sputum smear and/or culture
+KEI-065,tuberculosis,bacterium,,,0,116,0.0,reported count,household contacts aged <6 years evaluated for TB disease
+KEI-066,tuberculosis,bacterium,,PCR,26,72,36.7,approximate: derived from a rounded %,"49 samples, largest of separate test counts (smear, culture, histopathology, PCR); combined count not given"
+KEI-067,tuberculosis,bacterium,,IS6110 PCR,62,102,60.8,reported count,"largest of separate test counts (ZN smear, BACTEC culture, IS6110 PCR); combined count not given"
+KEI-068,any_pathogen,summary,,,60,100,60.0,reported count,
+KEI-068,tuberculosis,bacterium,,,23,100,22.71,derived from reported %,share of 101 pathogens detected
+KEI-069,tuberculosis,bacterium,,IS6110 PCR,283,450,62.9,reported count,"largest of separate test counts (ZN smear, BACTEC culture, IS6110 PCR); combined count not given"
+KEI-070,tuberculosis,bacterium,,PCR,45,65,69.2,reported count,"largest of separate test counts (MGIT culture, PCR); combined count not given"
+KEI-071,tuberculosis,bacterium,,culture,5,121,4.1,reported count,
+KEI-071,tb_clinical,bacterium,,histology,7,121,5.8,reported count,additional
+KEI-072,tuberculosis,bacterium,,smear,61,330,18.5,reported count,"standard method, largest of separate test counts (smear, smear); combined count not given"
+KEI-073,tuberculosis,bacterium,,multiplex PCR,63,77,81.8,derived from reported %,"clinically suspected, largest of separate test counts (multiplex PCR, smear, culture); combined count not given"
+KEI-074,tuberculosis,bacterium,,PCR,22,150,14.6,derived from reported %,"largest of separate test counts (PCR, culture, smear, histopathology); combined count not given"
+KEI-075,tuberculosis,bacterium,,EUS-FNA cytology,99,130,76.1,derived from reported %,
+KEI-075,other_cause,other,,,9,130,7.04,derived from reported %,sarcoidosis
+KEI-075,other_cause,other,,,8,130,6.33,derived from reported %,Hodgkin's lymphoma
+KEI-075,other_cause,other,,,1,130,0.74,derived from reported %,non-Hodgkin's lymphoma
+KEI-076,tuberculosis,bacterium,,culture,3,13,23.1,reported count,
+KEI-076,rifampicin_resistant,resistance,,,2,3,66.7,reported count,"share of positives typed, typed, multidrug resistance"
+KEI-077,tuberculosis,bacterium,,bronchoscopic smear,341,533,64.0,reported count,
+KEI-078,tuberculosis,bacterium,,BACTEC culture,227,756,30.0,reported count,"mycobacteria, largest of separate test counts (smear, BACTEC culture, IS6110 PCR); combined count not given"
+KEI-079,tuberculosis,bacterium,,RT-PCR,231,301,76.7,reported count,"largest of separate test counts (RT-PCR, culture); combined count not given"
+KEI-079,rifampicin_resistant,resistance,,,11,166,6.6,reported count,"share of positives typed, typed, MDR"
+KEI-080,any_pathogen,summary,,BACTEC culture,150,800,18.8,reported count,mycobacteria
+KEI-080,tuberculosis,bacterium,,,101,150,67.3,reported count,among culture positives
+KEI-080,ntm,bacterium,,,49,150,32.7,reported count,among culture positives
+KEI-081,tuberculosis,bacterium,,FNAC,53,89,59.6,reported count,"largest of separate test counts (FNAC, smear, BacT/ALERT culture); combined count not given"
+KEI-082,tuberculosis,bacterium,,culture,53,165,32.1,reported count,
+KEI-082,rifampicin_resistant,resistance,,,7,53,13.2,reported count,"share of positives typed, typed, MDR"
+KEI-083,tuberculosis,bacterium,,histopathology,11,32,34.4,reported count,"largest of separate test counts (culture, histopathology, AMTDT); combined count not given"
+KEI-084,tuberculosis,bacterium,cough ≥2 weeks,,,,12.0,percentage only,
+KEI-084,tuberculosis,bacterium,cough ≥3 weeks,,,,14.0,percentage only,
+KEI-085,tuberculosis,bacterium,,,17,40,42.5,reported count,bronchoscopy; confirmation method unstated
+KEI-085,other_cause,other,,,7,40,17.5,reported count,other diagnoses
+KEI-086,tb_clinical,bacterium,,chest X-ray,136,200,68.0,derived from reported %,among the 39% who were TST positive
+KEI-087,tuberculosis,bacterium,,smear,256,2100,12.2,reported count,"largest of separate test counts (culture, smear); combined count not given"
+KEI-087,any_pathogen,summary,,,271,2100,12.9,reported count,Mycobacterium spp. on culture
+KEI-087,rifampicin_resistant,resistance,,,39,219,17.8,reported count,"share of positives typed, typed, MDR"
+KEI-088,tuberculosis,bacterium,,MGIT culture,50,232,21.6,reported count,"nonneutralized, largest of separate test counts (smear, MGIT culture, MGIT culture); combined count not given"
+KEI-089,tuberculosis,bacterium,abnormal initial CXR,culture,49,235,20.9,reported count,
+KEI-089,tuberculosis,bacterium,normal CXR,culture,19,269,7.1,reported count,
+KEI-090,tuberculosis,bacterium,,,29,221,13.1,reported count,
+KEI-091,tuberculosis,bacterium,,LAMP,87,103,84.5,reported count,"largest of separate test counts (LAMP, culture, IS6110 PCR, smear); combined count not given"
+KEI-092,tuberculosis,bacterium,,,149,412,36.2,reported count,composite reference standard
+KEI-093,tuberculosis,bacterium,,culture,125,350,35.7,reported count,MTBC strains
+KEI-093,rifampicin_resistant,resistance,,,45,125,36.0,reported count,"share of positives typed, typed, MDR isolates analysed; denominator unclear"
+KEI-094,tuberculosis,bacterium,,,22,182,12.1,reported count,positive by at least one test
+KEI-095,tuberculosis,bacterium,,,555,2310,24.0,reported count,
+KEI-096,tuberculosis,bacterium,,,83,1206,6.9,reported count,
+KEI-097,tb_clinical,bacterium,,,87,230,37.8,reported count,"note: active TB, mixed diagnosis"
+KEI-097,tuberculosis,bacterium,,smear,11,24,45.8,reported count,"samples, largest of separate test counts (smear, culture); combined count not given"
+KEI-098,tuberculosis,bacterium,,,75,543,13.8,reported count,
+KEI-098,rifampicin_resistant,resistance,,,1,75,1.3,derived from reported %,"share of positives typed, typed, MDR"
+KEI-099,tuberculosis,bacterium,,smear and culture,32,95,33.7,reported count,"largest of separate test counts (smear and culture, culture only); combined count not given"
+KEI-100,tuberculosis,bacterium,,culture and nPCR,339,354,95.8,reported count,culture-proven specimens
+KEI-101,tuberculosis,bacterium,,conventional smear,434,2551,17.0,approximate: derived from a rounded %,"largest of separate test counts (same day smear, conventional smear); combined count not given"
+KEI-102,tuberculosis,bacterium,2011,,3432,25159,13.6,reported count,ZN
+KEI-102,tuberculosis,bacterium,2012,,4706,26426,17.8,reported count,LED-FM
+KEI-103,tb_clinical,bacterium,,,19,1173,1.6,reported count,
+KEI-104,tb_clinical,bacterium,,,27,223,12.0,derived from reported %,note: definite or probable TB
+KEI-104,rifampicin_resistant,resistance,,,2,7,28.6,reported count,"share of positives typed, typed, MDR, culture-confirmed"
+KEI-105,tuberculosis,bacterium,,nPCR,29,50,58.0,reported count,"largest of separate test counts (smear, culture, nPCR); combined count not given"
+KEI-106,tuberculosis,bacterium,,CSF PCR,34,50,68.0,derived from reported %,"largest of separate test counts (smear, culture, CSF PCR); combined count not given"
+KEI-107,tuberculosis,bacterium,DM patients with TB symptoms,,2,152,1.3,reported count,
+KEI-108,tuberculosis,bacterium,DM patients with TB symptoms investigated,,12,71,16.9,reported count,
+KEI-109,rifampicin_resistant,resistance,,,184,426,43.2,reported count,"share of positives typed, typed, largest of several results given for this cause; others: typed, MDR"
+KEI-110,tuberculosis,bacterium,,mtp40 PCR,132,317,41.6,reported count,"largest of separate test counts (mtp40 PCR, IS6110 PCR); combined count not given"
+KEI-111,tuberculosis,bacterium,,ZN,45,55,81.8,reported count,culture and histopathology combined
+KEI-112,tuberculosis,bacterium,,PCR IS6110,48,178,27.0,reported count,"largest of separate test counts (smear, culture, PCR IS6110); combined count not given"
+KEI-113,rifampicin_resistant,resistance,,,72,285,25.3,reported count,"share of positives typed, typed, MDR, LPA, largest of several results given for this cause; others: typed, rifampicin monoresistance, LPA"
+KEI-114,tuberculosis,bacterium,,MPB64 PCR,80,114,70.2,reported count,"largest of separate test counts (MPB64 PCR, protein b PCR, IS6110 PCR); combined count not given"
+KEI-115,tb_clinical,bacterium,,,49,122,40.2,reported count,
+KEI-115,other_cause,other,,,36,122,29.5,reported count,malignancy
+KEI-115,other_cause,other,,,33,122,27.0,reported count,parapneumonic effusion
+KEI-116,tb_clinical,bacterium,,,13,705,1.8,reported count,
+KEI-117,tuberculosis,bacterium,,smear,133,227,58.6,reported count,culture or PCR
+KEI-118,tuberculosis,bacterium,,multi-gene PCR,178,302,58.9,reported count,"largest of separate test counts (multi-gene PCR, culture, H&E histopathology, smear); combined count not given"
+KEI-119,tuberculosis,bacterium,,LED-FM,218,1716,12.7,reported count,"any strategy, largest of separate test counts (LED-FM, same-day, conventional); combined count not given"
+KEI-120,tuberculosis,bacterium,,smear,113,150,75.3,reported count,"largest of separate test counts (smear, culture); combined count not given"
+KEI-120,rifampicin_resistant,resistance,,,34,66,52.2,approximate: derived from a rounded %,"share of positives typed, typed, MDR"
+KEI-121,tb_clinical,bacterium,,,28,45,62.2,derived from reported %,diagnostic method unstated
+KEI-121,other_cause,other,,,9,45,20.0,derived from reported %,bacterial infection
+KEI-121,other_cause,other,,,4,45,8.9,derived from reported %,Pneumocystis jiroveci pneumonia
+KEI-122,tuberculosis,bacterium,,,90,132,68.2,derived from reported %,"bronchoscopy, includes caseous necrosis on biopsy"
+KEI-123,tuberculosis,bacterium,,Xpert,478,4600,10.4,approximate: derived from a rounded %,"largest of separate test counts (Xpert, smear); combined count not given"
+KEI-123,tb_clinical,bacterium,,,590,4600,12.8,reported count,all pediatric PTB diagnosed
+KEI-124,tuberculosis,bacterium,,Xpert,14,378,3.7,reported count,
+KEI-125,tuberculosis,bacterium,,LAMP,62,118,52.5,derived from reported %,"largest of separate test counts (LAMP, mPCR, culture); combined count not given"
+KEI-126,tuberculosis,bacterium,,culture,93,197,47.2,reported count,
+KEI-127,tuberculosis,bacterium,,immunohistochemistry,72,100,72.0,derived from reported %,"largest of separate test counts (ZN stain on tissue, immunohistochemistry); combined count not given"
+KEI-128,tuberculosis,bacterium,,culture,202,1724,11.7,reported count,"largest of separate test counts (culture, smear); combined count not given"
+KEI-128,rifampicin_resistant,resistance,,,26,68,38.0,derived from reported %,"share of positives typed, typed, MDR-TB share of the 68 drug-resistant cases; pre-XDR and XDR also reported"
+KEI-129,tuberculosis,bacterium,,Xpert,769,2787,27.6,derived from reported %,"largest of separate test counts (Xpert, smear); combined count not given"
+KEI-129,tb_clinical,bacterium,,,867,2787,31.1,reported count,all HIV-infected TB cases diagnosed
+KEI-130,tuberculosis,bacterium,,,43,118,36.4,reported count,"definite, microbiologically confirmed"
+KEI-130,tb_clinical,bacterium,,,59,118,50.0,reported count,"probable, largest of several results given for this cause; others: possible"
+KEI-131,tuberculosis,bacterium,,semen PCR; no other laboratory evidence of TB in any subject,7,100,7.0,reported count,
+KEI-132,rifampicin_resistant,resistance,,,141,545,25.9,reported count,"share of positives typed, typed, MDR, among samples analysed by LPA"
+KEI-132,other_cause,other,,,98,545,18.0,reported count,rifampicin monoresistance
+KEI-132,other_cause,other,,,51,545,9.4,reported count,isoniazid monoresistance
+KEI-133,tuberculosis,bacterium,baseline phase,,1532,10675,14.4,reported count,
+KEI-133,tuberculosis,bacterium,Xpert intervention phase,,14299,70556,20.3,reported count,
+KEI-134,tuberculosis,bacterium,,smear; samples included,100,687,14.6,reported count,unclear whether all positives
+KEI-135,rifampicin_resistant,resistance,new cases,,,,2.2,percentage only,"share of positives typed, typed, Gwalior"
+KEI-135,rifampicin_resistant,resistance,previously treated,,,,8.2,percentage only,"share of positives typed, typed, Gwalior, largest of several results given for this cause; others: typed, Shivpuri"
+KEI-136,tuberculosis,bacterium,,smear,11,109,10.1,reported count,
+KEI-136,tb_clinical,bacterium,,,4,109,3.7,reported count,smear-negative TB
+KEI-137,tuberculosis,bacterium,,smear,116,300,38.8,approximate: derived from a rounded %,"42 cases, denominator unclear"
+KEI-138,tuberculosis,bacterium,,fluorescent smear,36,75,48.0,reported count,"post-bronchoscopic sputum, largest of separate test counts (fluorescent smear, ZN smear); combined count not given"
+KEI-139,rifampicin_resistant,resistance,smear negative re-treatment,,3,232,1.3,reported count,share of positives typed
+KEI-140,tuberculosis,bacterium,cytologically proven TB lymphadenitis,ZN smear,118,212,55.7,reported count,
+KEI-141,tuberculosis,bacterium,,LED-FM smear,130,800,16.2,reported count,"largest of separate test counts (culture, LED-FM smear, ZN smear); combined count not given"
+KEI-142,tuberculosis,bacterium,,MGIT culture,69,78,88.5,derived from reported %,"largest of separate test counts (MGIT culture, LJ culture, smear); combined count not given"
+KEI-143,tuberculosis,bacterium,,smear,122,256,47.7,reported count,"largest of separate test counts (smear, PCR); combined count not given"
+KEI-143,rifampicin_resistant,resistance,,,39,122,32.0,reported count (denominator: the study's positive patients),"share of positives typed, typed, MDR, denominator as given = all samples"
+KEI-144,tuberculosis,bacterium,,,58,540,10.7,reported count,clinical or laboratory evidence
+KEI-145,tuberculosis,bacterium,,CSF antibody ELISA,111,240,46.2,reported count,"largest of separate test counts (CSF antibody ELISA, Western blot; country unstated); combined count not given"
+KEI-146,tuberculosis,bacterium,,smear,102,172,59.3,reported count,
+KEI-146,rifampicin_resistant,resistance,,,5,70,7.1,reported count,"share of positives typed, typed, INH and rifampicin"
+KEI-147,tuberculosis,bacterium,,,96,3830,2.5,reported count,
+KEI-147,rifampicin_resistant,resistance,,,5,96,5.0,derived from reported %,"share of positives typed, MDR"
+KEI-148,tuberculosis,bacterium,pulmonary,culture,329,535,61.5,reported count,
+KEI-148,tuberculosis,bacterium,extra-pulmonary,culture,19,65,29.2,reported count,
+KEI-148,tb_clinical,bacterium,,,450,600,75.0,reported count,composite reference standard; country unstated
+KEI-149,tuberculosis,bacterium,,PCR,68,150,45.3,derived from reported %,"country unstated, largest of separate test counts (smear, culture, PCR); combined count not given"
+KEI-150,tuberculosis,bacterium,,,5,521,1.0,reported count,sputum positive
+KEI-150,tb_clinical,bacterium,,,1,521,0.2,reported count,X-ray suggestive
+KEI-151,tuberculosis,bacterium,,bronchial washings smear,94,120,78.3,reported count,"largest of separate test counts (induced sputum smear, bronchial washings smear); combined count not given"
+KEI-152,tuberculosis,bacterium,,,23,50,46.0,reported count,"RNTCP algorithm diagnosis, separate test counts also given: Xpert"
+KEI-153,tuberculosis,bacterium,,culture,16,151,10.6,derived from reported %,
+KEI-154,tuberculosis,bacterium,,culture,171,728,23.5,derived from reported %,"largest of separate test counts (smear, culture, Xpert); combined count not given"
+KEI-154,rifampicin_resistant,resistance,,,28,152,18.4,reported count,"share of positives typed, typed"
+KEI-155,tuberculosis,bacterium,January-March 2014,,5,38,13.2,reported count,referrals by PPs and APs
+KEI-155,tuberculosis,bacterium,January-March 2015,,16,104,15.4,reported count,referrals by PPs and APs
+KEI-156,tuberculosis,bacterium,,culture,54,510,10.6,reported count,
+KEI-156,ntm,bacterium,,,6,510,1.2,reported count,
+KEI-156,rifampicin_resistant,resistance,,,14,51,27.5,reported count,"share of positives typed, typed, conventional DST"
+KEI-157,tuberculosis,bacterium,,ZN smear,40,56,71.4,reported count,"largest of separate test counts (ZN smear, culture); combined count not given"
+KEI-158,tuberculosis,bacterium,,,29,544,5.3,reported count,23 smear positive
+KEI-159,tuberculosis,bacterium,,,78,424,18.4,reported count,
+KEI-160,tuberculosis,bacterium,,culture,176,698,25.2,reported count,CSF samples
+KEI-160,rifampicin_resistant,resistance,,,5,176,2.8,reported count,"share of positives typed, typed, MDR"
+KEI-161,tuberculosis,bacterium,,,47,50,94.0,reported count,
+KEI-161,ntm,bacterium,,,3,50,6.0,reported count,
+KEI-161,rifampicin_resistant,resistance,,,36,47,76.6,reported count,"share of positives typed, typed, MDR"
+KEI-162,tuberculosis,bacterium,,bronchial washings smear,94,120,78.3,reported count,"largest of separate test counts (induced sputum smear, bronchial washings smear); combined count not given"
+KEI-163,tuberculosis,bacterium,,culture,643,4620,13.9,reported count,
+KEI-163,ntm,bacterium,,,263,4620,5.7,reported count,
+KEI-164,tuberculosis,bacterium,smear-negative MDR-TB suspects,culture,,,9.4,percentage only,
+KEI-164,ntm,bacterium,,,9,717,1.3,reported count,among culture positives
+KEI-164,rifampicin_resistant,resistance,,,50,717,7.0,reported count,"share of positives typed, typed, MDR, largest of several results given for this cause; others: typed, mono-rifampicin"
+KEI-165,tuberculosis,bacterium,,qPCR,46,100,46.0,derived from reported %,"MDR detected in 14 cases, denominator not stated, largest of separate test counts (smear, culture, qPCR); combined count not given"
+KEI-166,tuberculosis,bacterium,,,7,382,1.8,reported count,referred; number examined not stated
+KEI-167,tuberculosis,bacterium,,,164,756,21.7,reported count,isolates
+KEI-167,rifampicin_resistant,resistance,,,22,164,13.4,reported count,"share of positives typed, typed, MDR"
+KEI-168,tuberculosis,bacterium,,culture,161,850,18.9,reported count,
+KEI-169,tuberculosis,bacterium,A,PCR,12,29,41.4,reported count,"serpiginous-like, ampiginous, multifocal choroiditis"
+KEI-169,tuberculosis,bacterium,B,PCR,9,11,81.8,reported count,"choroidal abscess, miliary TB, choroidal tubercle"
+KEI-170,tuberculosis,bacterium,,,429,2168,19.8,reported count,"403 by same-day, 427 by 2-day method"
+KEI-171,tuberculosis,bacterium,adults referred,,97,634,15.3,reported count,
+KEI-171,tuberculosis,bacterium,children referred,,13,57,22.8,reported count,
+KEI-172,tuberculosis,bacterium,,induced sputum culture,30,50,60.0,reported count,"largest of separate test counts (induced sputum smear, BAL smear, induced sputum culture, BAL culture); combined count not given"
+KEI-173,tuberculosis,bacterium,HIV-positive presumptive TB,,377,2262,16.7,reported count,active TB
+KEI-174,tuberculosis,bacterium,smear-negative TB suspects,,,,26.2,percentage only,
+KEI-175,tuberculosis,bacterium,,MGIT culture,17,67,25.4,reported count,"largest of separate test counts (MGIT culture, Xpert, multiplex PCR); combined count not given"
+KEI-176,tuberculosis,bacterium,,,1,19,5.3,reported count,
+KEI-177,tuberculosis,bacterium,presumptive TB patients among screened inmates,,,,8.0,percentage only,
+KEI-178,tuberculosis,bacterium,,smear,193,312,61.9,reported count,
+KEI-178,rifampicin_resistant,resistance,,,49,198,24.7,reported count,"share of positives typed, typed, MDR"
+KEI-179,tuberculosis,bacterium,,,48,313,15.3,reported count,"TB case definition, TB could not be ruled out in 137"
+KEI-180,tuberculosis,bacterium,,culture,2,74,2.7,reported count,
+KEI-180,tb_clinical,bacterium,,,26,74,35.1,reported count,
+KEI-181,rifampicin_resistant,bacterium,,,20,311,6.4,reported count,"positives among all patients tested, typed, MDR"
+KEI-182,tb_clinical,bacterium,,,254,348,73.0,reported count,"treated for TB, including empirical"
+KEI-182,rifampicin_resistant,resistance,,,,,5.1,percentage only,share of positives typed
+KEI-183,tuberculosis,bacterium,,,91,889,10.2,reported count,"newly diagnosed at registration, denominator includes 340 already diagnosed"
+KEI-184,tuberculosis,bacterium,reactive lymphoid hyperplasia,PCR and culture,17,32,53.0,derived from reported %,
+KEI-185,tuberculosis,bacterium,,LPA,1217,1294,94.0,reported count,smear-positive samples
+KEI-185,rifampicin_resistant,resistance,,,232,1217,19.1,reported count,"share of positives typed, typed, MDR, largest of several results given for this cause; others: typed, rifampicin monoresistant"
+KEI-186,tuberculosis,bacterium,,,0,630,0.0,reported count,number tested among symptomatic not stated
+KEI-187,tuberculosis,bacterium,clinically suspected TBM,culture,317,790,40.13,derived from reported %,
+KEI-188,tuberculosis,bacterium,,,,,4.51,percentage only,27 cases among contacts
+KEI-189,tuberculosis,bacterium,,smear,636,798,79.7,reported count,
+KEI-189,rifampicin_resistant,resistance,,,94,606,15.5,reported count,"share of positives typed, typed, RIF and INH resistant, largest of several results given for this cause; others: typed, mono-RIF"
+KEI-190,tuberculosis,bacterium,,smear,520,891,58.4,reported count,
+KEI-190,rifampicin_resistant,resistance,,,179,548,32.64,derived from reported %,"share of positives typed, typed, MDR"
+KEI-191,tuberculosis,bacterium,,,49,70,70.0,reported count,"by PCR, culture or histopathology"
+KEI-192,tuberculosis,bacterium,,,1170,1758,66.6,reported count,smear-positive and/or culture confirmed
+KEI-192,rifampicin_resistant,resistance,,,91,1170,7.8,derived from reported %,"share of positives typed, typed, MDR"
+KEI-193,rifampicin_resistant,resistance,,,22,200,11.0,reported count,"share of positives typed, typed, MDR by HRM, study group includes 100 culture-confirmed"
+KEI-194,tuberculosis,bacterium,,smear,412,3543,11.6,reported count,22 DMCs
+KEI-195,tuberculosis,bacterium,,culture,32,129,24.8,reported count,"among 48 cytology TBLN; culture also positive in 20 reactive hyperplasia, largest of separate test counts (culture, smear); combined count not given"
+KEI-195,tb_clinical,bacterium,,cytology,48,129,37.2,reported count,
+KEI-196,rifampicin_resistant,bacterium,,,74,557,13.3,reported count,"positives among all patients tested, typed, MDR"
+KEI-197,tuberculosis,bacterium,,smear,49,75,65.3,reported count,"bleach method, largest of separate test counts (smear, smear); combined count not given"
+KEI-198,tuberculosis,bacterium,,,890,1793,49.6,reported count,
+KEI-199,tuberculosis,bacterium,,culture,244,721,33.8,reported count,"largest of separate test counts (smear, culture); combined count not given"
+KEI-199,rifampicin_resistant,resistance,,,,,53.5,percentage only,"share of positives typed, typed, MDR, denominator unstated"
+KEI-200,tb_clinical,bacterium,,,,,14.0,percentage only,32 with CXR suggestive of TB; 119 male and 116 female SNPT patients tested
+KEI-201,tuberculosis,bacterium,,PCR and culture,86,214,40.0,approximate: derived from a rounded %,"largest of separate test counts (PCR and culture, smear); combined count not given"
+KEI-202,tuberculosis,bacterium,,,28,77,36.4,reported count,
+KEI-202,rifampicin_resistant,resistance,,,6,28,21.4,reported count,"share of positives typed, typed"
+KEI-203,tuberculosis,bacterium,HIV-positive,,40,81,49.4,reported count,confirmed or clinical TB
+KEI-204,tuberculosis,bacterium,,smear,4,30,13.3,reported count,"largest of separate test counts (smear, culture); combined count not given"
+KEI-204,tb_clinical,bacterium,,cytology,27,30,90.0,reported count,
+KEI-205,tuberculosis,bacterium,,,30,60,50.0,reported count,culture or histopathology
+KEI-206,tuberculosis,bacterium,,,176,836,21.1,reported count,
+KEI-207,tuberculosis,bacterium,,,34,781,4.4,reported count,
+KEI-207,rifampicin_resistant,resistance,,,15,34,44.1,reported count,"share of positives typed, typed"
+KEI-208,tb_clinical,bacterium,,,70,182,38.5,reported count,final ITB diagnosis
+KEI-208,tuberculosis,bacterium,final ITB,MGIT culture,37,70,52.9,reported count,eight biopsies
+KEI-209,tuberculosis,bacterium,,LED-FM smear,1177,8850,13.3,derived from reported %,
+KEI-210,tuberculosis,bacterium,,,,,10.0,percentage only,"note: patients who completed DOTS within 2 years, all rifampicin sensitive"
+KEI-211,tuberculosis,bacterium,,LPA and PCR,95,249,38.0,approximate: derived from a rounded %,"largest of separate test counts (MGIT culture, LPA and PCR); combined count not given"
+KEI-212,tuberculosis,bacterium,,conventional smear,,,19.5,percentage only,"largest of separate test counts (same-day smear, conventional smear); combined count not given"
+KEI-213,tuberculosis,bacterium,,bleach method,62,150,41.3,reported count,"largest of separate test counts (conventional ZN, bleach method); combined count not given"
+KEI-213,tb_clinical,bacterium,,cytology,85,150,56.7,reported count,
+KEI-214,tuberculosis,bacterium,,,465,7994,5.8,reported count,
+KEI-214,rifampicin_resistant,resistance,,,,,5.6,percentage only,"share of positives typed, typed, note: of infant TB cases"
+KEI-215,tuberculosis,bacterium,,Xpert,36,140,25.71,derived from reported %,"largest of separate test counts (Xpert, PCR, MGIT); combined count not given"
+KEI-216,tuberculosis,bacterium,,smear,102,2021,5.0,reported count,
+KEI-216,tb_clinical,bacterium,,,360,2021,17.8,reported count,"note: all TB incl. smear-negative and extrapulmonary, prevalence 17.8%"
+KEI-217,tuberculosis,bacterium,,,189,964,19.6,reported count,
+KEI-218,tuberculosis,bacterium,,cytology,17,583,2.9,reported count,
+KEI-219,tuberculosis,bacterium,,Xpert BAL,24,41,58.5,reported count,"largest of separate test counts (Xpert BAL, culture); combined count not given"
+KEI-220,tuberculosis,bacterium,,Xpert,67,201,33.3,reported count,"largest of separate test counts (Xpert, culture); combined count not given"
+KEI-220,rifampicin_resistant,resistance,,,10,67,14.9,reported count,"share of positives typed, typed"
+KEI-221,tuberculosis,bacterium,,culture,120,180,66.7,reported count,"largest of separate test counts (smear on BAL, culture); combined count not given"
+KEI-222,tuberculosis,bacterium,,Xpert,19,171,11.1,reported count,
+KEI-222,rifampicin_resistant,resistance,,,7,19,36.8,reported count,"share of positives typed, typed"
+KEI-223,tuberculosis,bacterium,,,35,62,56.5,reported count,"by smear, culture or CB-NAAT"
+KEI-224,tuberculosis,bacterium,,LED FM microscopy and LPA,36,200,18.0,reported count,"largest of separate test counts (smear, LED FM microscopy and LPA, culture); combined count not given"
+KEI-224,rifampicin_resistant,resistance,,,2,36,5.6,reported count,"share of positives typed, typed, MDR"
+KEI-225,tuberculosis,bacterium,schoolchildren,,46,5391,0.9,reported count,
+KEI-225,rifampicin_resistant,resistance,schoolchildren,,1,46,2.2,reported count,"share of positives typed, typed, MDR"
+KEI-226,tb_clinical,bacterium,,FNAC cytology,19,27,70.4,reported count,note: after excluding 8 malignancy
+KEI-226,tuberculosis,bacterium,,smear,10,27,37.0,reported count,
+KEI-227,tb_clinical,bacterium,smear negative cases,chest x-ray,39,121,32.2,reported count,
+KEI-227,tb_clinical,bacterium,presumptive TB,chest x-ray,108,596,18.1,reported count,
+KEI-228,tuberculosis,bacterium,,,1,12,8.3,reported count,"note: 77 of 4203 screened women had presumptive TB, 12 gave sputum"
+KEI-229,tb_clinical,bacterium,,,32,50,64.0,reported count,note: final diagnosis by composite reference standard
+KEI-230,tuberculosis,bacterium,,nested PCR,126,194,64.9,reported count,
+KEI-231,tuberculosis,bacterium,,MGIT culture,42,120,35.0,derived from reported %,"largest of separate test counts (ZN smear, LJ culture, MGIT culture); combined count not given"
+KEI-232,rifampicin_resistant,bacterium,,,25,200,12.5,derived from reported %,"positives among all patients tested, typed, MDR, largest of several results given for this cause; others: typed, RR only"
+KEI-233,tuberculosis,bacterium,,,255,1674,15.2,reported count,"diagnosed, bacteriological confirmation unclear"
+KEI-234,tuberculosis,bacterium,,,1188,5449,21.8,derived from reported %,
+KEI-234,rifampicin_resistant,resistance,,,,,9.2,percentage only,"share of positives typed, typed, of M. tuberculosis-positive samples"
+KEI-235,tuberculosis,bacterium,,,964,5600,17.2,reported count,
+KEI-236,tuberculosis,bacterium,,,14,738,1.9,reported count,positivity 1.9%
+KEI-237,tuberculosis,bacterium,truckers,,10,283,3.5,reported count,
+KEI-237,tuberculosis,bacterium,others,,4,33,12.1,reported count,
+KEI-238,tuberculosis,bacterium,,CBNAAT,74,101,73.3,reported count,"largest of separate test counts (CBNAAT, culture); combined count not given"
+KEI-238,rifampicin_resistant,resistance,,,3,74,4.1,reported count,"share of positives typed, typed"
+KEI-239,tuberculosis,bacterium,,,105,125,84.0,reported count,only confirmed or treatment-responsive patients included
+KEI-240,tuberculosis,bacterium,,pleural fluid CBNAAT,24,75,32.0,reported count,"largest of separate test counts (pleural fluid CBNAAT, sputum CBNAAT, sputum smear); combined count not given"
+KEI-240,rifampicin_resistant,resistance,,,2,24,8.3,reported count,"share of positives typed, typed"
+KEI-241,tuberculosis,bacterium,,,13,200,6.5,reported count,
+KEI-241,ntm,bacterium,,,1,200,0.5,reported count,
+KEI-242,tuberculosis,bacterium,,,177,713,24.8,reported count,"diagnosed, method unstated"
+KEI-243,tuberculosis,bacterium,,Xpert,31,56,55.4,reported count,"largest of separate test counts (culture, Xpert); combined count not given"
+KEI-243,rifampicin_resistant,resistance,,,3,31,9.7,reported count,"share of positives typed, typed"
+KEI-244,tuberculosis,bacterium,intervention,,27,598,4.5,reported count,
+KEI-244,tuberculosis,bacterium,control,,7,593,1.2,reported count,
+KEI-245,ntm,bacterium,,,39,122,32.0,reported count,
+KEI-246,tb_clinical,bacterium,2014 pilot,,,,30.0,percentage only,people screened
+KEI-247,tuberculosis,bacterium,,,376,1042,36.1,reported count,"note: diagnosed with TB, includes clinically diagnosed"
+KEI-248,tuberculosis,bacterium,,culture,29,525,5.5,reported count,
+KEI-249,tuberculosis,bacterium,,,1,580,0.2,reported count,"note: sputum tested in symptomatics, 9.7% symptomatic"
+KEI-250,tuberculosis,bacterium,,Xpert,305,378,80.7,reported count,
+KEI-250,rifampicin_resistant,resistance,,,68,305,22.3,reported count,"share of positives typed, typed"
+KEI-251,tuberculosis,bacterium,,,586,11138,5.3,reported count,
+KEI-251,other_cause,other,,,7,586,1.2,reported count,note: B. pseudomallei among recurrent TB suspects confirmed group
+KEI-252,tuberculosis,bacterium,,culture,18,126,14.3,reported count,
+KEI-252,tb_clinical,bacterium,,,35,126,27.8,reported count,note: active TB disease; 5144 screened
+KEI-253,tuberculosis,bacterium,pre-exposure,,1,4333,0.0,reported count,
+KEI-253,tuberculosis,bacterium,post-exposure,,5,3379,0.1,reported count,
+KEI-254,tuberculosis,bacterium,,,161,2973,5.4,reported count,
+KEI-254,tb_clinical,bacterium,,,106,2973,3.6,reported count,
+KEI-254,other_cause,other,,,17,2973,0.6,reported count,note: extrapulmonary TB
+KEI-255,rifampicin_resistant,resistance,,,25,140,17.9,reported count,"share of positives typed, typed, largest of several results given for this cause; others: typed, MDR"
+KEI-256,tuberculosis,bacterium,,culture,106,124,85.5,reported count,
+KEI-257,tb_clinical,bacterium,,,37,60,61.7,reported count,note: confirmed and probable TB by composite reference standard
+KEI-258,tuberculosis,bacterium,,multi-targeted LAMP,30,35,85.71,derived from reported %,"largest of separate test counts (microscopy, culture, IS6110 PCR, multi-targeted LAMP); combined count not given"
+KEI-259,tuberculosis,bacterium,,,16,518,3.1,reported count,"note: newly diagnosed, yield of contact tracing"
+KEI-260,tuberculosis,bacterium,,Xpert,62,68,91.2,reported count,"largest of separate test counts (Xpert, AFB culture); combined count not given"
+KEI-260,tb_clinical,bacterium,,histopathology,53,60,88.3,reported count,
+KEI-261,tb_clinical,bacterium,pulmonary,,104,132,78.8,reported count,note: clinicoradiological and microbiological diagnosis
+KEI-261,tb_clinical,bacterium,extrapulmonary,,103,125,82.4,reported count,
+KEI-261,rifampicin_resistant,resistance,pulmonary,,31,104,29.8,reported count,"share of positives typed, typed"
+KEI-261,rifampicin_resistant,resistance,extrapulmonary,,37,103,35.9,reported count,"share of positives typed, typed"
+KEI-262,tuberculosis,bacterium,,MGIT culture,22,293,7.5,reported count,"largest of separate test counts (Xpert, MGIT culture); combined count not given"
+KEI-263,rifampicin_resistant,resistance,,,,,5.4,percentage only,"share of positives typed, MDR, share of all presumptive MDR-TB samples"
+KEI-263,other_cause,other,,,506,20245,2.5,derived from reported %,rifampicin mono-resistance
+KEI-263,other_cause,other,,,2308,20245,11.4,derived from reported %,isoniazid mono-resistance
+KEI-264,tuberculosis,bacterium,,,67,356,18.9,derived from reported %,"among investigated symptom-positive contacts, largest of several results given for this cause; others: prevalence among household contacts"
+KEI-265,tuberculosis,bacterium,2018,,25829,245989,10.5,derived from reported %,
+KEI-265,tuberculosis,bacterium,2019,,25405,185435,13.7,approximate: derived from a rounded %,separate test counts also given: TrueNat
+KEI-266,tuberculosis,bacterium,,,35,5553,0.6,reported count,
+KEI-267,rifampicin_resistant,resistance,,,31,721,4.3,reported count,"share of positives typed, typed"
+KEI-268,ntm,bacterium,,paraffin slide culture,35,2938,1.2,reported count,"largest of separate test counts (paraffin slide culture, MGIT); combined count not given"
+KEI-269,tuberculosis,bacterium,,Xpert,42,67,62.7,reported count,
+KEI-269,tb_clinical,bacterium,,histopathology,46,67,68.7,reported count,
+KEI-269,rifampicin_resistant,resistance,,,2,42,4.8,reported count (denominator: the study's positive patients),share of positives typed
+KEI-270,tuberculosis,bacterium,,Truenat,1272,2623,48.5,derived from reported %,"samples, largest of separate test counts (Truenat, Xpert); combined count not given"
+KEI-271,tuberculosis,bacterium,,,18,176,10.2,reported count,"composite gold standard incl. laparoscopy, separate test counts also given: Xpert"
+KEI-271,rifampicin_resistant,resistance,,,0,2,0.0,reported count,"share of positives typed, typed"
+KEI-272,tuberculosis,bacterium,,TBDetect microscopy,417,2086,20.0,reported count,"largest of separate test counts (TBDetect microscopy, LED-FM, ZN smear, MGIT culture); combined count not given"
+KEI-273,tuberculosis,bacterium,,Xpert Ultra,34,155,21.9,reported count,"country not stated, largest of separate test counts (smear, MGIT culture, Xpert MTB/RIF, Xpert Ultra); combined count not given"
+KEI-274,tuberculosis,bacterium,,,33,100,33.0,reported count,definite TBM
+KEI-274,tb_clinical,bacterium,,,20,100,20.0,reported count,probable TBM
+KEI-275,tuberculosis,bacterium,,Xpert,30,31,96.8,reported count,"largest of separate test counts (Xpert, smear, culture); combined count not given"
+KEI-276,tuberculosis,bacterium,,,212,428,49.5,reported count,"diagnosed TB incl. clinical, largest of several results given for this cause; others: microbiologically confirmed among diagnosed"
+KEI-277,tuberculosis,bacterium,,,34,175,19.4,reported count,composite reference standard
+KEI-278,tuberculosis,bacterium,,,19,8600,0.2,reported count,PTB; 85 symptomatic
+KEI-279,tuberculosis,bacterium,,,6,185,3.2,reported count,confirmed genital TB
+KEI-279,tb_clinical,bacterium,,,23,185,12.4,reported count,probable genital TB
+KEI-280,tuberculosis,bacterium,culture-positive smear-positive,Xpert,364,374,97.3,reported count,
+KEI-280,tuberculosis,bacterium,culture-positive smear-negative,Xpert,13,17,76.5,reported count,
+KEI-281,tuberculosis,bacterium,,,86,125,68.8,reported count,reference standard: histopathology and/or culture
+KEI-282,tuberculosis,bacterium,,,195,547,35.6,reported count,"microbiologically confirmed, separate test counts also given: rapid molecular, smear"
+KEI-282,tb_clinical,bacterium,,,28,547,5.1,reported count,
+KEI-283,tuberculosis,bacterium,,,55,100,55.0,reported count,confirmed and probable TB by CRS
+KEI-284,tuberculosis,bacterium,,,72,152,47.4,reported count,"composite gold standard, separate test counts also given: smear, culture, IS6110 PCR"
+KEI-285,tuberculosis,bacterium,,,45,180,25.0,reported count,smear-positive PTB
+KEI-286,tuberculosis,bacterium,,CSF CBNAAT,3,47,6.4,derived from reported %,
+KEI-287,tuberculosis,bacterium,,CBNAAT,51,92,55.4,reported count,
+KEI-287,tb_clinical,bacterium,,histopathology,55,92,59.8,reported count,
+KEI-288,tuberculosis,bacterium,,,2,105,1.9,reported count,active TB on imaging and microbiology
+KEI-289,tuberculosis,bacterium,,,3841,23976,16.0,reported count,
+KEI-290,tuberculosis,bacterium,,TB-LAMP,27,175,15.4,reported count,"samples, largest of separate test counts (TB-LAMP, Xpert); combined count not given"
+KEI-291,tuberculosis,bacterium,,Xpert,95,394,24.1,reported count,"country not stated, largest of separate test counts (culture, smear, Xpert); combined count not given"
+KEI-292,tuberculosis,bacterium,,,307,100000,0.3,reported count,"prevalence, derived"
+KEI-293,tuberculosis,bacterium,,MGIT culture,347,3461,10.0,reported count,
+KEI-293,rifampicin_resistant,resistance,,,22,250,8.8,reported count,"share of positives typed, typed, MDR, largest of several results given for this cause; others: typed, rifampicin monoresistant"
+KEI-294,tuberculosis,bacterium,,,35,426,8.2,reported count,composite reference standard incl. histology and treatment response
+KEI-295,tuberculosis,bacterium,,,266,540,49.3,reported count,FNAC cytology and smear
+KEI-296,tuberculosis,bacterium,,,10,2121,0.5,reported count,"confirmed among screened; only 56 had CBNAAT, denominator unclear"
+KEI-297,tb_clinical,bacterium,,,65,88,73.9,reported count,"intestinal TB, mostly by treatment response"
+KEI-298,tuberculosis,bacterium,,,250,284,88.0,reported count,"composite reference standard, country not named"
+KEI-298,other_cause,other,,,22,284,7.7,reported count,pyogenic spondylodiscitis
+KEI-299,tuberculosis,bacterium,,,2898,12563,23.1,reported count,rifampicin sensitive only
+KEI-299,rifampicin_resistant,resistance,,,590,2898,20.4,reported count (denominator: the study's positive patients),"share of positives typed, share of all tested"
+KEI-300,tuberculosis,bacterium,,DNA-MPCR,14,19,73.7,derived from reported %,"largest of separate test counts (DNA-MPCR, mRNA-MPCR, Xpert); combined count not given"
+KEI-301,tuberculosis,bacterium,,culture,14,47,29.8,reported count,"largest of separate test counts (culture, Xpert); combined count not given"
+KEI-302,tuberculosis,bacterium,,,125,200,62.5,reported count,
+KEI-302,rifampicin_resistant,resistance,,,71,125,56.8,reported count,"share of positives typed, typed, MDR/RR"
+KEI-303,tuberculosis,bacterium,,,,,23.0,percentage only,
+KEI-303,rifampicin_resistant,resistance,,,,,4.0,percentage only,"share of positives typed, share of all samples"
+KEI-304,tuberculosis,bacterium,,,37,112,33.0,reported count,"composite reference standard, incl. probable and possible, separate test counts also given: culture"
+KEI-305,tuberculosis,bacterium,past extragenital TB,Xpert,7,30,23.3,reported count,"largest of separate test counts (Xpert, culture); combined count not given"
+KEI-305,tuberculosis,bacterium,controls,Xpert,1,30,3.3,reported count,"largest of separate test counts (Xpert, culture); combined count not given"
+KEI-306,tuberculosis,bacterium,,,12,75,16.0,reported count,"microbiologically confirmed, separate test counts also given: stool CBNAAT, gastric aspirate CBNAAT"
+KEI-306,tb_clinical,bacterium,,,16,75,21.3,reported count,
+KEI-307,tuberculosis,bacterium,,,7,1665,0.4,reported count,new active cases
+KEI-308,tuberculosis,bacterium,,FL-LPA,18441,26349,70.0,reported count,
+KEI-308,rifampicin_resistant,resistance,,,,,3.3,percentage only,"share of positives typed, MDR, share of samples, largest of several results given for this cause; others: RIF monoresistance, share of samples"
+KEI-309,tuberculosis,bacterium,,smear,1621,12140,13.4,reported count,"largest of separate test counts (smear, culture); combined count not given"
+KEI-309,ntm,bacterium,,,36,915,3.9,reported count,
+KEI-309,rifampicin_resistant,resistance,,,210,470,44.7,reported count,"share of positives typed, typed, MDR, largest of several results given for this cause; others: typed, rifampicin mono-resistant"
+KEI-310,rifampicin_resistant,bacterium,,,382,9331,4.1,reported count,"positives among all patients tested, share of all tested"
+KEI-311,tuberculosis,bacterium,,CBNAAT,566,4080,13.9,reported count,"largest of separate test counts (CBNAAT, culture, culture); combined count not given"
+KEI-312,ntm,bacterium,,,20,1850,1.1,reported count,
+KEI-313,tuberculosis,bacterium,,urine LF-LAM,153,2390,6.4,derived from reported %,
+KEI-314,tuberculosis,bacterium,,,44,104,42.3,reported count,"composite diagnosis, includes 25 previously treated"
+KEI-315,tuberculosis,bacterium,,culture,276,503,54.9,reported count,
+KEI-315,ntm,bacterium,,,11,503,2.2,reported count,
+KEI-316,tuberculosis,bacterium,,,1055,2041,51.7,reported count,"samples, age above 60"
+KEI-316,rifampicin_resistant,resistance,,,117,1055,11.1,reported count,"share of positives typed, typed"
+KEI-317,tuberculosis,bacterium,,Xpert,63,81,77.8,reported count,
+KEI-318,tuberculosis,bacterium,past or present TB history,,5,40,12.5,reported count,active TB
+KEI-319,tuberculosis,bacterium,,,3,77,3.9,reported count,"presumptive TB identified from 19, 134 households"
+KEI-320,tuberculosis,bacterium,,qPCR,129,150,86.0,reported count,includes 20 culture-confirmed and 130 suspected
+KEI-320,rifampicin_resistant,resistance,,,10,129,7.8,reported count,"share of positives typed, typed, 8 MDR and 2 mono-rifampicin"
+KEI-321,tuberculosis,bacterium,,smear,4,30,13.3,reported count,16.6% as stated
+KEI-321,tb_clinical,bacterium,,chest X-ray,5,30,16.7,reported count,20.8% as stated
+KEI-322,tuberculosis,bacterium,,,15,65,23.1,reported count,pilot presumptive PTB
+KEI-323,tuberculosis,bacterium,,Xpert,15,217,6.9,reported count,"largest of separate test counts (Xpert, RT-PCR, MPCR, MGIT culture); combined count not given"
+KEI-324,tuberculosis,bacterium,,histopathology,143,163,87.7,reported count,"largest of separate test counts (histopathology, Xpert, culture, smear); combined count not given"
+KEI-325,tuberculosis,bacterium,,CBNAAT,246,1583,15.5,reported count,"largest of separate test counts (CBNAAT, ZN smear, auramine smear); combined count not given"
+KEI-325,rifampicin_resistant,resistance,,,17,246,6.9,reported count,"share of positives typed, typed"
+KEI-326,tuberculosis,bacterium,,CBNAAT,59,865,6.8,derived from reported %,gastric aspirate
+KEI-327,tuberculosis,bacterium,,MGIT and LJ culture combined,99,371,26.7,reported count,mycobacteria
+KEI-328,tuberculosis,bacterium,,,190,2640,7.2,reported count,"samples, renal transplant recipients"
+KEI-328,rifampicin_resistant,resistance,,,12,190,6.3,reported count,"share of positives typed, typed"
+KEI-329,tuberculosis,bacterium,,MGIT culture,11,100,11.0,reported count,"largest of separate test counts (MGIT culture, smear, Xpert); combined count not given"
+KEI-329,rifampicin_resistant,resistance,,,1,7,14.3,reported count,"share of positives typed, typed, Xpert, largest of several results given for this cause; others: typed, culture isolates"
+KEI-330,tuberculosis,bacterium,,,10,330,3.03,derived from reported %,active TB among contacts
+KEI-331,tuberculosis,bacterium,,,56,266,21.1,reported count,bacteriologically confirmed
+KEI-331,tb_clinical,bacterium,,,102,266,38.3,reported count,country not stated
+KEI-332,tuberculosis,bacterium,,,5,1001,0.5,reported count,active TB after evaluation of 51 presumptive
+KEI-333,tuberculosis,bacterium,,endometrial TB PCR,29,105,27.6,reported count,
+KEI-334,tuberculosis,bacterium,,MGIT culture,21,75,28.0,reported count,"largest of separate test counts (fluorescent microscopy, MGIT culture, Xpert); combined count not given"
+KEI-334,rifampicin_resistant,resistance,,,3,21,14.3,reported count,"share of positives typed, typed"
+KEI-335,tuberculosis,bacterium,,,2358,11774,20.0,reported count,samples
+KEI-335,rifampicin_resistant,resistance,,,76,2358,3.2,reported count,"share of positives typed, typed"
+KEI-336,tuberculosis,bacterium,,CBNAAT,52,593,8.8,reported count,"largest of separate test counts (CBNAAT, fluorescent smear); combined count not given"
+KEI-336,rifampicin_resistant,resistance,,,6,52,11.5,reported count,"share of positives typed, typed"
+KEI-337,tuberculosis,bacterium,,,32,288,11.1,reported count,rapid molecular test
+KEI-337,rifampicin_resistant,resistance,,,3,32,9.4,reported count,"share of positives typed, typed"
+KEI-338,tuberculosis,bacterium,,,0,187,0.0,reported count,note: CB-NAAT done on the 10.7% symptomatic
+KEI-339,tuberculosis,bacterium,,culture with mPCR/MPT64,47,400,11.8,reported count,
+KEI-339,ntm,bacterium,,,12,400,3.0,reported count,
+KEI-340,tuberculosis,bacterium,,,142,334,42.51,derived from reported %,
+KEI-341,tuberculosis,bacterium,,Xpert,21,41,51.2,reported count,"routine-negative patients, largest of separate test counts (routine tests, Xpert); combined count not given"
+KEI-342,tuberculosis,bacterium,,Xpert pulmonary samples,10,75,13.3,reported count,"largest of separate test counts (Xpert pulmonary samples, Xpert stool); combined count not given"
+KEI-343,tuberculosis,bacterium,,,31,10345,0.3,reported count,"note: co-prevalent TB at baseline, all forms"
+KEI-344,tuberculosis,bacterium,,culture,57,100,57.0,derived from reported %,"largest of separate test counts (smear, GeneXpert, culture); combined count not given"
+KEI-345,tb_clinical,bacterium,,,20,686,2.91,derived from reported %,"note: TB cases detected, confirmation unstated"
+KEI-346,rifampicin_resistant,resistance,,,9,55,16.4,reported count,"share of positives typed, typed"
+KEI-346,tuberculosis,bacterium,,MGIT culture,16,59,27.1,reported count,
+KEI-347,rifampicin_resistant,resistance,,1% proportion method,,,5.5,percentage only,"share of positives typed, typed, largest of separate test counts (1% proportion method, Xpert); combined count not given"
+KEI-348,tb_clinical,bacterium,,,70,130,53.8,reported count,"note: composite reference standard, includes bacteriologically confirmed"
+KEI-349,tuberculosis,bacterium,,,1402,322480,0.4,reported count,
+KEI-350,tuberculosis,bacterium,,,150,1720,8.7,reported count,
+KEI-350,tb_clinical,bacterium,,,223,1720,13.0,reported count,note: composite reference standard
+KEI-351,tuberculosis,bacterium,,,36,14172,0.3,reported count,"note: diagnosed with TB, confirmation unstated"
+KEI-352,tuberculosis,bacterium,,,40,153,26.1,reported count,"ileocaecal TB on histopathology, country unstated"
+KEI-353,tuberculosis,bacterium,,,26,170,15.3,reported count,definite TB by culture or NAAT
+KEI-353,tb_clinical,bacterium,,,22,170,12.9,reported count,probable TB
+KEI-354,tuberculosis,bacterium,,,38,195,19.5,reported count,"samples, any method"
+KEI-355,tuberculosis,bacterium,presumptive TB cases,,,,0.0,percentage only,number tested unstated
+KEI-356,tuberculosis,bacterium,,CBNAAT,47,50,94.0,reported count,"largest of separate test counts (culture, CBNAAT); combined count not given"
+KEI-357,tuberculosis,bacterium,homes for the aged,,13,533,2.4,reported count,includes 8 already on treatment
+KEI-357,tuberculosis,bacterium,orphanage children,,0,478,0.0,reported count,
+KEI-358,tuberculosis,bacterium,,,3,77,3.9,reported count,
+KEI-359,tuberculosis,bacterium,,Xpert Ultra,48,239,20.1,reported count,"largest of separate test counts (TB LAMP, Xpert Ultra, MGIT culture, smear); combined count not given"
+KEI-360,tuberculosis,bacterium,,IHC,20,30,66.7,reported count,"country unstated, largest of separate test counts (culture, IHC); combined count not given"
+KEI-361,tuberculosis,bacterium,,,25,50,50.0,derived from reported %,TB etiology of undiagnosed pleural effusion
+KEI-362,tuberculosis,bacterium,,Xpert Ultra,100,452,22.2,approximate: derived from a rounded %,"largest of separate test counts (Xpert Ultra, smear); combined count not given"
+KEI-362,ntm,bacterium,,,5,452,1.1,reported count,M. abscessus complex
+KEI-363,tuberculosis,bacterium,,,371,1159,32.0,derived from reported %,
+KEI-363,rifampicin_resistant,resistance,,,,,7.0,percentage only,"share of positives typed, note: of all specimens"
+KEI-364,tb_clinical,bacterium,,FNAC,71,200,35.5,reported count,
+KEI-364,tuberculosis,bacterium,reactive lymphadenitis,CBNAAT,2,26,7.7,reported count,
+KEI-365,tuberculosis,bacterium,highly vulnerable,,9,47,19.1,reported count,
+KEI-365,tuberculosis,bacterium,moderately vulnerable,,4,86,4.7,reported count,
+KEI-365,tuberculosis,bacterium,symptomatic,,3,34,8.8,reported count,
+KEI-366,tuberculosis,bacterium,,,715,3972,18.0,derived from reported %,
+KEI-366,rifampicin_resistant,resistance,,,,,7.45,percentage only,"share of positives typed, typed, note: of positive samples"
+KEI-367,tuberculosis,bacterium,,,551,2103,26.2,reported count,note: CRS confirmed
+KEI-367,tb_clinical,bacterium,,,1096,2103,52.1,reported count,note: CRS unconfirmed
+KEI-368,tuberculosis,bacterium,,GeneXpert,9,10,90.0,reported count,"largest of separate test counts (GeneXpert, ZN smear); combined count not given"
+KEI-369,rifampicin_resistant,resistance,,,,,7.9,percentage only,"share of positives typed, typed, note: MDR among smear-positive"
+KEI-370,tuberculosis,bacterium,,,28814,31144,92.5,reported count,
+KEI-370,rifampicin_resistant,resistance,2013,,,,19.0,percentage only,"share of positives typed, typed, MDR"
+KEI-370,rifampicin_resistant,resistance,2022,,,,4.0,percentage only,"share of positives typed, typed, MDR"
+KEI-371,tuberculosis,bacterium,,TBDetect microscopy,547,5300,10.3,reported count,"largest of separate test counts (TBDetect microscopy, LED-FM); combined count not given"
+KEI-372,tuberculosis,bacterium,,Truenat MTB Plus,60,736,8.2,reported count,"largest of separate test counts (smear, Truenat MTB Plus, culture); combined count not given"
+KEI-373,tuberculosis,bacterium,,,22,558,3.9,reported count,"note: TB disease diagnosed, includes 5 during follow-up"
+KEI-374,tuberculosis,bacterium,,L-J culture,82,153,53.6,reported count,
+KEI-374,rifampicin_resistant,resistance,,,16,82,19.5,reported count,"share of positives typed, typed, MDR, largest of several results given for this cause; others: typed, rifampicin mono-resistant"
+KEI-375,tb_clinical,bacterium,,FNAC,148,255,58.0,reported count,
+KEI-376,tuberculosis,bacterium,,GeneXpert,69,319,21.6,derived from reported %,"largest of separate test counts (ZN smear, GeneXpert); combined count not given"
+KEI-377,tuberculosis,bacterium,,,249,1118,22.3,reported count,
+KEI-378,tb_clinical,bacterium,,,90,279,32.3,reported count,"note: diagnosed with tuberculosis, confirmation unstated"
+KEI-379,tuberculosis,bacterium,,,50,1627,3.1,reported count,
+KEI-379,rifampicin_resistant,resistance,,,3,50,6.0,reported count,"share of positives typed, typed"
+KEI-380,tb_clinical,bacterium,,,50,70,71.4,reported count,note: definite diagnosis by combined tests
+KEI-381,tuberculosis,bacterium,,PCR,1,181,0.6,reported count,urogenital TB
+KEI-382,tuberculosis,bacterium,,,8,300,2.6,derived from reported %,
+KEI-383,tuberculosis,bacterium,,,26,170,15.3,reported count,
+KEI-383,tb_clinical,bacterium,,,22,170,12.9,reported count,
+KEI-384,tb_clinical,bacterium,,,94,100,94.0,reported count,note: final diagnosis incl. cytology
+KEI-384,tuberculosis,bacterium,,MGIT,56,94,59.6,reported count,"largest of separate test counts (CBNAAT, MGIT, AR stain, ZN stain); combined count not given"
+KEI-385,tuberculosis,bacterium,,,11,405,2.7,reported count,note: 11 of 54 symptomatic tested positive
+KEI-386,tuberculosis,bacterium,,MGIT culture,47,350,13.4,reported count,"largest of separate test counts (MGIT culture, Xpert, rt-LAMP); combined count not given"
+KEI-387,tuberculosis,bacterium,,fluorescence microscopy,1998,6954,28.7,reported count,
+KEI-388,tb_clinical,bacterium,,,42,322,13.0,derived from reported %,"note: final diagnosis, confirmation unstated"
+KEI-388,other_cause,other,,,113,322,35.0,approximate: derived from a rounded %,non-TB LRTI
+KEI-389,tuberculosis,bacterium,,culture,22,96,22.9,derived from reported %,"largest of separate test counts (smear, culture, MPT64 ICC); combined count not given"
+KEI-390,tuberculosis,bacterium,,culture,238,644,37.0,derived from reported %,"largest of separate test counts (culture, smear); combined count not given"
+KEI-391,tuberculosis,bacterium,,Xpert,339,2839,11.9,reported count,"largest of separate test counts (Xpert, smear); combined count not given"
+KEI-391,rifampicin_resistant,resistance,,,14,339,4.1,reported count,"share of positives typed, typed"
+KEI-392,tuberculosis,bacterium,,,14,249,5.6,reported count,
+KEI-393,ntm,bacterium,,,67,828,8.1,reported count,
+KEI-394,tuberculosis,bacterium,,Mrt-PCR,19,25,76.0,reported count,"largest of separate test counts (Mrt-PCR, Truenat, Xpert Ultra); combined count not given"
+KEI-394,rifampicin_resistant,resistance,,,3,19,15.8,reported count,"share of positives typed, typed, denominator assumed"
+KEI-395,tuberculosis,bacterium,,smear,681,8491,8.0,reported count,unclear if all smear-positives
+KEI-396,tuberculosis,bacterium,2019,,89,3828,2.3,reported count,diagnosis method unstated
+KEI-396,tuberculosis,bacterium,2020,,118,3033,3.9,reported count,
+KEI-396,tuberculosis,bacterium,2021,,95,3256,2.9,reported count,
+KEI-396,tuberculosis,bacterium,2022,,115,2956,3.9,reported count,
+KEI-396,tuberculosis,bacterium,2023,,103,3047,3.4,reported count,
+KEI-397,tuberculosis,bacterium,,,44,136,32.4,reported count,
+KEI-398,tuberculosis,bacterium,,,4,2210,0.2,reported count,number tested unclear
+KEI-399,ntm,bacterium,,,9,370,2.4,reported count,NTM lung disease
+KEI-400,tuberculosis,bacterium,,culture,20,110,18.2,reported count,
+KEI-401,tuberculosis,bacterium,,,31,272,11.4,reported count,includes chest X-ray diagnosis
+KEI-402,tuberculosis,bacterium,,,514,1039,49.5,reported count,
+KEI-403,tuberculosis,bacterium,,Xpert,2,200,1.0,reported count,"largest of separate test counts (Xpert, smear, culture, histopathology); combined count not given"
+KEI-404,tuberculosis,bacterium,,,102,541,18.9,reported count,diagnosed against culture and PCR reference
+KEI-405,tuberculosis,bacterium,,,18,47,38.3,reported count,definite
+KEI-405,tb_clinical,bacterium,,,16,47,34.0,reported count,probable
+KEI-406,tuberculosis,bacterium,,,109,11670,0.9,reported count,
+KEI-407,tuberculosis,bacterium,,,0,174,0.0,reported count,
+KEI-408,tb_clinical,bacterium,,FNAC tubercular pattern,,,77.35,percentage only,
+KEI-408,tuberculosis,bacterium,,smear,21,82,25.6,reported count,among tubercular pattern cases
+KEI-409,tuberculosis,bacterium,presumptive TB tested,,,,1.6,percentage only,
+KEI-410,tuberculosis,bacterium,,Xpert,25,244,10.2,derived from reported %,"respiratory specimens, largest of separate test counts (Xpert, Xpert, MGIT culture, MGIT culture); combined count not given"
+KEI-411,tuberculosis,bacterium,,Truenat,106,235,45.1,derived from reported %,"largest of separate test counts (smear, Truenat, culture); combined count not given"
+KEI-412,tuberculosis,bacterium,,CBNAAT,34,200,17.0,reported count,"largest of separate test counts (smear, TB LAMP, CBNAAT); combined count not given"
+KEI-413,tuberculosis,bacterium,,TB LAMP,38,51,74.5,derived from reported %,
+KEI-414,tuberculosis,bacterium,,BAL CBNAAT,19,54,35.2,derived from reported %,"rifampicin sensitive, largest of separate test counts (gastric aspirate smear, gastric aspirate CBNAAT, BAL smear, BAL CBNAAT, BAL CBNAAT); combined count not given"
+KEI-415,tuberculosis,bacterium,presumptive TB patients on cancer therapy,,42,906,4.6,reported count,
+KEI-416,tuberculosis,bacterium,previous COVID-19,,14,100,14.0,reported count,
+KEI-416,tuberculosis,bacterium,no previous COVID-19,,19,100,19.0,reported count,
+KEI-417,tuberculosis,bacterium,,smear,235,1823,12.9,reported count,
+KEI-418,tuberculosis,bacterium,,,19,58,32.8,reported count,
+KEI-418,rifampicin_resistant,resistance,,,7,19,36.8,reported count,"share of positives typed, typed"
+KEI-419,tuberculosis,bacterium,,,162,363,44.6,reported count,"microbiologically or clinically confirmed, among AI-flagged presumptive TB"
+KEI-420,tuberculosis,bacterium,,,44,224,19.6,reported count,
+KEI-421,tuberculosis,bacterium,,,65,4835,1.3,reported count,"diagnosed during follow-up, number tested unstated"
+KEI-422,tuberculosis,bacterium,,GA/IS Xpert Ultra,18,104,17.3,reported count,
+KEI-423,tuberculosis,bacterium,,auramine-rhodamine,10,36,27.8,reported count,"largest of separate test counts (auramine-rhodamine, Ziehl-Neelsen); combined count not given"
+KEI-424,tuberculosis,bacterium,,smear,19,68,28.0,derived from reported %,"USG guided aspirate, largest of separate test counts (smear, smear); combined count not given"
+KEI-425,tuberculosis,bacterium,,smear,100,1000,10.0,reported count,
+KEI-425,other_cause,other,,,4,100,4.0,derived from reported %,M. bovis
+KEI-425,other_cause,other,,,6,100,6.0,derived from reported %,mixed M. tuberculosis and M. bovis
+KEI-426,tuberculosis,bacterium,,,370,970,38.1,reported count,
+KEI-426,rifampicin_resistant,resistance,,,51,370,13.8,reported count (denominator: the study's positive patients),"share of positives typed, reported among all presumptive"
+KEI-427,tuberculosis,bacterium,,Xpert raw sputum,142,349,40.7,derived from reported %,"largest of separate test counts (MGIT culture, Xpert raw sputum, Xpert pellets); combined count not given"
+KEI-428,tuberculosis,bacterium,,,134,200,67.0,derived from reported %,tuberculous effusions
+KEI-429,tuberculosis,bacterium,,,29,7500,0.4,reported count,
+KEI-430,tuberculosis,bacterium,,BAL CBNAAT,89,97,91.8,reported count,sputum smear-negative
+KEI-431,tuberculosis,bacterium,,CBNAAT,7,1194,0.6,derived from reported %,"largest of separate test counts (CBNAAT, smear); combined count not given"
+KEI-432,ntm,bacterium,,,310,1121,27.7,reported count,
+KEI-433,tuberculosis,bacterium,survivors,,75,1076,7.0,reported count,12 months
+KEI-433,tuberculosis,bacterium,contacts,,30,3309,0.9,reported count,12 months
+KEI-434,tuberculosis,bacterium,,,758,3451,22.0,reported count,
+KEI-434,rifampicin_resistant,resistance,,,42,758,5.5,reported count,"share of positives typed, typed"
+KEI-435,tuberculosis,bacterium,,culture,98,664,14.8,reported count,
+KEI-435,rifampicin_resistant,resistance,,,7,98,7.1,reported count,"share of positives typed, typed"
+KEI-436,rifampicin_resistant,resistance,,,3,68,4.4,derived from reported %,"share of positives typed, typed"
+KEI-437,rifampicin_resistant,resistance,,,,,15.38,percentage only,"share of positives typed, among MTB-positive, number positive not stated"
+KEI-438,tuberculosis,bacterium,,,35,112,31.2,reported count,
+KEI-439,ntm,bacterium,,,230,71143,0.3,reported count,
+KEI-440,tuberculosis,bacterium,,,,,5.3,percentage only,diagnostic yield among >62 000 chest X-rays
+KEI-441,any_pathogen,summary,,,32,76,42.1,reported count,
+KEI-441,tuberculosis,bacterium,,CB-NAAT,2,76,2.6,reported count,
+KEI-442,tuberculosis,bacterium,8G needle,,8,25,32.0,reported count,
+KEI-442,tuberculosis,bacterium,11G needle,,6,25,24.0,reported count,
+KEI-443,tuberculosis,bacterium,,CBNAAT,39,61,63.9,reported count,"largest of separate test counts (smear, CBNAAT, urine LAM); combined count not given"
+KEI-444,ntm,bacterium,,RGM culture,17,223,7.6,reported count,
+KEI-445,tuberculosis,bacterium,,,,,0.6,percentage only,"test positivity among those tested, 44 reported ACF-detected TB"
+KEI-446,tuberculosis,bacterium,,,3,334,0.9,reported count,reported
+KEI-447,tuberculosis,bacterium,,,11012,1383058,0.8,reported count,
+KEI-448,tuberculosis,bacterium,,Xpert Ultra,14,21,66.7,reported count,"largest of separate test counts (Xpert Ultra, MGIT culture); combined count not given"
+KEI-449,rifampicin_resistant,bacterium,,,5,70,7.1,reported count,"positives among all patients tested, typed"
+KEI-450,tuberculosis,bacterium,,,590,2640,22.3,reported count,
+KEI-450,rifampicin_resistant,resistance,,,34,590,5.8,reported count,"share of positives typed, typed"
+KEI-451,tuberculosis,bacterium,,,43,9402,0.5,reported count,bacteriologically confirmed pulmonary TB
+KEI-452,tuberculosis,bacterium,,,23,80,28.8,reported count,definite TBM
+KEI-452,tb_clinical,bacterium,,,46,80,57.5,reported count,probable TBM
+KEI-453,tuberculosis,bacterium,,CBNAAT on gastric aspirate,5,567,0.9,derived from reported %,
+KEI-454,tuberculosis,bacterium,,GeneXpert Ultra,41,100,41.0,derived from reported %,
+KEI-455,tuberculosis,bacterium,,liquid culture,26,105,24.8,reported count,"largest of separate test counts (smear, liquid culture, CBNAAT); combined count not given"
+KEI-456,tuberculosis,bacterium,,,532,5764,9.2,reported count,
+KEI-456,rifampicin_resistant,resistance,,,36,532,6.8,reported count,"share of positives typed, typed"
+KEI-457,any_pathogen,summary,,,180,2050,8.8,reported count,mycobacterial growth
+KEI-457,ntm,bacterium,,,104,2050,5.1,reported count,
+KEI-458,tuberculosis,bacterium,,,24,155,15.5,reported count,
+KEI-459,tuberculosis,bacterium,,NAAT among Swaasa AI-referred,11,780,1.4,reported count,
+KEI-460,any_pathogen,summary,,,1026,5124,20.0,reported count,
+KEI-460,tuberculosis,bacterium,,,179,5124,3.49,derived from reported %,
+KEI-461,tuberculosis,bacterium,boys,,4,80,5.0,reported count,
+KEI-461,tuberculosis,bacterium,girls,,6,64,9.4,reported count,
+KEI-461,tb_clinical,bacterium,boys,,46,80,57.5,reported count,
+KEI-461,tb_clinical,bacterium,girls,,28,64,43.8,reported count,
+KEI-462,tuberculosis,bacterium,,Truenat,127,248,51.2,reported count,
+KEI-462,rifampicin_resistant,resistance,,,2,127,1.6,reported count,"share of positives typed, typed, 37 indeterminate"
+KEI-463,tuberculosis,bacterium,,,28,133,21.1,derived from reported %,"diagnosis, confirmation not specified, separate test counts also given: CBNAAT on pleural fluid"
+KEI-464,tuberculosis,bacterium,,,199,1076,18.5,reported count,
+KEI-464,rifampicin_resistant,resistance,,,35,85,41.2,reported count,"share of positives typed, typed, high-grade smear-positive only"
