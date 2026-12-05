@@ -2,6 +2,8 @@
 
 **Open data on infectious disease outbreaks and their causes — starting with India.**
 
+> **India's first open, all-disease outbreak atlas built from IDSP weekly reports · MIT License**
+
 Infection Atlas puts two kinds of evidence in one place, both coded by place and time:
 
 1. **Outbreaks** – every outbreak a country's surveillance system publishes, one row per outbreak.
