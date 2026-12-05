@@ -41,11 +41,21 @@ def build_outbreaks():
     groups = sorted({r['disease_group'] for r in ob})
     urls = sorted({r['report_url'] for r in ob})
     si, di, gi, ui = ({v: i for i, v in enumerate(x)} for x in (states, diseases, groups, urls))
+    # District points made by tools/place_districts.py; a name with no point is drawn at its state centre (placed = 0)
+    pts = {}
+    pfile = os.path.join(IN, 'district_points_v0.1.csv')
+    if os.path.exists(pfile):
+        for p in rows('district_points_v0.1.csv'):
+            if p['lat']:
+                pts[(p['state'], p['district_as_written'])] = (float(p['lat']), float(p['lon']))
     data = []
     for r in ob:
+        pt = pts.get((r['state'], r['district_as_written']))
+        c = pt or CENTRE.get(r['state']) or [None, None]
         data.append([si.get(r['state'], -1), r['district_as_written'], di[r['disease']], gi[r['disease_group']], num(r['cases']), num(r['deaths']),
-                     r['date_start'], int(r['report_year']), int(r['report_week']), r['pathogens_positive'], ui[r['report_url']], r['outbreak_id']])
-    cols = ['state', 'district', 'disease', 'group', 'cases', 'deaths', 'date_start', 'year', 'week', 'pathogens_positive', 'report', 'id']
+                     r['date_start'], int(r['report_year']), int(r['report_week']), r['pathogens_positive'], ui[r['report_url']], r['outbreak_id'],
+                     c[0], c[1], 1 if pt else 0])
+    cols = ['state', 'district', 'disease', 'group', 'cases', 'deaths', 'date_start', 'year', 'week', 'pathogens_positive', 'report', 'id', 'lat', 'lon', 'placed']
     json.dump({'country': 'IND', 'columns': cols, 'states': states, 'diseases': diseases, 'groups': groups, 'reports': urls,
                'centre': {s: CENTRE.get(s) for s in states}, 'rows': data},
               open(os.path.join(OUT, 'outbreaks_IND.json'), 'w', encoding='utf8'), separators=(',', ':'), ensure_ascii=False)

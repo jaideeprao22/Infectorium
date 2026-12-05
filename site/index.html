@@ -5,14 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Infection Atlas · MIT License</title>
 <meta name="description" content="India's first open, all-disease outbreak atlas built from IDSP weekly reports. Open data on outbreaks and their causes: every IDSP outbreak since 2009, and what Indian studies found when patients were tested.">
-<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header>
   <div class="brand"><strong>Infection Atlas</strong><span id="t-tag">Outbreaks and their causes, open to all · MIT License</span></div>
   <nav>
-    <a href="#map" data-view="map" id="t-nav-map">Outbreak map</a>
+    <a href="#map" data-view="map" id="t-nav-map">Globe</a>
     <a href="#causes" data-view="causes" id="t-nav-causes">What causes it</a>
     <a href="#about" data-view="about" id="t-nav-about">About &amp; data</a>
   </nav>
@@ -20,20 +19,35 @@
 
 <main>
 <section id="view-map" class="view">
-  <div class="howto"><b id="t-howto">How to use</b> <span id="t-howto-map">Choose a disease group, a disease and the years. Circles show how many outbreaks each state reported to India's Integrated Disease Surveillance Programme. Tap a circle to list that state's outbreaks, each with a link to the government report it came from.</span></div>
-  <div class="controls">
-    <label><span id="t-group">Disease group</span><select id="f-group"></select></label>
-    <label><span id="t-disease">Disease</span><select id="f-disease"></select></label>
-    <label><span id="t-from">From</span><select id="f-from"></select></label>
-    <label><span id="t-to">To</span><select id="f-to"></select></label>
+  <div id="globeWrap">
+    <div id="globe"></div>
+    <div id="gDate"></div>
+    <button id="gPanelBtn" type="button">Layers</button>
+    <aside id="gPanel">
+      <p class="gHow"><b>How to use</b> Each dot is one outbreak reported to India's Integrated Disease Surveillance Programme: colour shows the disease group, size the cases, a white rim a death. Press Play to watch 2009 to today. Tap a dot for its report. Blue pins are WHO outbreak news worldwide.</p>
+      <div class="gFindRow"><input id="gFind" list="gPlaces" placeholder="Find a district" autocomplete="off"><datalist id="gPlaces"></datalist><button id="gGo" type="button">Go</button><button id="gNear" type="button">Near me</button></div>
+      <label>Disease group<select id="gGroup"></select></label>
+      <label>Disease<select id="gDisease"></select></label>
+      <div class="gChecks">
+        <label><input type="checkbox" id="gIdsp" checked> India outbreaks <span class="gSrc">IDSP weekly reports</span></label>
+        <label><input type="checkbox" id="gWho" checked> World outbreak news <span class="gSrc">WHO, live</span></label>
+      </div>
+      <label>Satellite layer<select id="gSky"><option value="">None</option><option value="rain">Rain</option><option value="heat">Land heat</option></select></label>
+      <p id="gSkyNote" class="gSmall"></p>
+      <label>Globe<select id="gBase"><option value="night">Night lights</option><option value="day">Day</option></select></label>
+      <p id="gSum" class="gSum"></p>
+      <div id="gLegend"></div>
+      <h4>World outbreak news</h4>
+      <div id="gWhoList"><p class="gSmall">Reading WHO…</p></div>
+    </aside>
+    <aside id="gCard" hidden></aside>
+    <div id="gTime">
+      <button id="gPlay" type="button">Play</button>
+      <input id="gSlider" type="range" min="0" max="1" value="1" aria-label="Week">
+      <select id="gWin" aria-label="Window"><option value="12">12 weeks</option><option value="52" selected>1 year</option><option value="0">All years</option></select>
+      <select id="gSpeed" aria-label="Speed"><option value="1">1×</option><option value="2">2×</option><option value="4">4×</option></select>
+    </div>
   </div>
-  <div class="row">
-    <div id="map"></div>
-    <aside id="panel"><h3 id="panel-title"></h3><div id="panel-body"></div></aside>
-  </div>
-  <h3 id="t-peryear">Outbreaks per year</h3>
-  <div id="chart" class="chart"></div>
-  <p class="small" id="t-countries">Countries with data: India. More countries are being added; see About &amp; data to contribute.</p>
 </section>
 
 <section id="view-causes" class="view">
@@ -56,10 +70,10 @@
 
 <footer>
   <span>Infection Atlas · India's first open, all-disease outbreak atlas built from IDSP weekly reports · MIT License · © 2026 Jaideep Rao M.</span>
-  <span>Map tiles © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors. Circles are placed at approximate state centres; this project draws no boundaries.</span>
+  <span>Globe: CesiumJS. Imagery: NASA GIBS (Black Marble, Blue Marble, IMERG, MODIS). World news: WHO. Weather: Open-Meteo. Town positions: GeoNames (CC BY 4.0). Dots sit at the district town, or the state centre when the name could not be placed; this project draws no boundaries.</span>
 </footer>
-<script src="vendor/leaflet/leaflet.js"></script>
 <script src="i18n.js"></script>
+<script src="globe.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

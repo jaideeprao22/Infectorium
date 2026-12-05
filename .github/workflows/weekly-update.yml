@@ -25,7 +25,7 @@ jobs:
           key: idsp-pdfs-${{ github.run_id }}
           restore-keys: idsp-pdfs-
       - name: Install
-        run: pip install pdfplumber==0.11.4
+        run: pip install pdfplumber==0.11.4 geonamescache==3.0.2
       - name: Find and download new reports
         id: dl
         run: |
@@ -36,6 +36,7 @@ jobs:
         run: |
           python countries/IN/pipeline/run_parse_all.py
           python countries/IN/pipeline/build_outbreaks.py
+          python tools/place_districts.py
           python tools/build_site_data.py
       - name: Commit if data changed
         run: |

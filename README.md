@@ -6,6 +6,10 @@
 
 > **India's first open, all-disease outbreak atlas built from IDSP weekly reports · MIT License**
 
+**Live globe: https://infectionatlas.vercel.app**
+
+A 3D globe in the browser: every outbreak India's surveillance programme has reported since 2009, one dot each at district level, with a time-lapse from 2009 to today, WHO outbreak news worldwide read live, NASA satellite rain and land-heat layers, weather on tap, and a "near me" summary of what has broken out within 75 km. No sign-up, no API key.
+
 Infection Atlas puts two kinds of evidence in one place, both coded by place and time:
 
 1. **Outbreaks** – every outbreak a country's surveillance system publishes, one row per outbreak.
@@ -19,6 +23,7 @@ Together they answer two questions for a district and a month: *what has broken 
 |---|---|---|
 | `idsp_outbreaks_v0.1.csv` | outbreak in the IDSP weekly reports, 2009 – 2026 | 28,755 |
 | `idsp_report_index_v0.1.csv` | weekly report, with its link and checks | 897 |
+| `district_points_v0.1.csv` | district name as written, with where it is drawn on the globe and how it was placed | 2,493 |
 | `fever_studies_v0.2.csv`, `fever_results_v0.2.csv` | fever study cohort / pathogen result | 189 cohorts |
 | `diarrhoea_studies_v0.1.csv`, `diarrhoea_results_v0.1.csv` | acute diarrhoea study cohort / pathogen result | 364 cohorts, 645 results |
 | `*_screening_log_*.csv` | PubMed record screened, with the decision | |
@@ -48,7 +53,15 @@ docs/                    methods and data dictionary
 
 ## Cite
 
-Jaideep Rao M. *Infection Atlas*, version 0.1. 2026. MIT License. https://github.com/jaideeprao22/infection-atlas (see `CITATION.cff`).
+Jaideep Rao M. *Infection Atlas*, version 1.0. 2026. MIT License. https://github.com/jaideeprao22/infection-atlas (see `CITATION.cff`).
+
+## The globe
+
+- Engine: [CesiumJS](https://cesium.com/cesiumjs/) (Apache 2.0), the engine behind God's Eye View. The globe is adapted from Health Eye on MNR.ONE, by the same author.
+- Imagery: NASA GIBS (Black Marble night lights, Blue Marble, IMERG rain, MODIS land surface temperature).
+- World outbreak news: World Health Organization Disease Outbreak News, read live by the browser.
+- Weather on tap: Open-Meteo.
+- District dots: placed at the district town with the GeoNames town list (CC BY 4.0) by `tools/place_districts.py`; a name that could not be placed is drawn at the state centre. Country centres: Natural Earth (public domain). This project draws no boundaries.
 
 ## MIT License and sources
 
