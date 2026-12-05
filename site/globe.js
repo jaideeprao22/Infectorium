@@ -272,10 +272,10 @@
     try {
       for (let k = 0; k < list.length; k += 40) {
         const part = list.slice(k, k + 40), ll = `latitude=${part.map(o => o.lat.toFixed(2)).join(',')}&longitude=${part.map(o => o.lon.toFixed(2)).join(',')}`;
-        const [fj, tj] = await Promise.all([fetch(`https://flood-api.open-meteo.com/v1/flood?${ll}&daily=river_discharge,river_discharge_median&forecast_days=10`).then(r => r.json()).catch(() => null),
+        const [fj, tj] = await Promise.all([fetch(`https://flood-api.open-meteo.com/v1/flood?${ll}&daily=river_discharge&past_days=365&forecast_days=10`).then(r => r.json()).catch(() => null),
           fetch(`https://api.open-meteo.com/v1/forecast?${ll}&daily=temperature_2m_max&forecast_days=10&timezone=auto`).then(r => r.json()).catch(() => null)]);
         const arr = x => (x ? (Array.isArray(x) ? x : [x]) : []);
-        arr(fj).forEach((d, q) => { const v = (d.daily && d.daily.river_discharge) || [], m = (d.daily && d.daily.river_discharge_median) || []; let hi = 0; v.forEach((x, i) => { if (x != null && m[i] > 1) hi = Math.max(hi, x / m[i]); }); part[q].flood = hi; });
+        arr(fj).forEach((d, q) => { const v = (d.daily && d.daily.river_discharge) || [], past = v.slice(0, -10).filter(x => x != null).sort((a, b) => a - b), med = past.length ? past[Math.floor(past.length / 2)] : 0, nxt = v.slice(-10).filter(x => x != null); part[q].flood = med > 1 && nxt.length ? Math.max(...nxt) / med : 0; });
         arr(tj).forEach((d, q) => { const v = ((d.daily && d.daily.temperature_2m_max) || []).filter(x => x != null); part[q].tmax = v.length ? Math.max(...v) : null; });
       }
     } catch (e) { /* flood and heat unavailable */ }
@@ -286,8 +286,8 @@
     top.forEach((o, k) => viewer.entities.add({ parent: watch, position: C.Cartesian3.fromDegrees(o.lon, o.lat, 2000),
       ellipse: { semiMajorAxis: 45000 - k * 900, semiMinorAxis: 45000 - k * 900, height: 1500, material: C.Color.fromCssColorString('#ef4444').withAlpha(0.18), outline: true, outlineColor: C.Color.fromCssColorString('#ef4444') },
       label: { text: `${k + 1}. ${o.name}`, font: '700 12px sans-serif', fillColor: C.Color.fromCssColorString('#fecaca'), outlineColor: C.Color.BLACK, outlineWidth: 3, style: C.LabelStyle.FILL_AND_OUTLINE, pixelOffset: new C.Cartesian2(0, -14), distanceDisplayCondition: new C.DistanceDisplayCondition(0, 6e6), disableDepthTestDistance: Number.POSITIVE_INFINITY } }));
-    $('gWatch').innerHTML = `<h4>Districts to watch, ${MONTHS[m]}–${MONTHS[m2]}</h4>` + top.map((o, k) => `<a data-k="${k}"><b>${k + 1}. ${esc(o.name)}</b><span>${o.n} past · ${o.rain != null ? Math.round(o.rain) + ' mm' : ''}${o.flood >= 2 ? ' · river ' + o.flood.toFixed(1) + '× usual' : ''}${o.tmax >= 40 ? ' · ' + Math.round(o.tmax) + '°C' : ''}</span></a>`).join('') +
-      '<p class="gSmall">Ranked by vector-borne and water-borne outbreaks reported in these two months in past years, weighted by rain over the last 14 days and the next 14, river flow forecast at twice its usual level or more (GloFAS), and days of 40°C or more (Open-Meteo). A season-and-rain rule for planning surveillance, short of a forecast model.</p>';
+    $('gWatch').innerHTML = `<h4>Districts to watch, ${MONTHS[m]}–${MONTHS[m2]}</h4>` + top.map((o, k) => `<a data-k="${k}"><b>${k + 1}. ${esc(o.name)}</b><span>${o.n} past · ${o.rain != null ? Math.round(o.rain) + ' mm' : ''}${o.flood >= 2 ? ' · river ' + o.flood.toFixed(1) + '× median' : ''}${o.tmax >= 40 ? ' · ' + Math.round(o.tmax) + '°C' : ''}</span></a>`).join('') +
+      '<p class="gSmall">Ranked by vector-borne and water-borne outbreaks reported in these two months in past years, weighted by rain over the last 14 days and the next 14, river flow forecast at twice its median of the past year or more (GloFAS), and days of 40°C or more (Open-Meteo). A season-and-rain rule for planning surveillance, short of a forecast model.</p>';
     $('gWatch').onclick = e => { const a = e.target.closest('a[data-k]'); if (a) { const o = top[+a.dataset.k]; placeCard(`${o.name}, ${o.state}`, o.lat, o.lon); } };
     render();
   }
