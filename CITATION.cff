@@ -6,7 +6,7 @@ version: 1.1.0
 date-released: 2026-12-05
 license: MIT
 doi: 10.5281/zenodo.24855381
-url: "https://infectorium.vercel.app"
+url: "https://infectorium.jaideeprao.com"
 repository-code: "https://github.com/jaideeprao22/Infectorium"
 authors:
   - family-names: "Rao M."
