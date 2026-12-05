@@ -14,7 +14,7 @@
   let C, viewer, OB, pts, whoPts, mark = null, started = false;
   let weeks = [], wi = [], order = [], startAt = [], pass = [], pos = [];
   let cur = 0, win = 52, timer = null, speed = 1, base = {}, sky = null, who = [], countries = null;
-  let rings = null, live = [], anim = 0, tiles = null, mode = null, watch = null, tick = null;
+  let dis = null, disList = [], rings = null, live = [], anim = 0, tiles = null, mode = null, watch = null, tick = null;
   const st = { group: '', disease: '', showIdsp: true, showWho: true, spread: true };
 
   function loadCesium() {
@@ -152,7 +152,7 @@
           properties: { t: 'who', key } });
       }));
       viewer.__who = seen;
-      const fresh = who.slice(0, 10); let ti = 0; const showT = () => { const v = fresh[ti++ % fresh.length]; $('gTicker').innerHTML = `<em>LIVE</em><a href="${esc(v.url)}" target="_blank" rel="noopener">WHO · ${esc(v.date)} · ${esc(v.title)}</a>`; };
+      const fresh = who.slice(0, 10).concat(disList.filter(d => d.now).map(d => ({ url: d.url, date: d.from, title: `${HZ[d.type] || ''} ${d.name} (${d.level} alert, GDACS)` }))); let ti = 0; const showT = () => { const v = fresh[ti++ % fresh.length]; $('gTicker').innerHTML = `<em>LIVE</em><a href="${esc(v.url)}" target="_blank" rel="noopener">WHO · ${esc(v.date)} · ${esc(v.title)}</a>`; };
       if (fresh.length) { $('gTicker').hidden = false; showT(); clearInterval(tick); tick = setInterval(showT, 6000); }
       $('gWhoList').innerHTML = who.slice(0, 8).map((v, k) => `<a href="${esc(v.url)}" target="_blank" rel="noopener"><b>${esc(v.date)}</b> ${esc(v.title)}</a>`).join('') + '<p class="gSrc">WHO Disease Outbreak News, read live</p>';
       render();
@@ -269,17 +269,54 @@
         (Array.isArray(j) ? j : [j]).forEach((d, q) => { const v = (d.daily && d.daily.precipitation_sum) || []; part[q].past = v.slice(0, 14).reduce((a, b) => a + (b || 0), 0); part[q].next = v.slice(14).reduce((a, b) => a + (b || 0), 0); });
       }
     } catch (e) { /* rain unavailable: rank on past seasons alone */ }
-    list.forEach(o => { const rain = (o.past || 0) + (o.next || 0); o.rain = rain; o.score = o.n * (0.6 + Math.min(rain, 300) / 150); });
+    try {
+      for (let k = 0; k < list.length; k += 40) {
+        const part = list.slice(k, k + 40), ll = `latitude=${part.map(o => o.lat.toFixed(2)).join(',')}&longitude=${part.map(o => o.lon.toFixed(2)).join(',')}`;
+        const [fj, tj] = await Promise.all([fetch(`https://flood-api.open-meteo.com/v1/flood?${ll}&daily=river_discharge,river_discharge_median&forecast_days=10`).then(r => r.json()).catch(() => null),
+          fetch(`https://api.open-meteo.com/v1/forecast?${ll}&daily=temperature_2m_max&forecast_days=10&timezone=auto`).then(r => r.json()).catch(() => null)]);
+        const arr = x => (x ? (Array.isArray(x) ? x : [x]) : []);
+        arr(fj).forEach((d, q) => { const v = (d.daily && d.daily.river_discharge) || [], m = (d.daily && d.daily.river_discharge_median) || []; let hi = 0; v.forEach((x, i) => { if (x != null && m[i] > 1) hi = Math.max(hi, x / m[i]); }); part[q].flood = hi; });
+        arr(tj).forEach((d, q) => { const v = ((d.daily && d.daily.temperature_2m_max) || []).filter(x => x != null); part[q].tmax = v.length ? Math.max(...v) : null; });
+      }
+    } catch (e) { /* flood and heat unavailable */ }
+    list.forEach(o => { const rain = (o.past || 0) + (o.next || 0); o.rain = rain; o.score = o.n * (0.6 + Math.min(rain, 300) / 150) * (o.flood >= 2 ? 1.4 : 1) * (o.tmax >= 40 ? 1.15 : 1); });
     const top = list.sort((a, b) => b.score - a.score).slice(0, 20);
     if (!$('gRisk').checked) return;
     watch = viewer.entities.add(new C.Entity());
     top.forEach((o, k) => viewer.entities.add({ parent: watch, position: C.Cartesian3.fromDegrees(o.lon, o.lat, 2000),
       ellipse: { semiMajorAxis: 45000 - k * 900, semiMinorAxis: 45000 - k * 900, height: 1500, material: C.Color.fromCssColorString('#ef4444').withAlpha(0.18), outline: true, outlineColor: C.Color.fromCssColorString('#ef4444') },
       label: { text: `${k + 1}. ${o.name}`, font: '700 12px sans-serif', fillColor: C.Color.fromCssColorString('#fecaca'), outlineColor: C.Color.BLACK, outlineWidth: 3, style: C.LabelStyle.FILL_AND_OUTLINE, pixelOffset: new C.Cartesian2(0, -14), distanceDisplayCondition: new C.DistanceDisplayCondition(0, 6e6), disableDepthTestDistance: Number.POSITIVE_INFINITY } }));
-    $('gWatch').innerHTML = `<h4>Districts to watch, ${MONTHS[m]}–${MONTHS[m2]}</h4>` + top.map((o, k) => `<a data-k="${k}"><b>${k + 1}. ${esc(o.name)}</b><span>${o.n} past · ${o.rain != null ? Math.round(o.rain) + ' mm' : ''}</span></a>`).join('') +
-      '<p class="gSmall">Ranked by vector-borne and water-borne outbreaks reported in these two months in past years, weighted by rain over the last 14 days and the next 14 (Open-Meteo). A season-and-rain rule for planning surveillance, short of a forecast model.</p>';
+    $('gWatch').innerHTML = `<h4>Districts to watch, ${MONTHS[m]}–${MONTHS[m2]}</h4>` + top.map((o, k) => `<a data-k="${k}"><b>${k + 1}. ${esc(o.name)}</b><span>${o.n} past · ${o.rain != null ? Math.round(o.rain) + ' mm' : ''}${o.flood >= 2 ? ' · river ' + o.flood.toFixed(1) + '× usual' : ''}${o.tmax >= 40 ? ' · ' + Math.round(o.tmax) + '°C' : ''}</span></a>`).join('') +
+      '<p class="gSmall">Ranked by vector-borne and water-borne outbreaks reported in these two months in past years, weighted by rain over the last 14 days and the next 14, river flow forecast at twice its usual level or more (GloFAS), and days of 40°C or more (Open-Meteo). A season-and-rain rule for planning surveillance, short of a forecast model.</p>';
     $('gWatch').onclick = e => { const a = e.target.closest('a[data-k]'); if (a) { const o = top[+a.dataset.k]; placeCard(`${o.name}, ${o.state}`, o.lat, o.lon); } };
     render();
+  }
+
+  // ---------- floods and cyclones: GDACS, read live; with the outbreaks reported nearby in the 8 weeks after ----------
+  const HZ = { FL: 'Flood', TC: 'Cyclone', DR: 'Drought' }, HC = { Red: '#ef4444', Orange: '#f97316', Green: '#22c55e' };
+  async function loadDisasters() {
+    try {
+      const from = new Date(Date.now() - 365 * 864e5).toISOString().slice(0, 10);
+      const j = await fetch(`https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH?eventlist=FL;TC;DR&country=India&fromDate=${from}`).then(r => r.json());
+      disList = (j.features || []).map(f => { const p = f.properties || {}; return { type: p.eventtype, name: p.name || HZ[p.eventtype] || 'Event', level: p.alertlevel || 'Green', from: String(p.fromdate || '').slice(0, 10), to: String(p.todate || '').slice(0, 10), now: String(p.iscurrent) === 'true', url: (p.url && p.url.report) || 'https://www.gdacs.org', lon: f.geometry.coordinates[0], lat: f.geometry.coordinates[1] }; })
+        .filter(d => d.lat >= 5 && d.lat <= 38 && d.lon >= 66 && d.lon <= 99).sort((a, b) => (a.from < b.from ? 1 : -1));
+      dis = viewer.entities.add(new C.Entity()); dis.show = $('gDis').checked;
+      disList.forEach((d, k) => viewer.entities.add({ parent: dis, position: C.Cartesian3.fromDegrees(d.lon, d.lat, 3000),
+        point: { pixelSize: d.now ? 16 : 12, color: C.Color.fromCssColorString(HC[d.level] || '#f97316'), outlineColor: C.Color.WHITE, outlineWidth: 2, disableDepthTestDistance: Number.POSITIVE_INFINITY },
+        label: { text: `${HZ[d.type] || ''}: ${d.name.replace(/^Tropical Cyclone /, '')}`, font: '600 12px sans-serif', fillColor: C.Color.WHITE, outlineColor: C.Color.BLACK, outlineWidth: 3, style: C.LabelStyle.FILL_AND_OUTLINE, pixelOffset: new C.Cartesian2(0, -18), distanceDisplayCondition: new C.DistanceDisplayCondition(0, 9e6), disableDepthTestDistance: Number.POSITIVE_INFINITY },
+        properties: { t: 'dis', k } }));
+      render();
+    } catch (e) { /* GDACS unavailable */ }
+  }
+  function disCard(k) {
+    const d = disList[k], t0 = new Date(d.from), t1 = new Date(t0.getTime() + 56 * 864e5), lastRep = weeks.length ? Math.floor(weeks[weeks.length - 1] / 100) : 0;
+    const near = OB.rows.filter(r => r[14] && r[6] && Math.abs(r[12] - d.lat) < 3 && km(d.lat, d.lon, r[12], r[13]) <= 200 && new Date(r[6]) >= t0 && new Date(r[6]) <= t1);
+    card(`<span class="gTag" style="background:${HC[d.level] || '#f97316'};color:#111">${esc(HZ[d.type] || 'Hazard')} · ${esc(d.level)} alert</span><h3>${esc(d.name)}</h3>
+      <p class="gSub">${esc(d.from)}${d.to && d.to !== d.from ? ' to ' + esc(d.to) : ''}${d.now ? ' · ongoing' : ''}</p>
+      <h4>Outbreaks reported within 200 km in the 8 weeks after</h4>
+      <p>${near.length ? `<b>${near.length}</b> outbreaks: ${topDiseases(near, 5)}.` : 'None in the reports read so far' + (lastRep ? ' (reports run to ' + esc(weekLabel(weeks.length - 1)) + ').' : '.')}</p>
+      <p><a href="${esc(d.url)}" target="_blank" rel="noopener">GDACS event report</a> <span class="gSrc">Global Disaster Alert and Coordination System</span></p>
+      <p class="gSmall">The pin sits where GDACS places the event. Outbreak counts come from IDSP reports with a start date in that window.</p>`);
   }
 
   // ---------- start ----------
@@ -317,6 +354,7 @@
     $('gMode').onchange = e => setMode(e.target.value);
     $('gSpread').onchange = e => { st.spread = e.target.checked; };
     $('gRisk').onchange = e => setWatch(e.target.checked);
+    $('gDis').onchange = e => { if (dis) { dis.show = e.target.checked; render(); } };
     $('gPanelBtn').onclick = () => $('gPanel').classList.toggle('shut');
     if (window.innerWidth < 760) $('gPanel').classList.add('shut');
     // find a place
@@ -331,12 +369,12 @@
     $('gNear').onclick = () => { if (!navigator.geolocation) return card('<h3>Location is unavailable on this device</h3>'); navigator.geolocation.getCurrentPosition(p => placeCard('Around you', p.coords.latitude, p.coords.longitude), () => card('<h3>Location was not shared</h3><p>Type a district in the box instead.</p>')); };
     // tap a pin
     const h = new C.ScreenSpaceEventHandler(viewer.scene.canvas);
-    h.setInputAction(ev => { const p = viewer.scene.pick(ev.position); if (!p) { $('gCard').hidden = true; return; } if (p.id && p.id.t === 'ob') obCard(p.id.i); else if (p.id && p.id.properties && p.id.properties.t && p.id.properties.t.getValue() === 'who') whoCard(p.id.properties.key.getValue()); }, C.ScreenSpaceEventType.LEFT_CLICK);
+    h.setInputAction(ev => { const p = viewer.scene.pick(ev.position); if (!p) { $('gCard').hidden = true; return; } if (p.id && p.id.t === 'ob') obCard(p.id.i); else if (p.id && p.id.properties && p.id.properties.t && p.id.properties.t.getValue() === 'dis') disCard(p.id.properties.k.getValue()); else if (p.id && p.id.properties && p.id.properties.t && p.id.properties.t.getValue() === 'who') whoCard(p.id.properties.key.getValue()); }, C.ScreenSpaceEventType.LEFT_CLICK);
     $('gCard').addEventListener('click', e => { const a = e.target.closest('.gCause'); if (a && window.AtlasCauses) window.AtlasCauses(a.dataset.syn, a.dataset.state); });
     refilter();
     viewer.camera.setView({ destination: C.Cartesian3.fromDegrees(80, 20, 2.2e7) });
     viewer.camera.flyTo({ destination: C.Cartesian3.fromDegrees(80.5, 3.5, 3600000), orientation: { heading: 0, pitch: C.Math.toRadians(-62), roll: 0 }, duration: 3 });
-    loadWho();
+    loadDisasters().then(loadWho);
   }
   window.AtlasGlobe = { start, resize: () => { if (viewer) { viewer.resize(); render(); } } };
 })();
