@@ -3,7 +3,7 @@ Reads countries/IN/data/idsp_outbreaks_v0.1.csv, writes countries/IN/data/distri
 A district is placed at the town of the same name, or at its headquarters town (HQ list below), using the
 GeoNames town list (CC BY 4.0, through the geonamescache package). Names that match neither stay unplaced
 and the website draws them at the state centre. Run from the repository root: python tools/place_districts.py
-Part of Infection Atlas. MIT License, Copyright (c) 2026 Jaideep Rao M.
+Part of Infectorium. MIT License, Copyright (c) 2026 Jaideep Rao M.
 """
 import csv, collections, difflib, os, re, unicodedata
 import geonamescache

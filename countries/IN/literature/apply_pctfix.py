@@ -1,4 +1,4 @@
-# Infection Atlas. MIT License, Copyright (c) 2026 Jaideep Rao M.
+# Infectorium. MIT License, Copyright (c) 2026 Jaideep Rao M.
 import csv, json, re, sys
 from collections import OrderedDict, Counter
 

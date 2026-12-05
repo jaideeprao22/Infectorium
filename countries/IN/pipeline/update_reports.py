@@ -3,7 +3,7 @@
 1. Reads https://ncdc.mohfw.gov.in/includes/WeeklyOutbreaks.php and adds report links not yet in manifest.json.
 2. Downloads every report in manifest.json that is not yet in pdfs/.
 Prints NEW=<number of reports downloaded> on its last line.
-Part of Infection Atlas. MIT License, Copyright (c) 2026 Jaideep Rao M.
+Part of Infectorium. MIT License, Copyright (c) 2026 Jaideep Rao M.
 """
 import json, os, re, urllib.request
 
@@ -11,7 +11,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 PDFS = os.path.join(HERE, 'pdfs')
 MAN = os.path.join(HERE, 'manifest.json')
 PAGE = 'https://ncdc.mohfw.gov.in/includes/WeeklyOutbreaks.php'
-UA = {'User-Agent': 'Mozilla/5.0 (Infection Atlas weekly update)'}
+UA = {'User-Agent': 'Mozilla/5.0 (Infectorium weekly update)'}
 
 
 def get(url, timeout=90):

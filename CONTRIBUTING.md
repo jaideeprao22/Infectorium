@@ -1,4 +1,4 @@
-# Contributing to Infection Atlas
+# Contributing to Infectorium
 
 ## Add a study
 1. Use the blank files in `templates/`: one row in `study_template.csv` for the study cohort, and one row per pathogen in `result_template.csv`, joined by `study_id`.
@@ -16,4 +16,4 @@ Create `countries/<ISO2>/` with `data/`, `pipeline/` and a README naming the sou
 
 ## MIT License
 
-Infection Atlas is released under the MIT License (see `LICENSE`). Anything you contribute is released under the same MIT License.
+Infectorium is released under the MIT License (see `LICENSE`). Anything you contribute is released under the same MIT License.

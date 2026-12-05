@@ -1,4 +1,6 @@
-# Infection Atlas
+# Infectorium
+
+*Formerly Infection Atlas (launched 4 December 2026).*
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
@@ -12,7 +14,7 @@
 
 A 3D globe in the browser: every outbreak India's surveillance programme has reported since 2009, one dot each at district level, with a time-lapse from 2009 to today, WHO outbreak news worldwide read live, NASA satellite rain and land-heat layers, weather on tap, and a "near me" summary of what has broken out within 75 km. No sign-up, no API key.
 
-Infection Atlas puts two kinds of evidence in one place, both coded by place and time:
+Infectorium puts two kinds of evidence in one place, both coded by place and time:
 
 1. **Outbreaks** – every outbreak a country's surveillance system publishes, one row per outbreak.
 2. **Causes** – what published studies found when patients with a syndrome (fever, acute diarrhoea, …) were tested for pathogens.
@@ -55,7 +57,7 @@ docs/                    methods and data dictionary
 
 ## Cite
 
-Jaideep Rao M. *Infection Atlas*, version 1.0. 2026. MIT License. https://github.com/jaideeprao22/infection-atlas (see `CITATION.cff`).
+Jaideep Rao M. *Infectorium*, version 1.0. 2026. MIT License. https://github.com/jaideeprao22/infection-atlas (see `CITATION.cff`).
 
 ## The globe
 
