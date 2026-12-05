@@ -58,10 +58,10 @@ Jaideep Rao M. *Infection Atlas*, version 1.0. 2026. MIT License. https://github
 ## The globe
 
 - Engine: [CesiumJS](https://cesium.com/cesiumjs/) (Apache 2.0), the engine behind God's Eye View. The globe is adapted from Health Eye on MNR.ONE, by the same author.
-- Imagery: NASA GIBS (Black Marble night lights, Blue Marble, IMERG rain, MODIS land surface temperature).
+- Imagery: Esri World Imagery with place names (the default view, as in Health Eye); NASA GIBS for night lights, the plain day view, IMERG rain and MODIS land surface temperature.
 - World outbreak news: World Health Organization Disease Outbreak News, read live by the browser.
 - Weather on tap: Open-Meteo.
-- District dots: placed at the district town with the GeoNames town list (CC BY 4.0) by `tools/place_districts.py`; a name that could not be placed is drawn at the state centre. Country centres: Natural Earth (public domain). This project draws no boundaries.
+- District dots: placed at the district town with the GeoNames town list (CC BY 4.0) by `tools/place_districts.py`; a name that could not be placed is drawn at the state centre. Country centres: Natural Earth (public domain). Boundary lines and place names on the satellite view are Esri's.
 
 ## MIT License and sources
 
