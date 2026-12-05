@@ -6,9 +6,9 @@
   const GIBS = 'https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/';
   const COLORS = ['#38bdf8', '#c084fc', '#f59e0b', '#fb7185', '#94a3b8', '#64748b', '#a3e635', '#22d3ee', '#f472b6', '#ef4444', '#facc15', '#34d399'];
   const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-  const FEVER = ['Fever, cause unspecified', 'Enteric fever', 'Zoonotic', 'Encephalitis and meningitis'];
-  const SYN_OF = { 'Diarrhoeal and foodborne': 'diarrhoea', 'Viral hepatitis': 'hepatitis', 'Vector-borne': 'vector' };
-  const SYN_TEXT = { fever: 'fever', diarrhoea: 'diarrhoea', hepatitis: 'acute hepatitis', vector: 'suspected dengue, chikungunya, Zika or malaria' };
+  const FEVER = ['Fever, cause unspecified'];
+  const SYN_OF = { 'Diarrhoeal and foodborne': 'diarrhoea', 'Viral hepatitis': 'hepatitis', 'Vector-borne': 'vector', 'Encephalitis and meningitis': 'encephalitis', 'Zoonotic': 'zoonotic', 'Vaccine-preventable and rash': 'vaccinepreventable', 'Respiratory': 'respiratory', 'Enteric fever': 'entericfever' };
+  const SYN_TEXT = { fever: 'fever', diarrhoea: 'diarrhoea', hepatitis: 'acute hepatitis', vector: 'suspected dengue, chikungunya, Zika or malaria', encephalitis: 'encephalitis or meningitis', zoonotic: 'suspected zoonotic infection', vaccinepreventable: 'suspected measles, rubella, mumps, chickenpox, diphtheria or pertussis', respiratory: 'respiratory infection', entericfever: 'suspected enteric fever' };
   const $ = id => document.getElementById(id);
   const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   let C, viewer, OB, pts, whoPts, mark = null, started = false;

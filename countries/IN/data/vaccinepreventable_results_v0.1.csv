@@ -1,0 +1,93 @@
+study_id,pathogen,pathogen_group,subgroup,test,n_positive,n_tested,pct,count_basis,note
+MEI-001,measles,virus,,IgM ELISA,17,28,60.7,reported count,"specimens not patients, encephalopathy without rash"
+MEI-002,measles,virus,,,11,14,78.6,reported count,
+MEI-003,measles,virus,,IIF,49,103,47.6,reported count,suspected SSPE
+MEI-004,measles,virus,,HAI,114,205,55.6,reported count,suspected SSPE
+MEI-005,measles,virus,,,8,11,72.7,reported count,
+MEI-006,diphtheria,bacterium,,,493,1118,44.1,reported count,"44.1%, 1118 throat and 585 nasal swabs, corynebacteria"
+MEI-007,measles,virus,,,0,6,0.0,reported count,
+MEI-007,rubella,virus,,,4,6,66.7,reported count,
+MEI-008,measles,virus,,IgM,11,16,68.8,reported count,"wording unclear whether 11 tested or positive, largest of separate test counts (IgM, PCR); combined count not given"
+MEI-009,rubella,virus,,,65,329,19.8,reported count,
+MEI-010,varicella_zoster,virus,,IgM ELISA,20,20,100.0,reported count,"largest of separate test counts (IgM ELISA, Tzanck smear and immunofluorescence); combined count not given"
+MEI-011,measles,virus,sporadic cases,,8,11,72.7,reported count,
+MEI-011,rubella,virus,sporadic cases,,1,11,9.1,reported count,
+MEI-012,measles,virus,,,235,526,44.7,reported count,
+MEI-013,measles,virus,,,10,10,100.0,reported count,
+MEI-014,measles,virus,,IgM ELISA,7,15,46.7,reported count,"largest of separate test counts (IgM ELISA, RNA); combined count not given"
+MEI-015,mumps,virus,,IgM,44,62,71.0,reported count,"largest of separate test counts (IgM, RT-PCR); combined count not given"
+MEI-016,mumps,virus,,,,,72.0,percentage only,
+MEI-017,diphtheria,bacterium,immunized,,23,1194,1.9,reported count,denominator not stated as cultured
+MEI-017,diphtheria,bacterium,non-immunized,,412,1731,23.8,reported count,denominator not stated as cultured
+MEI-017,other_cause,other,immunized,,104,1194,8.7,reported count,Corynebacterium other than diphtheriae
+MEI-017,other_cause,other,non-immunized,,11,1731,0.6,reported count,Corynebacterium other than diphtheriae
+MEI-018,mumps,virus,MMR vaccinated,IgM,67,67,100.0,reported count,
+MEI-019,measles,virus,,,768,1011,76.0,approximate: derived from a rounded %,"confirmed by IgM, epidemiological linkage or clinical"
+MEI-019,rubella,virus,,,61,1011,6.0,approximate: derived from a rounded %,
+MEI-019,no_pathogen,summary,,,172,1011,17.0,derived from reported %,non-measles non-rubella
+MEI-020,rubella,virus,,IgM,12,39,30.8,reported count,"largest of separate test counts (IgM, RT-PCR, RT-PCR, RT-PCR); combined count not given"
+MEI-021,varicella_zoster,virus,,,5,10,50.0,reported count,
+MEI-021,rubella,virus,,,2,10,20.0,reported count,
+MEI-022,mumps,virus,,IgM,18,31,58.1,reported count,"largest of separate test counts (IgM, RT-PCR); combined count not given"
+MEI-023,measles,virus,,,9,10,90.0,reported count,
+MEI-024,measles,virus,,,5,5,100.0,reported count,
+MEI-025,varicella_zoster,virus,,IgM,13,17,76.5,reported count,"largest of separate test counts (IgM, PCR); combined count not given"
+MEI-026,measles,virus,,,132,1337,9.9,reported count,number tested not stated
+MEI-027,measles,virus,,,2889,4592,62.9,reported count,
+MEI-027,rubella,virus,,,542,1954,27.7,reported count,measles negative or equivocal
+MEI-027,no_pathogen,summary,,,1161,4592,25.3,reported count,
+MEI-028,rubella,virus,local hospital cases,,3,126,2.4,reported count,
+MEI-028,measles,virus,,RT-PCR,18,38,47.4,reported count,
+MEI-029,mumps,virus,,IgM,74,74,100.0,reported count,
+MEI-030,diphtheria,bacterium,,,10,33,30.3,reported count,includes 30 close contacts
+MEI-031,measles,virus,,,1663,2449,67.9,reported count,separate test counts also given: virus isolation
+MEI-032,mumps,virus,,,8,11,72.7,reported count,
+MEI-033,diphtheria,bacterium,,,38,432,8.8,reported count,
+MEI-034,mumps,virus,,FRNT,74,80,92.5,derived from reported %,"largest of separate test counts (IgM EIA, positive in all three assays, FRNT); combined count not given"
+MEI-035,varicella_zoster,virus,,,31,37,83.8,reported count,including one equivocal case
+MEI-036,mumps,virus,suspected cases,,31,42,73.8,derived from reported %,
+MEI-036,mumps,virus,close contacts,,8,39,20.5,derived from reported %,
+MEI-037,varicella_zoster,virus,Mumbai,,50,50,100.0,reported count,
+MEI-037,varicella_zoster,virus,Rajasthan,,4,11,36.4,reported count,
+MEI-037,varicella_zoster,virus,Gujarat,,7,17,41.2,reported count,
+MEI-038,rubella,virus,,,72,207,34.8,reported count,"laboratory-confirmed CRS, largest of several results given for this cause; others: congenital rubella infection"
+MEI-039,mumps,virus,,,11,18,61.1,reported count,
+MEI-040,diphtheria,bacterium,,culture,28,99,28.0,derived from reported %,"largest of separate test counts (Albert stain, culture); combined count not given"
+MEI-041,measles,virus,,,1756,2795,62.8,reported count,
+MEI-041,rubella,virus,,,282,2795,10.1,reported count,
+MEI-041,any_pathogen,summary,,,2038,2795,72.9,reported count,
+MEI-042,rubella,virus,,,17,28,60.7,reported count,
+MEI-043,rubella,virus,,,137,645,21.2,reported count,"laboratory confirmed CRS, largest of several results given for this cause; others: congenital rubella infection"
+MEI-044,measles,virus,,,13,17,76.5,reported count,
+MEI-045,varicella_zoster,virus,,,33,36,91.7,reported count,
+MEI-046,pertussis,bacterium,,,32,693,4.6,reported count,
+MEI-047,pertussis,bacterium,,,3,45,6.7,reported count,
+MEI-047,other_cause,other,,,3,45,6.7,reported count,Bordetella holmesii
+MEI-048,diphtheria,bacterium,,culture positive,32,674,4.7,reported count,"smear negative, largest of separate test counts (smear and culture both positive, smear positive, culture positive); combined count not given"
+MEI-048,no_pathogen,summary,,,610,674,90.5,reported count,
+MEI-049,diphtheria,bacterium,,,21,188,11.2,reported count,
+MEI-050,diphtheria,bacterium,,,36,58,62.0,derived from reported %,
+MEI-051,rubella,virus,,,493,3940,12.5,reported count,
+MEI-052,rubella,virus,,,558,4578,12.2,reported count,
+MEI-053,varicella_zoster,virus,,,28,331,8.5,reported count,
+MEI-054,enterovirus,virus,,,55,82,67.1,reported count,
+MEI-054,other_virus,virus,,,1,27,3.7,reported count,"herpes simplex virus, enterovirus-negative cases"
+MEI-054,varicella_zoster,virus,,,3,27,11.1,reported count,enterovirus-negative cases
+MEI-055,pertussis,bacterium,,,34,400,8.5,reported count,
+MEI-056,mumps,virus,,,70,317,22.1,reported count,syndrome: acute encephalitis syndrome
+MEI-057,measles,virus,,RT-PCR,113,788,14.3,reported count,
+MEI-058,mumps,virus,,,26,200,13.0,reported count,
+MEI-059,mumps,virus,,,8,8,100.0,reported count,note: specimens from eight active cases
+MEI-060,pertussis,bacterium,COPD acute exacerbation,,40,250,16.0,reported count,
+MEI-061,varicella_zoster,virus,,,159,195,81.5,reported count,
+MEI-062,mumps,virus,,,318,2500,12.7,reported count,"note: approximately 2, 500 clinically suspected cases"
+MEI-063,pertussis,bacterium,,,34,75,45.3,reported count,
+MEI-063,other_cause,other,,,23,75,30.7,reported count,other Bordetella species
+MEI-063,any_pathogen,summary,,,57,75,76.0,reported count,
+MEI-064,rubella,virus,,IgM,,,7.2,percentage only,
+MEI-065,mumps,virus,,,58,197,29.4,reported count,
+MEI-066,diphtheria,bacterium,,,2131,5493,38.8,reported count,
+MEI-067,diphtheria,bacterium,,,0,50,0.0,reported count,
+MEI-067,no_pathogen,summary,,,50,50,100.0,reported count,
+MEI-068,rubella,virus,,IgM/IgG,583,8953,6.5,reported count,"congenital rubella syndrome, largest of separate test counts (IgM/IgG, RT-PCR); combined count not given"
+MEI-069,measles,virus,,,31,307,10.1,reported count,

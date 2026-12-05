@@ -1,0 +1,552 @@
+study_id,pathogen,pathogen_group,subgroup,test,n_positive,n_tested,pct,count_basis,note
+ZEI-001,brucella,bacterium,,,28,3532,0.8,reported count,
+ZEI-002,leptospira,bacterium,,,17,50,34.0,reported count,
+ZEI-003,leptospira,bacterium,,,77,102,75.5,reported count,
+ZEI-004,brucella,bacterium,,,44,48,91.7,reported count,
+ZEI-005,brucella,bacterium,,,7,75,9.3,reported count,
+ZEI-006,rabies,virus,,,26,71,36.6,reported count,"separate test counts also given: Seller stain, fluorescent antibody technique, mouse intracerebral inoculation"
+ZEI-007,leptospira,bacterium,,,28,142,19.7,reported count,
+ZEI-008,leptospira,bacterium,,,30,93,32.3,reported count,
+ZEI-009,leptospira,bacterium,,,74,124,59.7,reported count,
+ZEI-010,leptospira,bacterium,,IgM IFA,7,10,70.0,reported count,"convalescent phase, largest of separate test counts (MAT, IgM IFA, MAT, IgM IFA); combined count not given"
+ZEI-011,leptospira,bacterium,,IgM ELISA,78,169,46.2,reported count,"largest of separate test counts (MAT, IgM ELISA); combined count not given"
+ZEI-012,leptospira,bacterium,,IgM ELISA,37,102,36.3,reported count,"largest of separate test counts (IgM ELISA, dark ground microscopy); combined count not given"
+ZEI-013,leptospira,bacterium,,,27,180,15.0,reported count,
+ZEI-014,leptospira,bacterium,,MAT and IgM ELISA together,62,81,77.0,approximate: derived from a rounded %,"largest of separate test counts (IgM ELISA, MAT, MAT and IgM ELISA together); combined count not given"
+ZEI-015,brucella,bacterium,infective spondylitis,,17,21,81.0,reported count,
+ZEI-015,brucella,bacterium,sacroiliitis,,9,12,75.0,reported count,
+ZEI-016,leptospira,bacterium,,,18,53,34.0,reported count,
+ZEI-017,leptospira,bacterium,,,20,400,5.0,reported count,
+ZEI-018,leptospira,bacterium,,,20,69,29.0,reported count,
+ZEI-019,leptospira,bacterium,,,56,160,35.0,reported count,
+ZEI-020,leptospira,bacterium,,,469,3682,12.7,reported count,
+ZEI-021,brucella,bacterium,,,93,5726,1.6,reported count,
+ZEI-022,leptospira,bacterium,,,33,143,23.1,reported count,
+ZEI-023,leptospira,bacterium,,,26,29,89.7,reported count,separate test counts also given: culture
+ZEI-024,leptospira,bacterium,,,282,340,82.9,reported count,
+ZEI-025,leptospira,bacterium,,,60,834,7.2,reported count,
+ZEI-026,leptospira,bacterium,,Leptodipstick IgM,25,346,7.2,reported count,"largest of separate test counts (Leptodipstick IgM, dark-field microscopy, MAT); combined count not given"
+ZEI-027,leptospira,bacterium,,dark field microscopy,56,60,93.3,reported count,"single blood samples, largest of separate test counts (dark field microscopy, SERION IgM ELISA, IgM ELISA); combined count not given"
+ZEI-028,brucella,bacterium,,blood culture,5,22,22.7,reported count,
+ZEI-029,leptospira,bacterium,,,15,90,16.7,reported count,
+ZEI-029,dengue,virus,,,16,90,17.8,reported count,
+ZEI-030,scrub_typhus,bacterium,,Weil-Felix OXK agglutinins,45,96,46.9,reported count,
+ZEI-031,hantavirus,virus,,IgM EIA,23,152,15.1,reported count,"largest of separate test counts (IgM EIA, IFA); combined count not given"
+ZEI-032,leptospira,bacterium,,immunohistochemistry on kidney sections,30,54,55.6,reported count,
+ZEI-033,leptospira,bacterium,satisfied Faine clinical criteria,,8,26,30.8,reported count,
+ZEI-033,leptospira,bacterium,clinically negative,,1,100,1.0,reported count,
+ZEI-034,scrub_typhus,bacterium,,IgM ELISA,50,207,24.2,reported count,
+ZEI-035,rabies,virus,,,21,24,87.5,reported count,"separate test counts also given: conventional RT-PCR, SYBR Green I real time PCR"
+ZEI-036,brucella,bacterium,,,495,26948,1.8,reported count,separate test counts also given: blood culture
+ZEI-037,rabies,virus,,capture ELISA for immune complexes in CSF,23,30,76.7,reported count,
+ZEI-038,plague,bacterium,,,10,16,62.5,reported count,
+ZEI-039,leptospira,bacterium,,MAT,55,55,100.0,reported count,
+ZEI-040,leptospira,bacterium,,,282,360,78.3,reported count,
+ZEI-041,scrub_typhus,bacterium,,real-time PCR,48,66,73.0,derived from reported %,
+ZEI-042,scrub_typhus,bacterium,2004,,115,306,37.6,reported count,
+ZEI-042,scrub_typhus,bacterium,2005,,89,964,9.2,reported count,
+ZEI-042,rickettsia_other,bacterium,2005,,44,964,4.6,reported count,other rickettsial illnesses
+ZEI-043,leptospira,bacterium,,,53,104,51.0,reported count,
+ZEI-044,q_fever,bacterium,,IFA,19,74,25.68,derived from reported %,"largest of separate test counts (IFA, trans-PCR, real-time PCR, one or more assays); combined count not given"
+ZEI-045,brucella,bacterium,,standard tube agglutination test,25,80,31.2,reported count,"largest of separate test counts (blood culture, standard tube agglutination test); combined count not given"
+ZEI-046,leptospira,bacterium,,,121,536,22.57,derived from reported %,
+ZEI-046,leptospira,bacterium,male patients,,,,27.93,percentage only,
+ZEI-046,leptospira,bacterium,female patients,,,,11.79,percentage only,
+ZEI-047,leptospira,bacterium,,,62,129,48.1,reported count,
+ZEI-048,leptospira,bacterium,,,49,86,57.0,reported count,
+ZEI-049,hantavirus,virus,,,18,347,5.2,derived from reported %,
+ZEI-050,leptospira,bacterium,,LeptoTek Dri-dot/Leptocheck,323,942,34.3,derived from reported %,"largest of separate test counts (LeptoTek Dri-dot/Leptocheck, IgM ELISA, MAT); combined count not given"
+ZEI-051,leptospira,bacterium,2004,,,,11.7,percentage only,
+ZEI-051,leptospira,bacterium,2008,,,,20.5,percentage only,
+ZEI-052,leptospira,bacterium,,IgM ELISA,41,110,37.0,derived from reported %,"largest of separate test counts (MAT, IgM ELISA); combined count not given"
+ZEI-053,leptospira,bacterium,,,27,602,4.5,reported count,
+ZEI-053,dengue,virus,,,81,602,13.5,reported count,
+ZEI-053,malaria,parasite,,,30,602,5.0,reported count,
+ZEI-053,other_cause,other,,,11,602,1.8,reported count,enteric fever
+ZEI-053,mixed_infection,summary,,,7,602,1.2,reported count,
+ZEI-054,leptospira,bacterium,,LAT,40,150,26.7,derived from reported %,"largest of separate test counts (LAT, IgM ELISA, MAT); combined count not given"
+ZEI-055,brucella,bacterium,,ELISA,56,92,60.9,reported count,"largest of separate test counts (ELISA, SAT, culture); combined count not given"
+ZEI-056,scrub_typhus,bacterium,,,189,398,47.5,derived from reported %,
+ZEI-056,malaria,parasite,,,68,398,17.1,derived from reported %,
+ZEI-056,salmonella_typhi,bacterium,,,32,398,8.0,derived from reported %,
+ZEI-056,dengue,virus,,,28,398,7.0,derived from reported %,
+ZEI-056,leptospira,bacterium,,,12,398,3.0,derived from reported %,
+ZEI-056,spotted_fever,bacterium,,,7,398,1.8,derived from reported %,
+ZEI-056,hantavirus,virus,,,1,398,0.3,derived from reported %,
+ZEI-056,other_cause,other,,,29,398,7.3,derived from reported %,alternate diagnosis
+ZEI-056,no_pathogen,summary,,,32,398,8.0,derived from reported %,unclear diagnoses
+ZEI-057,rickettsia_other,bacterium,,,39,200,19.5,reported count,Weil Felix reactive
+ZEI-058,leptospira,bacterium,,,748,3830,19.5,reported count,
+ZEI-059,any_pathogen,summary,,,75,161,46.6,reported count,rickettsial diseases
+ZEI-059,spotted_fever,bacterium,,,52,161,32.3,reported count,
+ZEI-059,scrub_typhus,bacterium,,,23,161,14.3,reported count,
+ZEI-060,leptospira,bacterium,,Dri-Dot,244,647,37.7,reported count,"largest of separate test counts (Dri-Dot, ELISA); combined count not given"
+ZEI-061,brucella,bacterium,,immunocapture,76,211,36.0,reported count,"largest of separate test counts (SAT, Coombs, immunocapture, culture); combined count not given"
+ZEI-062,brucella,bacterium,,PCR,8,116,6.9,reported count,
+ZEI-063,leptospira,bacterium,,,46,247,18.6,reported count,
+ZEI-064,cchf,virus,,,9,11,81.8,reported count,2 of 13 cases not sampled because of early deaths
+ZEI-065,brucella,bacterium,,STAT,64,241,26.6,derived from reported %,"largest of separate test counts (RBPT, STAT); combined count not given"
+ZEI-066,brucella,bacterium,,,3,301,1.0,derived from reported %,
+ZEI-066,other_cause,other,,,1,301,0.3,derived from reported %,Burkholderia pseudomallei
+ZEI-067,brucella,bacterium,,,20,652,3.1,reported count,
+ZEI-068,spotted_fever,bacterium,,gltA nested PCR,38,58,65.5,reported count,"largest of separate test counts (gltA nested PCR, 17 kDa nested PCR, ompA nested PCR, ompB nested PCR); combined count not given"
+ZEI-069,cchf,virus,,,3,86,3.5,reported count,3 suspected cases and 83 contacts screened
+ZEI-070,any_pathogen,summary,fever of unknown origin,,,,8.2,percentage only,initial 5 yr
+ZEI-070,any_pathogen,summary,rickettsial infection as differential diagnosis,,,,33.3,percentage only,
+ZEI-070,scrub_typhus,bacterium,,,,,48.2,percentage only,
+ZEI-070,spotted_fever,bacterium,,,,,27.5,percentage only,
+ZEI-070,murine_typhus,bacterium,,,,,6.8,percentage only,typhus group
+ZEI-071,anthrax,bacterium,,smear and culture from cutaneous lesion,1,5,20.0,reported count,
+ZEI-072,rabies,virus,,RT-PCR,6,10,60.0,reported count,"largest of separate test counts (RT-PCR, MIT, DIF, Seller stain); combined count not given"
+ZEI-073,leptospira,bacterium,,HbpA IgG ELISA,55,60,92.0,derived from reported %,"largest of separate test counts (HbpA IgG ELISA, MAT, Pan Bio IgM ELISA); combined count not given"
+ZEI-074,anthrax,bacterium,,Gram staining of smears from suspected cases,0,9,0.0,reported count,
+ZEI-075,scrub_typhus,bacterium,,,15,44,34.1,reported count,
+ZEI-076,leptospira,bacterium,pediatric cases,nested PCR,,,94.8,percentage only,
+ZEI-076,leptospira,bacterium,pregnant women,nested PCR,,,93.0,percentage only,
+ZEI-076,leptospira,bacterium,renal failure,nested PCR,,,94.2,percentage only,
+ZEI-076,leptospira,bacterium,jaundice,nested PCR,,,87.8,percentage only,
+ZEI-076,leptospira,bacterium,common febrile cases,nested PCR,,,94.6,percentage only,
+ZEI-077,scrub_typhus,bacterium,,,63,204,30.9,reported count,
+ZEI-078,leptospira,bacterium,,IgM ELISA,391,1453,26.9,reported count,"largest of separate test counts (IgM ELISA, culture, MAT, PCR blood, PCR urine); combined count not given"
+ZEI-079,scrub_typhus,bacterium,,,5,100,5.0,derived from reported %,
+ZEI-079,malaria,parasite,,,5,100,5.0,derived from reported %,
+ZEI-079,salmonella_typhi,bacterium,,,4,100,4.0,derived from reported %,
+ZEI-079,other_cause,other,,,19,100,19.0,derived from reported %,tuberculosis
+ZEI-079,no_pathogen,summary,,,13,100,13.0,derived from reported %,cause of fever remained unknown
+ZEI-080,rabies,virus,,real-time TaqMan PCR,11,13,84.6,reported count,"antemortem, largest of separate test counts (real-time TaqMan PCR, real-time TaqMan PCR on CSF, real-time TaqMan PCR on nuchal skin biopsy, real-time TaqMan PCR on saliva); combined count not given"
+ZEI-081,brucella,bacterium,infection group,,,,25.0,percentage only,
+ZEI-081,salmonella_typhi,bacterium,infection group,,,,25.0,percentage only,
+ZEI-081,any_pathogen,summary,,,40,91,44.0,derived from reported %,infectious diseases
+ZEI-081,no_pathogen,summary,,,23,91,25.0,derived from reported %,remained undiagnosed
+ZEI-082,scrub_typhus,bacterium,,,49,201,24.4,reported count,
+ZEI-083,scrub_typhus,bacterium,,,7,61,11.5,reported count,
+ZEI-083,any_pathogen,summary,,,16,61,26.0,derived from reported %,tropical infections
+ZEI-084,brucella,bacterium,,lysis concentration,73,169,43.1,derived from reported %,"largest of separate test counts (conventional Castaneda blood culture, lysis concentration, clot culture); combined count not given"
+ZEI-085,brucella,bacterium,,indirect ELISA,17,282,6.02,derived from reported %,"largest of separate test counts (RBPT, SAT, indirect ELISA, IgG ELISA, blood culture); combined count not given"
+ZEI-086,brucella,bacterium,,blood culture,56,200,28.0,derived from reported %,
+ZEI-087,leptospira,bacterium,,,65,1502,4.3,reported count,
+ZEI-088,leptospira,bacterium,,MSAT,10,129,7.8,reported count,
+ZEI-089,dengue,virus,,,812,1141,71.2,reported count,
+ZEI-089,malaria,parasite,,,146,1141,12.8,reported count,
+ZEI-089,salmonella_typhi,bacterium,,,92,1141,8.1,reported count,
+ZEI-089,scrub_typhus,bacterium,,,69,1141,6.0,reported count,
+ZEI-089,mixed_infection,summary,,,22,1141,1.9,reported count,
+ZEI-090,scrub_typhus,bacterium,,,15,35,42.9,reported count,
+ZEI-091,scrub_typhus,bacterium,,,133,271,49.1,reported count,
+ZEI-092,scrub_typhus,bacterium,,,98,772,12.7,reported count,
+ZEI-093,scrub_typhus,bacterium,,,39,100,39.0,reported count,
+ZEI-094,kfd,virus,other tribals,,1,17,5.9,reported count,anti-KFDV IgM
+ZEI-095,scrub_typhus,bacterium,,,58,109,53.2,reported count,
+ZEI-096,scrub_typhus,bacterium,,M-IFA,143,546,26.2,reported count,"largest of separate test counts (M-IFA, IgM ELISA, Weil-Felix); combined count not given"
+ZEI-097,leptospira,bacterium,,MSAT,47,100,47.0,derived from reported %,"largest of separate test counts (IgM Leptocheck, IgM ELISA, MSAT, MAT); combined count not given"
+ZEI-098,scrub_typhus,bacterium,adults,,21,45,46.7,reported count,
+ZEI-098,scrub_typhus,bacterium,children,,7,45,15.6,reported count,
+ZEI-099,scrub_typhus,bacterium,,IgM ELISA positive,116,482,24.1,reported count,"Weil-Felix negative, largest of separate test counts (positive by both Weil-Felix and IgM ELISA, IgM ELISA positive, Weil-Felix positive); combined count not given"
+ZEI-100,dengue,virus,,,956,2547,37.54,derived from reported %,
+ZEI-100,salmonella_typhi,bacterium,,,420,2547,16.5,derived from reported %,
+ZEI-100,scrub_typhus,bacterium,,,367,2547,14.42,derived from reported %,
+ZEI-100,other_cause,other,,,262,2547,10.3,approximate: derived from a rounded %,bacterial sepsis
+ZEI-100,malaria,parasite,,,173,2547,6.8,derived from reported %,
+ZEI-100,other_cause,other,,,48,2547,1.9,approximate: derived from a rounded %,hepatitis A
+ZEI-100,other_cause,other,,,36,2547,1.4,approximate: derived from a rounded %,hepatitis E
+ZEI-100,leptospira,bacterium,,,4,2547,0.14,approximate: derived from a rounded %,
+ZEI-100,no_pathogen,summary,,,280,2547,11.0,derived from reported %,
+ZEI-100,mixed_infection,summary,,,48,2547,1.9,reported count,
+ZEI-101,scrub_typhus,bacterium,,,28,30,93.3,reported count,
+ZEI-102,scrub_typhus,bacterium,,,30,31,96.8,reported count,
+ZEI-102,mixed_infection,summary,,,8,31,25.8,reported count,scrub typhus co-infected with leptospira
+ZEI-103,brucella,bacterium,,SAT,35,400,8.8,reported count,"largest of separate test counts (SAT, STAT, PCR, culture); combined count not given"
+ZEI-104,leptospira,bacterium,,PCR,164,577,28.4,derived from reported %,
+ZEI-105,scrub_typhus,bacterium,,,117,448,26.1,reported count,
+ZEI-106,rickettsia_other,bacterium,,Weil-Felix,183,262,70.0,approximate: derived from a rounded %,titers 1:160 or more
+ZEI-106,scrub_typhus,bacterium,,elevated OX-K titers,147,184,79.9,reported count,
+ZEI-107,scrub_typhus,bacterium,,WFT,37,162,22.8,derived from reported %,"largest of separate test counts (WFT, IgM ELISA, IgG ELISA); combined count not given"
+ZEI-108,brucella,bacterium,,blood culture,18,102,17.6,reported count,
+ZEI-109,scrub_typhus,bacterium,,,53,103,51.5,reported count,
+ZEI-109,spotted_fever,bacterium,,,23,103,22.3,reported count,
+ZEI-109,mixed_infection,summary,,,14,103,13.6,reported count,
+ZEI-110,leptospira,bacterium,,MAT and/or PCR,66,168,39.3,reported count,
+ZEI-111,scrub_typhus,bacterium,,,20,258,7.8,reported count,
+ZEI-112,dengue,virus,,,22,75,29.3,derived from reported %,
+ZEI-112,leptospira,bacterium,,,17,75,22.7,derived from reported %,
+ZEI-112,any_pathogen,summary,,,49,75,65.3,reported count,
+ZEI-112,no_pathogen,summary,,,26,75,34.7,reported count,
+ZEI-113,scrub_typhus,bacterium,,,90,662,13.6,reported count,
+ZEI-114,brucella,bacterium,,,184,3610,5.1,derived from reported %,
+ZEI-115,any_pathogen,summary,,,1038,1258,82.5,derived from reported %,
+ZEI-115,scrub_typhus,bacterium,,,452,1258,35.9,approximate: derived from a rounded %,
+ZEI-115,dengue,virus,,,385,1258,30.6,derived from reported %,
+ZEI-115,malaria,parasite,,,131,1258,10.4,derived from reported %,
+ZEI-115,salmonella_typhi,bacterium,,,47,1258,3.7,approximate: derived from a rounded %,enteric fever
+ZEI-115,leptospira,bacterium,,,8,1258,0.6,approximate: derived from a rounded %,
+ZEI-116,scrub_typhus,bacterium,,IgM ELISA,134,220,60.9,reported count,
+ZEI-117,leptospira,bacterium,,IgM ELISA,122,207,59.0,derived from reported %,"largest of separate test counts (Rapid leptocheck, IgM ELISA, MAT); combined count not given"
+ZEI-118,scrub_typhus,bacterium,,,258,663,38.9,reported count,
+ZEI-119,scrub_typhus,bacterium,,IgM IFA,30,218,13.8,reported count,
+ZEI-120,scrub_typhus,bacterium,,,33,150,22.0,reported count,ARDS patients
+ZEI-120,leptospira,bacterium,,,11,150,7.3,reported count,
+ZEI-120,malaria,parasite,,,6,150,4.0,reported count,
+ZEI-120,dengue,virus,,,1,150,0.7,reported count,
+ZEI-120,other_cause,other,,,10,150,6.7,reported count,influenza H1N1
+ZEI-121,scrub_typhus,bacterium,,rapid card serology,24,68,35.3,reported count,"largest of separate test counts (rapid card serology, nPCR); combined count not given"
+ZEI-122,leptospira,bacterium,,modified Faine's criteria with IgM ELISA,40,150,26.7,reported count,"largest of separate test counts (modified Faine's criteria with IgM ELISA, PCR, LAMP); combined count not given"
+ZEI-123,kfd,virus,,,13,76,17.1,reported count,
+ZEI-124,spotted_fever,bacterium,,Weil felix,200,432,46.3,reported count,"largest of separate test counts (Weil felix, ELISA and IFA); combined count not given"
+ZEI-125,scrub_typhus,bacterium,,OXK positive,21,61,34.4,reported count (tested = group size),
+ZEI-126,scrub_typhus,bacterium,,,103,170,60.6,reported count,
+ZEI-126,leptospira,bacterium,,,9,170,5.3,reported count,
+ZEI-126,other_cause,other,,,36,170,21.2,reported count,hepatitis E
+ZEI-127,dengue,virus,,,18,224,8.0,derived from reported %,
+ZEI-127,leptospira,bacterium,,,7,224,3.0,derived from reported %,
+ZEI-128,scrub_typhus,bacterium,,IgM ELISA,77,170,45.3,reported count,"largest of separate test counts (IgM ELISA, real time PCR, real time PCR); combined count not given"
+ZEI-129,cchf,virus,,,21,69,30.4,reported count,
+ZEI-130,scrub_typhus,bacterium,,IgM ELISA,135,145,93.0,derived from reported %,"largest of separate test counts (IgM ELISA, PCR); combined count not given"
+ZEI-131,malaria,parasite,,,268,1564,17.1,reported count,
+ZEI-131,dengue,virus,,,244,1564,15.6,reported count,
+ZEI-131,other_cause,other,,,124,1564,7.9,reported count,bacteraemia
+ZEI-131,scrub_typhus,bacterium,,,156,1564,10.0,approximate: derived from a rounded %,
+ZEI-131,leptospira,bacterium,,,109,1564,7.0,approximate: derived from a rounded %,
+ZEI-131,other_cause,other,,,94,1564,6.0,derived from reported %,chikungunya
+ZEI-132,q_fever,bacterium,,IFA,3,72,4.2,reported count,"includes one additional IgM and IgG positive patient, largest of separate test counts (Real-Time PCR, IFA); combined count not given"
+ZEI-133,any_pathogen,summary,,,365,456,80.0,reported count,
+ZEI-133,dengue,virus,,,105,456,23.0,reported count,
+ZEI-133,scrub_typhus,bacterium,,,83,456,18.2,reported count,
+ZEI-133,malaria,parasite,,,37,456,8.1,reported count,
+ZEI-133,other_cause,other,,,44,456,9.6,reported count,encephalitis/meningitis
+ZEI-133,other_cause,other,,,32,456,7.0,reported count,bacterial sepsis
+ZEI-134,dengue,virus,age below 35 years,,115,276,41.7,reported count,
+ZEI-134,leptospira,bacterium,age below 35 years,,37,276,13.4,reported count,
+ZEI-134,malaria,parasite,age below 35 years,,25,276,9.1,reported count,
+ZEI-135,q_fever,bacterium,,Phase II IgM IFA,11,42,26.2,reported count,acute and/or convalescent samples
+ZEI-136,scrub_typhus,bacterium,,,127,270,47.0,reported count,
+ZEI-136,malaria,parasite,,,33,270,12.2,reported count,
+ZEI-136,dengue,virus,,,47,270,17.4,reported count,
+ZEI-136,salmonella_typhi,bacterium,,,12,270,4.4,reported count,enteric fever
+ZEI-136,leptospira,bacterium,,,5,270,1.9,reported count,
+ZEI-136,no_pathogen,summary,,,18,270,6.7,reported count,undiagnosed
+ZEI-137,brucella,bacterium,,STAT,,,10.6,percentage only,"largest of separate test counts (STAT, RBPT, ELISA-IgM, ELISA-IgG, PCR); combined count not given"
+ZEI-138,brucella,bacterium,,,85,188,45.2,reported count,
+ZEI-139,leptospira,bacterium,,MAT and IgM ELISA,23,40,57.5,reported count,
+ZEI-139,dengue,virus,,,11,40,27.5,reported count,
+ZEI-140,kfd,virus,,,130,488,26.6,reported count,"separate test counts also given: real-time RT-PCR, anti-KFDV IgM ELISA"
+ZEI-141,scrub_typhus,bacterium,,,230,930,24.7,reported count,
+ZEI-142,scrub_typhus,bacterium,,,91,357,25.5,reported count,
+ZEI-143,scrub_typhus,bacterium,,,319,1036,30.8,reported count,
+ZEI-144,malaria,parasite,,,65,230,28.3,derived from reported %,
+ZEI-144,dengue,virus,,,38,230,16.5,derived from reported %,
+ZEI-144,leptospira,bacterium,,,30,230,13.0,derived from reported %,
+ZEI-144,salmonella_typhi,bacterium,,,8,230,3.5,derived from reported %,enteric fever
+ZEI-144,mixed_infection,summary,,,12,230,5.4,approximate: derived from a rounded %,more than one etiology
+ZEI-145,any_pathogen,summary,,,187,217,86.2,reported count,
+ZEI-145,scrub_typhus,bacterium,,,23,217,10.6,reported count,
+ZEI-145,malaria,parasite,,,14,217,6.5,reported count,
+ZEI-145,salmonella_typhi,bacterium,,,14,217,6.5,reported count,typhoid
+ZEI-145,other_cause,other,,,13,217,6.0,reported count,viral hepatitis
+ZEI-146,leptospira,bacterium,,,14,75,18.7,derived from reported %,
+ZEI-146,scrub_typhus,bacterium,,,9,75,12.0,derived from reported %,
+ZEI-146,dengue,virus,,,9,75,12.0,derived from reported %,
+ZEI-147,spotted_fever,bacterium,,R. conorii IgM and/or IgG ELISA,142,320,44.4,reported count,"largest of separate test counts (R. conorii IgM and/or IgG ELISA, Weil-Felix OX19 and/or OX2); combined count not given"
+ZEI-147,mixed_infection,summary,,,47,320,14.7,reported count,spotted fever and scrub typhus
+ZEI-148,leptospira,bacterium,,,1665,5407,30.8,approximate: derived from a rounded %,
+ZEI-149,leptospira,bacterium,,,30,200,15.0,reported count,15.0%
+ZEI-149,dengue,virus,,,33,200,16.5,reported count,
+ZEI-149,malaria,parasite,,,47,200,23.5,reported count,
+ZEI-150,leptospira,bacterium,,in-house PCR,393,783,50.2,reported count,"largest of separate test counts (ICT, IgM ELISA, MAT, in-house PCR); combined count not given"
+ZEI-151,leptospira,bacterium,,IgM ELISA,100,1545,6.5,reported count,
+ZEI-151,mixed_infection,summary,,,17,1545,1.1,reported count,co-infection with other common pathogen
+ZEI-152,leptospira,bacterium,,,5,25,20.0,reported count,
+ZEI-152,dengue,virus,,,2,25,8.0,reported count,
+ZEI-153,scrub_typhus,bacterium,,,61,94,64.9,reported count,
+ZEI-154,spotted_fever,bacterium,,IgG,108,294,36.7,derived from reported %,"largest of separate test counts (IgM, IgG); combined count not given"
+ZEI-154,murine_typhus,bacterium,,typhus group IgG,45,294,15.3,derived from reported %,"largest of separate test counts (typhus group IgM, typhus group IgG); combined count not given"
+ZEI-155,rabies,virus,,,55,130,42.3,reported count,"ante-mortem laboratory confirmation, any test, separate test counts also given: RFFIT in CSF and/or serum"
+ZEI-156,scrub_typhus,bacterium,hospitalised cases,,25,58,43.1,derived from reported %,IgG
+ZEI-156,scrub_typhus,bacterium,outpatient cases,,62,236,26.3,derived from reported %,IgG
+ZEI-157,scrub_typhus,bacterium,,,39,230,17.0,reported count,
+ZEI-158,leptospira,bacterium,,,6,53,11.3,reported count,
+ZEI-158,scrub_typhus,bacterium,,,5,53,9.4,reported count,
+ZEI-158,dengue,virus,,,2,53,3.8,reported count,
+ZEI-158,salmonella_typhi,bacterium,,IgM Typhidot,8,53,15.1,reported count,"largest of separate test counts (IgM Typhidot, blood culture); combined count not given"
+ZEI-158,mixed_infection,summary,,,2,53,3.8,reported count,
+ZEI-159,scrub_typhus,bacterium,,IgM ELISA,37,50,74.0,reported count,"largest of separate test counts (IgM ELISA, LAMP, groEL PCR); combined count not given"
+ZEI-160,scrub_typhus,bacterium,,,201,413,48.7,derived from reported %,
+ZEI-161,malaria,parasite,,,54,954,5.7,reported count,
+ZEI-161,dengue,virus,,,74,293,25.3,reported count,
+ZEI-161,other_cause,other,,,17,293,5.8,reported count,chikungunya IgM
+ZEI-161,scrub_typhus,bacterium,,,10,287,3.5,reported count,
+ZEI-161,mixed_infection,summary,,,17,290,5.9,reported count,
+ZEI-162,scrub_typhus,bacterium,,real-time PCR,70,103,68.0,reported count,"largest of separate test counts (nested PCR, real-time PCR); combined count not given"
+ZEI-163,anthrax,bacterium,,,8,39,20.5,reported count,
+ZEI-164,kfd,virus,,,72,1046,6.9,reported count,
+ZEI-165,scrub_typhus,bacterium,,,114,432,26.4,reported count,
+ZEI-165,dengue,virus,,,83,432,19.2,reported count,
+ZEI-166,leptospira,bacterium,,PCR,29,190,15.3,reported count,"largest of separate test counts (ELISA, PCR, MAT); combined count not given"
+ZEI-167,brucella,bacterium,PUO patients,,25,75,33.3,reported count,IgM ELISA
+ZEI-168,scrub_typhus,bacterium,,nested PCR,22,100,22.0,reported count,
+ZEI-169,anthrax,bacterium,,Gram stain of wound specimens,7,20,35.0,reported count,spore-forming gram positive bacilli
+ZEI-170,scrub_typhus,bacterium,,,35,169,20.7,reported count,
+ZEI-170,leptospira,bacterium,,,1,169,0.6,reported count,
+ZEI-171,scrub_typhus,bacterium,,IgM ELISA,210,1742,12.1,reported count,"largest of separate test counts (IgM ELISA, nested PCR); combined count not given"
+ZEI-172,rickettsia_other,bacterium,,Weil Felix,101,450,22.4,reported count,any rickettsial antigen
+ZEI-172,scrub_typhus,bacterium,,IgM ELISA,32,450,7.1,reported count,
+ZEI-172,rickettsia_other,bacterium,,PCR,13,450,2.9,reported count,spotted and scrub typhus group
+ZEI-173,spotted_fever,bacterium,,ompA PCR,3,51,5.9,reported count,patients negative for other pathogens
+ZEI-174,rickettsia_other,bacterium,,,14,200,7.0,reported count,"rickettsial disease, spotted fever or typhus group"
+ZEI-174,spotted_fever,bacterium,,,8,200,4.0,derived from reported %,
+ZEI-174,murine_typhus,bacterium,,,6,200,3.0,derived from reported %,
+ZEI-175,scrub_typhus,bacterium,,,8,42,19.0,reported count,
+ZEI-176,leptospira,bacterium,,,110,389,28.3,reported count,presumptive diagnosis by modified Faine's criteria with IgM ELISA
+ZEI-176,dengue,virus,non-leptospirosis acute febrile illness,,109,279,39.0,derived from reported %,
+ZEI-177,scrub_typhus,bacterium,,,88,645,13.7,approximate: derived from a rounded %,
+ZEI-178,spotted_fever,bacterium,,,48,163,29.4,reported count,presumed rickettsial epidemic retinitis
+ZEI-178,dengue,virus,,,3,163,1.8,reported count,
+ZEI-178,salmonella_typhi,bacterium,,,6,163,3.7,reported count,
+ZEI-178,other_cause,other,,,5,163,3.1,reported count,chikungunya
+ZEI-179,spotted_fever,bacterium,,,5,11,45.5,reported count,
+ZEI-179,other_cause,other,,,2,11,18.2,reported count,Neisseria meningitidis
+ZEI-180,brucella,bacterium,,in-house ELISA,70,568,12.3,reported count,"largest of separate test counts (in-house ELISA, commercial IgG ELISA); combined count not given"
+ZEI-181,spotted_fever,bacterium,,,13,224,5.8,reported count,
+ZEI-181,murine_typhus,bacterium,,,0,224,0.0,reported count,typhus group rickettsiae
+ZEI-182,leptospira,bacterium,,real-time PCR on urine,10,50,20.0,reported count,
+ZEI-183,leptospira,bacterium,,IgM ELISA,7,70,10.0,reported count,"largest of separate test counts (IgM ELISA, MAT, PCR); combined count not given"
+ZEI-184,scrub_typhus,bacterium,,,13,214,6.1,reported count,
+ZEI-185,rickettsia_other,bacterium,,,,,11.3,percentage only,rickettsial disease
+ZEI-186,dengue,virus,,,382,1612,23.7,reported count,
+ZEI-186,leptospira,bacterium,,,119,811,14.7,reported count,
+ZEI-186,mixed_infection,summary,,,9,284,3.2,reported count,
+ZEI-187,scrub_typhus,bacterium,,,76,224,33.9,reported count,
+ZEI-188,spotted_fever,bacterium,,SF IgM ELISA,27,96,28.1,reported count,"ompA negative, largest of separate test counts (ompA qPCR, SF IgM ELISA); combined count not given"
+ZEI-189,scrub_typhus,bacterium,,,,,18.6,percentage only,
+ZEI-189,salmonella_typhi,bacterium,,,,,39.5,percentage only,
+ZEI-189,malaria,parasite,,,,,9.2,percentage only,
+ZEI-189,dengue,virus,,,,,13.5,percentage only,
+ZEI-189,leptospira,bacterium,,,,,4.8,percentage only,
+ZEI-189,other_cause,other,,,,,5.3,percentage only,chikungunya
+ZEI-189,no_pathogen,summary,,,,,9.1,percentage only,
+ZEI-190,scrub_typhus,bacterium,,,660,2710,24.4,reported count,
+ZEI-191,scrub_typhus,bacterium,,IgM ELISA,48,144,33.3,reported count,"largest of separate test counts (IgM ELISA, nested PCR); combined count not given"
+ZEI-192,leptospira,bacterium,,,63,206,30.6,reported count,
+ZEI-193,leptospira,bacterium,,,,,47.3,percentage only,
+ZEI-194,scrub_typhus,bacterium,,,25,125,20.0,derived from reported %,
+ZEI-195,scrub_typhus,bacterium,,,45,140,32.14,derived from reported %,
+ZEI-196,any_pathogen,summary,,,16,51,31.4,reported count,
+ZEI-196,dengue,virus,,,12,51,23.5,reported count,
+ZEI-196,other_cause,other,,,1,51,2.0,reported count,chikungunya
+ZEI-196,mixed_infection,summary,,,3,51,5.9,reported count,dengue-chikungunya co-infection
+ZEI-196,cchf,virus,,,0,51,0.0,reported count,
+ZEI-197,scrub_typhus,bacterium,,,361,1743,20.7,derived from reported %,
+ZEI-198,dengue,virus,,,15,260,5.8,reported count,separate test counts also given: Dengue NS1 antigen
+ZEI-198,other_cause,other,,,6,260,2.3,reported count,Japanese encephalitis
+ZEI-198,other_cause,other,,,12,260,4.6,reported count,chikungunya
+ZEI-198,scrub_typhus,bacterium,,,9,260,3.5,reported count,
+ZEI-198,leptospira,bacterium,,,3,260,1.2,reported count,
+ZEI-199,scrub_typhus,bacterium,,,28,100,28.0,reported count,
+ZEI-200,leptospira,bacterium,,,38,143,26.6,reported count,"ELISA or RT-PCR, separate test counts also given: rapid card, IgM ELISA, RT-PCR, MAT"
+ZEI-201,scrub_typhus,bacterium,,,7,36,19.4,reported count,"after cell culture enrichment, separate test counts also given: IgM ELISA, PCR"
+ZEI-202,any_pathogen,summary,,,27,152,17.8,reported count,co-infection with malaria
+ZEI-202,leptospira,bacterium,,,1,27,3.7,derived from reported %,
+ZEI-202,dengue,virus,,,11,27,40.7,derived from reported %,
+ZEI-202,other_cause,other,,,5,27,18.7,derived from reported %,pneumonia
+ZEI-202,other_cause,other,,,3,27,11.1,derived from reported %,urinary tract infection
+ZEI-202,other_cause,other,,,2,27,7.4,derived from reported %,enteric fever
+ZEI-203,scrub_typhus,bacterium,,IgM serology,56,473,11.8,reported count,"largest of separate test counts (IgM serology, conventional PCR 56 kDa, groEL SYBR green PCR); combined count not given"
+ZEI-204,scrub_typhus,bacterium,,,78,221,35.2,derived from reported %,"both in-house groEL PCR and IgM ELISA, separate test counts also given: PCR alone, IgM ELISA alone"
+ZEI-205,any_pathogen,summary,,,62,318,19.5,reported count,coinfection among dengue-positive children
+ZEI-205,scrub_typhus,bacterium,,,51,62,82.3,reported count,
+ZEI-206,other_cause,other,,,44,234,18.8,reported count,moth-toxin IgE
+ZEI-206,dengue,virus,moth-toxin IgE positive,,24,44,54.5,reported count,
+ZEI-206,leptospira,bacterium,moth-toxin IgE positive,,2,44,4.5,reported count,
+ZEI-206,rickettsia_other,bacterium,moth-toxin IgE positive,,2,44,4.5,reported count,rickettsial antibody
+ZEI-206,salmonella_typhi,bacterium,moth-toxin IgE positive,,3,44,6.8,reported count,Widal test
+ZEI-207,brucella,bacterium,,,119,1046,11.37,derived from reported %,
+ZEI-208,scrub_typhus,bacterium,,,,,15.9,percentage only,
+ZEI-209,scrub_typhus,bacterium,,rapid test,66,253,26.1,reported count,"IgM ELISA negative, largest of separate test counts (rapid test and IgM ELISA, IgM ELISA, rapid test); combined count not given"
+ZEI-210,scrub_typhus,bacterium,,IgM ELISA,74,170,43.5,reported count,"largest of separate test counts (IgM ELISA, ICT); combined count not given"
+ZEI-211,scrub_typhus,bacterium,,IgM ELISA,1147,10439,11.0,reported count,"largest of separate test counts (IgM ELISA, nested PCR, IgM ELISA); combined count not given"
+ZEI-212,scrub_typhus,bacterium,,,15,246,6.1,derived from reported %,
+ZEI-212,other_cause,other,,,59,246,24.0,derived from reported %,septicemia
+ZEI-213,brucella,bacterium,,LAMP PCR,79,393,20.0,approximate: derived from a rounded %,
+ZEI-214,rickettsia_other,bacterium,,,5,12,41.7,reported count,Weil-Felix positive
+ZEI-214,brucella,bacterium,,,1,12,8.3,reported count,
+ZEI-214,salmonella_typhi,bacterium,,,3,12,25.0,reported count,WIDAL
+ZEI-214,dengue,virus,,IgG,1,12,8.3,reported count,
+ZEI-215,dengue,virus,,,28,68,41.17,derived from reported %,"separate test counts also given: PCR, NS1 Ag, IgM ELISA"
+ZEI-215,any_pathogen,summary,,,14,68,20.58,derived from reported %,"scrub typhus, leptospira or brucella antibodies"
+ZEI-215,scrub_typhus,bacterium,,,3,68,4.41,derived from reported %,
+ZEI-215,leptospira,bacterium,,,5,68,7.35,derived from reported %,
+ZEI-215,brucella,bacterium,,,7,68,10.29,derived from reported %,
+ZEI-216,brucella,bacterium,,anti-Brucella IgG ELISA,23,200,11.5,reported count,"largest of separate test counts (anti-Brucella IgM ELISA, anti-Brucella IgG ELISA, PCR/RT-PCR, blood culture); combined count not given"
+ZEI-216,mixed_infection,summary,,,1,200,0.5,reported count,both IgM and IgG positive
+ZEI-217,rickettsia_other,bacterium,,,141,700,20.1,reported count,non-scrub typhus rickettsioses
+ZEI-217,spotted_fever,bacterium,,,15,700,2.1,reported count,
+ZEI-217,murine_typhus,bacterium,,,112,700,16.0,reported count,typhus group rickettsiae
+ZEI-217,mixed_infection,summary,,,14,700,2.0,reported count,positive for both groups
+ZEI-218,scrub_typhus,bacterium,,,21,335,6.2,derived from reported %,
+ZEI-219,scrub_typhus,bacterium,,indirect IgM ELISA,31,92,33.7,reported count,"largest of separate test counts (indirect IgM ELISA, IFA); combined count not given"
+ZEI-220,anthrax,bacterium,,,10,47,21.3,reported count,
+ZEI-221,dengue,virus,,,45,58,77.6,reported count,
+ZEI-221,other_cause,other,,,2,58,3.4,reported count,JE
+ZEI-221,other_cause,other,,,2,58,3.4,reported count,chikungunya
+ZEI-221,mixed_infection,summary,,,1,58,1.7,reported count,dengue and JE
+ZEI-221,scrub_typhus,bacterium,,,0,58,0.0,reported count,
+ZEI-221,leptospira,bacterium,,,0,58,0.0,reported count,
+ZEI-222,anthrax,bacterium,,,0,4,0.0,reported count,
+ZEI-223,kfd,virus,,,173,1955,8.8,reported count,
+ZEI-223,dengue,virus,,,51,1955,2.6,derived from reported %,
+ZEI-223,other_cause,other,,,113,1955,5.8,approximate: derived from a rounded %,chikungunya
+ZEI-223,mixed_infection,summary,,,72,1955,3.7,approximate: derived from a rounded %,dengue and chikungunya
+ZEI-224,scrub_typhus,bacterium,,Weil Felix,47,78,60.3,reported count,"largest of separate test counts (IFAT, IgM ELISA, Weil Felix); combined count not given"
+ZEI-225,leptospira,bacterium,,,1268,3658,34.7,reported count,
+ZEI-226,rickettsia_other,bacterium,,,6,467,1.3,reported count,"Anaplasma phagocytophilum, confirmed"
+ZEI-226,rickettsia_other,bacterium,,,43,467,9.2,reported count,"Anaplasma phagocytophilum, probable"
+ZEI-227,other_cause,other,,,17,50,34.0,derived from reported %,enteric fever
+ZEI-227,dengue,virus,,,13,50,26.0,derived from reported %,
+ZEI-227,scrub_typhus,bacterium,,,10,50,20.0,derived from reported %,
+ZEI-227,leptospira,bacterium,,,8,50,16.0,derived from reported %,
+ZEI-228,scrub_typhus,bacterium,,,45,221,20.4,reported count,
+ZEI-228,mixed_infection,summary,,,4,221,1.8,reported count,scrub typhus co-infected with leptospirosis
+ZEI-229,kfd,virus,,,30,73,41.1,reported count,
+ZEI-230,malaria,parasite,,,18,31,58.06,derived from reported %,
+ZEI-230,dengue,virus,,,5,31,16.1,derived from reported %,
+ZEI-230,leptospira,bacterium,,,4,31,12.9,derived from reported %,
+ZEI-230,scrub_typhus,bacterium,,,4,31,12.9,derived from reported %,
+ZEI-231,leptospira,bacterium,,,12,94,12.8,reported count,
+ZEI-232,dengue,virus,,,126,400,31.5,derived from reported %,
+ZEI-232,other_cause,other,,,74,400,18.5,derived from reported %,COVID-19
+ZEI-232,other_cause,other,,,51,400,12.7,derived from reported %,enteric fever
+ZEI-232,scrub_typhus,bacterium,,,36,400,9.0,derived from reported %,
+ZEI-232,malaria,parasite,,,24,400,6.0,derived from reported %,
+ZEI-232,no_pathogen,summary,,,76,400,19.0,reported count,fever undiagnosed
+ZEI-233,scrub_typhus,bacterium,,,38,150,25.3,derived from reported %,
+ZEI-233,dengue,virus,,,23,150,15.3,derived from reported %,
+ZEI-233,other_cause,other,,,20,150,13.3,derived from reported %,enteric fever
+ZEI-233,malaria,parasite,,,18,150,12.0,derived from reported %,
+ZEI-233,other_cause,other,,,5,150,3.3,derived from reported %,Salmonella typhi and Staphylococcus aureus on blood culture
+ZEI-234,leptospira,bacterium,,,68,518,13.1,reported count,
+ZEI-235,leptospira,bacterium,,,342,1629,21.0,derived from reported %,
+ZEI-235,dengue,virus,,,163,1629,10.0,derived from reported %,
+ZEI-235,mixed_infection,summary,,,21,1629,1.3,derived from reported %,
+ZEI-236,scrub_typhus,bacterium,,,67,1473,4.5,reported count,
+ZEI-237,q_fever,bacterium,,,32,92,34.8,reported count,
+ZEI-238,dengue,virus,,,655,1711,38.3,approximate: derived from a rounded %,
+ZEI-238,leptospira,bacterium,,,428,1711,25.0,derived from reported %,
+ZEI-238,scrub_typhus,bacterium,,,409,1711,23.9,derived from reported %,
+ZEI-238,malaria,parasite,,,216,1711,12.6,approximate: derived from a rounded %,
+ZEI-238,other_cause,other,,,33,1711,1.92,derived from reported %,enteric fever
+ZEI-239,leptospira,bacterium,,,43,325,13.2,reported count,
+ZEI-240,spotted_fever,bacterium,,,1,120,0.8,reported count,
+ZEI-240,rickettsia_other,bacterium,,,2,120,1.7,reported count,typhus group Rickettsia
+ZEI-240,other_cause,other,,,1,120,0.8,reported count,Borrelia
+ZEI-240,mixed_infection,summary,,,2,120,1.7,reported count,Borrelia and Anaplasma
+ZEI-241,leptospira,bacterium,,,106,1000,10.6,derived from reported %,
+ZEI-241,scrub_typhus,bacterium,,,41,1000,4.1,derived from reported %,
+ZEI-241,dengue,virus,,,37,1000,3.7,derived from reported %,
+ZEI-241,kfd,virus,,,16,1000,1.6,derived from reported %,
+ZEI-242,scrub_typhus,bacterium,,culture,3,50,6.0,reported count,confirmed by 47 kDa qPCR
+ZEI-243,any_pathogen,summary,,,510,802,63.6,reported count,
+ZEI-243,scrub_typhus,bacterium,,,192,802,23.9,reported count,alone
+ZEI-243,dengue,virus,,,189,802,23.6,reported count,
+ZEI-243,other_or_unlisted,other,,,6,802,0.7,reported count,chikungunya
+ZEI-243,mixed_infection,summary,,,123,802,15.3,reported count,"dengue plus scrub typhus 121, dengue plus chikungunya 2"
+ZEI-243,no_pathogen,summary,,,292,802,36.4,reported count,
+ZEI-243,malaria,parasite,,,0,802,0.0,reported count,
+ZEI-243,other_or_unlisted,other,,,0,802,0.0,reported count,japanese_encephalitis
+ZEI-244,scrub_typhus,bacterium,,,40,345,11.6,reported count,
+ZEI-245,spotted_fever,bacterium,,,12,192,6.2,reported count,
+ZEI-246,dengue,virus,,,150,600,25.0,reported count,
+ZEI-246,malaria,parasite,,,62,600,10.3,reported count,
+ZEI-246,scrub_typhus,bacterium,,,45,600,7.5,reported count,
+ZEI-246,leptospira,bacterium,,,41,600,6.8,reported count,
+ZEI-247,dengue,virus,,,32,276,11.6,reported count,
+ZEI-247,other_cause,other,,,68,276,24.6,reported count,chikungunya
+ZEI-247,malaria,parasite,,,2,276,0.7,reported count,
+ZEI-247,salmonella_typhi,bacterium,,,15,276,5.4,reported count,
+ZEI-247,scrub_typhus,bacterium,,,4,276,1.4,reported count,
+ZEI-247,leptospira,bacterium,,,24,276,8.7,reported count,
+ZEI-247,mixed_infection,summary,,,43,276,15.6,reported count,
+ZEI-248,scrub_typhus,bacterium,,,328,4474,7.3,reported count,
+ZEI-249,scrub_typhus,bacterium,,IgM ELISA,110,1620,6.8,reported count,"largest of separate test counts (IgM rapid test, IgM ELISA, RT-PCR); combined count not given"
+ZEI-250,scrub_typhus,bacterium,,,71,102,69.8,derived from reported %,
+ZEI-251,scrub_typhus,bacterium,,ELISA,122,141,86.5,reported count,"largest of separate test counts (PCR, nPCR, ELISA); combined count not given"
+ZEI-252,scrub_typhus,bacterium,,,74,476,15.5,reported count,
+ZEI-252,spotted_fever,bacterium,,,71,476,14.9,reported count,
+ZEI-252,rickettsia_other,bacterium,,,60,476,12.6,reported count,typhus group
+ZEI-253,scrub_typhus,bacterium,,IgM ELISA,262,262,100.0,reported count,"largest of separate test counts (IgM ELISA, IgG ELISA, IgG IFA, qPCR any gene, IgG ELISA, IgG IFA); combined count not given"
+ZEI-254,scrub_typhus,bacterium,AUFI,,593,2407,24.6,reported count,
+ZEI-254,leptospira,bacterium,AUFI,,266,2151,12.4,reported count,separate test counts also given: MAT
+ZEI-254,dengue,virus,AUFI,,321,1398,23.0,reported count,
+ZEI-254,leptospira,bacterium,AES,,11,203,5.4,reported count,
+ZEI-254,other_cause,other,AES,,17,314,5.4,reported count,chikungunya
+ZEI-255,leptospira,bacterium,,,657,3489,18.8,reported count,"separate test counts also given: IgM ELISA, MAT, lipL32 PCR"
+ZEI-256,brucella,bacterium,,STAT,24,137,17.5,reported count,
+ZEI-257,scrub_typhus,bacterium,,,125,300,41.7,reported count,
+ZEI-258,leptospira,bacterium,,,39,252,15.5,reported count,
+ZEI-259,scrub_typhus,bacterium,,,36,175,20.6,reported count,
+ZEI-260,scrub_typhus,bacterium,,,16,115,13.9,derived from reported %,
+ZEI-260,dengue,virus,,,11,115,9.6,derived from reported %,
+ZEI-261,other_cause,other,,,7,30,23.3,reported count,hepatitis A
+ZEI-261,leptospira,bacterium,,IgM ELISA,12,30,40.0,reported count,"largest of separate test counts (IgM ELISA, PCR); combined count not given"
+ZEI-261,mixed_infection,summary,,,5,30,16.7,reported count,
+ZEI-262,brucella,bacterium,,ELISA,14,170,8.2,reported count,"largest of separate test counts (RBPT, SAT, STAT, ELISA); combined count not given"
+ZEI-263,scrub_typhus,bacterium,,,571,4721,12.09,derived from reported %,
+ZEI-264,scrub_typhus,bacterium,,,,,4.37,percentage only,
+ZEI-265,scrub_typhus,bacterium,,,83,1497,5.5,reported count,
+ZEI-266,leptospira,bacterium,,,49,200,24.5,reported count,
+ZEI-267,leptospira,bacterium,,,,,17.0,percentage only,
+ZEI-268,salmonella_typhi,bacterium,,,4917,38869,12.65,derived from reported %,
+ZEI-268,dengue,virus,,,2865,38869,7.37,approximate: derived from a rounded %,
+ZEI-268,scrub_typhus,bacterium,,,560,38869,1.44,derived from reported %,
+ZEI-268,malaria,parasite,,,70,38869,0.18,derived from reported %,
+ZEI-269,scrub_typhus,bacterium,,,,,15.6,percentage only,
+ZEI-270,scrub_typhus,bacterium,,IgM ELISA,46,156,29.5,reported count,"largest of separate test counts (IgM ELISA, RT-PCR); combined count not given"
+ZEI-271,scrub_typhus,bacterium,,,,,31.4,percentage only,
+ZEI-272,leptospira,bacterium,,,57,199,28.6,reported count,
+ZEI-273,q_fever,bacterium,,,4,243,1.6,reported count,
+ZEI-273,scrub_typhus,bacterium,,,2,243,0.8,reported count,
+ZEI-273,spotted_fever,bacterium,,,1,243,0.4,reported count,
+ZEI-274,hantavirus,virus,,IgM,35,216,16.2,reported count,"largest of separate test counts (IgM, IgG, IgM and IgG both); combined count not given"
+ZEI-275,kfd,virus,presumptive cases,,5,13,38.5,reported count,
+ZEI-276,leptospira,bacterium,,,7,7,100.0,reported count,
+ZEI-277,scrub_typhus,bacterium,,,46,156,29.5,reported count,
+ZEI-278,leptospira,bacterium,,IgM ELISA,448,2181,20.5,reported count,"largest of separate test counts (IgM ELISA, PCR); combined count not given"
+ZEI-279,rickettsia_other,bacterium,,,14,22,63.6,derived from reported %,rickettsial fever
+ZEI-279,leptospira,bacterium,,,1,22,4.5,derived from reported %,
+ZEI-280,q_fever,bacterium,,,15,96,15.6,derived from reported %,
+ZEI-281,leptospira,bacterium,,,48,190,25.3,reported count,
+ZEI-282,spotted_fever,bacterium,,,94,1045,9.0,reported count,
+ZEI-282,scrub_typhus,bacterium,,,643,1045,61.5,reported count,
+ZEI-283,leptospira,bacterium,,,1268,3658,34.7,reported count,
+ZEI-284,scrub_typhus,bacterium,,,16,115,13.9,reported count,"note: n=16, 13.9% of children with severe sepsis"
+ZEI-285,scrub_typhus,bacterium,,,43,68,63.2,reported count,
+ZEI-285,dengue,virus,,,9,68,13.2,reported count,
+ZEI-286,brucella,bacterium,,,255,2996,8.5,reported count,
+ZEI-287,scrub_typhus,bacterium,,,89,250,35.6,reported count,
+ZEI-288,no_pathogen,summary,,,121,314,38.5,derived from reported %,
+ZEI-288,dengue,virus,,,104,314,33.1,derived from reported %,
+ZEI-288,scrub_typhus,bacterium,,,32,314,10.2,derived from reported %,
+ZEI-288,leptospira,bacterium,,,24,314,7.6,derived from reported %,
+ZEI-288,malaria,parasite,,,16,314,5.1,derived from reported %,
+ZEI-289,leptospira,bacterium,,,13,27,48.1,reported count,
+ZEI-289,brucella,bacterium,,,7,27,25.9,reported count,
+ZEI-289,mixed_infection,summary,,,5,27,18.5,reported count,
+ZEI-289,any_pathogen,summary,,,25,27,92.6,reported count,
+ZEI-290,scrub_typhus,bacterium,,,14,235,6.0,reported count,
+ZEI-291,scrub_typhus,bacterium,,,191,1538,12.4,derived from reported %,
+ZEI-291,leptospira,bacterium,,,126,860,14.65,derived from reported %,
+ZEI-291,mixed_infection,summary,,,37,1538,2.4,reported count (tested = group size),note: co-infection rate 2.4%
+ZEI-292,scrub_typhus,bacterium,,nested PCR,19,40,47.5,reported count,"9 IgM-positive and 10 of 31 IgM-negative, largest of separate test counts (IgM ELISA, nested PCR); combined count not given"
+ZEI-293,leptospira,bacterium,,IgM capture ELISA,150,2996,5.0,reported count,"largest of separate test counts (IgM capture ELISA, PCR); combined count not given"
+ZEI-294,scrub_typhus,bacterium,undifferentiated febrile illness cases,,26,79,32.9,derived from reported %,
+ZEI-295,scrub_typhus,bacterium,,IgM ELISA,52,120,43.3,reported count,"largest of separate test counts (IgM ELISA, rapid immunochromatographic test); combined count not given"
+ZEI-296,leptospira,bacterium,,,550,2430,22.6,reported count,
+ZEI-297,brucella,bacterium,,,96,110687,0.1,reported count,note: 96 positive bottles representing 62 patients
+ZEI-298,scrub_typhus,bacterium,,IgM ELISA,78,397,19.6,reported count,"largest of separate test counts (IgM ICT, IgM ELISA, TSA-56 qPCR); combined count not given"
+ZEI-299,brucella,bacterium,,IgM capture ELISA,104,1647,6.3,reported count,"largest of separate test counts (IgM capture ELISA, PCR, blood culture confirmed by PCR); combined count not given"
+ZEI-300,dengue,virus,,,54,104,51.9,derived from reported %,
+ZEI-300,scrub_typhus,bacterium,,,31,104,29.8,derived from reported %,
+ZEI-300,leptospira,bacterium,,,13,104,12.5,derived from reported %,
+ZEI-301,brucella,bacterium,,,52,200,26.0,reported count,
+ZEI-301,scrub_typhus,bacterium,brucellosis patients,,23,52,44.2,reported count,dual seropositivity
+ZEI-301,leptospira,bacterium,brucellosis patients,,16,52,30.8,reported count,dual seropositivity
+ZEI-301,dengue,virus,brucellosis patients,,4,52,7.7,reported count,dual seropositivity
+ZEI-301,malaria,parasite,brucellosis patients,,1,52,1.9,reported count,dual seropositivity

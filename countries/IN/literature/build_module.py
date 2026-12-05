@@ -8,7 +8,7 @@ RECORDS.json: {pmid: {title, abstract, journal, year, doi, first_author, pubtype
 ANSWERS.csv: one row per record (id = PMID) with the reader's fields: status, inc, why, place, period, pop, care, size, tests, res, flags, quote.
 Part of Infectorium. MIT License, Copyright (c) 2026 Dr. Jaideep Rao M.
 """
-import csv, json, os, re, sys
+import ast, csv, json, os, re, sys
 from collections import Counter, OrderedDict, defaultdict
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -47,16 +47,56 @@ MODULES = {
                   'other_arbovirus', 'malaria', 'p_falciparum', 'p_vivax', 'p_mixed', 'p_other'},
                  'fever cohort with no mosquito-borne infection reported (fever module scope)')),
 }
+
+MODULES.update({
+    'encephalitis': dict(prefix='EEI', groups={
+        'virus': ['japanese_encephalitis', 'dengue', 'hsv', 'enterovirus', 'chandipura', 'nipah', 'west_nile', 'measles', 'mumps', 'varicella_zoster', 'other_virus'],
+        'bacterium': ['scrub_typhus', 's_pneumoniae', 'h_influenzae', 'n_meningitidis', 'other_bacteria', 'tuberculosis', 'leptospira'],
+        'fungus': ['cryptococcus'], 'parasite': ['malaria'], 'other': ['other_cause'], 'summary': ['any_pathogen', 'mixed_infection', 'no_pathogen']},
+        aliases={'je': 'japanese_encephalitis', 'jev': 'japanese_encephalitis', 'hsv1': 'hsv', 'herpes_simplex': 'hsv', 'vzv': 'varicella_zoster', 'ev': 'enterovirus',
+                 'chpv': 'chandipura', 'niv': 'nipah', 'pneumococcus': 's_pneumoniae', 'hib': 'h_influenzae', 'meningococcus': 'n_meningitidis', 'tb': 'tuberculosis',
+                 'mtb': 'tuberculosis', 'tbm': 'tuberculosis', 'orientia': 'scrub_typhus', 'leptospirosis': 'leptospira', 'coinfection': 'mixed_infection', 'co_infection': 'mixed_infection', 'none': 'no_pathogen'}),
+    'zoonotic': dict(prefix='ZEI', groups={
+        'bacterium': ['leptospira', 'scrub_typhus', 'spotted_fever', 'murine_typhus', 'rickettsia_other', 'q_fever', 'brucella', 'anthrax', 'plague', 'salmonella_typhi'],
+        'virus': ['cchf', 'kfd', 'hantavirus', 'rabies', 'dengue'], 'parasite': ['malaria'], 'other': ['other_cause'], 'summary': ['any_pathogen', 'mixed_infection', 'no_pathogen']},
+        aliases={'leptospirosis': 'leptospira', 'orientia': 'scrub_typhus', 'brucellosis': 'brucella', 'coxiella': 'q_fever', 'kyasanur_forest_disease': 'kfd',
+                 'crimean_congo_haemorrhagic_fever': 'cchf', 'sfg': 'spotted_fever', 'typhoid': 'salmonella_typhi', 'coinfection': 'mixed_infection', 'co_infection': 'mixed_infection', 'none': 'no_pathogen'},
+        require=({'leptospira', 'scrub_typhus', 'spotted_fever', 'murine_typhus', 'rickettsia_other', 'q_fever', 'brucella', 'anthrax', 'plague', 'cchf', 'kfd', 'hantavirus', 'rabies'},
+                 'cohort with no zoonotic infection reported (fever module scope)')),
+    'vaccinepreventable': dict(prefix='MEI', groups={
+        'virus': ['measles', 'rubella', 'mumps', 'varicella_zoster', 'parvovirus_b19', 'hhv6', 'dengue', 'chikungunya', 'enterovirus', 'other_virus'],
+        'bacterium': ['diphtheria', 'pertussis'], 'other': ['other_cause'], 'summary': ['any_pathogen', 'mixed_infection', 'no_pathogen']},
+        aliases={'chickenpox': 'varicella_zoster', 'vzv': 'varicella_zoster', 'varicella': 'varicella_zoster', 'parvovirus': 'parvovirus_b19', 'b19': 'parvovirus_b19',
+                 'c_diphtheriae': 'diphtheria', 'b_pertussis': 'pertussis', 'coinfection': 'mixed_infection', 'co_infection': 'mixed_infection', 'none': 'no_pathogen'},
+        require=({'measles', 'rubella', 'mumps', 'varicella_zoster', 'diphtheria', 'pertussis'}, 'cohort with no vaccine-preventable infection reported')),
+    'respiratory': dict(prefix='REI', groups={
+        'virus': ['influenza', 'rsv', 'sars_cov_2', 'adenovirus', 'hmpv', 'rhinovirus', 'parainfluenza', 'bocavirus', 'coronavirus_other', 'other_virus'],
+        'subtype': ['influenza_a', 'influenza_b', 'h1n1pdm09', 'h3n2'],
+        'bacterium': ['s_pneumoniae', 'h_influenzae', 's_aureus', 'mycoplasma', 'chlamydophila', 'legionella', 'k_pneumoniae', 'tuberculosis', 'other_bacteria'],
+        'other': ['other_cause'], 'summary': ['any_pathogen', 'mixed_infection', 'no_pathogen']},
+        aliases={'flu': 'influenza', 'influenza_virus': 'influenza', 'flu_a': 'influenza_a', 'flu_b': 'influenza_b', 'a_h1n1pdm09': 'h1n1pdm09', 'h1n1': 'h1n1pdm09',
+                 'a_h3n2': 'h3n2', 'covid19': 'sars_cov_2', 'covid_19': 'sars_cov_2', 'sarscov2': 'sars_cov_2', 'hrv': 'rhinovirus', 'piv': 'parainfluenza',
+                 'pneumococcus': 's_pneumoniae', 'm_pneumoniae': 'mycoplasma', 'c_pneumoniae': 'chlamydophila', 'coinfection': 'mixed_infection', 'co_infection': 'mixed_infection', 'none': 'no_pathogen'}),
+    'entericfever': dict(prefix='TEI', groups={
+        'bacterium': ['salmonella_typhi', 'salmonella_paratyphi_a', 'salmonella_paratyphi_b', 'salmonella_enteric', 'other_bacteria', 'scrub_typhus', 'leptospira'],
+        'serology': ['typhoid_serology'], 'virus': ['dengue'], 'parasite': ['malaria'], 'other': ['other_cause'], 'summary': ['any_pathogen', 'mixed_infection', 'no_pathogen']},
+        aliases={'s_typhi': 'salmonella_typhi', 'typhi': 'salmonella_typhi', 'paratyphi_a': 'salmonella_paratyphi_a', 's_paratyphi_a': 'salmonella_paratyphi_a',
+                 'paratyphi_b': 'salmonella_paratyphi_b', 'widal': 'typhoid_serology', 'enteric_fever': 'salmonella_enteric', 'coinfection': 'mixed_infection', 'co_infection': 'mixed_infection', 'none': 'no_pathogen'},
+        require=({'salmonella_typhi', 'salmonella_paratyphi_a', 'salmonella_paratyphi_b', 'salmonella_enteric', 'typhoid_serology'}, 'cohort with no enteric fever result')),
+})
 IGNORE = {'denv_typed', 'monotypic', 'typed', 'total', 'tested', 'samples'}
-OTHER_NAMES = {'other_virus', 'other_cause', 'other_arbovirus', 'p_other', 'other_or_unlisted'}
-TYPED = {'serotype', 'species'}
+OTHER_NAMES = {'other_virus', 'other_cause', 'other_arbovirus', 'p_other', 'other_or_unlisted', 'other_bacteria', 'rickettsia_other'}
+TYPED = {'serotype', 'species', 'subtype'}
 REASONS = {'case_report': 'case report or series under 10 patients', 'review': 'review, meta-analysis, burden estimate, guideline, editorial or protocol',
            'outside_india': 'setting outside India', 'not_human': 'animals, vectors, food, water or environment only',
            'no_acute_hepatitis_cohort': 'no acute hepatitis cohort (healthy people, donors, chronic liver disease, trials, surveys)',
            'no_patient_cohort': 'no patient cohort (healthy people, donors, serosurveys, trials, immunology, surveys)',
-           'confirmed_cases_only': 'patients already diagnosed with one cause, no number tested', 'aes_cohort': 'encephalitis or meningitis cohort (for a later module)',
+           'confirmed_cases_only': 'patients already diagnosed with one cause, no number tested', 'aes_cohort': 'encephalitis or meningitis cohort (encephalitis and meningitis module)',
            'isolates_only': 'isolates, strains or sequences with no number of patients tested', 'no_counts': 'no extractable counts with a denominator in the abstract',
-           'diagnostic_accuracy': 'test evaluation without positivity among the patients', 'other': 'other'}
+           'diagnostic_accuracy': 'test evaluation without positivity among the patients', 'other': 'other',
+           'no_cns_cohort': 'no encephalitis or meningitis cohort (healthy people, serosurveys, trials, other conditions)',
+           'no_respiratory_cohort': 'no respiratory infection cohort (healthy people, serosurveys, trials, other conditions)',
+           'covid_only': 'tested only for SARS-CoV-2 (outside this module)'}
 CITY = {'raebareli': 'Uttar Pradesh', 'rae bareli': 'Uttar Pradesh', 'yavatmal': 'Maharashtra', 'ahilyanagar': 'Maharashtra', 'ahmednagar': 'Maharashtra',
         'sindri': 'Jharkhand', 'jorhat': 'Assam', 'dibrugarh': 'Assam', 'guwahati': 'Assam', 'silchar': 'Assam', 'tezpur': 'Assam', 'imphal': 'Manipur',
         'shillong': 'Meghalaya', 'aizawl': 'Mizoram', 'agartala': 'Tripura', 'kohima': 'Nagaland', 'dimapur': 'Nagaland', 'gangtok': 'Sikkim', 'itanagar': 'Arunachal Pradesh',
@@ -106,6 +146,11 @@ def parse_res(res, size, known, aliases, typed=()):
         if '=' not in chunk:
             problems.append('no "=" in: ' + chunk); continue
         name, val = chunk.split('=', 1)
+        val = val.replace('\u00b7', '.')
+        lead = re.match(r'^\s*([^()\[\]]+?)\s*[\(\[]([^\)\]]*)[\)\]]\s*(?:,\s*(.*))?$', name)
+        pre_notes = []
+        if lead:
+            name = lead.group(1); pre_notes = [x for x in (lead.group(2).strip(), (lead.group(3) or '').strip()) if x]
         brackets = re.findall(r'[\(\[]([^\)\]]*)[\)\]]', val)
         val = re.sub(r'[\(\[][^\)\]]*[\)\]]', '', val).strip()
         test = group = ''; notes = []
@@ -119,6 +164,7 @@ def parse_res(res, size, known, aliases, typed=()):
                     else: group = m.group(2).strip()
                 else:
                     notes.append(item)
+        notes = pre_notes + notes
         raw = name.strip()
         key = re.sub(r'[^a-z0-9_]', '', raw.lower().replace(' ', '_').replace('-', '_').replace('.', '_'))
         key = aliases.get(key, key)
@@ -199,6 +245,8 @@ def as_list(v):
     if v.startswith('['):
         try: return [str(x) for x in json.loads(v)]
         except Exception: pass
+        try: return [str(x) for x in ast.literal_eval(v)]
+        except Exception: pass
     return [x for x in re.split(r'[;,]\s*', v) if x]
 
 
@@ -261,7 +309,7 @@ def main(argv):
                                    tests_used='; '.join(tests), flags='; '.join(flags), source='abstract', duplicate_of=dup.get(pm, ''),
                                    overlap_note='; '.join('also in the ' + n for n in notes), screening_note=(ovr.get(pm) or {}).get('note', ''), reader_quote=r.get('quote') or ''))
         # serotype and species rows are shares of positives; where a reader gave the whole tested group, use the study's own positive count
-        parents = {'serotype': 'dengue', 'species': 'malaria'}
+        parents = {'serotype': 'dengue', 'species': 'malaria', 'subtype': 'influenza'}
         for x in res:
             g = pg.get(x['pathogen'], 'other')
             if g in parents and x['n_tested']:
@@ -270,7 +318,7 @@ def main(argv):
                     x.update(n_tested=pr[0]['n_positive'], pct=round(100 * x['n_positive'] / pr[0]['n_positive'], 1), count_basis=x['count_basis'] + ' (denominator: the study\'s positive patients)')
         # a species or serotype count over the whole tested group, with no positive count to divide by, is positivity among all tested
         flags_now = as_list(r.get('flags'))
-        for g0, par, grp in (('species', 'malaria', 'parasite'), ('serotype', 'dengue', 'virus')):
+        for g0, par, grp in (('species', 'malaria', 'parasite'), ('serotype', 'dengue', 'virus'), ('subtype', 'influenza', 'virus')):
             typed = [x for x in res if pg.get(x['pathogen']) == g0 and x['n_tested']]
             if not typed or any(y['pathogen'] == par for y in res) or 'preselected_subset' in flags_now: continue
             for x in typed:

@@ -69,6 +69,11 @@ def build_evidence():
         'diarrhoea': ('diarrhoea_studies_v0.1.csv', 'diarrhoea_results_v0.1.csv', 'pathogen', 'n_tested', 'place'),
         'hepatitis': ('hepatitis_studies_v0.1.csv', 'hepatitis_results_v0.1.csv', 'pathogen', 'n_tested', 'place'),
         'vector': ('vectorborne_studies_v0.1.csv', 'vectorborne_results_v0.1.csv', 'pathogen', 'n_tested', 'place'),
+        'encephalitis': ('encephalitis_studies_v0.1.csv', 'encephalitis_results_v0.1.csv', 'pathogen', 'n_tested', 'place'),
+        'zoonotic': ('zoonotic_studies_v0.1.csv', 'zoonotic_results_v0.1.csv', 'pathogen', 'n_tested', 'place'),
+        'vaccinepreventable': ('vaccinepreventable_studies_v0.1.csv', 'vaccinepreventable_results_v0.1.csv', 'pathogen', 'n_tested', 'place'),
+        'respiratory': ('respiratory_studies_v0.1.csv', 'respiratory_results_v0.1.csv', 'pathogen', 'n_tested', 'place'),
+        'entericfever': ('entericfever_studies_v0.1.csv', 'entericfever_results_v0.1.csv', 'pathogen', 'n_tested', 'place'),
     }
     for key, (sf, rf, pcol, ncol, placecol) in specs.items():
         if not os.path.exists(os.path.join(IN, sf)):

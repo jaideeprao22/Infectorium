@@ -41,6 +41,10 @@
   "37916114": {
    "exclude": "retracted (the Crossref record of the DOI is marked retracted)",
    "note": ""
+  },
+  "25205888": {
+   "exclude": "retracted (the Crossref record of the DOI is marked retracted)",
+   "note": ""
   }
  },
  "repeat_cohorts": {
@@ -50,6 +54,9 @@
   "40196062": "repeats PMID 38741833",
   "39456035": "repeats PMID 32943065",
   "42128538": "repeats PMID 41662429",
-  "21868185": "repeats PMID 18086624"
+  "21868185": "repeats PMID 18086624",
+  "27293364": "repeats PMID 25027089",
+  "41646573": "repeats PMID 41552196",
+  "36387692": "repeats PMID 35098787"
  }
 }
