@@ -1,0 +1,743 @@
+study_id,pathogen,pathogen_group,subgroup,test,n_positive,n_tested,pct,count_basis,note
+SEI-001,other_cause,other,,,191,1970,9.7,reported count,fungi
+SEI-001,candida,organism,,,126,191,66.0,derived from reported %,"share of positives typed, typed, C. tropicalis, largest of several results given for this cause; others: typed, C. albicans"
+SEI-002,salmonella_typhi,organism,,,32,140,22.9,reported count,share of positives typed
+SEI-003,any_pathogen,summary,,,20,46,44.0,derived from reported %,infective endocarditis
+SEI-004,salmonella_typhi,bacterium,,,336,1454,23.1,reported count,positives among all patients tested
+SEI-005,any_pathogen,summary,,,35,119,29.4,reported count,"episodes of febrile neutropenia, country not stated"
+SEI-006,candida,organism,,,20,65,30.8,reported count,share of positives typed
+SEI-007,any_pathogen,summary,,,1001,4368,22.9,reported count,
+SEI-007,klebsiella_other,organism,,,471,1001,47.1,reported count,"share of positives typed, typed, Klebsiella"
+SEI-007,salmonella_typhi,organism,,,162,1001,16.2,reported count,"share of positives typed, typed, Salmonella sp."
+SEI-007,pseudomonas,organism,,,80,1001,8.0,reported count,"share of positives typed, typed"
+SEI-007,s_aureus,organism,,,76,1001,7.6,reported count,"share of positives typed, typed"
+SEI-008,other_cause,other,,,74,124,59.7,reported count,"leptospirosis, culture or MAT"
+SEI-009,any_pathogen,summary,,,770,1828,42.1,reported count,
+SEI-009,mixed_infection,summary,,,52,770,6.8,reported count,typed
+SEI-009,klebsiella_other,organism,,,278,823,33.8,derived from reported %,"share of positives typed, typed, Klebsiella"
+SEI-009,enterobacter,organism,,,62,823,7.5,derived from reported %,"share of positives typed, typed"
+SEI-009,other_bacteria,organism,,,40,823,4.9,approximate: derived from a rounded %,"share of positives typed, Alcaligenes faecalis, typed"
+SEI-009,e_coli,organism,,,38,823,4.6,derived from reported %,"share of positives typed, typed"
+SEI-009,s_aureus,organism,,,201,823,24.4,derived from reported %,"share of positives typed, typed"
+SEI-009,cons,organism,,,65,823,7.9,derived from reported %,"share of positives typed, typed"
+SEI-010,any_pathogen,summary,,,144,454,31.7,reported count,
+SEI-010,candida,organism,,,50,144,34.7,reported count (denominator: the study's positive patients),share of positives typed
+SEI-011,any_pathogen,summary,,,48,120,40.0,reported count,
+SEI-011,enterobacter,organism,,,19,48,39.5,derived from reported %,"share of positives typed, typed, E. cloacae"
+SEI-011,k_pneumoniae,organism,,,11,48,23.2,derived from reported %,"share of positives typed, typed"
+SEI-011,e_coli,organism,,,6,48,11.6,approximate: derived from a rounded %,"share of positives typed, typed"
+SEI-011,acinetobacter,organism,,,3,48,6.9,approximate: derived from a rounded %,"share of positives typed, typed"
+SEI-011,citrobacter,organism,,,2,48,4.6,derived from reported %,"share of positives typed, typed"
+SEI-011,proteus,organism,,,1,48,2.3,derived from reported %,"share of positives typed, typed"
+SEI-012,any_pathogen,summary,,,346,728,47.5,reported count,
+SEI-012,klebsiella_other,organism,,,85,346,24.5,derived from reported %,"share of positives typed, typed, Klebsiella spp."
+SEI-012,enterobacter,organism,,,79,346,22.8,derived from reported %,"share of positives typed, typed"
+SEI-012,cons,organism,,,57,346,16.5,derived from reported %,"share of positives typed, typed"
+SEI-012,s_aureus,organism,,,48,346,14.0,approximate: derived from a rounded %,"share of positives typed, typed"
+SEI-013,candida,bacterium,,,21,4871,0.4,reported count,positives among all patients tested
+SEI-014,salmonella_typhi,bacterium,,,157,1296,12.1,reported count,positives among all patients tested
+SEI-015,any_pathogen,summary,,,588,3064,19.2,reported count,
+SEI-015,s_aureus,organism,,,206,588,35.0,derived from reported %,"share of positives typed, typed"
+SEI-016,any_pathogen,summary,,,1071,7157,15.0,reported count,
+SEI-016,k_pneumoniae,organism,,,246,1071,23.0,approximate: derived from a rounded %,"share of positives typed, typed"
+SEI-016,e_coli,organism,,,150,1071,14.0,derived from reported %,"share of positives typed, typed"
+SEI-016,acinetobacter,organism,,,96,1071,9.0,approximate: derived from a rounded %,"share of positives typed, typed"
+SEI-016,salmonella_typhi,organism,,,58,1071,5.4,derived from reported %,"share of positives typed, typed"
+SEI-016,s_aureus,organism,,,96,1071,9.0,approximate: derived from a rounded %,"share of positives typed, typed"
+SEI-016,cons,organism,,,96,1071,9.0,approximate: derived from a rounded %,"share of positives typed, typed"
+SEI-016,enterococcus,organism,,,50,1071,4.7,approximate: derived from a rounded %,"share of positives typed, typed"
+SEI-017,other_bacteria,organism,,,5,22,22.7,reported count,"share of positives typed, Brucella"
+SEI-018,any_pathogen,summary,,,567,5704,9.9,reported count,"qualifying samples, meaning unclear"
+SEI-018,pseudomonas,organism,,,112,567,19.75,derived from reported %,"share of positives typed, typed"
+SEI-018,e_coli,organism,,,86,567,15.17,derived from reported %,"share of positives typed, typed"
+SEI-018,k_pneumoniae,organism,,,85,567,14.99,derived from reported %,"share of positives typed, typed"
+SEI-018,salmonella_typhi,organism,,,73,567,12.87,derived from reported %,"share of positives typed, typed"
+SEI-018,s_aureus,organism,,,79,567,13.86,approximate: derived from a rounded %,"share of positives typed, typed"
+SEI-018,enterococcus,organism,,,13,567,2.35,approximate: derived from a rounded %,"share of positives typed, typed"
+SEI-019,any_pathogen,summary,,,125,632,19.8,reported count,
+SEI-019,k_pneumoniae,organism,,,42,125,34.0,approximate: derived from a rounded %,"share of positives typed, typed"
+SEI-019,e_coli,organism,,,21,125,17.0,derived from reported %,"share of positives typed, typed"
+SEI-019,acinetobacter,organism,,,11,125,9.0,derived from reported %,"share of positives typed, typed"
+SEI-019,enterobacter,organism,,,2,125,2.0,approximate: derived from a rounded %,"share of positives typed, typed"
+SEI-019,cons,organism,,,14,125,11.0,derived from reported %,"share of positives typed, typed"
+SEI-019,enterococcus,organism,,,6,125,5.0,derived from reported %,"share of positives typed, typed"
+SEI-019,s_aureus,organism,,,5,125,4.0,derived from reported %,"share of positives typed, typed"
+SEI-019,candida,organism,,,22,125,18.0,approximate: derived from a rounded %,"share of positives typed, typed"
+SEI-020,salmonella_typhi,bacterium,,,56,673,8.3,reported count,positives among all patients tested
+SEI-020,other_bacteria,bacterium,,,5,673,0.7,reported count,"positives among all patients tested, S. Paratyphi A"
+SEI-021,salmonella_typhi,bacterium,,,178,1458,12.2,reported count,positives among all patients tested
+SEI-022,any_pathogen,summary,,,86,285,30.2,reported count,"primary BSI surveillance cohort, not a suspected-sepsis group"
+SEI-022,k_pneumoniae,organism,,,21,116,18.1,reported count,"share of positives typed, typed, episodes"
+SEI-022,s_aureus,organism,,,18,116,15.5,reported count,"share of positives typed, typed, episodes"
+SEI-023,klebsiella_other,bacterium,,,100,2995,3.3,reported count,"positives among all patients tested, Klebsiella spp"
+SEI-024,any_pathogen,summary,,,41,220,18.7,derived from reported %,samples from 107 patients
+SEI-025,salmonella_typhi,bacterium,suspected typhoid,nested PCR blood,43,52,82.7,derived from reported %,"positives among all patients tested, largest of separate test counts (blood culture, nested PCR blood); combined count not given"
+SEI-026,other_bacteria,organism,HIV-positive with positive non-blood samples,,9,20,45.0,reported count,"share of positives typed, mycobacteria"
+SEI-026,other_bacteria,organism,HIV-positive with negative non-blood samples,,7,32,21.9,reported count,"share of positives typed, mycobacteria"
+SEI-026,other_bacteria,organism,HIV-negative,,3,27,11.1,derived from reported %,"share of positives typed, mycobacteria"
+SEI-027,salmonella_typhi,bacterium,,,431,25953,1.7,reported count,positives among all patients tested
+SEI-027,other_bacteria,bacterium,,,198,25953,0.8,reported count,"positives among all patients tested, Salmonella Paratyphi A"
+SEI-028,any_pathogen,summary,,,115,243,47.3,reported count,
+SEI-028,other_bacteria,organism,,,84,115,73.0,reported count,"share of positives typed, gram negative rods, typed"
+SEI-029,other_bacteria,bacterium,,,8,80,10.0,reported count,"positives among all patients tested, Brucella melitensis"
+SEI-030,other_bacteria,organism,,blood culture,,,10.4,percentage only,"share of positives typed, Neisseria meningitidis, denominator unclear: 380 suspected or 55 confirmed/probable"
+SEI-031,any_pathogen,summary,,0-hour universal primer PCR,57,242,23.6,reported count,"largest of separate test counts (blood culture, 0-hour universal primer PCR); combined count not given"
+SEI-032,any_pathogen,summary,,,15,50,30.0,reported count,episodes of febrile neutropenia
+SEI-033,any_pathogen,summary,,,42,79,53.2,reported count,"microbiologically documented cause, blood and other specimens, country not stated"
+SEI-034,any_pathogen,summary,,,49,103,47.5,derived from reported %,"causative pathogen identified, specimen not stated"
+SEI-034,no_pathogen,summary,,,54,103,52.4,reported count,group III culture negative sepsis
+SEI-035,any_pathogen,summary,,,296,2247,13.2,reported count,
+SEI-035,klebsiella_other,organism,,,84,296,28.4,reported count,"share of positives typed, typed, Klebsiella species"
+SEI-036,candida,organism,,,,,8.1,percentage only,share of positives typed
+SEI-037,any_pathogen,summary,,,28,125,22.4,reported count,country not stated
+SEI-038,other_bacteria,organism,,nested PCR buffy coat,,,6.8,percentage only,"share of positives typed, Mycobacterium tuberculosis, largest of separate test counts (automated blood culture, nested PCR buffy coat); combined count not given"
+SEI-039,other_bacteria,bacterium,,,31,92,33.7,reported count,"positives among all patients tested, Brucella, culture-confirmed, country not stated"
+SEI-040,any_pathogen,summary,,,42,79,53.2,reported count,"microbiologically documented, relevant specimens not only blood"
+SEI-041,k_pneumoniae,bacterium,,,14,80,17.5,reported count,positives among all patients tested
+SEI-042,other_cause,other,,,189,398,47.5,derived from reported %,scrub typhus
+SEI-042,other_cause,other,,,68,398,17.1,derived from reported %,malaria
+SEI-042,salmonella_typhi,organism,,,,,8.0,percentage only,"share of positives typed, enteric fever diagnosis, method not separated"
+SEI-042,other_cause,other,,,28,398,7.0,derived from reported %,dengue
+SEI-042,other_cause,other,,,12,398,3.0,derived from reported %,leptospirosis
+SEI-042,other_cause,other,,,7,398,1.8,derived from reported %,spotted fever rickettsiosis
+SEI-042,other_cause,other,,,1,398,0.3,derived from reported %,Hantavirus
+SEI-043,any_pathogen,summary,,,106,851,12.5,reported count,country not stated
+SEI-044,salmonella_typhi,organism,,,,,27.3,percentage only,"share of positives typed, blood culture, suspected typhoid, denominator and country not stated"
+SEI-045,any_pathogen,summary,,,81,185,43.8,reported count,
+SEI-045,mixed_infection,summary,,,1,185,0.5,reported count,
+SEI-045,s_aureus,organism,,,41,81,50.6,reported count,"share of positives typed, typed, strains"
+SEI-046,any_pathogen,summary,,,593,1994,29.7,reported count,isolates
+SEI-046,pseudomonas,organism,,,286,593,48.2,derived from reported %,"share of positives typed, typed"
+SEI-047,any_pathogen,summary,outborn babies admitted to NICU,,,,8.3,percentage only,n not stated
+SEI-048,any_pathogen,summary,,,50,120,41.7,reported count,
+SEI-048,k_pneumoniae,organism,,,33,50,66.0,derived from reported %,"share of positives typed, typed"
+SEI-048,cons,organism,,,6,50,12.0,derived from reported %,"share of positives typed, typed"
+SEI-049,other_bacteria,bacterium,,,252,1738,14.5,reported count,"positives among all patients tested, gram-negative bacilli isolates, isolates, not patients"
+SEI-049,klebsiella_other,organism,,,113,155,72.9,reported count,"share of positives typed, typed, Klebsiella species among tested GNB"
+SEI-049,e_coli,organism,,,21,155,13.5,reported count,"share of positives typed, typed"
+SEI-050,candida,organism,,,,,7.4,percentage only,share of positives typed
+SEI-051,any_pathogen,summary,,,80,363,22.0,derived from reported %,
+SEI-052,any_pathogen,summary,,,389,2182,17.8,reported count,
+SEI-052,cons,organism,,,160,389,41.1,reported count (denominator: the study's positive patients),share of positives typed
+SEI-052,pseudomonas,organism,,,76,229,33.2,derived from reported %,"share of positives typed, typed"
+SEI-052,klebsiella_other,organism,,,72,229,31.4,derived from reported %,"share of positives typed, typed, Klebsiella"
+SEI-052,acinetobacter,organism,,,33,229,14.4,derived from reported %,"share of positives typed, typed"
+SEI-052,s_aureus,organism,,,21,229,9.2,derived from reported %,"share of positives typed, typed"
+SEI-052,e_coli,organism,,,10,229,4.4,derived from reported %,"share of positives typed, typed"
+SEI-052,enterobacter,organism,,,5,229,2.2,derived from reported %,"share of positives typed, typed"
+SEI-052,citrobacter,organism,,,7,229,3.1,derived from reported %,"share of positives typed, typed"
+SEI-052,enterococcus,organism,,,5,229,2.2,derived from reported %,"share of positives typed, typed"
+SEI-053,salmonella_typhi,bacterium,,,47,450,10.4,reported count,"positives among all patients tested, blood culture and Enterocheck both positive, largest of several results given for this cause; others: blood culture positive, Enterocheck negative; total culture positive not stated, country not stated"
+SEI-054,any_pathogen,summary,PCT ≥10 ng/ml,,8,12,66.7,reported count,
+SEI-054,any_pathogen,summary,PCT 2-10 ng/ml,,4,7,57.1,reported count,
+SEI-055,s_aureus,organism,,,,,8.7,percentage only,share of positives typed
+SEI-055,candida,organism,,,,,2.9,percentage only,share of positives typed
+SEI-055,cons,organism,,,,,2.6,percentage only,share of positives typed
+SEI-055,pseudomonas,organism,,,,,0.4,percentage only,share of positives typed
+SEI-055,klebsiella_other,organism,,,,,0.3,percentage only,"share of positives typed, Klebsiella spp."
+SEI-055,e_coli,organism,,,,,0.1,percentage only,share of positives typed
+SEI-056,any_pathogen,summary,,,47,178,26.4,reported count,"blood culture, acute bacterial cholangitis"
+SEI-057,candida,bacterium,,,41,91,45.1,reported count,"positives among all patients tested, breakdown also given: Candida albicans, typed, isolates; Candida tropicalis, typed, isolates; Candida glabrata, typed, isolates"
+SEI-058,any_pathogen,summary,,,168,186,90.3,reported count,"strains, not patients"
+SEI-058,cons,organism,,,,,63.5,percentage only,"share of positives typed, typed, of Gram-positive isolates"
+SEI-058,s_aureus,organism,,,,,23.1,percentage only,"share of positives typed, typed, of Gram-positive isolates"
+SEI-058,enterococcus,organism,,,,,5.8,percentage only,"share of positives typed, typed, of Gram-positive isolates"
+SEI-058,streptococcus,organism,,,,,5.8,percentage only,"share of positives typed, alpha-haemolytic, typed, of Gram-positive isolates"
+SEI-058,acinetobacter,organism,,,,,31.0,percentage only,"share of positives typed, typed, of Gram-negative isolates"
+SEI-058,salmonella_typhi,organism,,,,,24.1,percentage only,"share of positives typed, typed, of Gram-negative isolates"
+SEI-058,e_coli,organism,,,,,23.3,percentage only,"share of positives typed, typed, of Gram-negative isolates"
+SEI-058,pseudomonas,organism,,,,,13.8,percentage only,"share of positives typed, typed, of Gram-negative isolates"
+SEI-059,any_pathogen,summary,,,10,26,38.5,derived from reported %,
+SEI-060,any_pathogen,summary,,,52,200,26.0,derived from reported %,"bacteremia, episodes of high-risk febrile neutropenia"
+SEI-061,any_pathogen,summary,,,13,34,38.2,reported count,
+SEI-061,e_coli,organism,,,,,41.2,percentage only,"share of positives typed, unclear base"
+SEI-062,any_pathogen,summary,,,100,216,46.3,reported count,
+SEI-062,other_bacteria,organism,,,58,100,58.0,reported count,"share of positives typed, Gram-negative, typed"
+SEI-062,candida,organism,,,,,40.0,percentage only,"share of positives typed, yeast, typed, of infections"
+SEI-063,any_pathogen,summary,paired blood culture,,350,2553,13.7,reported count,
+SEI-063,any_pathogen,summary,single blood culture,,200,4350,4.6,reported count,
+SEI-063,contaminant,summary,paired blood culture,,83,2553,3.3,reported count,
+SEI-063,contaminant,summary,single blood culture,,47,4350,1.1,reported count,
+SEI-064,salmonella_typhi,bacterium,,,85,9053,0.9,reported count,positives among all patients tested
+SEI-064,other_bacteria,bacterium,,,16,9053,0.2,reported count,"positives among all patients tested, Salmonella Paratyphi A"
+SEI-064,other_bacteria,bacterium,,,2,9053,0.0,reported count,"positives among all patients tested, Salmonella Paratyphi B"
+SEI-064,other_bacteria,bacterium,,,103,9053,1.1,reported count,"positives among all patients tested, Salmonella, all"
+SEI-065,any_pathogen,summary,,,35,200,17.5,derived from reported %,
+SEI-066,pseudomonas,bacterium,,,11,96,11.5,reported count,"positives among all patients tested, early signs"
+SEI-066,s_aureus,bacterium,,,11,96,11.5,reported count,"positives among all patients tested, late signs"
+SEI-067,any_pathogen,summary,,,60,190,31.6,reported count,
+SEI-067,other_bacteria,organism,,,31,60,51.7,reported count (denominator: the study's positive patients),"share of positives typed, Gram-negative"
+SEI-067,other_bacteria,organism,,,27,60,45.0,reported count (denominator: the study's positive patients),"share of positives typed, Gram-positive"
+SEI-067,candida,organism,,,2,60,3.3,reported count (denominator: the study's positive patients),share of positives typed
+SEI-068,any_pathogen,summary,,,24,60,40.0,reported count,country not stated
+SEI-069,any_pathogen,summary,,,131,311,42.1,reported count,"organisms isolated, not cultures"
+SEI-069,s_aureus,organism,,,68,131,51.9,reported count (denominator: the study's positive patients),share of positives typed
+SEI-069,cons,organism,,,30,131,22.9,reported count (denominator: the study's positive patients),share of positives typed
+SEI-069,k_pneumoniae,organism,,,10,131,7.6,reported count (denominator: the study's positive patients),share of positives typed
+SEI-069,acinetobacter,organism,,,9,131,6.9,reported count (denominator: the study's positive patients),share of positives typed
+SEI-069,e_coli,organism,,,5,131,3.8,reported count (denominator: the study's positive patients),share of positives typed
+SEI-069,enterobacter,organism,,,4,131,3.1,reported count (denominator: the study's positive patients),share of positives typed
+SEI-069,citrobacter,organism,,,2,131,1.5,reported count (denominator: the study's positive patients),share of positives typed
+SEI-069,pseudomonas,organism,,,2,131,1.5,reported count (denominator: the study's positive patients),share of positives typed
+SEI-069,candida,organism,,,1,131,0.8,reported count (denominator: the study's positive patients),share of positives typed
+SEI-070,acinetobacter,organism,,,,,9.18,percentage only,share of positives typed
+SEI-071,any_pathogen,summary,,,256,3371,7.6,reported count,
+SEI-072,any_pathogen,summary,,,1961,10509,18.7,reported count,"samples, largest of several results given for this cause; others: patients"
+SEI-072,other_or_unlisted,other,,,374,2938,12.7,reported count,"s_aureus or cons, patients"
+SEI-072,other_or_unlisted,other,,,469,10509,4.5,reported count,"s_aureus or cons, samples"
+SEI-073,any_pathogen,summary,,,468,4651,10.1,reported count,
+SEI-073,other_bacteria,organism,,,441,468,94.2,reported count (denominator: the study's positive patients),"share of positives typed, aerobic bacterial pathogens"
+SEI-073,candida,organism,,,27,468,5.8,reported count (denominator: the study's positive patients),share of positives typed
+SEI-074,salmonella_typhi,organism,,,257,302,85.1,reported count,"share of positives typed, typed"
+SEI-074,other_bacteria,organism,,,45,302,14.9,reported count,"share of positives typed, Salmonella Paratyphi A, typed"
+SEI-075,any_pathogen,summary,,,41,61,67.2,reported count,definite infective endocarditis
+SEI-076,any_pathogen,summary,,,131,683,19.2,derived from reported %,
+SEI-077,any_pathogen,summary,,,137,364,37.6,reported count,
+SEI-077,s_aureus,organism,,,51,137,37.22,derived from reported %,"share of positives typed, typed"
+SEI-077,k_pneumoniae,organism,,,37,137,27.01,derived from reported %,"share of positives typed, typed"
+SEI-077,e_coli,organism,,,27,137,19.7,derived from reported %,"share of positives typed, typed"
+SEI-078,any_pathogen,summary,,,32,128,25.0,reported count,
+SEI-078,klebsiella_other,organism,,,,,43.75,percentage only,"share of positives typed, Klebsiella species, typed, of isolates"
+SEI-078,s_aureus,organism,,,,,18.75,percentage only,"share of positives typed, typed, of isolates"
+SEI-079,any_pathogen,summary,,,17,50,34.0,derived from reported %,
+SEI-080,any_pathogen,summary,,,186,1402,13.3,reported count,
+SEI-080,other_bacteria,organism,,,44,186,23.7,reported count,"share of positives typed, non-fermenting Gram-negative bacilli, typed"
+SEI-080,acinetobacter,organism,,,30,186,16.1,reported count,"share of positives typed, typed"
+SEI-081,any_pathogen,summary,,,2846,22491,12.7,reported count,
+SEI-082,other_bacteria,organism,,lysis concentration,,,43.1,percentage only,"share of positives typed, Brucella, largest of separate test counts (conventional culture, lysis concentration, clot culture); combined count not given"
+SEI-083,any_pathogen,summary,,,132,1440,9.2,approximate: derived from a rounded %,
+SEI-083,other_bacteria,organism,,,,,58.3,percentage only,"share of positives typed, Gram-positive, typed"
+SEI-083,other_bacteria,organism,,,,,40.2,percentage only,"share of positives typed, Gram-negative, typed"
+SEI-083,candida,organism,,,,,1.5,percentage only,"share of positives typed, fungal isolates, typed"
+SEI-084,other_bacteria,bacterium,,,94,460,20.4,reported count,"positives among all patients tested, Gram positive cocci in clusters"
+SEI-084,s_aureus,organism,,,40,94,42.5,derived from reported %,"share of positives typed, typed"
+SEI-084,cons,organism,,,34,94,36.2,derived from reported %,"share of positives typed, Staphylococcus epidermidis, typed, largest of several results given for this cause; others: Staphylococcus haemolyticus, typed; Staphylococcus cohnii, typed"
+SEI-085,any_pathogen,summary,,,110,182,60.4,reported count,
+SEI-085,k_pneumoniae,organism,,,31,110,28.2,reported count,"share of positives typed, typed"
+SEI-085,s_aureus,organism,,,30,110,27.3,reported count,"share of positives typed, typed"
+SEI-086,any_pathogen,summary,,,60,829,7.2,reported count,846 blood samples
+SEI-086,other_bacteria,organism,,,20,60,33.0,derived from reported %,"share of positives typed, typed"
+SEI-086,k_pneumoniae,organism,,,12,60,20.0,derived from reported %,"share of positives typed, typed"
+SEI-086,e_coli,organism,,,8,60,13.0,derived from reported %,"share of positives typed, typed"
+SEI-086,acinetobacter,organism,,,8,60,13.0,derived from reported %,"share of positives typed, typed"
+SEI-086,enterococcus,organism,,,7,60,12.0,derived from reported %,"share of positives typed, typed"
+SEI-086,pseudomonas,organism,,,2,60,3.0,derived from reported %,"share of positives typed, typed"
+SEI-086,proteus,organism,,,1,60,2.0,derived from reported %,"share of positives typed, typed"
+SEI-086,citrobacter,organism,,,1,60,2.0,derived from reported %,"share of positives typed, typed"
+SEI-087,any_pathogen,summary,,,68,111,61.3,reported count,episodes of definite infective endocarditis
+SEI-087,streptococcus,organism,,,34,68,50.0,reported count (denominator: the study's positive patients),"share of positives typed, unnamed"
+SEI-087,other_bacteria,organism,,,11,68,16.2,reported count (denominator: the study's positive patients),share of positives typed
+SEI-088,any_pathogen,summary,,,82,1045,7.8,reported count,"blood cultures, pediatric cancer patients"
+SEI-088,other_bacteria,organism,,,50,82,61.0,reported count,"share of positives typed, Gram-negative, typed"
+SEI-089,any_pathogen,summary,,,27,412,6.6,reported count,"blood cultures, febrile neutropenia"
+SEI-089,other_bacteria,organism,,,25,27,92.0,derived from reported %,"share of positives typed, Gram-negative, typed"
+SEI-090,other_bacteria,organism,,,,,20.0,percentage only,"share of positives typed, Gram-positive, febrile episodes"
+SEI-090,other_bacteria,organism,,,,,6.4,percentage only,"share of positives typed, Gram-negative"
+SEI-090,other_cause,other,,,5,171,3.0,derived from reported %,fungal sepsis
+SEI-091,any_pathogen,summary,,,11,75,14.7,derived from reported %,"FN episodes, bloodstream infection"
+SEI-091,other_bacteria,organism,,,,,56.25,percentage only,"share of positives typed, Gram-negative, typed, share of isolates"
+SEI-092,any_pathogen,summary,,,70,388,18.0,derived from reported %,FN episodes
+SEI-092,other_bacteria,organism,,,,,72.0,percentage only,"share of positives typed, Gram-negative, typed, share of positives"
+SEI-093,any_pathogen,summary,,,9,91,9.9,reported count,"FN episodes, 67 patients"
+SEI-093,other_bacteria,organism,,,6,9,66.7,derived from reported %,"share of positives typed, Gram-negative, typed"
+SEI-094,any_pathogen,summary,,,59,178,33.1,reported count,"FN episodes, any culture source, mostly peripheral blood"
+SEI-095,any_pathogen,summary,,,23,44,52.0,derived from reported %,definite infective endocarditis patients
+SEI-096,any_pathogen,summary,,,12,136,8.8,reported count,cultures
+SEI-096,any_pathogen,summary,at admission,,,,13.8,percentage only,blood stream infections
+SEI-097,any_pathogen,summary,SPC nil,,4,10,40.0,reported count,relevant culture not necessarily blood
+SEI-097,any_pathogen,summary,SPC mild,,3,17,17.6,reported count,
+SEI-097,any_pathogen,summary,SPC moderate,,0,11,0.0,reported count,
+SEI-097,any_pathogen,summary,SPC severe,,1,5,20.0,reported count,
+SEI-098,any_pathogen,summary,,,25,115,21.7,reported count,"CVC-BSI, patients with CVC in situ, not selected for sepsis"
+SEI-099,k_pneumoniae,bacterium,,,24,318,7.5,reported count,positives among all patients tested
+SEI-100,any_pathogen,summary,,,41,70,58.6,reported count,
+SEI-100,klebsiella_other,organism,,,28,41,68.3,reported count,"share of positives typed, typed, Klebsiella species"
+SEI-100,e_coli,organism,,,4,41,9.8,reported count,"share of positives typed, typed"
+SEI-100,pseudomonas,organism,,,3,41,7.3,reported count,"share of positives typed, typed"
+SEI-100,proteus,organism,,,2,41,4.9,reported count,"share of positives typed, typed"
+SEI-100,cons,organism,,,4,41,9.8,reported count,"share of positives typed, typed"
+SEI-101,any_pathogen,summary,,,48,180,26.7,reported count,
+SEI-101,k_pneumoniae,organism,,,17,48,35.4,derived from reported %,"share of positives typed, typed"
+SEI-101,s_aureus,organism,,,11,48,22.9,derived from reported %,"share of positives typed, typed"
+SEI-102,candida,bacterium,,,15,150,10.0,reported count,"positives among all patients tested, screened for candidemia only, largest of several results given for this cause; others: typed"
+SEI-103,acinetobacter,bacterium,,,90,1418,6.3,reported count,"positives among all patients tested, NICU blood samples"
+SEI-104,candida,organism,,,,,7.25,percentage only,share of positives typed
+SEI-105,any_pathogen,summary,,,49,2345,2.1,reported count,"blood culture, community acquired pneumonia cohort"
+SEI-105,s_aureus,organism,,,15,49,30.6,derived from reported %,"share of positives typed, typed"
+SEI-105,s_pneumoniae,organism,,,10,49,20.4,derived from reported %,"share of positives typed, typed"
+SEI-105,k_pneumoniae,organism,,,6,49,12.2,derived from reported %,"share of positives typed, typed"
+SEI-106,candida,bacterium,,,62,108,57.4,reported count,"positives among all patients tested, breakdown also given: typed; typed; typed"
+SEI-107,other_cause,other,,,262,2547,10.3,approximate: derived from a rounded %,bacterial sepsis
+SEI-107,salmonella_typhi,organism,,,,,16.5,percentage only,"share of positives typed, enteric fever"
+SEI-107,other_cause,other,,,956,2547,37.54,derived from reported %,dengue
+SEI-107,other_cause,other,,,367,2547,14.42,derived from reported %,scrub typhus
+SEI-107,other_cause,other,,,173,2547,6.8,derived from reported %,malaria
+SEI-107,mixed_infection,summary,,,48,2547,1.9,reported count,
+SEI-107,no_pathogen,summary,,,280,2547,11.0,derived from reported %,
+SEI-108,any_pathogen,summary,,,1530,11133,13.7,reported count,
+SEI-108,e_coli,organism,,,108,1530,7.1,reported count (denominator: the study's positive patients),share of positives typed
+SEI-109,any_pathogen,summary,,,189,450,42.0,derived from reported %,
+SEI-109,s_aureus,organism,,,,,40.0,percentage only,"share of positives typed, typed, share of isolates"
+SEI-109,cons,organism,,,,,16.0,percentage only,"share of positives typed, typed, share of isolates"
+SEI-109,other_bacteria,organism,,,,,15.0,percentage only,"share of positives typed, non-fermenters, typed, share of isolates"
+SEI-109,k_pneumoniae,organism,,,,,10.0,percentage only,"share of positives typed, typed, share of isolates"
+SEI-110,any_pathogen,summary,,,322,850,37.9,reported count,
+SEI-110,cons,organism,,,56,322,17.43,derived from reported %,"share of positives typed, typed"
+SEI-110,klebsiella_other,organism,,,52,322,16.11,derived from reported %,"share of positives typed, typed, Klebsiella spp"
+SEI-111,any_pathogen,summary,,16S rRNA PCR,55,97,56.7,reported count,"largest of separate test counts (BacT/Alert culture, 16S rRNA PCR); combined count not given"
+SEI-111,klebsiella_other,organism,,PCR-RFLP,5,55,9.1,reported count (denominator: the study's positive patients),"share of positives typed, largest of separate test counts (culture, PCR-RFLP); combined count not given"
+SEI-111,acinetobacter,organism,,PCR-RFLP,8,55,14.5,reported count (denominator: the study's positive patients),"share of positives typed, largest of separate test counts (culture, PCR-RFLP); combined count not given"
+SEI-112,other_bacteria,bacterium,,,18,102,17.6,reported count,"positives among all patients tested, Brucella melitensis"
+SEI-113,other_bacteria,bacterium,,,167,1488,11.2,reported count,"positives among all patients tested, Salmonella spp"
+SEI-113,other_bacteria,organism,,,140,167,83.8,derived from reported %,"share of positives typed, Salmonella Paratyphi A, typed"
+SEI-113,salmonella_typhi,organism,,,28,167,16.6,derived from reported %,"share of positives typed, typed"
+SEI-114,any_pathogen,summary,,,18695,135268,13.8,reported count,
+SEI-115,any_pathogen,summary,,,1378,12464,11.1,reported count,
+SEI-115,candida,organism,,,100,1378,7.3,reported count,"share of positives typed, typed, note: country not stated"
+SEI-116,any_pathogen,summary,,,1027,8413,12.2,reported count,
+SEI-116,salmonella_typhi,organism,,,38,1027,3.7,reported count (denominator: the study's positive patients),share of positives typed
+SEI-116,other_bacteria,organism,,,1,1027,0.1,reported count (denominator: the study's positive patients),"share of positives typed, Salmonella paratyphi B"
+SEI-117,any_pathogen,summary,,,16,100,16.0,reported count,"note: all NNICU patients, not a sepsis group"
+SEI-118,any_pathogen,summary,,,19,127,15.0,reported count,"note: haemodialysis patients, blood culture only on suspicion, 20.7% stated"
+SEI-118,pseudomonas,organism,,,,,38.8,percentage only,"share of positives typed, typed"
+SEI-119,candida,bacterium,,,100,1376,7.3,reported count,positives among all patients tested
+SEI-120,any_pathogen,summary,,,49,75,65.3,reported count,"note: aetiology established, not blood culture specific"
+SEI-120,other_cause,other,,,22,75,29.3,derived from reported %,dengue
+SEI-120,other_cause,other,,,17,75,22.7,derived from reported %,leptospirosis
+SEI-121,any_pathogen,summary,,,137,887,15.4,reported count,"note: isolates among blood cultures, febrile neutropenia"
+SEI-122,any_pathogen,summary,,,15,50,30.0,reported count,
+SEI-122,cons,organism,,,10,15,66.7,reported count,"share of positives typed, typed"
+SEI-123,any_pathogen,summary,,BACTEC 9050,267,835,32.0,derived from reported %,"note: 835 paired specimens incl. 38 nonblood, largest of separate test counts (BACTEC 9050, conventional culture); combined count not given"
+SEI-123,contaminant,summary,,BACTEC 9050,12,835,1.4,reported count,"largest of separate test counts (BACTEC 9050, conventional culture); combined count not given"
+SEI-124,any_pathogen,summary,,blood culture,16,163,9.8,reported count,suspected enteric fever
+SEI-125,any_pathogen,summary,,,53,170,31.2,reported count,
+SEI-126,salmonella_typhi,bacterium,,Widal,10,13,76.9,reported count,"positives among all patients tested, largest of separate test counts (blood culture, Widal); combined count not given"
+SEI-127,any_pathogen,summary,,,52,217,24.0,reported count,"note: bacteremic episodes among patients, not patients tested"
+SEI-128,cons,bacterium,,,307,3503,8.8,reported count,"positives among all patients tested, note: country not stated"
+SEI-128,contaminant,summary,,,212,307,69.1,reported count,note: CoNS judged contaminants
+SEI-129,s_pneumoniae,bacterium,,,361,4377,8.2,reported count,"positives among all patients tested, note: blood and other normally sterile body fluids"
+SEI-130,s_pneumoniae,bacterium,,,40,120,33.3,reported count,"positives among all patients tested, note: various specimens, not blood only"
+SEI-131,any_pathogen,summary,,,221,475,46.5,reported count,"note: two cultures, separate test counts also given: first culture only"
+SEI-132,other_bacteria,bacterium,,,76,909,8.4,reported count,"positives among all patients tested, Burkholderia cepacia complex, note: outbreak"
+SEI-133,salmonella_typhi,bacterium,,,408,77713,0.5,reported count,positives among all patients tested
+SEI-133,other_bacteria,bacterium,,,73,77713,0.1,reported count,"positives among all patients tested, Salmonella Paratyphi A"
+SEI-134,any_pathogen,summary,induction febrile episodes,,25,52,48.1,reported count,
+SEI-134,any_pathogen,summary,consolidation febrile episodes,,12,47,25.5,reported count,
+SEI-135,any_pathogen,summary,,,124,1564,7.9,reported count,note: bacteraemia excluding contaminants
+SEI-135,other_bacteria,organism,,,43,124,35.0,approximate: derived from a rounded %,"share of positives typed, Salmonella typhi or paratyphi, typed"
+SEI-136,any_pathogen,summary,,,24,141,17.0,reported count,"specimen type unstated, pneumonia cohort"
+SEI-136,s_aureus,organism,,,12,24,50.0,reported count (denominator: the study's positive patients),share of positives typed
+SEI-136,s_pneumoniae,organism,,,9,24,37.5,reported count (denominator: the study's positive patients),share of positives typed
+SEI-137,any_pathogen,summary,,,68,191,35.6,reported count,infective endocarditis
+SEI-137,no_pathogen,summary,,,123,191,64.4,reported count,
+SEI-138,other_cause,other,,,365,456,80.0,reported count,any etiology established
+SEI-138,other_cause,other,,,105,456,23.0,reported count,dengue
+SEI-138,other_cause,other,,,83,456,18.2,reported count,scrub typhus
+SEI-138,other_cause,other,,,37,456,8.1,reported count,malaria
+SEI-138,other_bacteria,bacterium,,,32,456,7.0,reported count,"positives among all patients tested, bacterial sepsis"
+SEI-139,other_cause,other,,,127,270,47.0,reported count,scrub typhus
+SEI-139,other_cause,other,,,33,270,12.2,reported count,malaria
+SEI-139,other_cause,other,,,47,270,17.4,reported count,dengue
+SEI-139,salmonella_typhi,bacterium,,,12,270,4.4,reported count,"positives among all patients tested, enteric fever"
+SEI-139,other_cause,other,,,5,270,1.9,reported count,leptospirosis
+SEI-139,other_bacteria,bacterium,,,28,270,10.4,reported count,"positives among all patients tested, other infections"
+SEI-139,no_pathogen,summary,,,18,270,6.7,reported count,undiagnosed
+SEI-140,any_pathogen,summary,,,47,200,23.5,reported count,"preselected: BACTEC-positive bottles with no routine growth, typed"
+SEI-141,any_pathogen,summary,stool culture positive,,13,48,27.1,reported count,
+SEI-141,any_pathogen,summary,stool culture negative,,3,37,8.1,reported count,note: blood cultures sent when clinically indicated
+SEI-142,any_pathogen,summary,,,1452,3822,38.0,reported count,"all microbial cultures, not blood only; country not stated in abstract"
+SEI-143,any_pathogen,summary,paired cultures,,5810,49438,11.8,reported count,
+SEI-143,any_pathogen,summary,single cultures,,4552,63132,7.2,reported count,
+SEI-143,contaminant,summary,paired cultures,,439,49438,0.9,reported count,
+SEI-143,contaminant,summary,single cultures,,457,63132,0.7,reported count,
+SEI-144,any_pathogen,summary,,,9,75,12.0,reported count,"proven sepsis, culture positive"
+SEI-144,e_coli,organism,,,2,9,22.2,derived from reported %,"share of positives typed, typed"
+SEI-144,pseudomonas,organism,,,2,9,22.2,derived from reported %,"share of positives typed, typed"
+SEI-144,candida,organism,,,2,9,22.2,derived from reported %,"share of positives typed, candida albicans, typed"
+SEI-145,any_pathogen,summary,,,549,1725,31.8,reported count,"microbiological diagnosis, any specimen"
+SEI-145,other_bacteria,organism,,,68,549,12.4,reported count (denominator: the study's positive patients),"share of positives typed, bacteraemia"
+SEI-145,other_cause,other,adults,,188,970,19.4,reported count,dengue
+SEI-145,other_cause,other,adults,,74,970,7.6,reported count,malaria
+SEI-145,other_cause,other,adults,,15,970,1.5,reported count,chikungunya
+SEI-146,any_pathogen,summary,tooth extraction cases,,53,80,66.2,reported count,66.25%
+SEI-146,any_pathogen,summary,extraction with periodontitis,,27,34,79.4,derived from reported %,
+SEI-146,any_pathogen,summary,extraction without periodontitis,,26,46,56.5,derived from reported %,
+SEI-146,streptococcus,organism,IE cases,,15,40,37.5,reported count,"share of positives typed, viridans streptococci, typed"
+SEI-146,s_aureus,organism,IE cases,,9,40,22.5,reported count,"share of positives typed, staphylococci, typed"
+SEI-147,any_pathogen,summary,,,97,139,69.8,derived from reported %,infective endocarditis
+SEI-147,streptococcus,organism,,,,,30.9,percentage only,"share of positives typed, alpha-hemolytic streptococci"
+SEI-147,enterococcus,organism,,,,,12.9,percentage only,share of positives typed
+SEI-147,s_aureus,organism,,,,,10.8,percentage only,"share of positives typed, methicillin sensitive"
+SEI-148,other_bacteria,organism,,,,,12.1,percentage only,"share of positives typed, bacteremia, among 173 liver disease children"
+SEI-148,any_pathogen,summary,DCLD,,60,105,57.1,reported count,infections any site
+SEI-148,any_pathogen,summary,ALF,,27,68,39.7,reported count,infections any site
+SEI-149,any_pathogen,summary,,,14,217,6.5,derived from reported %,blood culture yield
+SEI-149,salmonella_typhi,organism,,,6,14,42.9,reported count (denominator: the study's positive patients),share of positives typed
+SEI-149,s_aureus,organism,,,5,14,35.7,reported count (denominator: the study's positive patients),share of positives typed
+SEI-149,other_cause,other,,,23,217,10.6,reported count,scrub typhus
+SEI-149,other_cause,other,,,14,217,6.5,reported count,malaria
+SEI-149,other_cause,other,,,13,217,6.0,reported count,viral hepatitis
+SEI-150,any_pathogen,summary,,,246,424,58.0,reported count,
+SEI-150,candida,organism,,,80,246,32.5,reported count,"share of positives typed, candidemia among culture positive, largest of several results given for this cause; others: C. tropicalis; C. krusei; C. parapsilosis; C. guilliermondii; C. dubliniensis"
+SEI-151,any_pathogen,summary,,,270,1895,14.2,reported count,
+SEI-151,contaminant,summary,,,31,1895,1.63,derived from reported %,
+SEI-151,other_bacteria,organism,,,,,60.37,percentage only,"share of positives typed, Gram-positive cocci, typed"
+SEI-151,other_bacteria,organism,,,,,36.29,percentage only,"share of positives typed, Gram-negative Bacilli, typed"
+SEI-151,candida,organism,,,,,3.33,percentage only,"share of positives typed, Yeasts, typed"
+SEI-152,any_pathogen,summary,,,60,498,12.0,reported count,
+SEI-152,burkholderia,organism,,,29,60,48.3,reported count,"share of positives typed, B. cepacia among positive cultures, typed"
+SEI-153,any_pathogen,summary,,,63,89,70.8,reported count,clinically suspected infective endocarditis
+SEI-153,streptococcus,organism,,,42,63,66.7,reported count,"share of positives typed, alpha-lytic streptococci, enterococci and rare gram positive cocci, typed"
+SEI-154,salmonella_typhi,bacterium,,,1418,267536,0.5,reported count,"positives among all patients tested, S. Typhi or S. Paratyphi combined"
+SEI-155,salmonella_typhi,bacterium,,,782,29184,2.7,reported count,"positives among all patients tested, S. Typhi, S. Paratyphi A and S. Paratyphi B isolates combined"
+SEI-156,any_pathogen,summary,,,117,250,46.8,reported count,
+SEI-156,no_pathogen,summary,,,133,250,53.2,reported count,
+SEI-156,mixed_infection,summary,,,11,250,4.4,reported count,
+SEI-156,candida,organism,,,34,117,29.1,reported count (denominator: the study's positive patients),share of positives typed
+SEI-156,other_bacteria,organism,,,28,117,23.9,reported count (denominator: the study's positive patients),"share of positives typed, Gram negative bacilli"
+SEI-156,other_bacteria,organism,,,11,117,9.4,reported count (denominator: the study's positive patients),"share of positives typed, Gram positive cocci"
+SEI-157,any_pathogen,summary,,,70,120,58.3,reported count,definite infective endocarditis cases
+SEI-157,no_pathogen,summary,,,50,120,41.7,reported count,
+SEI-157,streptococcus,organism,,,,,15.8,percentage only,"share of positives typed, Streptococcus sp, viridans group 13.3%"
+SEI-157,other_bacteria,organism,,,,,14.2,percentage only,"share of positives typed, Staphylococcus sp"
+SEI-157,enterococcus,organism,,,,,13.3,percentage only,share of positives typed
+SEI-158,any_pathogen,summary,cases,,19,41,46.3,reported count,
+SEI-159,any_pathogen,summary,culture-positive sepsis,,196,305,64.3,reported count,total includes 46 controls
+SEI-159,no_pathogen,summary,culture-negative sepsis,,76,305,24.9,reported count,
+SEI-160,salmonella_typhi,organism,,,19,43,44.2,reported count,"share of positives typed, S. paratyphi A bacteremia among enteric fever admissions"
+SEI-161,salmonella_typhi,bacterium,,,8,53,15.1,reported count,"positives among all patients tested, Typhidot IgM, largest of several results given for this cause; others: blood culture, 24 cases cultured"
+SEI-161,other_cause,other,,,6,53,11.3,reported count,leptospira IgM ELISA
+SEI-161,other_cause,other,,,5,53,9.4,reported count,scrub typhus IgM ELISA
+SEI-161,other_cause,other,,,2,53,3.8,reported count,dengue IgM
+SEI-162,acinetobacter,bacterium,,,49,357,13.7,reported count,"positives among all patients tested, breakdown also given: A. baumannii among Acinetobacter isolates, typed"
+SEI-163,any_pathogen,summary,SBP patients,,32,122,26.2,reported count,number blood-cultured unstated
+SEI-164,salmonella_typhi,bacterium,,,51,1430,3.6,reported count,"positives among all patients tested, typhoidal Salmonella incl. Paratyphi A; Typhi 70.5% and Paratyphi A 29.5% of isolates"
+SEI-165,any_pathogen,summary,,,100,166,60.2,reported count,
+SEI-165,salmonella_typhi,organism,,,78,100,78.0,reported count (denominator: the study's positive patients),share of positives typed
+SEI-165,other_bacteria,organism,,,22,100,22.0,reported count (denominator: the study's positive patients),"share of positives typed, Salmonella Paratyphi A"
+SEI-166,any_pathogen,summary,,,25,200,12.5,reported count,
+SEI-167,any_pathogen,summary,sepsis,PCR,36,62,58.1,reported count,"largest of separate test counts (automated culture, PCR); combined count not given"
+SEI-167,any_pathogen,summary,suspected BSI,PCR,6,16,37.5,reported count,"largest of separate test counts (automated culture, PCR); combined count not given"
+SEI-168,any_pathogen,summary,,,144,304,47.4,reported count,probable sepsis group not counted
+SEI-169,other_cause,other,,,13,38,34.2,reported count,"bacteremia, unit: febrile neutropenic episodes in severe aplastic anemia"
+SEI-170,other_cause,other,,,14,200,7.0,reported count,"rickettsial disease, routine fever diagnostics negative"
+SEI-170,other_cause,other,,,8,200,4.0,derived from reported %,spotted fever group
+SEI-170,other_cause,other,,,6,200,3.0,derived from reported %,typhus group
+SEI-171,any_pathogen,summary,,,5,30,16.7,derived from reported %,brain abscess patients
+SEI-172,salmonella_typhi,bacterium,,,66,1962,3.4,reported count,positives among all patients tested
+SEI-172,other_bacteria,bacterium,,,5,1962,0.3,reported count,"positives among all patients tested, Salmonella Paratyphi A"
+SEI-173,any_pathogen,summary,SBP patients,,32,122,26.2,reported count,number blood-cultured unstated
+SEI-174,any_pathogen,summary,,,1340,13091,10.2,reported count,
+SEI-174,cons,organism,,,394,1340,29.4,derived from reported %,"share of positives typed, typed"
+SEI-174,e_coli,organism,,,265,1340,19.8,approximate: derived from a rounded %,"share of positives typed, typed"
+SEI-174,klebsiella_other,organism,,,181,1340,13.5,derived from reported %,"share of positives typed, typed, Klebsiella species"
+SEI-174,other_bacteria,organism,,,126,1340,9.4,derived from reported %,"share of positives typed, typed, Salmonella species"
+SEI-174,s_aureus,organism,,,100,1340,7.5,approximate: derived from a rounded %,"share of positives typed, typed"
+SEI-175,any_pathogen,summary,,,658,5867,11.2,reported count,
+SEI-175,contaminant,summary,,,71,5867,1.21,derived from reported %,
+SEI-176,any_pathogen,summary,,,145,350,41.4,reported count,
+SEI-177,any_pathogen,summary,,,322,850,37.9,reported count,
+SEI-177,candida,organism,,,32,322,9.9,reported count (denominator: the study's positive patients),share of positives typed
+SEI-178,any_pathogen,summary,,,54,85,64.0,approximate: derived from a rounded %,culture specimen unstated
+SEI-179,any_pathogen,summary,,,107,898,11.9,reported count,
+SEI-179,k_pneumoniae,organism,,,27,107,25.2,derived from reported %,"share of positives typed, typed"
+SEI-179,cons,organism,,,25,107,23.3,derived from reported %,"share of positives typed, typed"
+SEI-180,any_pathogen,summary,,,202,887,22.8,reported count,country not stated
+SEI-181,any_pathogen,summary,,,30,112,26.8,reported count,diagnosed enteric fever cases
+SEI-181,salmonella_typhi,organism,,,30,30,100.0,reported count (denominator: the study's positive patients),share of positives typed
+SEI-182,any_pathogen,summary,,,24,53,45.3,reported count,country not stated
+SEI-183,any_pathogen,summary,,,122,208,58.5,approximate: derived from a rounded %,"blood and urine culture, hospitalized cirrhotics"
+SEI-184,any_pathogen,summary,,,15,158,9.5,reported count,COVID-19 patients
+SEI-185,burkholderia,bacterium,,,33,196,16.8,reported count,"positives among all patients tested, culture of blood, sputum/throat swab, urine and other samples"
+SEI-186,any_pathogen,summary,,,92,384,24.0,reported count,"cultures, blood and other sites"
+SEI-186,e_coli,organism,,,19,92,20.7,reported count,"share of positives typed, typed"
+SEI-186,cons,organism,,,27,92,29.3,reported count,"share of positives typed, typed"
+SEI-186,mixed_infection,summary,,,5,92,5.4,reported count,typed
+SEI-186,other_cause,other,,,6,92,6.5,reported count,"fungal, typed"
+SEI-187,any_pathogen,summary,,,367,373,98.4,reported count,"bacterial isolates among positive culture samples, 425 patients screened, specimen types unstated"
+SEI-187,k_pneumoniae,organism,,,73,367,19.9,derived from reported %,"share of positives typed, typed"
+SEI-187,acinetobacter,organism,,,72,367,19.6,derived from reported %,"share of positives typed, typed"
+SEI-187,e_coli,organism,,,47,367,12.8,derived from reported %,"share of positives typed, typed"
+SEI-187,cons,organism,,,53,367,14.4,derived from reported %,"share of positives typed, typed"
+SEI-187,s_aureus,organism,,,31,367,8.4,derived from reported %,"share of positives typed, typed"
+SEI-188,any_pathogen,summary,,,34,242,14.0,reported count,"blood samples, largest of several results given for this cause; others: patients"
+SEI-188,burkholderia,organism,,,8,34,23.5,reported count,"share of positives typed, B. cepacia, typed"
+SEI-189,any_pathogen,summary,,,537,3687,14.6,reported count,"blood samples, from 514 neonates"
+SEI-189,klebsiella_other,organism,,,93,537,17.3,reported count,"share of positives typed, Klebsiella, typed"
+SEI-189,acinetobacter,organism,,,52,537,9.7,reported count,"share of positives typed, typed"
+SEI-189,other_cause,other,,,64,537,11.9,reported count,"fungi, typed"
+SEI-190,any_pathogen,summary,,,64,750,8.5,derived from reported %,"COVID ICU patients, number tested unstated"
+SEI-190,acinetobacter,organism,,,21,64,32.8,derived from reported %,"share of positives typed, typed"
+SEI-190,k_pneumoniae,organism,,,14,64,21.9,derived from reported %,"share of positives typed, typed"
+SEI-191,any_pathogen,summary,,,94,410,22.9,derived from reported %,
+SEI-191,contaminant,summary,,,25,410,6.0,approximate: derived from a rounded %,
+SEI-192,salmonella_typhi,bacterium,,,218,5703,3.8,reported count,"positives among all patients tested, S. Typhi/Paratyphi, fever episodes, country not stated"
+SEI-193,salmonella_typhi,bacterium,,,26,10737,0.2,reported count,"positives among all patients tested, S. Typhi or S. Paratyphi"
+SEI-194,any_pathogen,summary,,,34,100,34.0,reported count,
+SEI-195,s_aureus,organism,,,,,28.0,percentage only,"share of positives typed, MRSA, base unclear, largest of several results given for this cause; others: MSSA, base unclear"
+SEI-196,any_pathogen,summary,,,214,400,53.5,derived from reported %,"bacterial aetiology, specimen types unstated"
+SEI-196,e_coli,organism,,,,,34.1,percentage only,"share of positives typed, base unclear"
+SEI-197,any_pathogen,summary,,,15,86,17.4,reported count,"suspected sepsis events in 65 preterm neonates, country not stated"
+SEI-198,any_pathogen,summary,febrile neutropenia episodes,,175,352,49.7,reported count,culture site unstated
+SEI-199,any_pathogen,summary,,,116,293,39.6,reported count,
+SEI-199,contaminant,summary,,,26,293,8.9,reported count,
+SEI-199,no_pathogen,summary,,,151,293,51.5,reported count,
+SEI-199,candida,organism,,,12,116,10.3,reported count (denominator: the study's positive patients),"share of positives typed, fungal"
+SEI-199,k_pneumoniae,organism,,,,,10.9,percentage only,share of positives typed
+SEI-199,acinetobacter,organism,,,,,8.8,percentage only,share of positives typed
+SEI-200,any_pathogen,summary,,,23,62,37.1,reported count,"blood, bacteremia"
+SEI-201,any_pathogen,summary,,,115,445,25.8,reported count,
+SEI-201,s_aureus,organism,,,42,115,36.5,reported count,"share of positives typed, typed"
+SEI-201,cons,organism,,,24,115,20.8,derived from reported %,"share of positives typed, typed"
+SEI-201,e_coli,organism,,,22,115,19.1,derived from reported %,"share of positives typed, typed"
+SEI-201,k_pneumoniae,organism,,,12,115,10.4,derived from reported %,"share of positives typed, typed"
+SEI-201,acinetobacter,organism,,,3,115,2.7,derived from reported %,"share of positives typed, typed"
+SEI-201,enterobacter,organism,,,5,115,4.3,derived from reported %,"share of positives typed, typed"
+SEI-201,enterococcus,organism,,,5,115,4.3,derived from reported %,"share of positives typed, typed"
+SEI-201,pseudomonas,organism,,,3,115,2.7,derived from reported %,"share of positives typed, typed"
+SEI-202,other_bacteria,bacterium,,,47,511,9.2,reported count,"positives among all patients tested, Salmonella spp."
+SEI-202,salmonella_typhi,organism,,,42,47,89.4,reported count,"share of positives typed, typed"
+SEI-202,other_bacteria,organism,,,2,47,4.3,reported count,"share of positives typed, Salmonella paratyphi A and B each, typed"
+SEI-202,other_bacteria,organism,,,1,47,2.1,reported count,"share of positives typed, Salmonella enterica, typed"
+SEI-203,other_bacteria,bacterium,,,45,4051,1.1,reported count,"positives among all patients tested, Salmonella spp."
+SEI-203,salmonella_typhi,organism,,,35,45,77.8,reported count,"share of positives typed, typed"
+SEI-203,other_bacteria,organism,,,10,45,22.2,reported count,"share of positives typed, Salmonella Paratyphi A, typed"
+SEI-204,candida,bacterium,,,95,3443,2.8,reported count,"positives among all patients tested, breakdown also given: C. tropicalis, typed; C. parapsilosis, typed; C. auris, typed"
+SEI-205,any_pathogen,summary,children with necrotizing fasciitis,,24,40,60.0,reported count,
+SEI-206,any_pathogen,summary,first wave,,259,1470,17.6,reported count,2020-04 to 2020-09
+SEI-206,any_pathogen,summary,second wave,,711,4200,16.9,reported count,2021-04 to 2021-09
+SEI-206,cons,organism,,,85,259,32.8,derived from reported %,"share of positives typed, typed, first wave"
+SEI-206,s_aureus,organism,,,348,711,48.9,approximate: derived from a rounded %,"share of positives typed, typed, second wave, largest of several results given for this cause; others: typed, first wave"
+SEI-206,k_pneumoniae,organism,,,82,711,11.6,approximate: derived from a rounded %,"share of positives typed, typed, second wave"
+SEI-207,any_pathogen,summary,,,31,437,7.0,approximate: derived from a rounded %,
+SEI-208,any_pathogen,summary,,,88,399,22.1,derived from reported %,"transplants, culture positive bacteremia"
+SEI-208,other_bacteria,organism,,,71,88,80.7,reported count,"share of positives typed, gram-negative bacteria, typed"
+SEI-208,k_pneumoniae,organism,,,38,71,53.5,reported count,"share of positives typed, typed"
+SEI-208,e_coli,organism,,,16,71,22.5,reported count,"share of positives typed, typed"
+SEI-208,pseudomonas,organism,,,9,71,12.7,reported count,"share of positives typed, typed"
+SEI-209,any_pathogen,summary,,,93,191,48.7,reported count,
+SEI-209,candida,organism,,,29,109,26.6,reported count,"share of positives typed, isolates, typed"
+SEI-209,cons,organism,,,28,109,25.7,reported count,"share of positives typed, isolates, typed"
+SEI-209,k_pneumoniae,organism,,,23,109,21.1,reported count,"share of positives typed, isolates, typed"
+SEI-210,any_pathogen,summary,,,231,344,67.2,reported count,unclear whether all were tested
+SEI-211,any_pathogen,summary,,,37,100,37.0,reported count,bacterial sepsis by blood culture or clinical diagnosis
+SEI-212,any_pathogen,summary,,,8,20,40.0,reported count,
+SEI-212,e_coli,organism,,,5,8,62.5,reported count (denominator: the study's positive patients),share of positives typed
+SEI-212,k_pneumoniae,organism,,,2,8,25.0,reported count (denominator: the study's positive patients),share of positives typed
+SEI-212,enterococcus,organism,,,1,8,12.5,reported count (denominator: the study's positive patients),share of positives typed
+SEI-213,any_pathogen,summary,,,383,1365,28.1,reported count,
+SEI-213,s_aureus,organism,,,160,383,41.8,reported count,"share of positives typed, typed"
+SEI-213,cons,organism,,,53,383,13.8,reported count,"share of positives typed, typed"
+SEI-214,any_pathogen,summary,,,8,100,8.0,reported count,
+SEI-215,any_pathogen,summary,,,43,280,15.4,reported count,
+SEI-215,k_pneumoniae,organism,,,,,37.5,percentage only,"share of positives typed, typed"
+SEI-215,cons,organism,,,,,34.8,percentage only,"share of positives typed, typed"
+SEI-216,any_pathogen,summary,,,58,103,56.3,reported count,"bacterial culture, site unstated"
+SEI-217,any_pathogen,summary,,,693,6202,11.2,reported count,
+SEI-217,candida,organism,,,72,693,10.4,reported count,"share of positives typed, typed"
+SEI-217,e_coli,organism,,,115,406,28.3,reported count,"share of positives typed, typed, Gram-negative isolates"
+SEI-217,k_pneumoniae,organism,,,109,406,26.8,reported count,"share of positives typed, typed"
+SEI-217,pseudomonas,organism,,,61,406,15.0,reported count,"share of positives typed, typed"
+SEI-217,other_bacteria,organism,,,52,406,12.8,reported count,"share of positives typed, Salmonella spp., typed"
+SEI-217,acinetobacter,organism,,,47,406,11.6,reported count,"share of positives typed, typed"
+SEI-217,enterobacter,organism,,,22,406,5.4,reported count,"share of positives typed, typed"
+SEI-217,s_aureus,organism,,,178,215,82.8,reported count,"share of positives typed, typed, Gram-positive isolates"
+SEI-217,enterococcus,organism,,,37,215,17.2,reported count,"share of positives typed, typed"
+SEI-218,any_pathogen,summary,,,1868,13747,13.59,derived from reported %,
+SEI-218,other_bacteria,organism,,,,,4.21,percentage only,"share of positives typed, Elizabethkingia spp., typed, share of BSI"
+SEI-219,other_cause,other,,,18,64,28.1,reported count,MDRO bloodstream infection
+SEI-220,any_pathogen,summary,,,155,1204,12.9,reported count,
+SEI-221,any_pathogen,summary,,,24,257,9.3,reported count,
+SEI-222,other_cause,other,,,44,53,83.0,reported count,MDRO
+SEI-223,candida,bacterium,,,56,580,9.7,reported count,positives among all patients tested
+SEI-224,other_cause,other,,,107,1072,10.0,reported count,gram-negative sepsis
+SEI-224,other_cause,other,,,81,1072,7.6,reported count,gram-positive sepsis
+SEI-224,other_cause,other,,,67,1072,6.2,reported count,fungal sepsis
+SEI-224,cons,bacterium,,,69,1072,6.4,reported count,positives among all patients tested
+SEI-224,candida,bacterium,,,68,1072,6.3,reported count,positives among all patients tested
+SEI-224,klebsiella_other,bacterium,,,55,1072,5.1,reported count,positives among all patients tested
+SEI-224,acinetobacter,bacterium,,,31,1072,2.9,reported count,positives among all patients tested
+SEI-224,e_coli,bacterium,,,9,1072,0.8,reported count,positives among all patients tested
+SEI-225,other_cause,other,,,,,4.8,percentage only,gram-negative late onset sepsis
+SEI-225,klebsiella_other,organism,,,,,36.7,percentage only,"share of positives typed, typed"
+SEI-225,acinetobacter,organism,,,,,31.1,percentage only,"share of positives typed, typed"
+SEI-225,e_coli,organism,,,,,17.8,percentage only,"share of positives typed, typed"
+SEI-226,any_pathogen,summary,,,30,83,36.1,reported count,
+SEI-227,any_pathogen,summary,sepsis group,,,,9.0,percentage only,
+SEI-228,other_cause,other,,,37,186,19.9,reported count,CLABSI
+SEI-228,acinetobacter,organism,,,,,22.0,percentage only,"share of positives typed, typed"
+SEI-228,k_pneumoniae,organism,,,,,16.0,percentage only,"share of positives typed, typed"
+SEI-228,enterobacter,organism,,,,,16.0,percentage only,"share of positives typed, typed"
+SEI-229,other_cause,other,,,27,105,25.7,reported count,tubercular meningitis
+SEI-229,other_bacteria,bacterium,,,18,105,17.1,reported count,"positives among all patients tested, acute pyogenic meningitis"
+SEI-229,other_cause,other,,,12,105,11.4,reported count,probable viral encephalitis
+SEI-229,other_cause,other,,,10,105,9.5,reported count,septic encephalopathy
+SEI-229,other_cause,other,,,8,105,7.6,reported count,scrub typhus encephalitis
+SEI-229,other_cause,other,,,6,105,5.7,reported count,HSV encephalitis
+SEI-229,other_cause,other,,,4,105,3.8,reported count,dengue encephalitis
+SEI-229,other_cause,other,,,3,105,2.9,reported count,leptospirosis
+SEI-230,other_bacteria,bacterium,,,14,2435,0.6,reported count,"positives among all patients tested, Achromobacter spp."
+SEI-231,other_cause,other,,,74,352,21.0,reported count,CLABSI
+SEI-231,acinetobacter,organism,,,,,23.0,percentage only,"share of positives typed, typed"
+SEI-231,e_coli,organism,,,,,16.5,percentage only,"share of positives typed, typed"
+SEI-231,s_aureus,organism,,,,,15.6,percentage only,"share of positives typed, typed"
+SEI-232,any_pathogen,summary,,,101,298,33.9,reported count,"microbiologically proven infection, any site"
+SEI-233,other_cause,other,,,8,98,8.16,derived from reported %,CLBSI
+SEI-234,any_pathogen,summary,,,33,100,33.0,reported count,
+SEI-234,other_cause,other,,,17,100,17.0,reported count,Gram-positive
+SEI-234,other_cause,other,,,15,100,15.0,reported count,Gram-negative
+SEI-234,mixed_infection,summary,,,2,100,2.0,reported count,
+SEI-235,any_pathogen,summary,,,977,3632,26.9,reported count,
+SEI-235,other_cause,other,,,367,3632,10.1,derived from reported %,Gram positive cocci
+SEI-235,other_bacteria,organism,,,,,8.7,percentage only,"share of positives typed, Enterobacterales"
+SEI-235,other_bacteria,organism,,,,,7.0,percentage only,"share of positives typed, NFGNB"
+SEI-235,candida,organism,,,,,1.0,percentage only,share of positives typed
+SEI-236,any_pathogen,summary,septic patients,,27,59,45.76,derived from reported %,
+SEI-237,candida,bacterium,,,58,789,7.4,reported count,positives among all patients tested
+SEI-238,any_pathogen,summary,,,12,74,16.2,derived from reported %,
+SEI-239,any_pathogen,summary,cases,,2,49,4.1,derived from reported %,neonatal blood culture
+SEI-239,any_pathogen,summary,controls,,4,50,8.0,derived from reported %,neonatal blood culture
+SEI-240,any_pathogen,summary,,,747,2675,27.9,reported count,
+SEI-241,any_pathogen,summary,,,372,1063,35.0,reported count,country not stated
+SEI-242,any_pathogen,summary,,,65,151,43.0,reported count,
+SEI-243,cons,organism,,,,,2.35,percentage only,share of positives typed
+SEI-244,any_pathogen,summary,,,213,669,31.8,reported count,
+SEI-244,cons,organism,,,46,213,21.6,derived from reported %,"share of positives typed, typed"
+SEI-244,k_pneumoniae,organism,,,41,213,19.3,derived from reported %,"share of positives typed, typed"
+SEI-244,acinetobacter,organism,,,38,213,17.8,derived from reported %,"share of positives typed, typed"
+SEI-245,any_pathogen,summary,,,,,10.7,percentage only,no denominator given
+SEI-245,e_coli,organism,,,,,24.0,percentage only,"share of positives typed, typed"
+SEI-245,k_pneumoniae,organism,,,,,20.5,percentage only,"share of positives typed, typed"
+SEI-245,s_aureus,organism,,,,,9.5,percentage only,"share of positives typed, typed"
+SEI-245,acinetobacter,organism,,,,,9.0,percentage only,"share of positives typed, typed"
+SEI-246,any_pathogen,summary,,,27,75,36.0,reported count,"as written, 75 confirmed sepsis among 270 suspected; figures unclear"
+SEI-247,other_bacteria,bacterium,,,10,13546,0.1,reported count,"positives among all patients tested, nontyphoidal Salmonella"
+SEI-248,any_pathogen,summary,,NGS Bactfast,191,500,38.2,reported count,"bacterial, largest of separate test counts (traditional culture, NGS Bactfast); combined count not given"
+SEI-248,candida,organism,,,24,191,12.6,reported count (denominator: the study's positive patients),share of positives typed
+SEI-248,k_pneumoniae,organism,,,28,134,20.9,reported count,"share of positives typed, typed"
+SEI-248,enterococcus,organism,,,25,134,18.7,reported count,"share of positives typed, typed, E. faecalis"
+SEI-248,e_coli,organism,,,21,134,15.7,reported count,"share of positives typed, typed"
+SEI-248,pseudomonas,organism,,,17,134,12.7,reported count,"share of positives typed, typed"
+SEI-248,acinetobacter,organism,,,14,134,10.4,reported count,"share of positives typed, typed"
+SEI-249,any_pathogen,summary,,,217,1033,21.0,reported count,
+SEI-249,s_aureus,organism,,,105,217,48.4,reported count,"share of positives typed, typed"
+SEI-250,any_pathogen,summary,80 neonates,,,,51.2,percentage only,
+SEI-250,other_bacteria,organism,,,,,41.0,percentage only,"share of positives typed, Gram-negative, typed, share of positives"
+SEI-250,candida,organism,,,,,34.0,percentage only,"share of positives typed, fungi, typed, share of positives"
+SEI-250,other_bacteria,organism,,,,,25.0,percentage only,"share of positives typed, Gram-positive, typed, share of positives"
+SEI-251,any_pathogen,summary,,,73,160,45.6,reported count,
+SEI-252,any_pathogen,summary,,,540,1000,54.0,derived from reported %,"confirmed microbiological diagnosis, any specimen and method"
+SEI-253,any_pathogen,summary,,,45,64,70.3,reported count,country unstated
+SEI-254,any_pathogen,summary,pediatric hematology patients,,,,19.0,percentage only,denominator unclear
+SEI-255,any_pathogen,summary,,,36,84,42.9,reported count,"CRBSI, suspected CRBSI in ICU"
+SEI-255,k_pneumoniae,organism,,,8,36,22.2,reported count,"share of positives typed, typed"
+SEI-255,acinetobacter,organism,,,5,36,13.9,reported count,"share of positives typed, typed"
+SEI-255,burkholderia,organism,,,3,36,8.3,reported count,"share of positives typed, typed, B. cepacia"
+SEI-255,candida,organism,,,3,36,8.3,reported count,"share of positives typed, typed, C. tropicalis"
+SEI-255,e_coli,organism,,,3,36,8.3,reported count,"share of positives typed, typed"
+SEI-255,pseudomonas,organism,,,3,36,8.3,reported count,"share of positives typed, typed"
+SEI-255,s_aureus,organism,,,3,36,8.3,reported count,"share of positives typed, typed"
+SEI-256,any_pathogen,summary,,,79,168,47.0,reported count,"ventilated newborns, country unstated"
+SEI-257,any_pathogen,summary,,,263,626,42.0,reported count,
+SEI-257,enterococcus,organism,,,57,263,21.7,derived from reported %,"share of positives typed, typed, share of isolates"
+SEI-258,candida,bacterium,,,312,17712,1.8,reported count,"positives among all patients tested, breakdown also given: typed, C. tropicalis; typed, C. albicans; typed, C. parapsilosis; typed, C. pelliculosa"
+SEI-259,any_pathogen,summary,,,1377,10449,13.18,derived from reported %,"of 10, 449 blood cultures"
+SEI-260,any_pathogen,summary,,,265,633,41.9,reported count,country unstated
+SEI-261,any_pathogen,summary,,,66,100,66.0,derived from reported %,
+SEI-261,k_pneumoniae,organism,,,,,16.0,percentage only,share of positives typed
+SEI-261,acinetobacter,organism,,,,,15.0,percentage only,share of positives typed
+SEI-261,other_bacteria,organism,,,,,8.0,percentage only,"share of positives typed, Burkholderia cepacia"
+SEI-262,any_pathogen,summary,,,33,118,28.0,reported count,
+SEI-262,k_pneumoniae,organism,,,13,33,39.4,reported count,"share of positives typed, typed"
+SEI-262,s_aureus,organism,,,9,33,27.3,reported count,"share of positives typed, typed"
+SEI-262,e_coli,organism,,,6,33,18.2,reported count,"share of positives typed, typed"
+SEI-263,any_pathogen,summary,,,49,101,48.5,reported count,intravascular BSI by clinical criteria
+SEI-263,k_pneumoniae,organism,,,14,49,28.6,reported count (denominator: the study's positive patients),share of positives typed
+SEI-263,pseudomonas,organism,,,10,49,20.4,reported count (denominator: the study's positive patients),share of positives typed
+SEI-263,s_aureus,organism,,,8,49,16.3,reported count (denominator: the study's positive patients),share of positives typed
+SEI-264,candida,bacterium,,,118,16040,0.7,reported count,positives among all patients tested
+SEI-265,any_pathogen,summary,,,50,67,74.6,derived from reported %,
+SEI-265,no_pathogen,summary,,,17,67,25.4,derived from reported %,
+SEI-266,any_pathogen,summary,,,24,136,17.6,reported count,"blood and/or CSF culture, country unstated"
+SEI-267,any_pathogen,summary,dengue in children with malignancy,,2,23,8.7,reported count,unclear if all tested
+SEI-268,any_pathogen,summary,,,102,5398,1.9,reported count,"laboratory-confirmed CLABSI among ICU patients, unclear if all tested"
+SEI-269,any_pathogen,summary,derivation cohort,,548,2924,18.7,reported count,culture-negative sepsis excluded
+SEI-269,any_pathogen,summary,external validation cohort 2015-2021,,26,147,17.7,reported count,
+SEI-270,any_pathogen,summary,,,26,53,49.1,reported count,"location unstated, Nigerian journal"
+SEI-271,any_pathogen,summary,,,26796,67085,39.9,reported count,
+SEI-271,salmonella_typhi,organism,,,578,26796,2.2,reported count (denominator: the study's positive patients),share of positives typed
+SEI-271,other_bacteria,organism,,,179,26796,0.7,reported count (denominator: the study's positive patients),"share of positives typed, Salmonella Paratyphi A"
+SEI-271,other_bacteria,organism,,,4,26796,0.0,reported count (denominator: the study's positive patients),"share of positives typed, Salmonella Paratyphi B"
+SEI-272,any_pathogen,summary,,,25,66,37.9,reported count,
+SEI-273,any_pathogen,summary,acute cholangitis patients with concurrent blood culture,,11,64,17.2,reported count,
+SEI-274,any_pathogen,summary,,,245,740,33.1,reported count,
+SEI-275,any_pathogen,summary,,,49,175,28.0,reported count,
+SEI-275,k_pneumoniae,organism,,,13,49,26.5,reported count,"share of positives typed, typed"
+SEI-275,acinetobacter,organism,,,6,49,12.2,reported count,"share of positives typed, typed"
+SEI-275,e_coli,organism,,,5,49,10.2,reported count,"share of positives typed, typed"
+SEI-275,pseudomonas,organism,,,4,49,8.2,reported count,"share of positives typed, typed"
+SEI-275,s_aureus,organism,,,10,49,20.4,reported count,"share of positives typed, typed"
+SEI-275,cons,organism,,,9,49,18.4,reported count,"share of positives typed, typed"
+SEI-275,s_pneumoniae,organism,,,2,49,4.1,reported count,"share of positives typed, typed"
+SEI-276,any_pathogen,summary,,,517,956,54.1,derived from reported %,
+SEI-276,mixed_infection,summary,,,33,956,3.5,reported count,
+SEI-277,any_pathogen,summary,,,909,16052,5.7,reported count,
+SEI-277,salmonella_typhi,organism,,,353,424,83.3,reported count,"share of positives typed, typed"
+SEI-277,other_bacteria,organism,,,71,424,16.7,reported count,"share of positives typed, Salmonella Paratyphi A and B, typed"
+SEI-278,any_pathogen,summary,,,256,917,27.9,reported count,
+SEI-279,any_pathogen,summary,,,45,160,28.0,derived from reported %,
+SEI-280,no_pathogen,summary,,,26,300,8.5,approximate: derived from a rounded %,
+SEI-281,any_pathogen,summary,,,141,1230,11.5,reported count,
+SEI-282,acinetobacter,bacterium,,,13,89,14.6,reported count,"positives among all patients tested, MDR isolates, unclear denominator"
+SEI-283,any_pathogen,summary,,,71,113,62.83,derived from reported %,
+SEI-283,no_pathogen,summary,,,42,113,37.17,derived from reported %,
+SEI-283,s_pneumoniae,organism,,,18,71,25.4,reported count,"share of positives typed, typed"
+SEI-283,e_coli,organism,,,17,71,23.9,reported count,"share of positives typed, typed"
+SEI-283,klebsiella_other,organism,,,13,71,18.3,reported count,"share of positives typed, typed"
+SEI-284,candida,organism,adult C. auris cohort,,38,3894,1.0,reported count,"share of positives typed, paediatric and non-haematology cases excluded"
+SEI-285,any_pathogen,summary,,aerobic pair,116,1009,11.49,derived from reported %,"largest of separate test counts (aerobic pair, aerobic-anaerobic pairs); combined count not given"
+SEI-285,contaminant,summary,,aerobic pair,78,1009,7.73,derived from reported %,"largest of separate test counts (aerobic pair, aerobic-anaerobic pairs); combined count not given"
+SEI-286,any_pathogen,summary,PWID,,,,74.2,percentage only,n=62
+SEI-286,any_pathogen,summary,non-PWID,,,,32.7,percentage only,n=101
+SEI-286,s_aureus,organism,PWID,,,,41.9,percentage only,"share of positives typed, MRSA"
+SEI-286,s_aureus,organism,non-PWID,,,,14.9,percentage only,"share of positives typed, MRSA"
+SEI-286,pseudomonas,organism,PWID,,,,16.1,percentage only,share of positives typed
+SEI-287,any_pathogen,summary,,,142,1704,8.3,reported count,
+SEI-287,contaminant,summary,MICU,,,,27.0,percentage only,
+SEI-287,contaminant,summary,NICU,,,,21.0,percentage only,
+SEI-287,contaminant,summary,PICU,,,,19.0,percentage only,
+SEI-287,acinetobacter,organism,,,,,33.8,percentage only,"share of positives typed, typed"
+SEI-287,k_pneumoniae,organism,,,,,30.3,percentage only,"share of positives typed, typed"
+SEI-288,any_pathogen,summary,,,205,1600,12.8,reported count,
+SEI-288,contaminant,summary,,,45,205,22.0,reported count,"typed, non-pathogenic"
+SEI-288,klebsiella_other,organism,,,41,205,20.0,derived from reported %,"share of positives typed, typed, Klebsiella"
+SEI-288,acinetobacter,organism,,,19,205,9.3,derived from reported %,"share of positives typed, typed"
+SEI-288,pseudomonas,organism,,,13,205,6.3,derived from reported %,"share of positives typed, typed"
+SEI-288,cons,organism,,,38,205,18.5,derived from reported %,"share of positives typed, typed, non-pathogen"
+SEI-288,other_bacteria,organism,,,17,205,8.3,derived from reported %,"share of positives typed, typed, Stenotrophomonas"
+SEI-289,candida,organism,,,31,63,49.2,reported count,share of positives typed
+SEI-290,any_pathogen,summary,,,,,27.8,percentage only,
+SEI-290,k_pneumoniae,organism,,,30,97,30.9,derived from reported %,"share of positives typed, typed"
+SEI-290,acinetobacter,organism,,,24,97,24.7,derived from reported %,"share of positives typed, typed"
+SEI-291,any_pathogen,summary,,,35,245,14.3,reported count,
+SEI-291,k_pneumoniae,organism,,,8,35,22.9,reported count,"share of positives typed, typed"
+SEI-291,acinetobacter,organism,,,7,35,20.0,reported count,"share of positives typed, typed"
+SEI-291,pseudomonas,organism,,,5,35,14.3,reported count,"share of positives typed, typed"
+SEI-291,e_coli,organism,,,5,35,14.3,reported count,"share of positives typed, typed"
+SEI-291,proteus,organism,,,1,35,2.9,reported count,"share of positives typed, typed"
+SEI-291,s_aureus,organism,,,7,35,20.0,reported count,"share of positives typed, typed"
+SEI-291,enterococcus,organism,,,2,35,5.7,reported count,"share of positives typed, typed"
+SEI-292,any_pathogen,summary,,,22,207,10.6,reported count,"bloodstream infection, per FN episode"
+SEI-292,other_cause,other,,,7,207,3.4,reported count,invasive fungal disease
+SEI-293,any_pathogen,summary,at admission,,,,23.0,percentage only,
+SEI-293,any_pathogen,summary,24 h postsurgery,,,,39.0,percentage only,
+SEI-294,other_bacteria,bacterium,,,42,6862,0.6,reported count,"positives among all patients tested, Salmonella species"
+SEI-294,salmonella_typhi,organism,,,21,42,50.0,derived from reported %,"share of positives typed, typed"
+SEI-294,other_bacteria,organism,,,15,42,36.0,derived from reported %,"share of positives typed, typed, Salmonella Paratyphi A"
+SEI-295,any_pathogen,summary,,blood culture,40,117,34.2,reported count,
+SEI-296,other_bacteria,bacterium,,,96,110687,0.1,reported count,"positives among all patients tested, Brucella spp., cultures, 62 patients"
+SEI-297,any_pathogen,summary,preterm,,9,47,19.1,reported count,umbilical cord blood culture
+SEI-297,any_pathogen,summary,term,,1,40,2.5,reported count,umbilical cord blood culture
+SEI-297,e_coli,organism,,,4,10,40.0,reported count,"share of positives typed, typed, predominant"
+SEI-298,other_cause,other,,,104,1647,6.3,reported count,Brucella IgM ELISA
+SEI-298,other_bacteria,organism,,whole blood PCR,52,83,62.7,reported count,"share of positives typed, Brucella, seropositives, largest of separate test counts (whole blood PCR, blood culture); combined count not given"

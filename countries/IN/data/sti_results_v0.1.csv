@@ -1,0 +1,1051 @@
+study_id,pathogen,pathogen_group,subgroup,test,n_positive,n_tested,pct,count_basis,note
+XEI-001,gonorrhoea,bacterium,,,33,336,9.7,approximate: derived from a rounded %,
+XEI-001,chlamydia,bacterium,,,78,336,23.2,derived from reported %,
+XEI-001,trichomonas,parasite,,,20,336,5.9,derived from reported %,
+XEI-002,chlamydia,bacterium,spontaneous abortion,,12,77,15.6,reported count,
+XEI-002,chlamydia,bacterium,induced abortion,,1,25,4.0,reported count,
+XEI-003,hiv,virus,wives of HIV-infected IDUs,,72,161,44.7,reported count,
+XEI-004,bacterial_vaginosis,bacterium,,,83,319,26.0,derived from reported %,
+XEI-004,any_pathogen,summary,,,70,319,21.9,derived from reported %,at least one STI
+XEI-004,chlamydia,bacterium,,,39,319,12.2,derived from reported %,
+XEI-004,trichomonas,parasite,,,32,319,10.0,derived from reported %,
+XEI-004,syphilis,bacterium,,,7,319,2.2,derived from reported %,
+XEI-004,gonorrhoea,bacterium,,,0,319,0.0,reported count,
+XEI-005,hiv,virus,,pooled RNA PCR,10,700,1.4,reported count,"acute primary infection, largest of separate test counts (pooled RNA PCR, p24 antigen); combined count not given"
+XEI-006,chlamydia,bacterium,,IgG ELISA,26,50,52.0,reported count,"largest of separate test counts (PCR, EIA antigen, IgG ELISA); combined count not given"
+XEI-006,hpv,virus,,,15,50,30.0,reported count,HPV 16
+XEI-007,chlamydia,bacterium,,DFA,60,357,16.8,reported count,"largest of separate test counts (DFA, EIA, Pap, DFA, Giemsa); combined count not given"
+XEI-008,hiv,virus,,,102,670,15.2,derived from reported %,
+XEI-008,syphilis,bacterium,,,147,670,21.9,derived from reported %,
+XEI-008,hbv,virus,,,34,670,5.1,derived from reported %,
+XEI-008,gonorrhoea,bacterium,,,45,670,6.7,derived from reported %,
+XEI-009,hiv,virus,,,32,1000,3.2,derived from reported %,
+XEI-010,trichomonas,parasite,women with STD,,216,350,61.7,reported count,
+XEI-010,trichomonas,parasite,male partners,,56,68,82.4,reported count,
+XEI-011,other_cause,other,,,,,24.6,percentage only,"HSV-1, oral"
+XEI-011,hsv2,virus,,,,,44.0,percentage only,"cervical subset, largest of several results given for this cause; others: oral"
+XEI-011,hpv,virus,,,,,62.9,percentage only,"cervical subset, largest of several results given for this cause; others: HPV 16/18, oral"
+XEI-012,syphilis,bacterium,,VDRL,,,0.98,percentage only,
+XEI-013,hiv,virus,injecting drug users,,20,35,57.1,reported count,
+XEI-013,hiv,virus,non-injecting drug users,,5,25,20.0,reported count,
+XEI-013,hbv,virus,injecting drug users,,17,35,48.0,derived from reported %,
+XEI-013,hbv,virus,non-injecting drug users,,14,25,56.0,derived from reported %,
+XEI-013,bacterial_vaginosis,bacterium,vaginal discharge,,4,29,13.8,reported count,
+XEI-013,trichomonas,parasite,vaginal discharge,,3,29,10.3,reported count,
+XEI-014,other_cause,other,STI,,8,670,1.2,reported count,HTLV-I
+XEI-015,bacterial_vaginosis,bacterium,symptomatic antenatal,,58,150,38.5,derived from reported %,
+XEI-016,any_pathogen,summary,,,137,193,71.0,reported count,microbiologically confirmed
+XEI-017,hiv,virus,commercial sex workers,,,,14.0,percentage only,
+XEI-017,hiv,virus,STD patients,,,,1.99,percentage only,
+XEI-017,hiv,virus,antenatal,,,,0.14,percentage only,
+XEI-017,hiv,virus,high risk group,,,,6.42,percentage only,
+XEI-018,gonorrhoea,bacterium,,,34,52,65.0,derived from reported %,
+XEI-018,other_cause,other,,,18,52,35.0,derived from reported %,non-gonococcal urethritis
+XEI-019,chlamydia,bacterium,,,9,15,60.0,derived from reported %,"note: overall infected, separate test counts also given: antigen, antibody"
+XEI-020,chlamydia,bacterium,,,,,29.8,percentage only,note: group denominator unclear
+XEI-021,chlamydia,bacterium,,IgM ELISA,85,148,57.4,reported count,
+XEI-022,chlamydia,bacterium,gynaecology symptomatic,,151,350,43.1,derived from reported %,
+XEI-022,chlamydia,bacterium,slum dwellers,,13,53,24.5,derived from reported %,
+XEI-023,hiv,virus,IDUs,,3,129,2.0,approximate: derived from a rounded %,
+XEI-023,hiv,virus,non-IDUs,,0,120,0.0,reported count,
+XEI-023,syphilis,bacterium,IDUs,,5,129,4.0,derived from reported %,
+XEI-023,syphilis,bacterium,non-IDUs,,12,120,10.0,derived from reported %,
+XEI-024,any_pathogen,summary,,,102,263,38.8,reported count,various STDs
+XEI-024,hiv,virus,,,42,263,15.9,derived from reported %,
+XEI-024,syphilis,bacterium,,VDRL,35,263,13.3,derived from reported %,
+XEI-024,hbv,virus,,,56,263,21.2,derived from reported %,
+XEI-025,hbv,virus,,,215,497,43.2,derived from reported %,"anti-HBc, largest of several results given for this cause; others: HBsAg"
+XEI-025,hiv,virus,,,72,497,14.5,reported count,
+XEI-026,other_cause,other,STD clinic,,0,37,0.0,reported count,HTLV-I
+XEI-027,chlamydia,bacterium,,antigen,17,70,24.3,reported count,neonatal conjunctivitis
+XEI-028,chlamydia,bacterium,women with cervicitis,,1,25,4.0,reported count,
+XEI-028,other_cause,other,women with cervicitis,,3,25,12.0,reported count,HSV
+XEI-028,chlamydia,bacterium,male urethral swabs,PCR,9,75,12.0,reported count,
+XEI-028,other_cause,other,male urethral swabs,,5,75,6.7,reported count,HSV
+XEI-029,chlamydia,bacterium,infertility,,34,50,68.0,derived from reported %,
+XEI-029,chlamydia,bacterium,bad obstetric history,,25,50,50.0,derived from reported %,
+XEI-029,chlamydia,bacterium,healthy pregnant,,5,50,10.0,derived from reported %,
+XEI-030,any_pathogen,summary,,,1063,4129,25.75,derived from reported %,note: clinically diagnosed STD cases among attendees
+XEI-030,syphilis,bacterium,STD cases,VDRL,,,13.7,percentage only,
+XEI-030,hiv,virus,,,0,4129,0.0,reported count,note: no case detected
+XEI-031,syphilis,bacterium,,TPHA,85,457,18.6,derived from reported %,"largest of separate test counts (TPHA, VDRL); combined count not given"
+XEI-031,chlamydia,bacterium,,,73,457,15.97,derived from reported %,
+XEI-031,hiv,virus,,,29,457,6.35,derived from reported %,
+XEI-031,hbv,virus,,,17,457,3.72,derived from reported %,
+XEI-031,any_pathogen,summary,,,170,457,37.2,derived from reported %,
+XEI-032,chlamydia,bacterium,,,66,350,18.9,reported count,
+XEI-032,candidiasis,fungus,,,7,350,2.0,derived from reported %,
+XEI-032,bacterial_vaginosis,bacterium,,,6,350,1.7,derived from reported %,
+XEI-032,trichomonas,parasite,,,6,350,1.7,derived from reported %,
+XEI-032,syphilis,bacterium,,,2,350,0.5,derived from reported %,
+XEI-032,gonorrhoea,bacterium,,,0,350,0.0,reported count,note: India not named in abstract
+XEI-033,syphilis,bacterium,,,27,118,22.7,derived from reported %,
+XEI-033,gonorrhoea,bacterium,,,20,118,16.9,derived from reported %,
+XEI-033,chlamydia,bacterium,,,10,118,8.5,derived from reported %,
+XEI-033,trichomonas,parasite,,,17,118,14.4,derived from reported %,
+XEI-033,hiv,virus,,,51,118,43.2,derived from reported %,
+XEI-033,no_pathogen,summary,,,62,118,52.5,reported count,note: excluding HIV
+XEI-034,hsv2,virus,,,1175,2732,43.0,derived from reported %,"note: at enrollment, HIV-1 seronegative"
+XEI-035,chlamydia,bacterium,younger symptomatic women,,,,28.0,percentage only,denominator unstated
+XEI-036,chlamydia,bacterium,,,44,143,30.8,derived from reported %,note: confirmed infection
+XEI-037,chlamydia,bacterium,,,36,143,25.2,derived from reported %,note: culture and DFA combined
+XEI-038,hcv,virus,,,6,100,6.0,reported count,
+XEI-038,hiv,virus,,,14,100,14.0,reported count,
+XEI-039,chlamydia,bacterium,,,11,30,36.7,reported count,
+XEI-040,chlamydia,bacterium,,ELISA,11,24,45.83,derived from reported %,IgM and IgG
+XEI-041,syphilis,bacterium,antenatal,,517,30045,1.7,reported count,
+XEI-041,syphilis,bacterium,couples,,304,16980,1.8,reported count,
+XEI-042,other_cause,other,,,212,400,53.0,reported count,name: anaerobes
+XEI-043,any_pathogen,summary,,culture,37,50,74.0,reported count,
+XEI-044,hbv,virus,,,97,246,39.59,approximate: derived from a rounded %,
+XEI-044,hcv,virus,,,90,246,36.45,approximate: derived from a rounded %,
+XEI-044,hiv,virus,,,91,246,36.99,derived from reported %,
+XEI-044,syphilis,bacterium,,,15,246,6.09,derived from reported %,
+XEI-045,chlamydia,bacterium,,,18,50,36.0,reported count,
+XEI-046,trichomonas,parasite,,,38,1000,3.8,reported count,
+XEI-047,hiv,virus,earliest span,,,,0.4,percentage only,
+XEI-047,hiv,virus,latest span,,,,4.4,percentage only,
+XEI-048,any_pathogen,summary,,,110,300,36.7,derived from reported %,
+XEI-048,candidiasis,fungus,,,79,300,26.3,derived from reported %,
+XEI-048,other_cause,other,,,54,300,18.0,derived from reported %,vaginitis
+XEI-048,trichomonas,parasite,,,47,300,15.7,derived from reported %,
+XEI-048,bacterial_vaginosis,bacterium,,,43,300,14.3,derived from reported %,
+XEI-049,hsv2,virus,STD clinic patients,,44,250,17.6,reported count,
+XEI-049,hsv2,virus,asymptomatic women,,12,50,24.0,reported count,
+XEI-050,hiv,virus,,,304,1903,16.0,reported count,
+XEI-050,syphilis,bacterium,diagnosed STI cases,,242,622,38.9,reported count,
+XEI-051,chlamydia,bacterium,,,15,690,2.2,reported count,
+XEI-051,gonorrhoea,bacterium,,,37,690,5.4,reported count,
+XEI-052,hiv,virus,,,416,1872,22.2,approximate: derived from a rounded %,
+XEI-053,hpv,virus,,,33,100,33.0,derived from reported %,note: HPV 16/18
+XEI-054,hiv,virus,,,244,1741,14.0,derived from reported %,
+XEI-054,any_pathogen,summary,,,1114,1741,64.0,derived from reported %,note: confirmed STI or HIV
+XEI-055,hiv,virus,,,60,622,9.6,derived from reported %,
+XEI-056,chlamydia,bacterium,,,34,100,34.0,derived from reported %,
+XEI-057,trichomonas,parasite,,culture,35,102,34.3,reported count,"largest of separate test counts (culture, wet mount, Gram stain); combined count not given"
+XEI-058,bacterial_vaginosis,bacterium,,,262,582,45.0,derived from reported %,note: Nugent; 16% intermediate
+XEI-059,syphilis,bacterium,,,11,302,3.6,derived from reported %,
+XEI-059,gonorrhoea,bacterium,,,2,302,0.7,derived from reported %,
+XEI-059,other_cause,other,,,2,302,0.7,derived from reported %,other STDs
+XEI-060,syphilis,bacterium,,,47,361,12.9,approximate: derived from a rounded %,
+XEI-060,chlamydia,bacterium,,,37,361,10.3,derived from reported %,
+XEI-060,hbv,virus,,,11,361,3.1,derived from reported %,
+XEI-060,hiv,virus,,,4,361,1.1,derived from reported %,
+XEI-061,hiv,virus,,,214,1020,21.0,derived from reported %,
+XEI-062,hiv,virus,,,734,1359,54.0,derived from reported %,
+XEI-063,hiv,virus,,,122,2076,5.9,approximate: derived from a rounded %,
+XEI-064,hiv,virus,,,27,228,11.8,reported count,
+XEI-064,hcv,virus,,,109,228,47.7,derived from reported %,note: n=97
+XEI-065,other_cause,other,,PCR,45,100,45.0,derived from reported %,"Ureaplasma urealyticum, largest of separate test counts (culture, PCR); combined count not given"
+XEI-066,hiv,virus,"southern states, 2000, age-standardised",,,,1.7,percentage only,
+XEI-066,hiv,virus,"southern states, 2004, age-standardised",,,,1.1,percentage only,
+XEI-067,hiv,virus,,,21,863,2.4,reported count,
+XEI-067,hbv,virus,,,25,863,2.9,reported count,
+XEI-067,hcv,virus,,,9,863,1.0,reported count,
+XEI-067,syphilis,bacterium,,,47,863,5.4,reported count,
+XEI-068,chlamydia,bacterium,,antigen EIA,38,200,19.0,reported count,2 false positive on blocking assay
+XEI-069,hiv,virus,,,333,2381,14.0,approximate: derived from a rounded %,
+XEI-069,any_pathogen,summary,,,1476,2381,62.0,derived from reported %,note: documented STI
+XEI-070,chlamydia,bacterium,infertile women,,31,110,28.2,reported count,
+XEI-070,chlamydia,bacterium,healthy pregnant controls,,1,30,3.3,reported count,
+XEI-071,hiv,virus,MSM,,134,708,18.9,reported count,
+XEI-071,syphilis,bacterium,MSM,,37,708,5.2,reported count,5.8% implies a smaller tested denominator
+XEI-071,gonorrhoea,bacterium,MSM,,29,708,4.1,reported count,4.3% implies a smaller tested denominator
+XEI-072,bacterial_vaginosis,bacterium,,,120,487,24.6,reported count,8.2% intermediate
+XEI-073,hiv,virus,MSM,,21,122,17.0,derived from reported %,
+XEI-073,hiv,virus,transgender,,19,28,68.0,derived from reported %,
+XEI-074,any_pathogen,summary,,,212,600,35.3,derived from reported %,
+XEI-075,any_pathogen,summary,,,12709,78617,16.2,reported count,
+XEI-076,hsv2,virus,,,81,255,31.8,derived from reported %,herpes genitalis
+XEI-076,other_cause,other,,,64,255,25.1,derived from reported %,venereal warts
+XEI-076,gonorrhoea,bacterium,,,28,255,11.0,derived from reported %,
+XEI-076,syphilis,bacterium,,,27,255,10.6,derived from reported %,
+XEI-077,hsv2,virus,,,109,128,85.2,derived from reported %,
+XEI-077,other_cause,other,,,99,128,77.3,derived from reported %,HSV-1
+XEI-078,chlamydia,bacterium,,,95,948,10.0,derived from reported %,
+XEI-078,hbv,virus,,,28,948,3.0,approximate: derived from a rounded %,
+XEI-078,syphilis,bacterium,,,28,948,3.0,approximate: derived from a rounded %,
+XEI-078,any_pathogen,summary,,,142,948,15.0,derived from reported %,
+XEI-079,hsv2,virus,,,35,150,23.3,reported count,note: India not named in abstract
+XEI-080,hiv,virus,,,7,301,2.3,derived from reported %,
+XEI-080,hbv,virus,,,11,301,3.7,derived from reported %,
+XEI-080,syphilis,bacterium,,,19,301,6.3,derived from reported %,
+XEI-081,syphilis,bacterium,IDUs,,,,1.0,percentage only,
+XEI-081,syphilis,bacterium,regular female sex partners,,,,2.0,percentage only,
+XEI-081,hsv2,virus,IDUs,,84,211,39.8,reported count,
+XEI-081,hsv2,virus,regular female sex partners,,81,211,38.4,reported count,
+XEI-081,hiv,virus,IDUs,,,,30.0,percentage only,
+XEI-081,hiv,virus,regular female sex partners,,,,5.0,percentage only,
+XEI-082,trichomonas,parasite,,culture,40,601,6.7,reported count,"largest of separate test counts (microscopy, culture); combined count not given"
+XEI-083,chlamydia,bacterium,,DFA,75,255,29.4,reported count,PCR
+XEI-084,hbv,virus,,HBV DNA,8,58,13.7,derived from reported %,"largest of separate test counts (HBsAg, HBV DNA); combined count not given"
+XEI-084,hcv,virus,,HCV RNA,10,58,17.2,derived from reported %,"largest of separate test counts (anti-HCV, HCV RNA); combined count not given"
+XEI-085,candidiasis,fungus,,,111,601,18.5,reported count,
+XEI-086,hiv,virus,wine shop patrons,,,,3.4,percentage only,n=654
+XEI-086,hiv,virus,household men,,,,1.2,percentage only,n=685
+XEI-086,any_pathogen,summary,wine shop patrons,,,,21.6,percentage only,
+XEI-086,any_pathogen,summary,household men,,,,11.8,percentage only,
+XEI-087,any_pathogen,summary,,,1505,4090,36.8,derived from reported %,
+XEI-087,other_cause,other,,,994,4090,24.3,derived from reported %,RTI agents
+XEI-087,other_cause,other,,,511,4090,12.5,derived from reported %,STI agents
+XEI-087,hiv,virus,,,4,4090,0.1,derived from reported %,
+XEI-088,hiv,virus,IDUs,,26,157,16.6,derived from reported %,
+XEI-088,hbv,virus,IDUs,,28,157,17.8,derived from reported %,
+XEI-088,hcv,virus,IDUs,,53,157,33.7,derived from reported %,
+XEI-088,hiv,virus,truckers,,,,19.0,percentage only,
+XEI-088,hbv,virus,truckers,,,,6.0,percentage only,
+XEI-088,hcv,virus,truckers,,,,3.0,percentage only,
+XEI-088,hiv,virus,STD clinic attendees,,,,4.3,percentage only,
+XEI-088,hbv,virus,STD clinic attendees,,,,3.7,percentage only,
+XEI-088,hcv,virus,STD clinic attendees,,,,2.6,percentage only,
+XEI-089,gonorrhoea,bacterium,,,13,100,13.0,reported count,note: gonococcal urethritis; 10 culture positive
+XEI-090,candidiasis,fungus,,,18,100,18.0,reported count,
+XEI-090,bacterial_vaginosis,bacterium,,,17,100,17.0,reported count,
+XEI-090,mixed_infection,summary,,,1,100,1.0,reported count,
+XEI-090,trichomonas,parasite,,,0,100,0.0,reported count,note: randomized treatment trial baseline
+XEI-091,any_pathogen,summary,,,20,366,5.5,derived from reported %,note: gonorrhoea or chlamydia
+XEI-092,other_cause,other,,,391,898,43.5,reported count,endogenous RTI
+XEI-092,other_cause,other,,,157,898,17.5,reported count,any STI
+XEI-092,bacterial_vaginosis,bacterium,,,165,863,19.1,reported count,
+XEI-093,hpv,virus,normal,,,,7.6,percentage only,
+XEI-093,hpv,virus,CIN 1,,,,42.3,percentage only,
+XEI-093,hpv,virus,CIN2 or worse,,,,87.5,percentage only,
+XEI-094,hsv2,virus,women,,,,50.0,percentage only,
+XEI-094,hsv2,virus,men,,,,29.0,percentage only,
+XEI-094,syphilis,bacterium,women,,,,11.0,percentage only,
+XEI-094,syphilis,bacterium,men,,,,8.0,percentage only,
+XEI-094,trichomonas,parasite,women,,,,6.0,percentage only,
+XEI-095,hiv,virus,hijra,,,,18.1,percentage only,
+XEI-095,hiv,virus,bisexuals,,,,15.9,percentage only,
+XEI-095,hiv,virus,kothis,,,,13.5,percentage only,
+XEI-095,hiv,virus,double-deckers,,,,10.5,percentage only,
+XEI-095,hiv,virus,panthis,,,,7.6,percentage only,
+XEI-095,syphilis,bacterium,kothis,,,,15.8,percentage only,
+XEI-095,syphilis,bacterium,hijras,,,,13.6,percentage only,
+XEI-096,hiv,virus,Manipur district 1,,,,23.0,percentage only,
+XEI-096,hiv,virus,Manipur district 2,,,,32.0,percentage only,
+XEI-096,hiv,virus,Mumbai/Thane,,,,16.0,percentage only,
+XEI-096,syphilis,bacterium,Nagaland district 1,,,,7.0,percentage only,
+XEI-096,syphilis,bacterium,Nagaland district 2,,,,19.0,percentage only,
+XEI-097,hiv,virus,,,95,2066,4.6,derived from reported %,
+XEI-097,hsv2,virus,NE route,,,,10.0,percentage only,10% subsample
+XEI-097,hsv2,virus,NS route,,,,12.8,percentage only,10% subsample
+XEI-097,hsv2,virus,NW route,,,,6.7,percentage only,10% subsample
+XEI-097,hsv2,virus,SE route,,,,38.7,percentage only,10% subsample
+XEI-098,syphilis,bacterium,baseline 2004,,107,429,25.0,derived from reported %,
+XEI-098,syphilis,bacterium,follow-up 2006,,51,425,12.0,derived from reported %,
+XEI-098,trichomonas,parasite,baseline,,142,429,33.0,approximate: derived from a rounded %,
+XEI-098,trichomonas,parasite,follow-up,,60,425,14.0,approximate: derived from a rounded %,
+XEI-098,chlamydia,bacterium,baseline,,47,429,11.0,derived from reported %,
+XEI-098,chlamydia,bacterium,follow-up,,21,425,5.0,derived from reported %,
+XEI-098,gonorrhoea,bacterium,baseline,,21,429,5.0,approximate: derived from a rounded %,
+XEI-098,gonorrhoea,bacterium,follow-up,,8,425,2.0,approximate: derived from a rounded %,
+XEI-098,hiv,virus,baseline,,112,429,26.0,approximate: derived from a rounded %,
+XEI-098,hiv,virus,follow-up,,102,425,24.0,derived from reported %,
+XEI-099,hsv2,virus,,,18,92,19.6,reported count,"HSV IgM, HSV-1 or HSV-2"
+XEI-099,hiv,virus,,,9,92,9.8,reported count,
+XEI-100,hsv2,virus,STI patients,,68,326,20.8,derived from reported %,
+XEI-100,hbv,virus,STI patients,,11,326,3.4,derived from reported %,
+XEI-100,hcv,virus,STI patients,,13,326,3.9,derived from reported %,
+XEI-100,hiv,virus,,,0,326,0.0,reported count,note: no HIV in whole study
+XEI-101,chlamydia,bacterium,secondary infertility,,12,40,30.0,reported count,"active infection, separate test counts also given: IgG"
+XEI-101,chlamydia,bacterium,healthy pregnant controls,,1,30,3.3,reported count,"active infection, separate test counts also given: IgG"
+XEI-102,hiv,virus,,,84,326,25.7,derived from reported %,
+XEI-102,other_cause,other,,,73,326,22.5,approximate: derived from a rounded %,any bacterial STI
+XEI-102,chlamydia,bacterium,,,24,326,7.3,derived from reported %,
+XEI-102,gonorrhoea,bacterium,,,29,326,8.9,derived from reported %,
+XEI-102,trichomonas,parasite,,,31,326,9.4,approximate: derived from a rounded %,
+XEI-102,hsv2,virus,,,186,326,57.2,approximate: derived from a rounded %,
+XEI-103,bacterial_vaginosis,bacterium,,clinical composite criteria,119,174,68.39,derived from reported %,"largest of separate test counts (clinical composite criteria, Gram stain); combined count not given"
+XEI-103,other_cause,other,,,143,174,82.2,reported count,anaerobes
+XEI-104,hiv,virus,,,25,75,33.0,derived from reported %,
+XEI-104,any_pathogen,summary,,,45,75,60.0,derived from reported %,STI
+XEI-104,syphilis,bacterium,,,21,75,28.0,derived from reported %,
+XEI-105,syphilis,bacterium,,,585,2312,25.3,derived from reported %,"lifetime, TPHA positive, largest of several results given for this cause; others: active, RPR and TPHA positive"
+XEI-106,any_pathogen,summary,,,1317,4090,32.2,derived from reported %,etiological diagnosis
+XEI-107,candidiasis,fungus,,,215,1050,20.5,reported count,
+XEI-108,bacterial_vaginosis,bacterium,,,40,300,13.3,reported count,
+XEI-108,trichomonas,parasite,,,6,300,2.0,reported count,
+XEI-108,candidiasis,fungus,,,31,300,10.3,reported count,
+XEI-108,hiv,virus,,,35,300,11.7,reported count,
+XEI-108,hbv,virus,,,10,300,3.3,reported count,
+XEI-108,syphilis,bacterium,,RPR,20,300,6.7,reported count,
+XEI-108,gonorrhoea,bacterium,,,0,300,0.0,reported count,
+XEI-109,syphilis,bacterium,HIV-positive,VDRL,11,49,22.4,reported count,
+XEI-109,syphilis,bacterium,HIV-negative,VDRL,104,171,60.8,reported count,
+XEI-110,any_pathogen,summary,,,411,898,45.8,reported count,any vaginal infection
+XEI-110,bacterial_vaginosis,bacterium,,,165,898,18.4,reported count,Nugent
+XEI-110,trichomonas,parasite,,,76,898,8.5,reported count,
+XEI-111,chlamydia,bacterium,fertile,,38,296,12.8,reported count,
+XEI-111,chlamydia,bacterium,fertility disorders,,29,296,9.8,reported count,
+XEI-112,any_pathogen,summary,,,186,479,38.8,reported count,"evidence of STD, clinical"
+XEI-112,hiv,virus,,,70,479,14.6,reported count,
+XEI-113,mycoplasma_genitalium,bacterium,,,6,100,6.0,derived from reported %,"with M. hominis, each"
+XEI-113,other_cause,other,,,6,100,6.0,derived from reported %,Mycoplasma hominis
+XEI-114,any_pathogen,summary,,,,,36.5,percentage only,
+XEI-115,hsv2,virus,,,30,100,30.0,reported count,genital herpes
+XEI-116,chlamydia,bacterium,,,108,355,30.4,reported count,
+XEI-117,trichomonas,parasite,,,76,898,8.5,reported count,
+XEI-118,hpv,virus,,,67,512,13.0,approximate: derived from a rounded %,"oncogenic, physician-collected, largest of several results given for this cause; others: oncogenic, self-collected"
+XEI-119,any_pathogen,summary,,,435,866,50.2,reported count,proven STI
+XEI-119,hiv,virus,,,151,435,34.7,reported count,
+XEI-120,hiv,virus,,,4,189,2.1,derived from reported %,
+XEI-121,any_pathogen,summary,HIV positive,,47,83,56.6,reported count,vaginal infections
+XEI-121,any_pathogen,summary,HIV negative,,30,87,34.5,reported count,vaginal infections
+XEI-121,candidiasis,fungus,HIV positive,,,,34.0,percentage only,
+XEI-121,trichomonas,parasite,HIV positive,,,,12.0,percentage only,
+XEI-121,hpv,virus,HIV positive,,9,83,10.8,reported count,
+XEI-122,any_pathogen,summary,rural,,27,51,52.9,reported count,
+XEI-122,any_pathogen,summary,urban,,35,51,68.6,reported count,
+XEI-122,syphilis,bacterium,,,2,102,2.0,derived from reported %,VDRL
+XEI-123,hiv,virus,men,,68,401,17.0,derived from reported %,
+XEI-123,hiv,virus,women,,62,412,15.0,derived from reported %,
+XEI-123,gonorrhoea,bacterium,men with urethral discharge,,,,35.0,percentage only,
+XEI-123,chlamydia,bacterium,men with urethral discharge,,,,10.5,percentage only,
+XEI-123,trichomonas,parasite,men with urethral discharge,,,,8.5,percentage only,
+XEI-124,hiv,virus,,,104,831,12.5,derived from reported %,
+XEI-125,syphilis,bacterium,,,120,1617,7.4,approximate: derived from a rounded %,"active, RPR and TPHA reactive"
+XEI-126,hiv,virus,street to lodge,,,,30.0,percentage only,
+XEI-126,any_pathogen,summary,street to lodge,,,,27.0,percentage only,STI
+XEI-126,hiv,virus,brothel to brothel,,,,34.0,percentage only,
+XEI-126,any_pathogen,summary,brothel to brothel,,,,13.0,percentage only,STI
+XEI-127,chlamydia,bacterium,,,18,58,31.0,reported count,neonatal conjunctivitis
+XEI-128,hiv,virus,baseline,,453,2312,19.6,derived from reported %,
+XEI-128,hiv,virus,follow-up,,394,2400,16.4,approximate: derived from a rounded %,
+XEI-128,syphilis,bacterium,baseline,,136,2312,5.9,approximate: derived from a rounded %,high-titre
+XEI-128,syphilis,bacterium,follow-up,,82,2400,3.4,approximate: derived from a rounded %,high-titre
+XEI-128,other_cause,other,baseline,,206,2312,8.9,derived from reported %,chlamydia and/or gonorrhoea
+XEI-128,other_cause,other,follow-up,,168,2400,7.0,derived from reported %,chlamydia and/or gonorrhoea
+XEI-129,bacterial_vaginosis,bacterium,,,215,400,53.8,derived from reported %,
+XEI-129,mixed_infection,summary,,,147,400,36.8,derived from reported %,
+XEI-130,any_pathogen,summary,,,301,564,53.4,reported count,vaginitis
+XEI-130,bacterial_vaginosis,bacterium,,,220,564,39.01,derived from reported %,
+XEI-131,hiv,virus,,,65,721,9.0,derived from reported %,
+XEI-131,hsv2,virus,,,187,721,26.0,approximate: derived from a rounded %,
+XEI-131,hbv,virus,,,14,721,2.0,approximate: derived from a rounded %,chronic
+XEI-131,syphilis,bacterium,,,58,721,8.0,approximate: derived from a rounded %,
+XEI-132,hiv,virus,,,6,554,1.0,approximate: derived from a rounded %,
+XEI-132,syphilis,bacterium,,,22,554,4.0,derived from reported %,STI composite
+XEI-133,hiv,virus,,,957,3417,28.0,derived from reported %,
+XEI-134,chlamydia,bacterium,,,136,593,23.0,approximate: derived from a rounded %,
+XEI-135,mixed_infection,summary,,,102,275,37.1,reported count,
+XEI-136,hsv2,virus,,,86,300,28.7,reported count,genital herpes
+XEI-136,syphilis,bacterium,,,71,300,23.7,reported count,
+XEI-137,hsv2,virus,,,15,200,7.5,derived from reported %,
+XEI-137,hiv,virus,,,0,200,0.0,reported count,
+XEI-138,hiv,virus,,,85,326,26.0,derived from reported %,
+XEI-138,syphilis,bacterium,,,82,326,25.0,approximate: derived from a rounded %,
+XEI-138,hsv2,virus,,,212,326,65.0,derived from reported %,
+XEI-139,syphilis,bacterium,,rapid,598,19809,3.0,reported count,"lifetime, largest of separate test counts (rapid, RPR confirmation of rapid positives); combined count not given"
+XEI-140,hpv,virus,,,16,32,50.0,reported count,"perianal wart, clinical"
+XEI-140,hiv,virus,,,4,32,12.5,reported count,
+XEI-140,hsv2,virus,,,2,32,6.2,reported count,herpes simplex infection
+XEI-140,gonorrhoea,bacterium,,,1,32,3.1,reported count,
+XEI-140,syphilis,bacterium,,,1,32,3.1,reported count,
+XEI-141,hsv2,virus,,,107,898,11.9,reported count (tested = group size),"at enrollment, 700 negative"
+XEI-142,bacterial_vaginosis,bacterium,,,,,24.0,percentage only,Nugent
+XEI-143,gonorrhoea,bacterium,,,59,417,14.1,derived from reported %,
+XEI-143,chlamydia,bacterium,,,67,417,16.1,derived from reported %,
+XEI-143,trichomonas,parasite,,,130,417,31.1,approximate: derived from a rounded %,
+XEI-143,syphilis,bacterium,,,42,417,10.1,derived from reported %,
+XEI-144,chlamydia,bacterium,,,391,2466,15.9,reported count,
+XEI-145,chlamydia,bacterium,,,12,50,24.0,reported count,"respiratory infection, IgM ELISA"
+XEI-146,hiv,virus,males diagnosed with STI,,5,201,2.48,derived from reported %,
+XEI-147,bacterial_vaginosis,bacterium,,,12,40,30.0,derived from reported %,
+XEI-147,mixed_infection,summary,,,12,40,30.0,derived from reported %,
+XEI-147,candidiasis,fungus,,,4,40,10.0,derived from reported %,
+XEI-147,chlamydia,bacterium,,,1,40,2.5,reported count,
+XEI-148,hiv,virus,,,522,3200,16.3,approximate: derived from a rounded %,
+XEI-148,chlamydia,bacterium,,,109,3200,3.4,derived from reported %,
+XEI-148,gonorrhoea,bacterium,,,64,3200,2.0,derived from reported %,
+XEI-148,hsv2,virus,,,2240,3200,70.0,derived from reported %,about
+XEI-149,hsv2,virus,,,142,1640,8.7,reported count,
+XEI-150,syphilis,bacterium,,,102,1250,8.2,approximate: derived from a rounded %,
+XEI-151,chlamydia,bacterium,,DFA,11,100,11.0,reported count,"largest of separate test counts (EIA, DFA, PCR); combined count not given"
+XEI-152,chlamydia,bacterium,,,7,100,7.0,derived from reported %,
+XEI-152,other_cause,other,,,6,100,6.0,derived from reported %,Ureaplasma spp.
+XEI-152,other_cause,other,,,1,100,1.0,derived from reported %,Mycoplasma hominis
+XEI-152,mycoplasma_genitalium,bacterium,,,0,100,0.0,reported count,
+XEI-153,syphilis,bacterium,round 1 2006,RPR,,,15.8,percentage only,
+XEI-153,syphilis,bacterium,round 2 2009,RPR,,,10.8,percentage only,
+XEI-153,chlamydia,bacterium,round 1,,,,8.0,percentage only,
+XEI-153,chlamydia,bacterium,round 2,,,,6.2,percentage only,
+XEI-153,gonorrhoea,bacterium,round 1,,,,7.4,percentage only,
+XEI-153,gonorrhoea,bacterium,round 2,,,,3.9,percentage only,
+XEI-153,hiv,virus,round 1,,,,25.8,percentage only,
+XEI-153,hiv,virus,round 2,,,,27.5,percentage only,
+XEI-154,syphilis,bacterium,round 1 2006,,,,9.7,percentage only,
+XEI-154,syphilis,bacterium,round 2 2009,,,,2.2,percentage only,
+XEI-154,hiv,virus,,,,,6.1,percentage only,both rounds
+XEI-155,hiv,virus,,,154,2745,5.6,derived from reported %,
+XEI-155,hsv2,virus,,,780,2745,28.4,approximate: derived from a rounded %,
+XEI-155,syphilis,bacterium,,,99,2745,3.6,derived from reported %,
+XEI-155,other_cause,other,,,60,2745,2.2,approximate: derived from a rounded %,CT/NG combined
+XEI-156,syphilis,bacterium,2006,,,,10.8,percentage only,lifetime syphilis
+XEI-156,syphilis,bacterium,2009,,,,6.1,percentage only,lifetime syphilis
+XEI-156,hiv,virus,2006,,,,17.7,percentage only,
+XEI-156,hiv,virus,2009,,,,13.2,percentage only,
+XEI-157,hiv,virus,round 1 2007,,66,2066,3.2,derived from reported %,
+XEI-157,hiv,virus,round 2 2009-2010,,52,2085,2.5,derived from reported %,
+XEI-157,syphilis,bacterium,round 1 2007,,66,2066,3.2,derived from reported %,
+XEI-157,syphilis,bacterium,round 2 2009-2010,,35,2085,1.7,approximate: derived from a rounded %,
+XEI-158,any_pathogen,summary,vault smears post hysterectomy,,48,500,9.6,reported count,cytology
+XEI-158,any_pathogen,summary,non-hysterectomy Pap smears,,101,500,20.2,reported count,cytology
+XEI-159,chlamydia,bacterium,bad obstetric history,,36,130,27.7,reported count,
+XEI-159,chlamydia,bacterium,infertility,,28,80,35.0,reported count,
+XEI-159,chlamydia,bacterium,healthy pregnant controls,,2,50,4.0,reported count,
+XEI-160,hiv,virus,,,49,426,11.6,approximate: derived from a rounded %,RDS adjusted
+XEI-161,hiv,virus,Hijras,,,,45.2,percentage only,
+XEI-161,hiv,virus,heterosexual men,,,,20.0,percentage only,
+XEI-161,hiv,virus,MSM,,,,18.9,percentage only,
+XEI-162,any_pathogen,summary,drug-using FSWs,,63,107,59.0,derived from reported %,
+XEI-162,any_pathogen,summary,non-drug-using FSWs,,,,33.5,percentage only,
+XEI-162,syphilis,bacterium,drug-using,,29,107,27.1,derived from reported %,active syphilis
+XEI-162,syphilis,bacterium,non-drug-using,,,,11.4,percentage only,active syphilis
+XEI-162,chlamydia,bacterium,drug-using,,32,107,30.0,derived from reported %,
+XEI-162,chlamydia,bacterium,non-drug-using,,,,19.9,percentage only,
+XEI-163,hpv,virus,,,29,210,13.8,derived from reported %,
+XEI-164,trichomonas,parasite,,,305,27317,1.1,reported count (tested = group size),1.4%
+XEI-164,bacterial_vaginosis,bacterium,,,230,27317,0.8,reported count (tested = group size),1.07%
+XEI-165,syphilis,bacterium,,,42,570,7.4,reported count,
+XEI-166,any_pathogen,summary,,,225,656,34.3,derived from reported %,laboratory
+XEI-167,trichomonas,parasite,,PCR,60,200,30.0,reported count,"largest of separate test counts (wet mount, InPouch culture, PCR); combined count not given"
+XEI-168,trichomonas,parasite,,PCR,10,198,5.1,reported count,"largest of separate test counts (wet mount, culture, PCR); combined count not given"
+XEI-169,chlamydia,bacterium,,rapid enzyme test,71,784,9.1,reported count,"many false positives, largest of separate test counts (NAAT, rapid enzyme test); combined count not given"
+XEI-170,bacterial_vaginosis,bacterium,,,,,12.0,percentage only,
+XEI-171,hpv,virus,FSW,,33,45,73.3,derived from reported %,
+XEI-171,hpv,virus,MSM,,18,26,69.2,derived from reported %,
+XEI-171,hpv,virus,IDU,,42,58,72.4,derived from reported %,
+XEI-172,any_pathogen,summary,,,13,1002,1.3,reported count,"preliminary positive for HIV, syphilis or hepatitis B"
+XEI-173,chlamydia,bacterium,,DFA,11,97,11.3,reported count,"largest of separate test counts (PCR, DFA); combined count not given"
+XEI-174,trichomonas,parasite,,,19,156,12.2,reported count,
+XEI-175,hiv,virus,,,,,8.5,percentage only,
+XEI-175,syphilis,bacterium,,,,,5.9,percentage only,
+XEI-176,hiv,virus,,,8,841,1.0,approximate: derived from a rounded %,
+XEI-176,any_pathogen,summary,,,80,841,9.5,derived from reported %,
+XEI-177,hiv,virus,high-experience adolescent entrants,,,,7.4,percentage only,
+XEI-177,hiv,virus,high-experience adult entrants,,,,4.0,percentage only,
+XEI-177,syphilis,bacterium,high-experience adolescent entrants,,,,5.7,percentage only,
+XEI-177,syphilis,bacterium,high-experience adult entrants,,,,3.5,percentage only,
+XEI-178,hiv,virus,,,16,1250,1.28,derived from reported %,
+XEI-179,other_cause,other,,,23,150,15.3,reported count,HSV-1 and 2 IgM
+XEI-180,any_pathogen,summary,,,121,194,62.4,reported count,
+XEI-180,hsv2,virus,,,93,194,48.0,derived from reported %,herpes simplex virus
+XEI-180,syphilis,bacterium,,,45,194,23.0,approximate: derived from a rounded %,
+XEI-180,mixed_infection,summary,,,17,194,9.0,approximate: derived from a rounded %,
+XEI-180,chancroid,bacterium,,,1,194,0.5,reported count,
+XEI-181,candidiasis,fungus,clinical BV positive,,,,12.0,percentage only,
+XEI-181,candidiasis,fungus,clinical BV negative,,,,6.5,percentage only,
+XEI-182,other_cause,other,,,80,5785,1.4,reported count,VDRL qualitative reactive
+XEI-183,any_pathogen,summary,,,135,407,33.14,derived from reported %,
+XEI-183,bacterial_vaginosis,bacterium,,,57,407,14.0,derived from reported %,
+XEI-184,chlamydia,bacterium,,,30,50,60.0,derived from reported %,IgM antibody
+XEI-185,any_pathogen,summary,,,24,500,4.8,derived from reported %,
+XEI-185,hbv,virus,,,12,500,2.4,derived from reported %,
+XEI-185,hsv2,virus,,,10,500,2.0,derived from reported %,IgM
+XEI-185,hiv,virus,,,2,500,0.4,derived from reported %,
+XEI-185,syphilis,bacterium,,,0,500,0.0,reported count,
+XEI-186,other_cause,other,,,116,417,27.7,approximate: derived from a rounded %,"cervical infection, gonorrhoea or chlamydia, baseline"
+XEI-186,other_cause,other,,,77,360,21.3,approximate: derived from a rounded %,"cervical infection, final visit"
+XEI-187,any_pathogen,summary,,,145,237,61.2,reported count,"initial preparation, largest of several results given for this cause; others: additional, after phenol-chloroform re-extraction of inhibited samples"
+XEI-188,syphilis,bacterium,,,90,426,21.1,derived from reported %,
+XEI-188,hiv,virus,,,50,426,11.7,derived from reported %,
+XEI-189,hiv,virus,nonregular partnerships,,,,13.1,percentage only,
+XEI-189,hiv,virus,regular partnerships,,,,10.9,percentage only,
+XEI-189,syphilis,bacterium,nonregular partnerships,,,,10.3,percentage only,
+XEI-189,syphilis,bacterium,regular partnerships,,,,4.2,percentage only,
+XEI-190,hiv,virus,,,105,250,42.0,reported count,
+XEI-190,syphilis,bacterium,,RPR,15,250,6.0,reported count,
+XEI-190,hbv,virus,,,20,250,8.0,reported count,
+XEI-190,hcv,virus,,,7,250,2.8,reported count,
+XEI-191,hiv,virus,round 1 2006,,189,1218,15.5,derived from reported %,
+XEI-191,hiv,virus,round 2 2009,,208,1203,17.3,derived from reported %,
+XEI-192,hsv2,virus,,,321,529,60.7,derived from reported %,
+XEI-192,hiv,virus,,,28,529,5.3,derived from reported %,
+XEI-192,syphilis,bacterium,,,15,529,2.8,derived from reported %,
+XEI-192,chlamydia,bacterium,,,12,529,2.2,approximate: derived from a rounded %,
+XEI-192,gonorrhoea,bacterium,,,4,529,0.7,derived from reported %,
+XEI-192,trichomonas,parasite,,,82,529,15.5,derived from reported %,
+XEI-192,bacterial_vaginosis,bacterium,,,147,529,27.8,derived from reported %,
+XEI-192,candidiasis,fungus,,,100,529,18.9,derived from reported %,
+XEI-193,hpv,virus,,,108,600,18.0,reported count,
+XEI-193,chlamydia,bacterium,,,29,600,4.8,reported count,
+XEI-194,hiv,virus,,,133,2328,5.7,approximate: derived from a rounded %,
+XEI-194,hsv2,virus,,,659,2328,28.3,derived from reported %,
+XEI-194,syphilis,bacterium,,,84,2328,3.6,derived from reported %,
+XEI-194,other_cause,other,,,49,2328,2.1,derived from reported %,chlamydia or gonorrhoea
+XEI-195,trichomonas,parasite,,culture,68,418,16.3,reported count,
+XEI-196,other_cause,other,peer group members,,,,5.2,percentage only,gonorrhoea and/or chlamydia
+XEI-196,other_cause,other,non-members,,,,9.6,percentage only,gonorrhoea and/or chlamydia
+XEI-196,syphilis,bacterium,members,,,,8.2,percentage only,
+XEI-196,syphilis,bacterium,non-members,,,,10.3,percentage only,
+XEI-197,syphilis,bacterium,2006,RPR,,,6.6,percentage only,
+XEI-197,syphilis,bacterium,2009,RPR,,,4.4,percentage only,
+XEI-198,syphilis,bacterium,STD clinic attendees,,,,4.4,percentage only,VDRL and TPHA
+XEI-198,other_cause,other,,,107,10489,1.0,reported count,VDRL/RPR reactive
+XEI-199,hiv,virus,spouses of HIV-positive index cases,,55,91,60.4,reported count,
+XEI-199,any_pathogen,summary,,,12,91,13.2,reported count,couples with STI in one partner
+XEI-200,any_pathogen,summary,,,43,257,16.73,derived from reported %,
+XEI-200,hiv,virus,,,3,257,1.17,derived from reported %,
+XEI-201,trichomonas,parasite,,,27,400,6.8,reported count,
+XEI-202,hiv,virus,,,,,4.2,percentage only,
+XEI-203,hpv,virus,,,30,94,31.9,reported count,
+XEI-204,trichomonas,parasite,,culture,16,750,2.1,reported count,"largest of separate test counts (culture, wet mount); combined count not given"
+XEI-205,syphilis,bacterium,HR-MSM,,,,14.3,percentage only,"round 1, largest of several results given for this cause; others: round 2"
+XEI-205,syphilis,bacterium,TGs,,,,16.6,percentage only,"round 1, largest of several results given for this cause; others: round 2"
+XEI-205,hiv,virus,HR-MSM,,,,10.9,percentage only,"round 2, largest of several results given for this cause; others: round 1"
+XEI-205,hiv,virus,TGs,,,,12.0,percentage only,"round 1, largest of several results given for this cause; others: round 2"
+XEI-206,syphilis,bacterium,2006,,,,12.6,percentage only,
+XEI-206,syphilis,bacterium,2011,,,,4.0,percentage only,
+XEI-206,hiv,virus,2006,,,,12.7,percentage only,
+XEI-206,hiv,virus,2011,,,,9.3,percentage only,
+XEI-207,hpv,virus,perimenopausal,,12,120,10.0,reported count,HPV 16
+XEI-207,hpv,virus,postmenopausal,,14,110,12.7,reported count,HPV 16
+XEI-208,bacterial_vaginosis,bacterium,,,154,270,57.0,reported count,
+XEI-209,any_pathogen,summary,community group members,,132,2939,4.5,derived from reported %,
+XEI-210,hiv,virus,male sex workers,,,,43.6,percentage only,
+XEI-210,hiv,virus,other MSM,,,,18.1,percentage only,
+XEI-211,hbv,virus,,,30,1038,2.9,derived from reported %,
+XEI-211,hcv,virus,,,2,1038,0.19,derived from reported %,
+XEI-211,syphilis,bacterium,,,5,1038,0.48,derived from reported %,
+XEI-211,hiv,virus,,,4,1038,0.38,derived from reported %,
+XEI-212,chlamydia,bacterium,HIV-infected,,4,60,6.7,reported count,
+XEI-212,chlamydia,bacterium,HIV-uninfected,,1,60,1.7,reported count,
+XEI-213,any_pathogen,summary,,,207,400,51.8,reported count,
+XEI-213,bacterial_vaginosis,bacterium,,,105,400,26.2,reported count,
+XEI-213,candidiasis,fungus,,,61,400,15.2,reported count,alone
+XEI-213,trichomonas,parasite,,,12,400,3.0,reported count,alone
+XEI-213,mixed_infection,summary,,,22,400,5.5,reported count,
+XEI-213,other_cause,other,,,7,130,5.4,reported count,mucopurulent cervicitis
+XEI-214,hsv2,virus,,IgM ELISA,27,170,15.9,reported count,
+XEI-214,syphilis,bacterium,,,13,170,7.6,reported count,
+XEI-214,hiv,virus,,,12,170,7.1,reported count,
+XEI-215,hiv,virus,,,8,90,8.9,reported count,
+XEI-216,hiv,virus,,,117,300,39.0,derived from reported %,
+XEI-217,hiv,virus,,,335,1155,29.0,derived from reported %,
+XEI-217,hcv,virus,,,566,1155,49.0,derived from reported %,
+XEI-217,hsv2,virus,,,116,1155,10.0,approximate: derived from a rounded %,
+XEI-217,syphilis,bacterium,,,23,1155,2.0,derived from reported %,
+XEI-218,bacterial_vaginosis,bacterium,,Nugent score,156,347,45.1,approximate: derived from a rounded %,
+XEI-219,syphilis,bacterium,round 1,,,,4.8,percentage only,
+XEI-219,syphilis,bacterium,round 2,,,,2.6,percentage only,
+XEI-220,hsv2,virus,GUD herpetic,IgM anti-HSV-2 serology,16,71,22.5,reported count,"largest of separate test counts (IgM anti-HSV-2 serology, Tzanck smear); combined count not given"
+XEI-220,syphilis,bacterium,GUD herpetic,RPR and TPHA,24,71,33.8,reported count,
+XEI-220,any_pathogen,summary,GUD non-herpetic,,22,25,88.0,reported count,
+XEI-220,any_pathogen,summary,UDS,smear,15,17,88.2,reported count,
+XEI-221,hsv2,virus,,,19,50,38.0,derived from reported %,herpes progenitalis
+XEI-221,syphilis,bacterium,,,16,50,32.0,derived from reported %,primary
+XEI-221,chancroid,bacterium,,,13,50,26.0,derived from reported %,
+XEI-221,lgv,bacterium,,,1,50,2.0,derived from reported %,
+XEI-221,other_cause,other,,,1,50,2.0,derived from reported %,genital scabies
+XEI-221,hiv,virus,,,6,50,12.0,reported count,
+XEI-222,syphilis,bacterium,,,35,6221,0.6,reported count,
+XEI-223,candidiasis,fungus,,,40,180,22.2,reported count,
+XEI-224,syphilis,bacterium,Round 1,,57,653,8.8,approximate: derived from a rounded %,
+XEI-224,syphilis,bacterium,Round 2,,7,652,1.1,derived from reported %,
+XEI-224,hiv,virus,Round 1,,80,653,12.3,approximate: derived from a rounded %,
+XEI-224,hiv,virus,Round 2,,41,652,6.3,derived from reported %,
+XEI-225,chlamydia,bacterium,,in-house real time-PCR,27,200,13.5,reported count,"largest of separate test counts (in-house real time-PCR, conventional PCR, DFA, EIA); combined count not given"
+XEI-226,hiv,virus,,,43,417,10.3,derived from reported %,
+XEI-226,any_pathogen,summary,,,148,417,35.4,approximate: derived from a rounded %,"reactive syphilis serology, gonorrhoea or chlamydia"
+XEI-227,any_pathogen,summary,vaginal discharge,,,,35.6,percentage only,
+XEI-227,any_pathogen,summary,cervicitis,,,,12.0,percentage only,
+XEI-228,hiv,virus,,,56,375,14.9,reported count,new infections
+XEI-228,hbv,virus,,,75,375,20.0,reported count,new infections
+XEI-228,syphilis,bacterium,,,37,375,9.9,reported count,new infections
+XEI-228,hcv,virus,,,2,375,0.5,reported count,new infections
+XEI-229,gonorrhoea,bacterium,,PCR,17,250,6.8,reported count,"largest of separate test counts (PCR, microscopy and culture); combined count not given"
+XEI-230,trichomonas,parasite,,,37,615,6.0,reported count,
+XEI-231,hsv2,virus,,,32,91,35.16,derived from reported %,
+XEI-231,syphilis,bacterium,,VDRL,4,91,4.4,reported count,
+XEI-231,hiv,virus,,,55,91,60.4,reported count,
+XEI-232,bacterial_vaginosis,bacterium,,Amsel criteria,103,200,51.5,derived from reported %,"largest of separate test counts (Amsel criteria, Nugent Gram stain); combined count not given"
+XEI-233,any_pathogen,summary,urban,,,,16.6,percentage only,
+XEI-233,any_pathogen,summary,rural,,,,28.7,percentage only,
+XEI-233,trichomonas,parasite,rural,,,,24.2,percentage only,
+XEI-233,trichomonas,parasite,urban,,,,15.7,percentage only,
+XEI-233,candidiasis,fungus,rural,,,,4.2,percentage only,
+XEI-233,candidiasis,fungus,urban,,,,0.6,percentage only,
+XEI-233,hsv2,virus,rural,,,,0.3,percentage only,genital herpes
+XEI-233,hsv2,virus,urban,,,,0.2,percentage only,genital herpes
+XEI-233,chlamydia,bacterium,rural,,,,0.02,percentage only,
+XEI-233,chlamydia,bacterium,urban,,,,0.05,percentage only,
+XEI-233,mixed_infection,summary,rural,,,,6.3,percentage only,
+XEI-234,any_pathogen,summary,,,46,200,23.0,derived from reported %,
+XEI-234,chlamydia,bacterium,,,20,200,10.0,derived from reported %,
+XEI-234,gonorrhoea,bacterium,,,18,200,9.0,derived from reported %,
+XEI-234,bacterial_vaginosis,bacterium,,,10,200,4.8,approximate: derived from a rounded %,
+XEI-234,syphilis,bacterium,,,5,200,2.5,derived from reported %,
+XEI-235,any_pathogen,summary,clinical vaginal discharge syndrome,,38,183,20.8,reported count,
+XEI-235,any_pathogen,summary,clinically negative,,9,50,18.0,reported count,
+XEI-236,candidiasis,fungus,,,59,156,37.8,reported count,
+XEI-237,syphilis,bacterium,,,393,73642,0.5,reported count,
+XEI-238,trichomonas,parasite,,culture,68,835,8.1,reported count,"largest of separate test counts (culture, OSOM rapid test, acridine orange, wet mount); combined count not given"
+XEI-239,bacterial_vaginosis,bacterium,,,95,200,47.7,approximate: derived from a rounded %,
+XEI-239,candidiasis,fungus,,,86,200,43.2,approximate: derived from a rounded %,
+XEI-239,trichomonas,parasite,,,18,200,8.8,approximate: derived from a rounded %,
+XEI-240,hiv,virus,round 1,,446,2277,19.6,derived from reported %,
+XEI-240,hiv,virus,round 3,,254,2351,10.8,derived from reported %,
+XEI-240,syphilis,bacterium,round 1,,134,2277,5.9,approximate: derived from a rounded %,high-titre
+XEI-240,syphilis,bacterium,round 3,,56,2351,2.4,approximate: derived from a rounded %,high-titre
+XEI-241,hiv,virus,,,1147,12022,9.5,reported count,weighted prevalence 7.0%
+XEI-242,bacterial_vaginosis,bacterium,,Amsel criteria,49,132,37.1,reported count,
+XEI-243,hiv,virus,men with regular partners ever tested,,,,14.3,percentage only,
+XEI-244,hiv,virus,MSMW,,,,13.1,percentage only,
+XEI-244,hiv,virus,MSMO,,,,12.2,percentage only,
+XEI-244,syphilis,bacterium,MSMW,,,,3.5,percentage only,active
+XEI-244,syphilis,bacterium,MSMO,,,,3.1,percentage only,active
+XEI-245,any_pathogen,summary,,,89,100,89.0,derived from reported %,
+XEI-245,bacterial_vaginosis,bacterium,,,53,100,53.0,derived from reported %,
+XEI-245,candidiasis,fungus,,,14,100,14.0,derived from reported %,
+XEI-245,chlamydia,bacterium,,IgM ELISA,16,100,16.0,derived from reported %,
+XEI-245,trichomonas,parasite,,,6,100,6.0,derived from reported %,
+XEI-245,no_pathogen,summary,,,11,100,11.0,derived from reported %,
+XEI-246,candidiasis,fungus,symptomatic,,33,110,30.0,reported count,
+XEI-246,bacterial_vaginosis,bacterium,symptomatic,,19,110,17.3,reported count,
+XEI-246,trichomonas,parasite,symptomatic,,2,110,1.8,reported count,
+XEI-247,hiv,virus,,,14,200,7.0,derived from reported %,
+XEI-247,any_pathogen,summary,,,40,200,20.0,derived from reported %,other STI
+XEI-247,chlamydia,bacterium,,,16,200,8.0,derived from reported %,
+XEI-247,gonorrhoea,bacterium,,,15,200,7.5,derived from reported %,
+XEI-247,bacterial_vaginosis,bacterium,,,5,200,2.7,approximate: derived from a rounded %,
+XEI-247,syphilis,bacterium,,,4,200,2.0,derived from reported %,
+XEI-248,hiv,virus,,,44,307,14.3,derived from reported %,
+XEI-248,other_cause,other,married,,17,95,18.3,approximate: derived from a rounded %,"any bacterial STD, RDS-adjusted"
+XEI-248,other_cause,other,unmarried,,42,212,20.0,approximate: derived from a rounded %,"any bacterial STD, RDS-adjusted"
+XEI-249,chlamydia,bacterium,,PCR R1-R2,2,80,2.5,reported count,
+XEI-250,other_cause,other,street-based FSWs,,,,50.6,percentage only,STI
+XEI-250,other_cause,other,home-based FSWs,,,,29.8,percentage only,STI
+XEI-251,syphilis,bacterium,,VDRL,972,28920,3.4,reported count,"largest of separate test counts (VDRL, TPPA); combined count not given"
+XEI-252,syphilis,bacterium,,,91,1462,6.2,reported count,
+XEI-253,hiv,virus,,,69,2700,2.55,derived from reported %,
+XEI-254,syphilis,bacterium,,,4,200,2.0,derived from reported %,
+XEI-255,syphilis,bacterium,,,110,1010,10.9,reported count,
+XEI-256,chlamydia,bacterium,spontaneous aborters,,20,135,14.8,derived from reported %,
+XEI-256,chlamydia,bacterium,induced aborters,,0,45,0.0,reported count,
+XEI-257,hpv,virus,,,26,50,52.2,derived from reported %,"anus, oncogenic, largest of several results given for this cause; others: cervix, oncogenic; oropharynx, oncogenic"
+XEI-258,syphilis,bacterium,,,14,52,26.9,reported count,
+XEI-258,hpv,virus,,,12,52,23.08,derived from reported %,genital warts
+XEI-258,hsv2,virus,,,6,52,11.54,derived from reported %,genital herpes
+XEI-258,gonorrhoea,bacterium,,,3,52,5.77,derived from reported %,
+XEI-258,other_cause,other,,,5,52,9.62,derived from reported %,molluscum contagiosum
+XEI-258,hiv,virus,,,12,52,23.08,derived from reported %,of those tested
+XEI-259,other_cause,other,,,175,4454,3.9,reported count,any STI
+XEI-259,hiv,virus,,,68,4454,1.5,reported count,
+XEI-259,syphilis,bacterium,,RPR,22,175,12.6,reported count,among STI cases
+XEI-259,hpv,virus,,,61,175,34.9,reported count,genital warts
+XEI-259,hsv2,virus,,,56,175,32.0,reported count,genital herpes
+XEI-260,chlamydia,bacterium,recurrent spontaneous aborters,,20,130,15.4,derived from reported %,
+XEI-260,chlamydia,bacterium,controls,,0,100,0.0,reported count,'uninfected'
+XEI-261,any_pathogen,summary,,,110,634,17.4,reported count,"trichomonas, chlamydia, gonorrhoea"
+XEI-261,no_pathogen,summary,,,524,634,82.6,reported count,
+XEI-262,other_cause,other,,,25,164,15.2,derived from reported %,Ureaplasma urealyticum
+XEI-262,other_cause,other,,,9,164,5.4,derived from reported %,Mycoplasma hominis
+XEI-262,mycoplasma_genitalium,bacterium,,,2,164,1.2,derived from reported %,
+XEI-262,chlamydia,bacterium,,,10,164,6.0,derived from reported %,
+XEI-263,chlamydia,bacterium,,IgG ELISA,10,200,5.0,reported count,infertility patients
+XEI-264,hsv2,virus,primary genital herpes,IgG,,,14.0,percentage only,
+XEI-264,hsv2,virus,recurrent genital herpes,IgG,,,83.0,percentage only,
+XEI-264,other_cause,other,primary,,,,43.0,percentage only,HSV-1 IgG
+XEI-264,other_cause,other,recurrent,,,,65.0,percentage only,HSV-1 IgG
+XEI-265,candidiasis,fungus,A,,39,100,39.0,derived from reported %,
+XEI-265,bacterial_vaginosis,bacterium,A,,28,100,28.0,derived from reported %,
+XEI-265,trichomonas,parasite,A,,5,100,5.0,derived from reported %,
+XEI-265,gonorrhoea,bacterium,A,,5,100,5.0,derived from reported %,
+XEI-265,chlamydia,bacterium,A,,2,100,2.0,derived from reported %,
+XEI-266,bacterial_vaginosis,bacterium,,,50,234,21.4,derived from reported %,Nugent positive
+XEI-266,candidiasis,fungus,,,32,234,13.7,derived from reported %,
+XEI-266,trichomonas,parasite,,,1,234,0.4,derived from reported %,
+XEI-266,hiv,virus,,,2,234,0.9,reported count,
+XEI-266,syphilis,bacterium,,VDRL and TPHA,1,234,0.4,reported count,
+XEI-267,hiv,virus,,,12,220,5.5,reported count,
+XEI-267,syphilis,bacterium,,VDRL,14,220,6.4,reported count,
+XEI-267,hbv,virus,,,3,220,1.4,reported count,
+XEI-267,hcv,virus,,,1,220,0.5,reported count,
+XEI-268,chlamydia,bacterium,infertile women,,75,477,15.7,reported count,
+XEI-268,chlamydia,bacterium,male partners,,15,151,9.9,reported count,
+XEI-269,bacterial_vaginosis,bacterium,,,470,3000,15.7,reported count,"patients diagnosed, denominator unclear"
+XEI-269,candidiasis,fungus,,,235,3000,7.8,reported count,denominator unclear
+XEI-269,trichomonas,parasite,,,87,3000,2.9,reported count,denominator unclear
+XEI-270,chlamydia,bacterium,,IgG,35,100,35.0,derived from reported %,of samples tested
+XEI-271,other_cause,other,,,25,790,3.2,derived from reported %,partial BV
+XEI-271,other_cause,other,,,74,790,9.4,derived from reported %,"vaginitis, mixed bacterial"
+XEI-272,trichomonas,parasite,,culture,8,130,6.2,reported count,"largest of separate test counts (culture, wet mount, Giemsa); combined count not given"
+XEI-273,other_cause,other,,PCR,36,44,81.8,reported count,"HSV, largest of separate test counts (PCR, DFA); combined count not given"
+XEI-274,chlamydia,bacterium,,,127,417,30.43,derived from reported %,rectal samples
+XEI-275,chlamydia,bacterium,recurrent spontaneous aborters,,21,135,15.6,reported count,
+XEI-276,other_cause,other,,,40,82,48.8,derived from reported %,any STI/HIV
+XEI-277,other_cause,other,,,3908,5468,71.5,reported count,any STI
+XEI-277,hsv2,virus,,,850,3908,21.8,reported count,herpes genitalis
+XEI-277,hpv,virus,,,415,3908,10.6,reported count,genital warts
+XEI-277,syphilis,bacterium,,,81,3908,2.1,reported count,
+XEI-277,hiv,virus,,,414,3908,10.6,reported count,
+XEI-278,any_pathogen,summary,,,77,100,77.0,reported count,
+XEI-278,bacterial_vaginosis,bacterium,,,27,100,27.0,derived from reported %,
+XEI-278,trichomonas,parasite,,,25,100,25.0,derived from reported %,
+XEI-278,candidiasis,fungus,,,22,100,22.0,derived from reported %,
+XEI-278,mixed_infection,summary,,,3,100,3.0,derived from reported %,Candida and BV
+XEI-278,no_pathogen,summary,,,23,100,23.0,derived from reported %,nonspecific
+XEI-279,any_pathogen,summary,,,344,1797,19.1,reported count,TV/NG/CT
+XEI-279,no_pathogen,summary,,,1453,1797,80.9,reported count,
+XEI-279,mixed_infection,summary,,,87,344,25.3,reported count,
+XEI-279,trichomonas,parasite,,,72,1797,4.0,derived from reported %,
+XEI-279,gonorrhoea,bacterium,,,126,1797,7.0,derived from reported %,
+XEI-279,chlamydia,bacterium,,,144,1797,8.0,derived from reported %,
+XEI-280,chlamydia,bacterium,aborters,,20,145,13.7,derived from reported %,
+XEI-280,chlamydia,bacterium,controls,,0,120,0.0,reported count,'none'
+XEI-281,any_pathogen,summary,,,106,530,20.0,reported count,
+XEI-282,bacterial_vaginosis,bacterium,infertile women,,32,116,27.6,reported count,asymptomatic vaginosis
+XEI-282,bacterial_vaginosis,bacterium,healthy women,,6,84,7.1,reported count,asymptomatic vaginosis
+XEI-283,syphilis,bacterium,2011 STI cases,RPR,4,88,4.5,reported count,
+XEI-283,syphilis,bacterium,2012 STI cases,RPR,2,95,2.1,reported count,
+XEI-283,syphilis,bacterium,2013 STI cases,RPR,2,130,1.5,reported count,
+XEI-284,chlamydia,bacterium,,PCR,20,1000,2.0,reported count,"largest of separate test counts (PCR confirmed by DFA, PCR); combined count not given"
+XEI-285,no_pathogen,summary,,,68,308,22.1,reported count,
+XEI-285,gonorrhoea,bacterium,cervical discharge syndrome,,,,16.7,percentage only,
+XEI-285,other_cause,other,GUD-herpetic,,,,27.027,percentage only,HSV
+XEI-285,trichomonas,parasite,vaginal discharge,,165,217,76.04,derived from reported %,
+XEI-285,bacterial_vaginosis,bacterium,vaginal discharge,,87,217,40.0,derived from reported %,
+XEI-285,gonorrhoea,bacterium,vaginal discharge,,52,217,24.0,derived from reported %,
+XEI-286,other_cause,other,,,3211,5098,62.98,derived from reported %,any STD
+XEI-286,hiv,virus,,,418,5098,8.2,derived from reported %,patients with STD and HIV positive
+XEI-287,gonorrhoea,bacterium,,,45,100,45.0,derived from reported %,
+XEI-287,chlamydia,bacterium,,,13,100,13.0,derived from reported %,
+XEI-287,trichomonas,parasite,,,2,100,2.0,reported count,
+XEI-287,hiv,virus,,,10,100,10.0,derived from reported %,
+XEI-288,any_pathogen,summary,,,99,1140,8.7,reported count,"STIs, method unstated"
+XEI-289,chlamydia,bacterium,,,2,811,0.2,reported count,
+XEI-289,gonorrhoea,bacterium,,,0,811,0.0,reported count,
+XEI-290,syphilis,bacterium,,VDRL,343,51164,0.7,reported count,"largest of separate test counts (VDRL and TPHA, VDRL); combined count not given"
+XEI-291,other_cause,other,,,265,3345,7.92,derived from reported %,"recent HIV infection, BED-CEIA seroincidence"
+XEI-292,trichomonas,parasite,intermediate Nugent score,,,,13.3,percentage only,
+XEI-292,trichomonas,parasite,BV,,,,13.6,percentage only,
+XEI-293,gonorrhoea,bacterium,,,,,4.98,percentage only,"10 patients, denominator not stated"
+XEI-294,syphilis,bacterium,,VDRL,176,2631,6.7,reported count,
+XEI-295,any_pathogen,summary,,,348,558,62.4,derived from reported %,
+XEI-295,bacterial_vaginosis,bacterium,,,229,558,41.0,derived from reported %,
+XEI-295,candidiasis,fungus,,,190,558,34.0,derived from reported %,
+XEI-295,trichomonas,parasite,,,31,558,5.6,derived from reported %,
+XEI-296,other_cause,other,,,33,40,83.0,derived from reported %,"HSV any type, PCR"
+XEI-296,other_cause,other,,,23,40,58.0,derived from reported %,"HSV-1, share of PCR-positive"
+XEI-297,syphilis,bacterium,,VDRL,172,22351,0.77,derived from reported %,"largest of separate test counts (VDRL, TPHA); combined count not given"
+XEI-298,any_pathogen,summary,,,4815,5301,90.83,derived from reported %,
+XEI-298,trichomonas,parasite,,,1868,5301,35.23,approximate: derived from a rounded %,
+XEI-298,bacterial_vaginosis,bacterium,,,1752,5301,33.05,derived from reported %,
+XEI-298,candidiasis,fungus,,,1043,5301,19.67,derived from reported %,
+XEI-299,syphilis,bacterium,,,24,140,17.14,derived from reported %,primary syphilis
+XEI-299,hsv2,virus,,,23,140,16.43,derived from reported %,herpes genitalis
+XEI-300,syphilis,bacterium,,VDRL,,,1.16,percentage only,
+XEI-300,hiv,virus,,,,,0.36,percentage only,
+XEI-301,chlamydia,bacterium,sporadic spontaneous aborters,,8,70,11.4,reported count,
+XEI-301,chlamydia,bacterium,recurrent spontaneous aborters,,14,70,20.0,reported count,
+XEI-301,chlamydia,bacterium,controls,,0,140,0.0,reported count,'none'
+XEI-302,trichomonas,parasite,,,11,510,2.2,reported count,lab confirmed
+XEI-302,hbv,virus,,,30,510,5.9,reported count,lab confirmed
+XEI-303,gonorrhoea,bacterium,,,3,173,1.7,derived from reported %,
+XEI-303,chlamydia,bacterium,,,13,173,7.5,derived from reported %,
+XEI-303,other_cause,other,,,52,173,30.0,derived from reported %,Mycobacterium tuberculosis
+XEI-303,other_cause,other,,,41,173,23.7,derived from reported %,non-tuberculous mycobacteria
+XEI-304,hpv,virus,abnormal cervical cytology,,,,21.1,percentage only,
+XEI-304,chlamydia,bacterium,abnormal cervical cytology,,,,31.5,percentage only,
+XEI-304,hsv2,virus,,,17,90,18.9,derived from reported %,genital herpes
+XEI-305,trichomonas,parasite,,,40,130,30.7,derived from reported %,
+XEI-305,chlamydia,bacterium,,,2,130,1.5,derived from reported %,
+XEI-305,gonorrhoea,bacterium,,,3,130,2.3,derived from reported %,
+XEI-305,hpv,virus,,,6,130,4.6,derived from reported %,
+XEI-306,chlamydia,bacterium,men,,29,193,15.0,derived from reported %,
+XEI-306,chlamydia,bacterium,women,,35,324,10.8,derived from reported %,
+XEI-306,other_cause,other,,,97,517,18.7,approximate: derived from a rounded %,Ureaplasma spp.
+XEI-306,other_cause,other,,,49,517,9.5,derived from reported %,Mycoplasma hominis
+XEI-307,bacterial_vaginosis,bacterium,,,79,550,14.4,reported count,
+XEI-307,candidiasis,fungus,,,144,550,26.2,reported count,
+XEI-307,trichomonas,parasite,,,3,550,0.5,reported count,
+XEI-307,mixed_infection,summary,,,58,550,10.5,reported count,VVC with BV
+XEI-308,hiv,virus,,,8,247,3.2,reported count,
+XEI-308,syphilis,bacterium,,,22,247,8.9,reported count,high titer
+XEI-309,chlamydia,bacterium,,IgG ELISA,22,296,7.4,reported count,"largest of separate test counts (PCR/NAAT, IgG ELISA); combined count not given"
+XEI-309,gonorrhoea,bacterium,,PCR/NAAT,0,296,0.0,reported count,
+XEI-310,any_pathogen,summary,,,31,318,9.7,derived from reported %,
+XEI-310,candidiasis,fungus,,,37,318,11.5,approximate: derived from a rounded %,
+XEI-310,chlamydia,bacterium,,,13,318,4.1,derived from reported %,
+XEI-310,syphilis,bacterium,,,13,318,4.1,derived from reported %,
+XEI-310,bacterial_vaginosis,bacterium,,,6,318,1.73,approximate: derived from a rounded %,
+XEI-310,trichomonas,parasite,,,2,318,0.57,derived from reported %,
+XEI-310,gonorrhoea,bacterium,,,0,318,0.0,reported count,
+XEI-311,any_pathogen,summary,,,60,116,51.7,reported count,"either NG or CT, PCR"
+XEI-311,chlamydia,bacterium,,,41,116,35.3,reported count,
+XEI-311,gonorrhoea,bacterium,,,39,116,33.6,reported count,
+XEI-311,mixed_infection,summary,,,20,116,17.2,reported count,
+XEI-312,bacterial_vaginosis,bacterium,,,112,254,44.0,derived from reported %,Nugent score
+XEI-313,chlamydia,bacterium,,,20,135,14.8,derived from reported %,spontaneous aborters
+XEI-314,any_pathogen,summary,,,104,228,45.6,reported count,LGTI on Gram stain
+XEI-314,bacterial_vaginosis,bacterium,,,45,228,19.7,reported count,"partial BV, largest of several results given for this cause; others: full BV"
+XEI-314,candidiasis,fungus,,,40,228,17.5,reported count,
+XEI-314,trichomonas,parasite,,,2,228,0.9,reported count,
+XEI-314,other_cause,other,,,2,228,0.9,reported count,aerobic vaginitis
+XEI-315,chlamydia,bacterium,reactive arthritis,,24,65,36.9,reported count,
+XEI-315,chlamydia,bacterium,other inflammatory arthritis,,0,20,0.0,reported count,
+XEI-316,hiv,virus,non-home-based FSWs,,,,7.3,percentage only,
+XEI-316,hiv,virus,home-based FSWs,,,,4.6,percentage only,
+XEI-317,syphilis,bacterium,,VDRL,728,57308,1.27,derived from reported %,mixed patient groups
+XEI-317,other_cause,other,,,81,733,11.1,reported count,biological false positive among VDRL reactive
+XEI-318,chlamydia,bacterium,,,29,300,9.7,reported count,
+XEI-319,hiv,virus,,,107,38384,0.3,reported count,
+XEI-320,hcv,virus,HIV cases,,28,33,85.0,derived from reported %,
+XEI-320,hcv,virus,controls,,70,125,56.0,derived from reported %,
+XEI-320,hsv2,virus,HIV cases,,2,33,6.0,derived from reported %,
+XEI-320,hsv2,virus,controls,,10,125,8.0,derived from reported %,
+XEI-321,trichomonas,parasite,,PCR,5,204,2.45,derived from reported %,"largest of separate test counts (wet mount, PCR); combined count not given"
+XEI-322,any_pathogen,summary,,,32,50,64.0,derived from reported %,Pap smear
+XEI-322,trichomonas,parasite,,,8,50,16.0,derived from reported %,
+XEI-322,hpv,virus,,,15,50,30.0,derived from reported %,koilocytosis
+XEI-322,bacterial_vaginosis,bacterium,,,4,50,8.0,derived from reported %,clue cells
+XEI-323,candidiasis,fungus,females,,,,20.54,percentage only,candidal vaginal discharge
+XEI-323,other_cause,other,males,,,,19.49,percentage only,candidal balanoposthitis
+XEI-323,hsv2,virus,,,,,15.04,percentage only,herpes genitalis
+XEI-323,hpv,virus,,,,,14.66,percentage only,condylomata acuminata
+XEI-323,syphilis,bacterium,,,,,1.58,percentage only,
+XEI-323,lgv,bacterium,,,,,0.45,percentage only,
+XEI-323,chancroid,bacterium,,,,,0.39,percentage only,
+XEI-324,any_pathogen,summary,Mumbai,,,,37.8,percentage only,
+XEI-324,any_pathogen,summary,Chennai,,,,27.6,percentage only,
+XEI-325,chlamydia,bacterium,cervicitis cases,,5,150,3.3,reported count,
+XEI-325,gonorrhoea,bacterium,cervicitis cases,,10,150,6.7,reported count,
+XEI-325,mycoplasma_genitalium,bacterium,cervicitis cases,,37,150,24.7,reported count,
+XEI-325,other_cause,other,cervicitis cases,,47,150,31.3,reported count,Ureaplasma parvum
+XEI-326,any_pathogen,summary,,,82,106,77.36,derived from reported %,infectious etiology
+XEI-326,mixed_infection,summary,,,14,106,13.41,derived from reported %,of infectious cases
+XEI-326,other_cause,other,,,63,106,59.76,approximate: derived from a rounded %,"candida balanoposthitis, of infectious cases"
+XEI-326,hsv2,virus,,,21,106,19.51,approximate: derived from a rounded %,"of infectious cases, HSV type unstated"
+XEI-326,hpv,virus,,,14,106,13.41,derived from reported %,of infectious cases
+XEI-326,other_cause,other,,,9,106,8.54,derived from reported %,"scabies, of infectious cases"
+XEI-327,hpv,virus,,,14,22,63.6,reported count,"HPV 6 or 11, condylomata acuminata tissue"
+XEI-328,chlamydia,bacterium,recurrent spontaneous aborters,,5,30,16.7,reported count,
+XEI-329,any_pathogen,summary,,,8,52,15.4,reported count,HSV growth
+XEI-329,hsv2,virus,,,7,52,13.5,reported count,genital isolates typed HSV-2
+XEI-329,other_cause,other,,,1,52,1.9,reported count,"HSV-1, oral lesion"
+XEI-330,candidiasis,fungus,,,128,698,18.33,derived from reported %,
+XEI-330,bacterial_vaginosis,bacterium,,,96,698,13.75,derived from reported %,
+XEI-330,trichomonas,parasite,,,13,698,1.86,derived from reported %,
+XEI-331,syphilis,bacterium,,,9,90,10.0,reported count,"clinical syphilis, VDRL positive, separate test counts also given: TPHA"
+XEI-332,other_cause,other,,,38,61,62.3,derived from reported %,Tzanck smear positive
+XEI-332,hsv2,virus,males,,,,29.76,percentage only,"herpes genitalis, clinical"
+XEI-332,other_cause,other,males,,,,23.08,percentage only,condyloma acuminata
+XEI-332,candidiasis,fungus,females,,,,28.12,percentage only,
+XEI-332,hsv2,virus,females,,,,23.43,percentage only,herpes genitalis
+XEI-333,hpv,virus,,,24,50,48.0,reported count,
+XEI-334,hpv,virus,,,17,130,13.1,reported count,"high-risk, SIL cases"
+XEI-335,hpv,virus,,,62,93,66.7,reported count,
+XEI-335,mixed_infection,summary,,,38,93,40.9,reported count,multiple HPV genotypes
+XEI-336,gonorrhoea,bacterium,,PCR,14,100,14.0,reported count,"largest of separate test counts (PCR, culture); combined count not given"
+XEI-336,chlamydia,bacterium,,PCR,9,100,9.0,reported count,
+XEI-336,mixed_infection,summary,,,5,100,5.0,derived from reported %,
+XEI-337,syphilis,bacterium,,,31,3015,1.0,reported count,
+XEI-338,chlamydia,bacterium,tubal ectopic pregnancy,,18,100,18.0,reported count,fallopian tube tissue
+XEI-339,other_cause,other,,,70,165,42.4,derived from reported %,"HSV, IgM or IgG"
+XEI-340,hpv,virus,,,33,197,16.8,reported count,"HPV-16/18, FSWs and married women combined"
+XEI-340,hpv,virus,married women,,,,18.75,percentage only,
+XEI-340,hpv,virus,FSWs,,,,14.85,percentage only,
+XEI-341,bacterial_vaginosis,bacterium,,,69,283,24.4,reported count,Nugent
+XEI-342,hpv,virus,WLHIV,,,,28.9,percentage only,HC2 high-risk
+XEI-342,hpv,virus,HIV-negative,,,,9.3,percentage only,HC2 high-risk
+XEI-343,bacterial_vaginosis,bacterium,,Nugent,34,125,27.2,reported count,"largest of separate test counts (Amsel, Nugent); combined count not given"
+XEI-344,chlamydia,bacterium,recurrent spontaneous aborters,,22,130,16.9,reported count,
+XEI-345,any_pathogen,summary,category I,,46,646,7.1,reported count,NACO syndromic
+XEI-345,any_pathogen,summary,category II,,243,319,76.2,reported count,alternative syndromic parameters
+XEI-345,mixed_infection,summary,category II infected,,144,243,59.3,reported count,
+XEI-346,syphilis,bacterium,,RPR,,,8.8,percentage only,
+XEI-346,hiv,virus,,,,,12.1,percentage only,ICTC
+XEI-347,mixed_infection,summary,,,26,279,9.31,derived from reported %,"M. hominis with U. parvum, largest of several results given for this cause; others: M. hominis with U. urealyticum"
+XEI-348,gonorrhoea,bacterium,,,,,58.1,percentage only,
+XEI-348,chlamydia,bacterium,,,,,14.0,percentage only,
+XEI-348,mixed_infection,summary,,,,,12.0,percentage only,both
+XEI-349,hiv,virus,,,13,614,2.1,reported count,
+XEI-349,hsv2,virus,,,150,614,24.48,approximate: derived from a rounded %,"herpes genitalis, clinical, n=101"
+XEI-349,other_cause,other,,,105,614,17.1,derived from reported %,candidal balanoposthitis
+XEI-349,mixed_infection,summary,,,33,614,5.4,reported count (tested = group size),5.7%
+XEI-350,syphilis,bacterium,,,206,1023,20.1,reported count,
+XEI-350,gonorrhoea,bacterium,symptomatic,,29,124,23.4,reported count,
+XEI-351,bacterial_vaginosis,bacterium,,,269,1472,18.3,reported count,
+XEI-351,candidiasis,fungus,,,100,1472,6.8,reported count,
+XEI-351,trichomonas,parasite,,,28,1472,1.9,reported count,
+XEI-351,mycoplasma_genitalium,bacterium,,,5,1472,0.3,reported count,
+XEI-351,other_cause,other,,,5,1472,0.3,reported count,Ureaplasma urealyticum
+XEI-351,gonorrhoea,bacterium,,,3,1472,0.2,reported count,
+XEI-351,chlamydia,bacterium,,,1,1472,0.1,reported count,
+XEI-351,mixed_infection,summary,,,40,1472,2.7,reported count,
+XEI-352,syphilis,bacterium,STI clinic patients with STI,,66,215,30.7,reported count,
+XEI-352,hiv,virus,syphilis patients,,15,66,22.7,reported count,
+XEI-353,gonorrhoea,bacterium,,,17,64,26.6,reported count,
+XEI-353,trichomonas,parasite,,,4,64,6.2,reported count,
+XEI-353,other_cause,other,,,1,64,1.6,reported count,HSV1
+XEI-353,chlamydia,bacterium,,,1,64,1.6,reported count,
+XEI-353,hsv2,virus,,,9,64,14.1,reported count,
+XEI-353,other_cause,other,,,5,64,7.8,reported count,Ureaplasma urealyticum
+XEI-353,other_cause,other,,,26,64,40.6,reported count,Ureaplasma parvum
+XEI-353,mycoplasma_genitalium,bacterium,,,0,64,0.0,reported count,
+XEI-353,other_cause,other,,,11,64,17.2,reported count,Mycoplasma hominis
+XEI-353,bacterial_vaginosis,bacterium,,,14,64,21.9,reported count,
+XEI-354,syphilis,bacterium,,FTA-ABS,370,599,61.76,derived from reported %,referred samples
+XEI-355,chlamydia,bacterium,,IgA,43,153,28.16,derived from reported %,"largest of separate test counts (semen PCR, IgM, IgA, IgG); combined count not given"
+XEI-356,any_pathogen,summary,,,30,67,44.8,reported count,
+XEI-356,other_cause,other,,PCR,25,67,37.3,reported count,"Ureaplasma spp., largest of separate test counts (culture, PCR); combined count not given"
+XEI-356,chlamydia,bacterium,,,10,67,14.9,reported count,
+XEI-356,other_cause,other,,,4,67,6.0,reported count,Mycoplasma hominis
+XEI-356,gonorrhoea,bacterium,,culture,0,67,0.0,reported count,
+XEI-356,mixed_infection,summary,,,8,67,11.9,reported count,
+XEI-357,bacterial_vaginosis,bacterium,,,74,175,42.3,reported count,
+XEI-357,candidiasis,fungus,,,34,175,19.4,reported count,
+XEI-358,other_cause,other,,,43,129,33.3,derived from reported %,candidal balanoposthitis
+XEI-358,other_cause,other,,,22,129,17.1,derived from reported %,bacterial balanitis
+XEI-358,hsv2,virus,,,15,129,11.4,derived from reported %,"herpes, type unstated"
+XEI-359,syphilis,bacterium,,,31,3110,1.0,reported count,confirmed cases among STD patients
+XEI-360,any_pathogen,summary,spontaneous preterm birth; C. trachomatis,,43,140,30.7,reported count,M. hominis or U. urealyticum
+XEI-361,any_pathogen,summary,,,73,177,41.0,approximate: derived from a rounded %,"STIs, clinical diagnosis"
+XEI-362,syphilis,bacterium,,VDRL,139,3137,4.4,reported count,"largest of separate test counts (VDRL and TPHA confirmed, VDRL); combined count not given"
+XEI-363,syphilis,bacterium,,,7,200,3.5,derived from reported %,
+XEI-363,hbv,virus,,,4,200,2.0,derived from reported %,
+XEI-363,hcv,virus,,,20,200,10.0,derived from reported %,
+XEI-364,chlamydia,bacterium,ectopic pregnancy,,29,100,29.0,derived from reported %,
+XEI-365,chlamydia,bacterium,recurrent spontaneous abortion,,6,30,20.0,reported count,
+XEI-366,chlamydia,bacterium,recurrent spontaneous abortion,,22,150,14.7,reported count,
+XEI-367,chlamydia,bacterium,NGU,,,,48.0,percentage only,
+XEI-368,trichomonas,parasite,,,9,1000,0.9,reported count,
+XEI-369,hpv,virus,endometrial cancer,,,,5.0,percentage only,
+XEI-369,chlamydia,bacterium,endometrial cancer,,,,5.0,percentage only,
+XEI-369,hpv,virus,cervical cancer,,,,72.0,percentage only,HPV only
+XEI-369,chlamydia,bacterium,cervical cancer,,,,1.0,percentage only,CT only
+XEI-369,mixed_infection,summary,cervical cancer,,,,9.0,percentage only,HPV+CT
+XEI-369,hpv,virus,cervical controls,,,,7.0,percentage only,
+XEI-369,chlamydia,bacterium,cervical controls,,,,3.0,percentage only,
+XEI-370,chlamydia,bacterium,,,3,50,6.0,reported count,
+XEI-371,hiv,virus,,,18,421,4.3,derived from reported %,
+XEI-371,syphilis,bacterium,,,12,421,2.9,derived from reported %,"syphilis or other STIs, testing unclear"
+XEI-372,any_pathogen,summary,,,194,250,77.6,reported count,LGTI
+XEI-372,bacterial_vaginosis,bacterium,,,105,194,54.0,derived from reported %,
+XEI-372,trichomonas,parasite,,,6,194,3.0,derived from reported %,
+XEI-373,syphilis,bacterium,MSM,,48,74,64.9,reported count,among STI cases
+XEI-373,syphilis,bacterium,non-MSM,,38,86,44.2,reported count,among STI cases
+XEI-374,syphilis,bacterium,,VDRL and TPHA,216,1105,19.5,reported count,
+XEI-375,hsv2,virus,,,80,135,59.0,approximate: derived from a rounded %,herpes genitalis
+XEI-375,syphilis,bacterium,,,20,135,15.0,derived from reported %,
+XEI-375,hiv,virus,,,9,135,6.6,derived from reported %,
+XEI-376,any_pathogen,summary,pregnant women,,61,2894,2.1,reported count,
+XEI-376,hiv,virus,pregnant women,,,,1.1,percentage only,
+XEI-376,any_pathogen,summary,spouses examined,,32,54,59.3,reported count,
+XEI-377,candidiasis,fungus,,,63,257,24.5,reported count,
+XEI-378,hiv,virus,men,,26,117,22.2,reported count,
+XEI-378,syphilis,bacterium,men,RPR,20,117,17.1,reported count,
+XEI-378,hbv,virus,men,,11,117,9.4,reported count,
+XEI-378,hcv,virus,men,,1,117,0.9,reported count,
+XEI-378,hiv,virus,women,,8,383,2.1,reported count,
+XEI-378,syphilis,bacterium,women,RPR,36,383,9.4,reported count,
+XEI-378,hbv,virus,women,,1,383,0.3,reported count,
+XEI-378,hcv,virus,women,,0,383,0.0,reported count,
+XEI-378,mixed_infection,summary,men,,4,117,3.4,reported count,"HIV+syphilis, largest of several results given for this cause; others: HIV+HBV"
+XEI-379,syphilis,bacterium,,,200,1330,15.0,reported count,
+XEI-379,hiv,virus,syphilis patients,,33,200,16.5,reported count,
+XEI-380,any_pathogen,summary,,,101,200,50.5,reported count,
+XEI-380,mixed_infection,summary,,,10,200,5.0,reported count,
+XEI-380,chlamydia,bacterium,,,42,200,21.0,reported count,
+XEI-380,gonorrhoea,bacterium,,,41,200,20.5,reported count,
+XEI-380,other_cause,other,,,20,200,10.0,reported count,Mycoplasma hominis
+XEI-381,gonorrhoea,bacterium,,culture,17,21,81.0,reported count,swab samples
+XEI-382,any_pathogen,summary,,,34,71,47.9,derived from reported %,
+XEI-383,mycoplasma_genitalium,bacterium,,,13,180,7.2,reported count,
+XEI-383,chlamydia,bacterium,,,37,180,20.6,reported count,
+XEI-384,syphilis,bacterium,,,34,2312,1.5,reported count,positive on all four tests
+XEI-385,gonorrhoea,bacterium,,,417,7308,5.7,reported count,unclear whether all adolescents; 25 among male adolescents
+XEI-386,chlamydia,bacterium,,IgG anti-MOMP ELISA,15,230,6.5,reported count,
+XEI-387,any_pathogen,summary,,PCR,318,500,63.6,reported count,"11 pathogens, largest of separate test counts (PCR, culture); combined count not given"
+XEI-387,mycoplasma_genitalium,bacterium,,,31,500,6.2,derived from reported %,
+XEI-387,gonorrhoea,bacterium,,,3,500,0.6,derived from reported %,
+XEI-387,chlamydia,bacterium,,,12,500,2.4,derived from reported %,
+XEI-387,other_cause,other,,,25,500,5.0,derived from reported %,Mycoplasma hominis
+XEI-387,other_cause,other,,,20,500,4.0,derived from reported %,Ureaplasma urealyticum
+XEI-388,trichomonas,parasite,,,9,600,1.5,reported count,
+XEI-389,hpv,virus,,hybrid capture II,159,448,35.5,derived from reported %,
+XEI-390,bacterial_vaginosis,bacterium,,,,,13.0,percentage only,
+XEI-391,chlamydia,bacterium,,,15,169,8.87,derived from reported %,
+XEI-392,gonorrhoea,bacterium,,PCR,26,127,20.5,reported count,
+XEI-393,syphilis,bacterium,,,324,2000,16.2,reported count,confirmed cases among STI clinic records
+XEI-394,bacterial_vaginosis,bacterium,,,24,114,21.1,reported count,
+XEI-394,candidiasis,fungus,,,7,114,6.1,reported count,
+XEI-394,trichomonas,parasite,,PCR,5,114,4.4,reported count,"largest of separate test counts (PCR, wet mount); combined count not given"
+XEI-395,hpv,virus,,,33,501,6.5,approximate: derived from a rounded %,
+XEI-395,bacterial_vaginosis,bacterium,,,208,501,41.5,reported count,
+XEI-395,candidiasis,fungus,,,30,501,6.0,reported count,
+XEI-395,chlamydia,bacterium,,,5,501,1.0,reported count,
+XEI-396,syphilis,bacterium,,reverse algorithm,,,62.4,percentage only,"largest of separate test counts (reverse algorithm, traditional algorithm); combined count not given"
+XEI-397,syphilis,bacterium,,,,,70.6,percentage only,
+XEI-397,hiv,virus,,,,,29.8,percentage only,
+XEI-397,other_cause,other,,,,,16.6,percentage only,condyloma acuminata
+XEI-398,hiv,virus,,,25,394,6.3,derived from reported %,
+XEI-398,hiv,virus,MSM,,,,18.5,percentage only,
+XEI-399,any_pathogen,summary,,,,,8.9,percentage only,STI among HIV/AIDS patients
+XEI-400,any_pathogen,summary,,,170,220,77.27,derived from reported %,
+XEI-400,other_cause,other,,,77,220,35.0,derived from reported %,aerobic vaginitis
+XEI-401,hiv,virus,,,52,4717,1.1,derived from reported %,
+XEI-402,syphilis,bacterium,,,15,114,13.2,derived from reported %,VDRL with TPHA+
+XEI-402,any_pathogen,summary,,,56,114,49.1,reported count,STIs
+XEI-403,any_pathogen,summary,,,811,3230,25.1,derived from reported %,
+XEI-404,hiv,virus,dating app users,,9,49,18.0,derived from reported %,
+XEI-404,hiv,virus,non-users,,7,101,6.9,derived from reported %,
+XEI-405,any_pathogen,summary,,,262,440,59.5,reported count,
+XEI-405,bacterial_vaginosis,bacterium,,,163,440,37.0,derived from reported %,
+XEI-405,candidiasis,fungus,,,56,440,12.7,derived from reported %,
+XEI-406,hpv,virus,,,42,60,70.0,reported count,
+XEI-407,hiv,virus,,,23,300,7.7,derived from reported %,
+XEI-408,syphilis,bacterium,,,28,261,10.7,reported count,
+XEI-409,candidiasis,fungus,,,68,125,54.4,derived from reported %,
+XEI-409,bacterial_vaginosis,bacterium,,,40,125,32.0,derived from reported %,
+XEI-409,other_cause,other,,,13,125,10.4,derived from reported %,nonspecific causes
+XEI-410,other_cause,other,,,34,79,43.0,reported count,genital mycoplasmas
+XEI-410,other_cause,other,,,32,79,40.5,reported count,Ureaplasma urealyticum
+XEI-410,other_cause,other,,,5,79,6.3,reported count,Mycoplasma hominis
+XEI-410,mycoplasma_genitalium,bacterium,,,0,79,0.0,reported count,
+XEI-411,any_pathogen,summary,,,94,110,85.45,derived from reported %,
+XEI-411,other_cause,other,,,74,110,67.27,derived from reported %,Mycoplasma hominis
+XEI-411,other_cause,other,,,65,110,59.09,derived from reported %,Ureaplasma urealyticum
+XEI-411,other_cause,other,,,37,110,33.64,derived from reported %,Ureaplasma parvum
+XEI-411,trichomonas,parasite,,,21,110,19.14,derived from reported %,
+XEI-411,other_cause,other,,,15,110,13.64,derived from reported %,HSV 1 & 2
+XEI-411,gonorrhoea,bacterium,,,9,110,8.18,derived from reported %,
+XEI-411,mycoplasma_genitalium,bacterium,,,8,110,7.27,derived from reported %,
+XEI-411,chlamydia,bacterium,,,6,110,5.45,derived from reported %,
+XEI-412,mixed_infection,summary,,,6,133,4.5,reported count,"positive for all three: CT, NG, TV"
+XEI-413,any_pathogen,summary,,,225,250,90.0,reported count,
+XEI-413,no_pathogen,summary,,,25,250,10.0,reported count,
+XEI-413,other_cause,other,,,118,250,47.2,derived from reported %,Ureaplasma parvum
+XEI-413,candidiasis,fungus,,,111,250,44.4,derived from reported %,
+XEI-413,bacterial_vaginosis,bacterium,,,98,250,39.2,derived from reported %,
+XEI-413,chlamydia,bacterium,,,8,250,3.2,derived from reported %,
+XEI-413,mycoplasma_genitalium,bacterium,,,3,250,1.2,derived from reported %,
+XEI-413,gonorrhoea,bacterium,,,0,250,0.0,reported count,
+XEI-414,syphilis,bacterium,,,231,8325,2.78,approximate: derived from a rounded %,
+XEI-415,any_pathogen,summary,,,40,100,40.0,derived from reported %,
+XEI-415,chlamydia,bacterium,,,19,100,19.0,derived from reported %,
+XEI-415,other_cause,other,,,15,100,15.0,derived from reported %,Ureaplasma spp.
+XEI-415,other_cause,other,,,5,100,5.0,derived from reported %,Mycoplasma hominis
+XEI-415,mycoplasma_genitalium,bacterium,,,1,100,1.0,reported count,
+XEI-416,other_cause,other,,,50,96,52.1,reported count,concurrent non-HPV STIs
+XEI-417,hpv,virus,,HPV16E6 DNA,37,49,75.5,reported count,"largest of separate test counts (HPV16E6 DNA, HPV18E6 DNA, HPV16E6 mRNA, HPV18E6 mRNA); combined count not given"
+XEI-418,any_pathogen,summary,,,,,15.1,percentage only,
+XEI-418,hbv,virus,,,,,3.1,percentage only,
+XEI-419,any_pathogen,summary,,,28,40,70.0,derived from reported %,
+XEI-419,other_cause,other,,,19,40,47.5,derived from reported %,Gardnerella
+XEI-419,other_cause,other,,,16,40,40.0,derived from reported %,Ureaplasma
+XEI-419,trichomonas,parasite,,,2,40,5.0,derived from reported %,
+XEI-419,chlamydia,bacterium,,,1,40,2.5,derived from reported %,
+XEI-419,mixed_infection,summary,,,9,40,22.5,derived from reported %,
+XEI-420,syphilis,bacterium,2012-2013,,290,9991,2.9,derived from reported %,
+XEI-420,syphilis,bacterium,2016-2017,,739,9993,7.4,approximate: derived from a rounded %,
+XEI-420,syphilis,bacterium,2023-2024,,351,2249,15.6,derived from reported %,
+XEI-421,bacterial_vaginosis,bacterium,,,59,241,24.5,derived from reported %,
+XEI-421,candidiasis,fungus,,,13,241,5.4,derived from reported %,
+XEI-421,trichomonas,parasite,,,2,241,0.8,derived from reported %,
+XEI-422,trichomonas,parasite,,,9,600,1.5,derived from reported %,
+XEI-423,other_cause,other,,,5,348,1.4,derived from reported %,genital tuberculosis
+XEI-424,any_pathogen,summary,,,116,300,38.8,approximate: derived from a rounded %,of inflammatory smears
+XEI-425,chlamydia,bacterium,,,29,147,19.7,reported count,
+XEI-426,any_pathogen,summary,,,323,599,53.9,derived from reported %,cervical infections

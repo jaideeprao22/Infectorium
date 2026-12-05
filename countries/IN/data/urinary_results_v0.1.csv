@@ -1,0 +1,478 @@
+study_id,pathogen,pathogen_group,subgroup,test,n_positive,n_tested,pct,count_basis,note
+UEI-001,other_cause,other,,culture,13,42,31.0,reported count,Mycobacterium tuberculosis AFB culture
+UEI-001,other_cause,other,,pcr,34,42,81.0,reported count,Mycobacterium tuberculosis
+UEI-002,any_pathogen,summary,,,47,100,47.0,derived from reported %,"note: urine and nidus culture, urinary calculi patients"
+UEI-003,any_pathogen,summary,,,6984,18876,37.0,derived from reported %,
+UEI-004,any_pathogen,summary,diabetes,,,,9.0,percentage only,
+UEI-004,any_pathogen,summary,controls,,,,0.78,percentage only,
+UEI-005,any_pathogen,summary,,,510,1776,28.7,reported count,
+UEI-005,e_coli,organism,,,241,510,47.3,derived from reported %,"share of positives typed, typed"
+UEI-005,klebsiella_other,organism,,,53,510,10.3,approximate: derived from a rounded %,"share of positives typed, typed, Klebsiella species"
+UEI-005,other_bacteria,organism,,,46,510,9.0,derived from reported %,"share of positives typed, typed, non-fermenters other than Pseudomonas"
+UEI-005,candida,organism,,,45,510,8.8,reported count,"share of positives typed, typed"
+UEI-005,other_bacteria,organism,,,36,510,7.0,derived from reported %,"share of positives typed, typed, Providentia species"
+UEI-005,pseudomonas,organism,,,29,510,5.6,approximate: derived from a rounded %,"share of positives typed, typed"
+UEI-005,citrobacter,organism,,,19,510,3.7,derived from reported %,"share of positives typed, typed"
+UEI-005,enterobacter,organism,,,17,510,3.3,derived from reported %,"share of positives typed, typed"
+UEI-005,proteus,organism,,,13,510,2.5,derived from reported %,"share of positives typed, typed"
+UEI-006,any_pathogen,summary,,,68,800,8.5,reported count,
+UEI-006,e_coli,organism,,,,,32.9,percentage only,"share of positives typed, typed, of isolates"
+UEI-006,pseudomonas,organism,,,,,15.1,percentage only,"share of positives typed, typed, of isolates"
+UEI-006,s_aureus,organism,,,,,12.3,percentage only,"share of positives typed, typed, of isolates"
+UEI-006,candida,organism,,,,,13.7,percentage only,"share of positives typed, typed, of isolates"
+UEI-007,asymptomatic_bacteriuria,summary,,,192,1817,10.6,reported count,
+UEI-007,e_coli,organism,,,,,32.8,percentage only,"share of positives typed, typed, of isolates"
+UEI-007,k_pneumoniae,organism,,,,,22.4,percentage only,"share of positives typed, typed, of isolates"
+UEI-007,s_aureus,organism,,,,,15.1,percentage only,"share of positives typed, typed, of isolates"
+UEI-008,asymptomatic_bacteriuria,summary,antenatal,,42,500,8.4,reported count,
+UEI-008,asymptomatic_bacteriuria,summary,non-pregnant controls,,3,100,3.0,derived from reported %,
+UEI-009,any_pathogen,summary,malnourished,,17,112,15.2,reported count,
+UEI-009,any_pathogen,summary,controls,,,,1.8,percentage only,
+UEI-010,enterococcus,bacterium,,,144,9664,1.5,reported count,positives among all patients tested
+UEI-011,any_pathogen,summary,,,44,348,12.6,reported count,"note: 18 symptomatic, 26 asymptomatic"
+UEI-012,any_pathogen,summary,,,32,161,19.87,derived from reported %,note: symptomatic bacteriuria
+UEI-012,asymptomatic_bacteriuria,summary,,,7,161,4.34,derived from reported %,
+UEI-013,e_coli,bacterium,,,85,136,62.5,reported count,positives among all patients tested
+UEI-014,any_pathogen,summary,,,100,920,10.9,reported count,
+UEI-014,e_coli,organism,,,61,100,61.0,derived from reported %,"share of positives typed, typed"
+UEI-014,klebsiella_other,organism,,,22,100,22.0,derived from reported %,"share of positives typed, typed, Klebsiella spp"
+UEI-014,esbl,resistance,,,42,100,42.0,derived from reported %,"share of positives typed, typed"
+UEI-015,any_pathogen,summary,,,2436,5073,48.0,reported count,note: uropathogens isolated
+UEI-015,e_coli,organism,,,1235,2436,50.7,derived from reported %,"share of positives typed, typed"
+UEI-015,klebsiella_other,organism,,,672,2436,27.6,approximate: derived from a rounded %,"share of positives typed, typed, Klebsiella sp"
+UEI-015,s_aureus,organism,,,37,2436,1.5,approximate: derived from a rounded %,"share of positives typed, typed"
+UEI-016,any_pathogen,summary,,,1979,9072,21.8,reported count,
+UEI-016,esbl,resistance,,,75,205,36.5,derived from reported %,"share of positives typed, typed, HDRU isolates"
+UEI-017,any_pathogen,summary,,,19,100,19.0,reported count,note: pretransplant renal recipients
+UEI-018,asymptomatic_bacteriuria,summary,,,44,630,7.0,reported count,
+UEI-018,e_coli,organism,,,,,57.4,percentage only,"share of positives typed, typed, of isolates"
+UEI-019,any_pathogen,summary,,,495,1157,42.8,reported count,
+UEI-020,any_pathogen,summary,,,558,1974,28.3,reported count,
+UEI-020,e_coli,organism,,,263,558,47.1,derived from reported %,"share of positives typed, typed"
+UEI-020,klebsiella_other,organism,,,87,558,15.6,derived from reported %,"share of positives typed, typed, Klebsiella spp."
+UEI-020,enterococcus,organism,,,49,558,8.7,approximate: derived from a rounded %,"share of positives typed, typed, E. fecalis"
+UEI-020,proteus,organism,,,33,558,5.9,derived from reported %,"share of positives typed, typed, tribe Proteae"
+UEI-020,pseudomonas,organism,,,33,558,5.9,derived from reported %,"share of positives typed, typed"
+UEI-020,candida,organism,,,31,558,5.5,approximate: derived from a rounded %,"share of positives typed, typed"
+UEI-021,any_pathogen,summary,,,71,152,46.7,reported count,
+UEI-021,e_coli,organism,,,,,45.1,percentage only,"share of positives typed, typed"
+UEI-022,acinetobacter,bacterium,,,6,920,0.7,reported count,"positives among all patients tested, carbapenem-resistant A. baumannii only"
+UEI-023,any_pathogen,summary,,,,,51.2,percentage only,4290 samples positive
+UEI-023,asymptomatic_bacteriuria,summary,,,3209,4290,74.8,derived from reported %,
+UEI-024,any_pathogen,summary,,,47,205,23.0,derived from reported %,renal pelvic urine and/or stone culture
+UEI-025,any_pathogen,summary,,,12,200,6.0,derived from reported %,
+UEI-026,any_pathogen,summary,,,127,276,46.01,derived from reported %,
+UEI-027,any_pathogen,summary,,,346,2012,17.2,reported count,
+UEI-027,e_coli,organism,,,214,346,61.84,derived from reported %,"share of positives typed, typed"
+UEI-027,esbl,resistance,,,,,23.83,percentage only,"share of positives typed, typed, of E. coli strains"
+UEI-028,any_pathogen,summary,,,63,139,45.3,reported count,
+UEI-028,e_coli,organism,,,,,33.1,percentage only,share of positives typed
+UEI-028,k_pneumoniae,organism,,,,,7.9,percentage only,share of positives typed
+UEI-029,any_pathogen,summary,,,60,250,24.0,reported count,
+UEI-029,e_coli,organism,,,38,60,63.0,derived from reported %,"share of positives typed, typed"
+UEI-029,k_pneumoniae,organism,,,5,60,8.0,derived from reported %,"share of positives typed, typed"
+UEI-029,cons,organism,,,9,60,15.0,derived from reported %,"share of positives typed, typed"
+UEI-029,s_aureus,organism,,,5,60,8.3,derived from reported %,"share of positives typed, typed"
+UEI-030,e_coli,organism,,,,,70.0,percentage only,"share of positives typed, typed"
+UEI-030,k_pneumoniae,organism,,,,,16.0,percentage only,"share of positives typed, typed"
+UEI-030,pseudomonas,organism,,,,,4.0,percentage only,"share of positives typed, typed"
+UEI-030,acinetobacter,organism,,,,,2.0,percentage only,"share of positives typed, typed"
+UEI-030,cons,organism,,,,,6.0,percentage only,"share of positives typed, typed"
+UEI-030,enterococcus,organism,,,,,2.0,percentage only,"share of positives typed, typed"
+UEI-031,e_coli,organism,,,35,50,70.0,reported count,share of positives typed
+UEI-031,k_pneumoniae,organism,,,8,50,16.0,reported count,share of positives typed
+UEI-031,pseudomonas,organism,,,2,50,4.0,reported count,share of positives typed
+UEI-031,acinetobacter,organism,,,1,50,2.0,reported count,share of positives typed
+UEI-031,cons,organism,,,3,50,6.0,reported count,share of positives typed
+UEI-031,enterococcus,organism,,,1,50,2.0,reported count,share of positives typed
+UEI-032,any_pathogen,summary,,culture,29,300,9.7,reported count,
+UEI-033,any_pathogen,summary,,,4955,19050,26.01,derived from reported %,
+UEI-034,any_pathogen,summary,,,1980,2842,69.7,reported count,
+UEI-034,e_coli,organism,outpatient,,,,63.0,percentage only,"share of positives typed, typed"
+UEI-034,e_coli,organism,inpatient,,,,45.5,percentage only,"share of positives typed, typed"
+UEI-034,k_pneumoniae,organism,outpatient,,,,15.9,percentage only,"share of positives typed, typed"
+UEI-034,k_pneumoniae,organism,inpatient,,,,21.7,percentage only,"share of positives typed, typed"
+UEI-035,any_pathogen,summary,,,26,40,65.0,reported count,
+UEI-035,e_coli,organism,,,,,33.3,percentage only,"share of positives typed, typed"
+UEI-035,s_aureus,organism,,,,,22.2,percentage only,"share of positives typed, typed"
+UEI-035,k_pneumoniae,organism,,,,,11.1,percentage only,"share of positives typed, typed"
+UEI-035,cons,organism,,,,,7.4,percentage only,"share of positives typed, typed"
+UEI-035,pseudomonas,organism,,,,,7.4,percentage only,"share of positives typed, typed"
+UEI-035,proteus,organism,,,,,7.4,percentage only,"share of positives typed, typed, P. myxofaciens 3.7% and P. mirabilis 3.7%"
+UEI-035,other_bacteria,organism,,,,,3.7,percentage only,"share of positives typed, typed, Edwardsiella tarda"
+UEI-035,other_bacteria,organism,,,,,3.7,percentage only,"share of positives typed, typed, Morganella morganii"
+UEI-035,citrobacter,organism,,,,,3.7,percentage only,"share of positives typed, typed"
+UEI-036,asymptomatic_bacteriuria,summary,,,34,463,7.34,derived from reported %,
+UEI-037,any_pathogen,summary,,,996,1245,80.0,reported count,"strains isolated, not patients positive"
+UEI-038,e_coli,bacterium,,,40,200,20.0,reported count,positives among all patients tested
+UEI-038,esbl,resistance,,,18,28,64.3,reported count,"share of positives typed, typed, of third-generation cephalosporin-resistant E. coli"
+UEI-039,any_pathogen,summary,females,,,,45.2,percentage only,
+UEI-039,any_pathogen,summary,males,,,,18.4,percentage only,
+UEI-039,e_coli,organism,,,,,68.8,percentage only,"share of positives typed, typed"
+UEI-039,enterococcus,organism,,,,,9.7,percentage only,"share of positives typed, typed"
+UEI-040,any_pathogen,summary,,,,,17.7,percentage only,16 samples
+UEI-040,e_coli,organism,,,9,16,56.2,reported count,"share of positives typed, typed"
+UEI-040,k_pneumoniae,organism,,,3,16,18.8,reported count,"share of positives typed, typed"
+UEI-040,enterobacter,organism,,,2,16,12.5,reported count,"share of positives typed, typed"
+UEI-040,proteus,organism,,,2,16,12.5,reported count,"share of positives typed, typed"
+UEI-041,candida,organism,probiotic,,37,344,10.8,reported count,share of positives typed
+UEI-041,candida,organism,control,,83,376,22.1,reported count,share of positives typed
+UEI-041,any_pathogen,summary,probiotic,,,,14.2,percentage only,UTI
+UEI-041,any_pathogen,summary,control,,,,19.1,percentage only,UTI
+UEI-042,enterococcus,bacterium,,,150,2520,6.0,reported count,"positives among all patients tested, country not stated"
+UEI-043,any_pathogen,summary,,,155,288,53.82,derived from reported %,
+UEI-043,e_coli,organism,,,,,42.58,percentage only,"share of positives typed, typed"
+UEI-044,candida,bacterium,,,66,2900,2.3,reported count,positives among all patients tested
+UEI-045,any_pathogen,summary,,,2653,6348,41.8,reported count,
+UEI-045,e_coli,organism,,,1103,2412,45.7,reported count,"share of positives typed, typed"
+UEI-045,cons,organism,,,449,2412,18.6,reported count,"share of positives typed, typed"
+UEI-045,klebsiella_other,organism,,,199,2412,8.3,reported count,"share of positives typed, typed, Klebsiella species"
+UEI-045,candida,organism,,,277,2689,10.3,reported count,"share of positives typed, typed"
+UEI-046,candida,bacterium,,,112,510,22.0,reported count,positives among all patients tested
+UEI-047,asymptomatic_bacteriuria,summary,,,22,300,7.3,reported count,
+UEI-048,any_pathogen,summary,IPD males,,,,55.1,percentage only,
+UEI-048,any_pathogen,summary,OPD males,,,,55.5,percentage only,
+UEI-048,e_coli,organism,,,,,55.3,percentage only,"share of positives typed, typed"
+UEI-048,k_pneumoniae,organism,,,,,23.0,percentage only,"share of positives typed, typed"
+UEI-049,any_pathogen,summary,,,184,395,46.6,derived from reported %,
+UEI-049,e_coli,organism,,,,,43.9,percentage only,"share of positives typed, typed"
+UEI-049,klebsiella_other,organism,,,,,19.4,percentage only,"share of positives typed, typed, Klebsiella oxytoca"
+UEI-049,k_pneumoniae,organism,,,,,13.3,percentage only,"share of positives typed, typed"
+UEI-050,asymptomatic_bacteriuria,summary,,,,,13.2,percentage only,
+UEI-051,any_pathogen,summary,,,,,15.7,percentage only,
+UEI-051,e_coli,organism,,,,,45.4,percentage only,"share of positives typed, typed"
+UEI-051,klebsiella_other,organism,,,,,16.7,percentage only,"share of positives typed, typed, Klebsiella"
+UEI-051,enterococcus,organism,,,,,13.2,percentage only,"share of positives typed, typed"
+UEI-051,candida,organism,,,,,21.1,percentage only,"share of positives typed, typed"
+UEI-051,esbl,resistance,,,,,45.1,percentage only,"share of positives typed, typed, of gram negative bacilli"
+UEI-052,k_pneumoniae,bacterium,,,41,417,9.8,reported count,positives among all patients tested
+UEI-052,esbl,resistance,,,26,41,63.4,reported count,"share of positives typed, typed"
+UEI-053,candida,bacterium,,,41,3001,1.4,reported count,positives among all patients tested
+UEI-054,any_pathogen,summary,,,11,80,13.8,reported count,surveillance urine cultures
+UEI-055,any_pathogen,summary,,,504,1840,27.4,reported count,
+UEI-056,any_pathogen,summary,,,186,524,35.5,reported count,
+UEI-057,asymptomatic_bacteriuria,summary,,,113,500,22.6,reported count,
+UEI-057,e_coli,organism,,,44,113,38.9,reported count,"share of positives typed, typed"
+UEI-057,esbl,resistance,,,18,26,69.2,reported count,"share of positives typed, typed, of MDR E. coli"
+UEI-058,any_pathogen,summary,,,63,196,32.1,derived from reported %,
+UEI-058,e_coli,organism,,,,,70.0,percentage only,"share of positives typed, typed"
+UEI-059,any_pathogen,summary,,,510,1054,48.4,reported count,"isolates, not patients positive"
+UEI-059,e_coli,organism,,,109,510,21.4,reported count,"share of positives typed, typed"
+UEI-059,s_aureus,organism,,,65,510,12.7,reported count,"share of positives typed, typed"
+UEI-059,enterococcus,organism,,,82,510,16.1,reported count,"share of positives typed, typed, E. faecalis"
+UEI-059,enterobacter,organism,,,64,510,12.5,reported count,"share of positives typed, typed"
+UEI-059,citrobacter,organism,,,41,510,8.0,reported count,"share of positives typed, typed"
+UEI-059,pseudomonas,organism,,,32,510,6.3,reported count,"share of positives typed, typed"
+UEI-059,k_pneumoniae,organism,,,45,510,8.8,reported count,"share of positives typed, typed"
+UEI-059,klebsiella_other,organism,,,50,510,9.8,reported count,"share of positives typed, typed, K. oxytoca"
+UEI-059,proteus,organism,,,22,510,4.3,reported count,"share of positives typed, typed"
+UEI-060,any_pathogen,summary,,,51,192,26.7,derived from reported %,
+UEI-060,e_coli,organism,,,,,42.3,percentage only,"share of positives typed, typed"
+UEI-060,enterococcus,organism,,,,,13.5,percentage only,"share of positives typed, typed, E. fecalis"
+UEI-060,klebsiella_other,organism,,,,,11.5,percentage only,"share of positives typed, typed, Klebsiella spp."
+UEI-060,s_aureus,organism,,,,,11.5,percentage only,"share of positives typed, typed"
+UEI-061,enterococcus,bacterium,,,115,22810,0.5,reported count,"positives among all patients tested, community-acquired, nonduplicate isolates"
+UEI-062,any_pathogen,summary,,,27,107,25.2,derived from reported %,
+UEI-062,e_coli,organism,,,,,66.6,percentage only,"share of positives typed, typed"
+UEI-062,enterococcus,organism,,,,,22.3,percentage only,"share of positives typed, typed"
+UEI-062,k_pneumoniae,organism,,,,,7.4,percentage only,"share of positives typed, typed"
+UEI-062,proteus,organism,,,,,3.7,percentage only,"share of positives typed, typed, P. mirabilis"
+UEI-063,asymptomatic_bacteriuria,summary,diabetic pregnancy,,40,103,38.8,reported count,
+UEI-063,asymptomatic_bacteriuria,summary,non-diabetic pregnancy,,79,208,38.0,reported count,
+UEI-063,e_coli,organism,diabetic,,,,25.0,percentage only,"share of positives typed, typed"
+UEI-063,s_aureus,organism,diabetic,,,,22.5,percentage only,"share of positives typed, typed"
+UEI-063,cons,organism,diabetic,,,,20.0,percentage only,"share of positives typed, typed"
+UEI-063,k_pneumoniae,organism,diabetic,,,,20.0,percentage only,"share of positives typed, typed"
+UEI-063,cons,organism,non-diabetic,,,,31.7,percentage only,"share of positives typed, typed"
+UEI-063,e_coli,organism,non-diabetic,,,,24.0,percentage only,"share of positives typed, typed"
+UEI-063,k_pneumoniae,organism,non-diabetic,,,,16.5,percentage only,"share of positives typed, typed"
+UEI-064,any_pathogen,summary,,,94,262,35.9,derived from reported %,
+UEI-064,e_coli,organism,,,,,59.6,percentage only,"share of positives typed, typed"
+UEI-064,enterococcus,organism,,,,,14.9,percentage only,"share of positives typed, typed"
+UEI-064,klebsiella_other,organism,,,,,10.6,percentage only,"share of positives typed, typed, Klebsiella"
+UEI-065,any_pathogen,summary,,,66,105,62.9,reported count,
+UEI-065,e_coli,organism,,,21,66,31.8,reported count,"share of positives typed, typed"
+UEI-065,klebsiella_other,organism,,,19,66,28.8,reported count,"share of positives typed, typed"
+UEI-065,s_aureus,organism,,,11,66,16.7,reported count,"share of positives typed, typed"
+UEI-065,pseudomonas,organism,,,,,10.6,percentage only,"share of positives typed, typed"
+UEI-066,any_pathogen,summary,,,40,304,13.2,reported count,
+UEI-067,any_pathogen,summary,,,43,100,43.0,reported count,
+UEI-067,e_coli,organism,,,,,48.0,percentage only,"share of positives typed, typed"
+UEI-067,k_pneumoniae,organism,,,,,29.0,percentage only,"share of positives typed, typed"
+UEI-067,pseudomonas,organism,,,,,17.0,percentage only,"share of positives typed, typed"
+UEI-067,s_aureus,organism,,,,,4.0,percentage only,"share of positives typed, typed"
+UEI-067,other_bacteria,organism,,,,,6.0,percentage only,"share of positives typed, typed, Enterobacter faecalis"
+UEI-068,any_pathogen,summary,,,356,2229,16.0,reported count,
+UEI-068,esbl,resistance,,,231,356,64.78,approximate: derived from a rounded %,"share of positives typed, typed"
+UEI-068,other_bacteria,organism,,,57,356,15.97,derived from reported %,"share of positives typed, typed, carbapenem-resistant Enterobacteriaceae"
+UEI-069,any_pathogen,summary,,,43,100,43.0,derived from reported %,
+UEI-069,e_coli,organism,,,,,69.8,percentage only,"share of positives typed, typed"
+UEI-069,klebsiella_other,organism,,,,,16.3,percentage only,"share of positives typed, typed"
+UEI-070,enterococcus,bacterium,,,70,14714,0.5,reported count,positives among all patients tested
+UEI-071,e_coli,bacterium,,,395,1000,39.5,reported count,positives among all patients tested
+UEI-072,any_pathogen,summary,,,13,31,41.9,derived from reported %,"renal transplant recipients, 2-year follow-up"
+UEI-072,e_coli,organism,,,,,53.3,percentage only,"share of positives typed, typed"
+UEI-073,any_pathogen,summary,2009,,340,2104,16.2,reported count,
+UEI-073,any_pathogen,summary,2014,,407,2212,18.4,reported count,
+UEI-073,esbl,resistance,2009,,,,21.7,percentage only,"share of positives typed, typed"
+UEI-073,esbl,resistance,2014,,,,33.16,percentage only,"share of positives typed, typed"
+UEI-074,any_pathogen,summary,symptomatic,,2,21,9.5,reported count,UTI
+UEI-075,other_cause,other,,,34,72,47.2,reported count,"stent colonization, stent tip cultures"
+UEI-075,e_coli,organism,,,,,20.0,percentage only,"share of positives typed, typed"
+UEI-075,streptococcus,organism,,,,,17.5,percentage only,"share of positives typed, typed, Streptococcus sp."
+UEI-075,pseudomonas,organism,,,,,12.5,percentage only,"share of positives typed, typed"
+UEI-076,any_pathogen,summary,,,454,1516,29.9,reported count,female patients
+UEI-076,e_coli,organism,,,,,74.3,percentage only,"share of positives typed, typed"
+UEI-076,k_pneumoniae,organism,,,,,20.1,percentage only,"share of positives typed, typed"
+UEI-076,pseudomonas,organism,,,,,2.4,percentage only,"share of positives typed, typed"
+UEI-076,proteus,organism,,,,,1.98,percentage only,"share of positives typed, typed, P. mirabilis"
+UEI-077,any_pathogen,summary,,,23,173,13.2,derived from reported %,"urinary tract infection, liver disease"
+UEI-078,asymptomatic_bacteriuria,summary,,,129,1836,7.0,approximate: derived from a rounded %,
+UEI-078,esbl,resistance,,,,,48.0,percentage only,"share of positives typed, typed"
+UEI-079,e_coli,organism,,,36,74,48.6,reported count,"share of positives typed, typed"
+UEI-079,klebsiella_other,organism,,,13,74,17.6,reported count,"share of positives typed, typed, Klebsiella"
+UEI-079,citrobacter,organism,,,8,74,10.8,reported count,"share of positives typed, typed"
+UEI-079,enterococcus,organism,,,7,74,9.5,reported count,"share of positives typed, typed"
+UEI-079,enterobacter,organism,,,4,74,5.4,reported count,"share of positives typed, typed"
+UEI-079,pseudomonas,organism,,,3,74,4.1,reported count,"share of positives typed, typed"
+UEI-079,cons,organism,,,2,74,2.7,reported count,"share of positives typed, typed"
+UEI-079,proteus,organism,,,1,74,1.4,reported count,"share of positives typed, typed"
+UEI-080,acinetobacter,bacterium,,,73,1000,7.3,reported count,"positives among all patients tested, A. baumannii"
+UEI-081,e_coli,organism,asymptomatic,,20,45,44.4,reported count,"share of positives typed, typed"
+UEI-081,e_coli,organism,symptomatic,,20,62,32.3,reported count,"share of positives typed, typed"
+UEI-082,any_pathogen,summary,,,1401,3066,45.7,reported count,
+UEI-082,e_coli,organism,,,506,1401,36.11,derived from reported %,"share of positives typed, typed"
+UEI-082,candida,organism,,,260,1401,18.56,derived from reported %,"share of positives typed, typed"
+UEI-082,klebsiella_other,organism,,,253,1401,18.06,derived from reported %,"share of positives typed, typed, Klebsiella spp."
+UEI-083,asymptomatic_bacteriuria,summary,,,21,100,21.0,derived from reported %,
+UEI-084,any_pathogen,summary,,,34,100,34.0,derived from reported %,
+UEI-085,any_pathogen,summary,,,101,231,43.7,reported count,
+UEI-086,asymptomatic_bacteriuria,summary,,,17,80,21.25,derived from reported %,
+UEI-087,asymptomatic_bacteriuria,summary,,,60,117,51.3,reported count,
+UEI-088,any_pathogen,summary,,,454,1516,29.9,reported count,single micro-organism
+UEI-088,e_coli,organism,,,343,454,75.6,reported count (denominator: the study's positive patients),share of positives typed
+UEI-088,k_pneumoniae,organism,,,92,454,20.3,reported count (denominator: the study's positive patients),share of positives typed
+UEI-088,pseudomonas,organism,,,10,454,2.2,reported count (denominator: the study's positive patients),share of positives typed
+UEI-088,proteus,organism,,,9,454,2.0,reported count (denominator: the study's positive patients),share of positives typed
+UEI-088,esbl,resistance,,,61,454,13.4,reported count,"share of positives typed, typed"
+UEI-089,any_pathogen,summary,,,17,28,60.7,reported count,
+UEI-090,any_pathogen,summary,,,7295,22546,32.4,reported count,isolates from uncomplicated UTI
+UEI-090,e_coli,organism,,,,,67.2,percentage only,"share of positives typed, typed"
+UEI-090,klebsiella_other,organism,,,,,16.7,percentage only,"share of positives typed, typed, Klebsiella spp"
+UEI-090,pseudomonas,organism,,,,,4.1,percentage only,"share of positives typed, typed"
+UEI-091,any_pathogen,summary,,,133,1841,7.2,reported count,
+UEI-091,e_coli,organism,,,79,133,59.4,reported count,"share of positives typed, typed"
+UEI-091,k_pneumoniae,organism,,,29,133,21.8,reported count,"share of positives typed, typed"
+UEI-091,other_bacteria,organism,,,3,133,2.3,reported count,"share of positives typed, typed, Sphingomonas"
+UEI-091,enterobacter,organism,,,1,133,0.8,reported count,"share of positives typed, typed"
+UEI-091,citrobacter,organism,,,1,133,0.8,reported count,"share of positives typed, typed"
+UEI-092,any_pathogen,summary,,,,,30.0,percentage only,
+UEI-092,e_coli,organism,,,,,42.0,percentage only,"share of positives typed, typed"
+UEI-092,k_pneumoniae,organism,,,,,39.0,percentage only,"share of positives typed, typed"
+UEI-093,acinetobacter,organism,,,,,8.5,percentage only,"share of positives typed, Acb and non-Acb complex"
+UEI-094,e_coli,organism,,,,,37.2,percentage only,"share of positives typed, typed"
+UEI-094,k_pneumoniae,organism,,,,,10.2,percentage only,"share of positives typed, typed"
+UEI-094,enterococcus,organism,,,,,3.3,percentage only,"share of positives typed, typed"
+UEI-094,pseudomonas,organism,,,,,1.9,percentage only,"share of positives typed, typed"
+UEI-095,asymptomatic_bacteriuria,summary,type 2 diabetes,,,,17.5,percentage only,
+UEI-095,asymptomatic_bacteriuria,summary,healthy controls,,,,10.0,percentage only,
+UEI-096,asymptomatic_bacteriuria,summary,positive urine cultures,,43,200,21.5,reported count,
+UEI-096,any_pathogen,summary,positive urine cultures,,157,200,78.5,reported count,urinary tract infection
+UEI-097,any_pathogen,summary,,,,,21.2,percentage only,
+UEI-097,e_coli,organism,,,,,75.5,percentage only,"share of positives typed, typed"
+UEI-097,enterococcus,organism,,,,,19.0,percentage only,"share of positives typed, typed"
+UEI-097,klebsiella_other,organism,,,,,14.5,percentage only,"share of positives typed, typed"
+UEI-097,esbl,resistance,,,,,46.0,percentage only,"share of positives typed, typed"
+UEI-098,klebsiella_other,bacterium,,,117,504,23.2,reported count,"positives among all patients tested, Klebsiella spp."
+UEI-098,k_pneumoniae,bacterium,,,85,504,16.9,reported count,positives among all patients tested
+UEI-099,any_pathogen,summary,,,380,504,75.4,derived from reported %,
+UEI-099,e_coli,organism,,,,,25.6,percentage only,share of positives typed
+UEI-099,enterococcus,organism,,,,,18.7,percentage only,share of positives typed
+UEI-099,klebsiella_other,organism,,,,,8.1,percentage only,share of positives typed
+UEI-100,asymptomatic_bacteriuria,summary,,,96,552,17.4,derived from reported %,
+UEI-100,e_coli,organism,,,,,39.2,percentage only,"share of positives typed, typed"
+UEI-100,s_aureus,organism,,,,,34.3,percentage only,"share of positives typed, typed"
+UEI-100,enterococcus,organism,,,,,14.7,percentage only,"share of positives typed, typed, E. faecalis"
+UEI-100,klebsiella_other,organism,,,,,4.9,percentage only,"share of positives typed, typed"
+UEI-100,cons,organism,,,,,2.9,percentage only,"share of positives typed, typed"
+UEI-100,citrobacter,organism,,,,,1.9,percentage only,"share of positives typed, typed"
+UEI-100,acinetobacter,organism,,,,,1.9,percentage only,"share of positives typed, typed"
+UEI-101,any_pathogen,summary,,,292,617,47.3,reported count,
+UEI-101,asymptomatic_bacteriuria,summary,cases with clinical details,,100,252,39.7,reported count,
+UEI-102,e_coli,organism,,,103,301,34.2,reported count,"share of positives typed, typed"
+UEI-102,esbl,resistance,,,27,103,26.2,reported count,"share of positives typed, typed"
+UEI-103,any_pathogen,summary,,,49,202,24.3,derived from reported %,
+UEI-103,e_coli,organism,,,,,39.0,percentage only,"share of positives typed, typed"
+UEI-103,klebsiella_other,organism,,,,,19.0,percentage only,"share of positives typed, typed"
+UEI-103,enterococcus,organism,,,,,12.0,percentage only,"share of positives typed, typed"
+UEI-103,s_aureus,organism,,,,,12.0,percentage only,"share of positives typed, typed"
+UEI-103,candida,organism,,,,,6.0,percentage only,"share of positives typed, typed"
+UEI-103,esbl,resistance,,,11,32,34.4,reported count,"share of positives typed, typed"
+UEI-104,any_pathogen,summary,,,221,506,43.7,reported count,
+UEI-105,other_cause,other,,stent culture,53,100,53.0,reported count,stent colonization
+UEI-106,any_pathogen,summary,pregnant women with fever,,22,181,12.2,reported count,"12.2%, UTI diagnosis"
+UEI-107,any_pathogen,summary,,,250,2459,10.2,reported count,
+UEI-107,e_coli,organism,,,,,68.0,percentage only,"share of positives typed, typed"
+UEI-107,k_pneumoniae,organism,,,,,17.6,percentage only,"share of positives typed, typed"
+UEI-107,esbl,resistance,,,,,44.8,percentage only,"share of positives typed, typed"
+UEI-108,any_pathogen,summary,,,90,753,12.0,reported count,
+UEI-108,e_coli,organism,,,43,90,47.8,reported count,"share of positives typed, typed"
+UEI-108,enterococcus,organism,,,29,90,32.2,reported count,"share of positives typed, typed, E. faecalis"
+UEI-108,k_pneumoniae,organism,,,18,90,20.0,reported count,"share of positives typed, typed"
+UEI-109,any_pathogen,summary,,,426,1261,33.8,reported count,
+UEI-109,e_coli,organism,,,196,426,46.0,derived from reported %,"share of positives typed, typed"
+UEI-109,klebsiella_other,organism,,,119,426,28.0,derived from reported %,"share of positives typed, typed, Klebsiella spp."
+UEI-109,other_bacteria,organism,,,26,426,6.0,approximate: derived from a rounded %,"share of positives typed, typed, Providencia spp."
+UEI-110,any_pathogen,summary,,,,,23.5,percentage only,"614 positive specimens, denominator not given"
+UEI-110,e_coli,organism,,,334,614,54.4,reported count,"share of positives typed, typed"
+UEI-110,enterococcus,organism,,,92,614,15.0,reported count,"share of positives typed, typed"
+UEI-110,esbl,resistance,,,,,44.1,percentage only,"share of positives typed, typed"
+UEI-111,any_pathogen,summary,,,333,427,78.0,reported count,
+UEI-111,e_coli,organism,,,183,333,55.0,derived from reported %,"share of positives typed, typed"
+UEI-111,proteus,organism,,,23,333,6.9,derived from reported %,"share of positives typed, typed"
+UEI-111,k_pneumoniae,organism,,,22,333,6.6,derived from reported %,"share of positives typed, typed"
+UEI-111,pseudomonas,organism,,,21,333,6.3,derived from reported %,"share of positives typed, typed, P. aeruginosa"
+UEI-112,any_pathogen,summary,,,43,100,43.0,reported count,
+UEI-113,any_pathogen,summary,,,8,150,5.3,reported count,
+UEI-113,e_coli,organism,,,4,8,45.0,approximate: derived from a rounded %,"share of positives typed, typed"
+UEI-114,any_pathogen,summary,,,163,1758,9.3,reported count,
+UEI-115,any_pathogen,summary,,,1,80,1.2,reported count,asymptomatic bacteriuria
+UEI-115,acinetobacter,organism,,,1,1,100.0,reported count (denominator: the study's positive patients),"share of positives typed, A. baumannii"
+UEI-116,any_pathogen,summary,,,79,101,78.2,reported count,
+UEI-117,any_pathogen,summary,,,64,354,18.1,reported count,
+UEI-117,e_coli,organism,,,,,70.3,percentage only,"share of positives typed, typed"
+UEI-117,klebsiella_other,organism,,,,,15.6,percentage only,"share of positives typed, typed"
+UEI-117,pseudomonas,organism,,,,,7.0,percentage only,"share of positives typed, typed"
+UEI-118,any_pathogen,summary,,,1538,2522,61.0,reported count,
+UEI-118,e_coli,organism,,,736,1538,47.9,reported count,"share of positives typed, typed"
+UEI-118,klebsiella_other,organism,,,178,1538,11.6,reported count,"share of positives typed, typed"
+UEI-118,esbl,resistance,,,528,736,71.7,reported count,"share of positives typed, typed"
+UEI-119,candida,bacterium,,,52,219,23.7,reported count,positives among all patients tested
+UEI-120,any_pathogen,summary,,,,,11.0,percentage only,
+UEI-120,e_coli,organism,,,,,86.0,percentage only,"share of positives typed, typed"
+UEI-120,k_pneumoniae,organism,,,,,11.0,percentage only,"share of positives typed, typed"
+UEI-121,k_pneumoniae,bacterium,,,85,504,16.9,reported count,positives among all patients tested
+UEI-122,e_coli,organism,,,,,29.34,percentage only,share of positives typed
+UEI-123,any_pathogen,summary,,,8,74,10.8,derived from reported %,diagnosis of urinary tract infection among LUTS patients
+UEI-124,any_pathogen,summary,,,22,150,14.67,derived from reported %,
+UEI-125,any_pathogen,summary,,,33,140,23.57,derived from reported %,
+UEI-125,e_coli,organism,,,,,54.54,percentage only,"share of positives typed, typed"
+UEI-125,klebsiella_other,organism,,,,,24.24,percentage only,"share of positives typed, typed"
+UEI-125,enterococcus,organism,,,,,12.12,percentage only,"share of positives typed, typed"
+UEI-125,pseudomonas,organism,,,,,6.06,percentage only,"share of positives typed, typed"
+UEI-125,citrobacter,organism,,,,,3.03,percentage only,"share of positives typed, typed"
+UEI-126,any_pathogen,summary,pre-pandemic,,1790,22372,8.0,derived from reported %,April 2019 to March 2020
+UEI-126,any_pathogen,summary,post-pandemic,,782,4885,16.0,approximate: derived from a rounded %,April 2020 to March 2021
+UEI-127,asymptomatic_bacteriuria,summary,,,1173,10252,11.4,reported count (tested = group size),11.4 %
+UEI-128,asymptomatic_bacteriuria,summary,,,148,320,46.25,derived from reported %,
+UEI-129,any_pathogen,summary,,,29,300,9.7,reported count,positive by both methods
+UEI-130,asymptomatic_bacteriuria,summary,,,124,3769,3.3,reported count,
+UEI-130,e_coli,organism,,,,,61.06,percentage only,"share of positives typed, typed"
+UEI-131,any_pathogen,summary,,stent tip culture,8,27,29.6,reported count,
+UEI-131,e_coli,organism,,,,,33.0,percentage only,"share of positives typed, typed"
+UEI-131,mixed_infection,summary,,,4,27,14.8,reported count,
+UEI-132,any_pathogen,summary,,,107,400,26.8,reported count,
+UEI-132,e_coli,organism,,,46,107,43.0,reported count,"share of positives typed, typed"
+UEI-132,candida,organism,,,22,107,20.6,reported count,"share of positives typed, typed"
+UEI-132,enterococcus,organism,,,8,107,7.5,reported count,"share of positives typed, typed, E. faecalis"
+UEI-132,esbl,resistance,,,12,62,19.4,reported count,"share of positives typed, typed"
+UEI-133,any_pathogen,summary,,,34,144,23.6,reported count,
+UEI-133,e_coli,organism,,,12,34,35.0,derived from reported %,"share of positives typed, typed"
+UEI-134,any_pathogen,summary,,,280,1023,27.4,reported count,
+UEI-134,e_coli,organism,,,159,280,56.78,derived from reported %,"share of positives typed, typed"
+UEI-134,pseudomonas,organism,,,38,280,13.57,derived from reported %,"share of positives typed, typed"
+UEI-134,klebsiella_other,organism,,,37,280,13.21,derived from reported %,"share of positives typed, typed, Klebsiella"
+UEI-135,any_pathogen,summary,,,1560,4030,38.7,reported count,
+UEI-135,e_coli,organism,,,619,1560,39.7,reported count,"share of positives typed, typed"
+UEI-135,klebsiella_other,organism,,,323,1560,20.7,reported count,"share of positives typed, typed, Klebsiella spp."
+UEI-136,any_pathogen,summary,,,80,213,37.6,reported count,HAI UTI
+UEI-136,e_coli,organism,,,18,48,37.5,reported count,"share of positives typed, typed"
+UEI-136,enterococcus,organism,,,10,48,20.8,reported count,"share of positives typed, typed"
+UEI-136,candida,organism,,,35,40,87.5,reported count,"share of positives typed, typed, among fungal"
+UEI-137,any_pathogen,summary,,,24,348,6.9,reported count,
+UEI-137,e_coli,organism,,,12,24,50.0,reported count,"share of positives typed, typed"
+UEI-137,k_pneumoniae,organism,,,7,24,29.2,reported count,"share of positives typed, typed"
+UEI-137,s_aureus,organism,,,3,24,12.5,reported count,"share of positives typed, typed"
+UEI-137,acinetobacter,organism,,,2,24,8.3,reported count,"share of positives typed, typed"
+UEI-138,e_coli,bacterium,,,177,2500,7.1,reported count,positives among all patients tested
+UEI-139,any_pathogen,summary,,,59,80,73.8,reported count,
+UEI-139,e_coli,organism,,,,,34.14,percentage only,"share of positives typed, typed"
+UEI-139,k_pneumoniae,organism,,,,,34.14,percentage only,"share of positives typed, typed"
+UEI-140,any_pathogen,summary,,,509,2292,22.2,reported count,
+UEI-140,e_coli,organism,,,235,509,46.2,reported count,"share of positives typed, typed"
+UEI-140,k_pneumoniae,organism,,,107,509,21.0,reported count,"share of positives typed, typed"
+UEI-140,enterococcus,organism,,,40,509,7.9,reported count,"share of positives typed, typed"
+UEI-140,esbl,resistance,,,172,405,42.5,reported count,"share of positives typed, typed"
+UEI-141,any_pathogen,summary,,,21362,73283,29.2,reported count,
+UEI-141,e_coli,organism,,,9211,21362,43.1,reported count,"share of positives typed, typed"
+UEI-141,pseudomonas,organism,,,1108,21362,5.2,reported count,"share of positives typed, typed, P. aeruginosa"
+UEI-141,k_pneumoniae,organism,,,920,21362,4.3,reported count,"share of positives typed, typed"
+UEI-142,any_pathogen,summary,,,1176,7348,16.0,reported count,
+UEI-142,e_coli,organism,,,670,1176,57.0,approximate: derived from a rounded %,"share of positives typed, typed"
+UEI-142,esbl,resistance,,,224,385,58.2,reported count,"share of positives typed, typed, E. coli"
+UEI-143,any_pathogen,summary,,enhanced quantitative urine culture,87,156,55.8,reported count,"samples from 84 patients, largest of separate test counts (standard urine culture, enhanced quantitative urine culture); combined count not given"
+UEI-144,any_pathogen,summary,,,498,1600,31.1,reported count,
+UEI-144,e_coli,organism,,,180,498,36.1,reported count (denominator: the study's positive patients),share of positives typed
+UEI-145,any_pathogen,summary,,,190,513,37.0,reported count,
+UEI-146,any_pathogen,summary,,,118,250,47.2,reported count,
+UEI-146,e_coli,organism,,,42,118,35.9,approximate: derived from a rounded %,"share of positives typed, typed"
+UEI-146,k_pneumoniae,organism,,,29,118,24.4,derived from reported %,"share of positives typed, typed"
+UEI-146,enterococcus,organism,,,23,118,19.2,approximate: derived from a rounded %,"share of positives typed, typed, E. faecalis"
+UEI-147,candida,bacterium,,,79,436,18.1,reported count,positives among all patients tested
+UEI-148,enterococcus,organism,positive samples,,,,7.08,percentage only,"share of positives typed, urine and blood combined"
+UEI-149,any_pathogen,summary,,,114,300,38.0,reported count,
+UEI-149,e_coli,organism,,,60,114,52.6,derived from reported %,"share of positives typed, typed"
+UEI-149,k_pneumoniae,organism,,,24,114,21.1,derived from reported %,"share of positives typed, typed"
+UEI-149,enterococcus,organism,,,15,114,13.2,derived from reported %,"share of positives typed, typed, E. faecalis"
+UEI-149,proteus,organism,,,9,114,7.9,derived from reported %,"share of positives typed, typed"
+UEI-150,any_pathogen,summary,,,669,6829,9.8,reported count,
+UEI-150,e_coli,organism,,,378,669,56.5,derived from reported %,"share of positives typed, typed"
+UEI-150,k_pneumoniae,organism,,,122,669,18.2,derived from reported %,"share of positives typed, typed"
+UEI-151,any_pathogen,summary,,,13124,46453,28.3,reported count,organism shares given only as yearly ranges
+UEI-152,any_pathogen,summary,,,4336,7228,60.0,reported count,
+UEI-152,e_coli,organism,,,562,1209,46.5,reported count,"share of positives typed, typed, among Enterobacterales"
+UEI-152,k_pneumoniae,organism,,,396,1209,32.8,reported count,"share of positives typed, typed, among Enterobacterales"
+UEI-153,any_pathogen,summary,,,711,6009,11.8,reported count,
+UEI-153,e_coli,organism,,,448,711,63.0,reported count,"share of positives typed, typed"
+UEI-153,k_pneumoniae,organism,,,112,711,15.8,reported count,"share of positives typed, typed"
+UEI-153,esbl,resistance,,,293,448,65.4,reported count,"share of positives typed, typed, E. coli, largest of several results given for this cause; others: typed, K. pneumoniae"
+UEI-154,any_pathogen,summary,,,76,239,31.79,derived from reported %,CAUTI incidence
+UEI-155,asymptomatic_bacteriuria,summary,,,22,97,22.7,derived from reported %,
+UEI-156,other_bacteria,organism,,,251,900,27.9,reported count,"share of positives typed, multidrug-resistant organisms; overall culture positivity absent"
+UEI-157,candida,bacterium,,,34,85,40.0,reported count,"positives among all patients tested, typed, C. albicans, largest of several results given for this cause; others: typed, C. krusei; typed, C. tropicalis; typed, C. glabrata"
+UEI-158,any_pathogen,summary,,,278,896,31.0,reported count,
+UEI-158,e_coli,organism,,,,,62.5,percentage only,"share of positives typed, typed"
+UEI-158,k_pneumoniae,organism,,,,,16.9,percentage only,"share of positives typed, typed"
+UEI-159,any_pathogen,summary,,,354,1140,31.1,reported count,
+UEI-159,e_coli,organism,,,,,46.0,percentage only,"share of positives typed, typed"
+UEI-160,any_pathogen,summary,,,651,2550,25.5,reported count,
+UEI-160,e_coli,organism,,,295,371,79.5,derived from reported %,"share of positives typed, typed, among Gram-negative isolates"
+UEI-161,any_pathogen,summary,,,90,310,29.0,reported count,
+UEI-161,asymptomatic_bacteriuria,summary,,,65,90,72.2,reported count,among culture-positive women
+UEI-162,asymptomatic_bacteriuria,summary,,,40,150,26.7,derived from reported %,
+UEI-162,e_coli,organism,,,,,47.5,percentage only,"share of positives typed, typed"
+UEI-163,any_pathogen,summary,,urine culture,8,154,5.0,derived from reported %,
+UEI-164,other_cause,other,,,426,2843,14.98,derived from reported %,"asymptomatic pyuria, >10 leukocytes per high-power field"
+UEI-164,any_pathogen,summary,patients with available urine cultures,,52,84,61.9,derived from reported %,
+UEI-164,e_coli,organism,,,,,69.2,percentage only,"share of positives typed, typed"
+UEI-165,any_pathogen,summary,,,954,2408,39.6,reported count,
+UEI-165,e_coli,organism,diabetic,,,,56.78,percentage only,"share of positives typed, typed"
+UEI-165,e_coli,organism,non-diabetic,,,,62.9,percentage only,"share of positives typed, typed"
+UEI-165,pseudomonas,organism,diabetic,,,,13.57,percentage only,"share of positives typed, typed, P. aeruginosa"
+UEI-165,pseudomonas,organism,non-diabetic,,,,5.78,percentage only,"share of positives typed, typed, P. aeruginosa"
+UEI-165,klebsiella_other,organism,diabetic,,,,13.21,percentage only,"share of positives typed, typed, Klebsiella spp."
+UEI-165,klebsiella_other,organism,non-diabetic,,,,17.35,percentage only,"share of positives typed, typed, Klebsiella spp."
+UEI-166,any_pathogen,summary,,,954,2408,39.6,reported count,
+UEI-167,any_pathogen,summary,,,659,2400,27.5,reported count,
+UEI-167,e_coli,organism,,,404,659,61.3,reported count,"share of positives typed, typed"
+UEI-167,esbl,resistance,,,150,404,37.1,reported count,"share of positives typed, typed, E. coli"
+UEI-168,other_bacteria,organism,patients with preoperative urine culture,,40,78,51.3,reported count,"share of positives typed, Gram-negative uropathogens"
+UEI-168,any_pathogen,summary,history of recurrent catheterization,,38,40,95.0,reported count,
+UEI-168,k_pneumoniae,organism,,,12,40,30.0,reported count,"share of positives typed, typed"
+UEI-168,e_coli,organism,,,9,40,22.5,reported count,"share of positives typed, typed"
+UEI-168,proteus,organism,,,6,40,15.0,reported count,"share of positives typed, typed, P. mirabilis"
+UEI-168,pseudomonas,organism,,,4,40,10.0,reported count,"share of positives typed, typed, P. aeruginosa"
+UEI-168,klebsiella_other,organism,,,3,40,7.5,reported count,"share of positives typed, typed, K. oxytoca"
+UEI-168,enterococcus,organism,,,4,40,10.0,reported count,"share of positives typed, typed, E. faecalis"
+UEI-168,no_pathogen,summary,,,2,40,5.0,reported count,
+UEI-169,any_pathogen,summary,,,27,34,79.4,reported count,

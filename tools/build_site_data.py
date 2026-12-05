@@ -74,6 +74,12 @@ def build_evidence():
         'vaccinepreventable': ('vaccinepreventable_studies_v0.1.csv', 'vaccinepreventable_results_v0.1.csv', 'pathogen', 'n_tested', 'place'),
         'respiratory': ('respiratory_studies_v0.1.csv', 'respiratory_results_v0.1.csv', 'pathogen', 'n_tested', 'place'),
         'entericfever': ('entericfever_studies_v0.1.csv', 'entericfever_results_v0.1.csv', 'pathogen', 'n_tested', 'place'),
+        'tuberculosis': ('tuberculosis_studies_v0.1.csv', 'tuberculosis_results_v0.1.csv', 'pathogen', 'n_tested', 'place'),
+        'sepsis': ('sepsis_studies_v0.1.csv', 'sepsis_results_v0.1.csv', 'pathogen', 'n_tested', 'place'),
+        'urinary': ('urinary_studies_v0.1.csv', 'urinary_results_v0.1.csv', 'pathogen', 'n_tested', 'place'),
+        'sti': ('sti_studies_v0.1.csv', 'sti_results_v0.1.csv', 'pathogen', 'n_tested', 'place'),
+        'parasitic': ('parasitic_studies_v0.1.csv', 'parasitic_results_v0.1.csv', 'pathogen', 'n_tested', 'place'),
+        'fungal': ('fungal_studies_v0.1.csv', 'fungal_results_v0.1.csv', 'pathogen', 'n_tested', 'place'),
     }
     for key, (sf, rf, pcol, ncol, placecol) in specs.items():
         if not os.path.exists(os.path.join(IN, sf)):

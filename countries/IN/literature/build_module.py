@@ -84,9 +84,47 @@ MODULES.update({
                  'paratyphi_b': 'salmonella_paratyphi_b', 'widal': 'typhoid_serology', 'enteric_fever': 'salmonella_enteric', 'coinfection': 'mixed_infection', 'co_infection': 'mixed_infection', 'none': 'no_pathogen'},
         require=({'salmonella_typhi', 'salmonella_paratyphi_a', 'salmonella_paratyphi_b', 'salmonella_enteric', 'typhoid_serology'}, 'cohort with no enteric fever result')),
 })
+MODULES.update({
+    'tuberculosis': dict(prefix='KEI', groups={
+        'bacterium': ['tuberculosis', 'tb_clinical', 'ntm'], 'resistance': ['rifampicin_resistant'], 'other': ['other_cause'], 'summary': ['any_pathogen', 'no_pathogen']},
+        aliases={'tb': 'tuberculosis', 'mtb': 'tuberculosis', 'm_tuberculosis': 'tuberculosis', 'ptb': 'tuberculosis', 'eptb': 'tuberculosis', 'clinical_tb': 'tb_clinical',
+                 'rr_tb': 'rifampicin_resistant', 'rif_resistance': 'rifampicin_resistant', 'mdr_tb': 'rifampicin_resistant', 'mdr': 'rifampicin_resistant', 'rr': 'rifampicin_resistant',
+                 'mott': 'ntm', 'none': 'no_pathogen'},
+        require=({'tuberculosis', 'tb_clinical', 'ntm', 'rifampicin_resistant'}, 'no tuberculosis result')),
+    'sepsis': dict(prefix='SEI', groups={
+        'summary': ['any_pathogen', 'contaminant', 'mixed_infection', 'no_pathogen'], 'organism': ['e_coli', 'k_pneumoniae', 'klebsiella_other', 'enterobacter', 'proteus', 'citrobacter', 'pseudomonas', 'acinetobacter', 's_aureus', 'cons', 'enterococcus', 'streptococcus', 's_pneumoniae', 'salmonella_typhi', 'burkholderia', 'candida', 'other_bacteria'], 'other': ['other_cause']},
+        aliases={'escherichia_coli': 'e_coli', 'ecoli': 'e_coli', 'klebsiella_pneumoniae': 'k_pneumoniae', 'klebsiella': 'klebsiella_other', 'klebsiella_spp': 'klebsiella_other', 'pseudomonas_aeruginosa': 'pseudomonas', 'p_aeruginosa': 'pseudomonas', 'acinetobacter_baumannii': 'acinetobacter', 'a_baumannii': 'acinetobacter', 'staphylococcus_aureus': 's_aureus', 'mrsa': 's_aureus', 'cons': 'cons', 'conss': 'cons', 'coagulase_negative_staphylococci': 'cons', 'enterococci': 'enterococcus', 'enterococcus_spp': 'enterococcus', 'proteus_mirabilis': 'proteus', 'citrobacter_spp': 'citrobacter', 'enterobacter_spp': 'enterobacter', 'b_pseudomallei': 'burkholderia', 'burkholderia_pseudomallei': 'burkholderia', 'melioidosis': 'burkholderia', 'candida_spp': 'candida', 'candida_tropicalis': 'candida', 'candida_albicans': 'candida', 'candida_parapsilosis': 'candida', 'candida_glabrata': 'candida', 'staphylococcus_spp': 'other_bacteria', 'culture_positive': 'any_pathogen', 'coinfection': 'mixed_infection', 'co_infection': 'mixed_infection', 'polymicrobial': 'mixed_infection', 'none': 'no_pathogen', 'sterile': 'no_pathogen'}),
+    'urinary': dict(prefix='UEI', groups={
+        'summary': ['any_pathogen', 'asymptomatic_bacteriuria', 'mixed_infection', 'no_pathogen'], 'organism': ['e_coli', 'k_pneumoniae', 'klebsiella_other', 'enterobacter', 'proteus', 'citrobacter', 'pseudomonas', 'acinetobacter', 's_aureus', 'cons', 'enterococcus', 'streptococcus', 's_pneumoniae', 'salmonella_typhi', 'burkholderia', 'candida', 'other_bacteria'], 'resistance': ['esbl'], 'other': ['other_cause']},
+        aliases={'escherichia_coli': 'e_coli', 'ecoli': 'e_coli', 'klebsiella_pneumoniae': 'k_pneumoniae', 'klebsiella': 'klebsiella_other', 'klebsiella_spp': 'klebsiella_other', 'pseudomonas_aeruginosa': 'pseudomonas', 'p_aeruginosa': 'pseudomonas', 'acinetobacter_baumannii': 'acinetobacter', 'a_baumannii': 'acinetobacter', 'staphylococcus_aureus': 's_aureus', 'mrsa': 's_aureus', 'cons': 'cons', 'conss': 'cons', 'coagulase_negative_staphylococci': 'cons', 'enterococci': 'enterococcus', 'enterococcus_spp': 'enterococcus', 'proteus_mirabilis': 'proteus', 'citrobacter_spp': 'citrobacter', 'enterobacter_spp': 'enterobacter', 'b_pseudomallei': 'burkholderia', 'burkholderia_pseudomallei': 'burkholderia', 'melioidosis': 'burkholderia', 'candida_spp': 'candida', 'candida_tropicalis': 'candida', 'candida_albicans': 'candida', 'candida_parapsilosis': 'candida', 'candida_glabrata': 'candida', 'staphylococcus_spp': 'other_bacteria', 'culture_positive': 'any_pathogen', 'coinfection': 'mixed_infection', 'co_infection': 'mixed_infection', 'polymicrobial': 'mixed_infection', 'none': 'no_pathogen', 'sterile': 'no_pathogen'}),
+    'sti': dict(prefix='XEI', groups={
+        'bacterium': ['syphilis', 'gonorrhoea', 'chlamydia', 'mycoplasma_genitalium', 'chancroid', 'lgv', 'donovanosis', 'bacterial_vaginosis'],
+        'virus': ['hiv', 'hbv', 'hcv', 'hsv2', 'hpv'], 'parasite': ['trichomonas'], 'fungus': ['candidiasis'], 'other': ['other_cause'], 'summary': ['any_pathogen', 'mixed_infection', 'no_pathogen']},
+        aliases={'gonorrhea': 'gonorrhoea', 'n_gonorrhoeae': 'gonorrhoea', 'c_trachomatis': 'chlamydia', 'chlamydia_trachomatis': 'chlamydia', 't_vaginalis': 'trichomonas',
+                 'trichomoniasis': 'trichomonas', 'gonorrhoeae': 'gonorrhoea', 'neisseria_gonorrhoeae': 'gonorrhoea', 'bv': 'bacterial_vaginosis', 'vvc': 'candidiasis', 'candida': 'candidiasis', 'hsv_2': 'hsv2', 'hsv': 'hsv2', 'hbsag': 'hbv',
+                 'treponema_pallidum': 'syphilis', 'm_genitalium': 'mycoplasma_genitalium', 'coinfection': 'mixed_infection', 'co_infection': 'mixed_infection', 'none': 'no_pathogen'}),
+    'parasitic': dict(prefix='PEI', groups={
+        'protozoa': ['leishmania', 'entamoeba', 'giardia', 'cryptosporidium', 'cyclospora', 'cystoisospora', 'blastocystis', 'toxoplasma', 'malaria'],
+        'helminth': ['filaria', 'ascaris', 'hookworm', 'trichuris', 'strongyloides', 'enterobius', 'hymenolepis', 'taenia', 'cysticercosis'],
+        'other': ['other_parasite', 'other_cause'], 'summary': ['any_pathogen', 'mixed_infection', 'no_pathogen']},
+        aliases={'kala_azar': 'leishmania', 'vl': 'leishmania', 'pkdl': 'leishmania', 'l_donovani': 'leishmania', 'microfilaria': 'filaria', 'mf': 'filaria', 'w_bancrofti': 'filaria',
+                 'a_lumbricoides': 'ascaris', 'ancylostoma': 'hookworm', 't_trichiura': 'trichuris', 's_stercoralis': 'strongyloides', 'e_histolytica': 'entamoeba',
+                 'g_lamblia': 'giardia', 'giardia_lamblia': 'giardia', 'h_nana': 'hymenolepis', 'neurocysticercosis': 'cysticercosis', 't_gondii': 'toxoplasma',
+                 'isospora': 'cystoisospora', 'intestinal_parasites': 'any_pathogen', 'coinfection': 'mixed_infection', 'co_infection': 'mixed_infection', 'none': 'no_pathogen'}),
+    'fungal': dict(prefix='YEI', groups={
+        'fungus': ['candida', 'aspergillus', 'mucorales', 'cryptococcus', 'histoplasma', 'pneumocystis', 'dermatophytes', 'other_fungus'],
+        'species': ['c_auris', 'c_albicans', 'c_tropicalis', 'c_parapsilosis', 'candida_other'], 'other': ['other_cause'], 'summary': ['any_pathogen', 'mixed_infection', 'no_pathogen']},
+        aliases={'mucormycosis': 'mucorales', 'mucor': 'mucorales', 'rhizopus': 'mucorales', 'candida_auris': 'c_auris', 'candida_albicans': 'c_albicans', 'candida_tropicalis': 'c_tropicalis',
+                 'candida_parapsilosis': 'c_parapsilosis', 'non_albicans_candida': 'candida_other', 'candida_glabrata': 'candida_other', 'c_glabrata': 'candida_other', 'nac': 'candida_other', 'pcp': 'pneumocystis', 'pjp': 'pneumocystis',
+                 'cryptococcal': 'cryptococcus', 'aspergillosis': 'aspergillus', 'coinfection': 'mixed_infection', 'none': 'no_pathogen'}),
+})
+MODULES['tuberculosis'].update(parents={'resistance': 'tuberculosis'}, relabel=(('resistance', 'tuberculosis', 'bacterium'),))
+MODULES['sepsis'].update(parents={'organism': 'any_pathogen'}, relabel=(('organism', 'any_pathogen', 'bacterium'),))
+MODULES['urinary'].update(parents={'organism': 'any_pathogen'}, relabel=(('organism', 'any_pathogen', 'bacterium'),))
+MODULES['fungal'].update(parents={'species': 'candida'}, relabel=(('species', 'candida', 'fungus'),))
 IGNORE = {'denv_typed', 'monotypic', 'typed', 'total', 'tested', 'samples'}
-OTHER_NAMES = {'other_virus', 'other_cause', 'other_arbovirus', 'p_other', 'other_or_unlisted', 'other_bacteria', 'rickettsia_other'}
-TYPED = {'serotype', 'species', 'subtype'}
+OTHER_NAMES = {'other_virus', 'other_cause', 'other_arbovirus', 'p_other', 'other_or_unlisted', 'other_bacteria', 'rickettsia_other', 'other_parasite', 'other_fungus', 'candida_other', 'streptococcus'}
+TYPED = {'serotype', 'species', 'subtype', 'organism', 'resistance'}
 REASONS = {'case_report': 'case report or series under 10 patients', 'review': 'review, meta-analysis, burden estimate, guideline, editorial or protocol',
            'outside_india': 'setting outside India', 'not_human': 'animals, vectors, food, water or environment only',
            'no_acute_hepatitis_cohort': 'no acute hepatitis cohort (healthy people, donors, chronic liver disease, trials, surveys)',
@@ -110,7 +148,7 @@ CITY = {'raebareli': 'Uttar Pradesh', 'rae bareli': 'Uttar Pradesh', 'yavatmal':
         'puri': 'Odisha', 'koraput': 'Odisha', 'mangaluru': 'Karnataka', 'udupi': 'Karnataka', 'tumkur': 'Karnataka', 'shimoga': 'Karnataka', 'bellary': 'Karnataka',
         'goa': 'Goa', 'panaji': 'Goa', 'muzaffarpur': 'Bihar', 'gaya': 'Bihar', 'bhagalpur': 'Bihar', 'jammu': 'Jammu and Kashmir', 'leh': 'Ladakh',
         'solan': 'Himachal Pradesh', 'kangra': 'Himachal Pradesh', 'mandi': 'Himachal Pradesh', 'haridwar': 'Uttarakhand', 'nainital': 'Uttarakhand',
-        'kolkata': 'West Bengal', 'kalyani': 'West Bengal', 'aiims new delhi': 'Delhi', 'solapur': 'Maharashtra', 'ymch': 'Karnataka'}
+        'kolkata': 'West Bengal', 'kalyani': 'West Bengal', 'aiims new delhi': 'Delhi', 'solapur': 'Maharashtra', 'tiruvallur': 'Tamil Nadu', 'north arcot': 'Tamil Nadu', 'jawadhu': 'Tamil Nadu', 'khammam': 'Telangana', 'ymch': 'Karnataka'}
 TEST_WORDS = re.compile(r'igm|igg|elisa|rna|dna|pcr|ns1|antigen|hbsag|culture|microscop|smear|rdt|rapid|isolation|serolog|neutrali|qbc|ict', re.I)
 
 
@@ -165,6 +203,8 @@ def parse_res(res, size, known, aliases, typed=()):
                 else:
                     notes.append(item)
         notes = pre_notes + notes
+        if ',' in name:
+            name, _, tail = name.partition(','); notes = [tail.strip()] + notes
         raw = name.strip()
         key = re.sub(r'[^a-z0-9_]', '', raw.lower().replace(' ', '_').replace('-', '_').replace('.', '_'))
         key = aliases.get(key, key)
@@ -309,7 +349,7 @@ def main(argv):
                                    tests_used='; '.join(tests), flags='; '.join(flags), source='abstract', duplicate_of=dup.get(pm, ''),
                                    overlap_note='; '.join('also in the ' + n for n in notes), screening_note=(ovr.get(pm) or {}).get('note', ''), reader_quote=r.get('quote') or ''))
         # serotype and species rows are shares of positives; where a reader gave the whole tested group, use the study's own positive count
-        parents = {'serotype': 'dengue', 'species': 'malaria', 'subtype': 'influenza'}
+        parents = cfg.get('parents', {'serotype': 'dengue', 'species': 'malaria', 'subtype': 'influenza'})
         for x in res:
             g = pg.get(x['pathogen'], 'other')
             if g in parents and x['n_tested']:
@@ -318,7 +358,7 @@ def main(argv):
                     x.update(n_tested=pr[0]['n_positive'], pct=round(100 * x['n_positive'] / pr[0]['n_positive'], 1), count_basis=x['count_basis'] + ' (denominator: the study\'s positive patients)')
         # a species or serotype count over the whole tested group, with no positive count to divide by, is positivity among all tested
         flags_now = as_list(r.get('flags'))
-        for g0, par, grp in (('species', 'malaria', 'parasite'), ('serotype', 'dengue', 'virus'), ('subtype', 'influenza', 'virus')):
+        for g0, par, grp in cfg.get('relabel', (('species', 'malaria', 'parasite'), ('serotype', 'dengue', 'virus'), ('subtype', 'influenza', 'virus'))):
             typed = [x for x in res if pg.get(x['pathogen']) == g0 and x['n_tested']]
             if not typed or any(y['pathogen'] == par for y in res) or 'preselected_subset' in flags_now: continue
             for x in typed:

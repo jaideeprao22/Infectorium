@@ -1,0 +1,879 @@
+study_id,pathogen,pathogen_group,subgroup,test,n_positive,n_tested,pct,count_basis,note
+PEI-001,ascaris,helminth,obscure GI bleeding,,3,21,14.3,reported count,enteroscopy
+PEI-001,hookworm,helminth,obscure GI bleeding,,3,21,14.3,reported count,enteroscopy
+PEI-001,strongyloides,helminth,chronic diarrhoea,,1,54,1.9,reported count,
+PEI-001,giardia,protozoa,chronic diarrhoea,,1,54,1.9,reported count,
+PEI-002,cysticercosis,helminth,index children with SEL,,17,20,85.0,reported count,
+PEI-002,cysticercosis,helminth,household contacts,,14,51,27.5,reported count,
+PEI-002,taenia,helminth,,stool microscopy,0,71,0.0,reported count,note: among EITB positives
+PEI-003,leishmania,protozoa,,,6,450,1.3,reported count,
+PEI-004,any_pathogen,summary,,,19,26,73.1,reported count,note: includes bacteria
+PEI-004,cystoisospora,protozoa,,,8,26,30.8,reported count,
+PEI-004,cryptosporidium,protozoa,,,3,26,11.5,reported count,
+PEI-004,blastocystis,protozoa,,,2,26,7.7,reported count,
+PEI-004,entamoeba,protozoa,,,3,26,11.5,reported count,
+PEI-004,giardia,protozoa,,,1,26,3.8,reported count,
+PEI-004,mixed_infection,summary,,,2,26,7.7,reported count,
+PEI-005,leishmania,protozoa,males,DAT,,,32.33,percentage only,
+PEI-005,leishmania,protozoa,females,DAT,,,32.94,percentage only,
+PEI-005,leishmania,protozoa,,bone marrow aspiration,3,5,60.0,reported count,note: DAT positive with fever
+PEI-006,toxoplasma,protozoa,,,7,23,30.4,reported count,
+PEI-007,any_pathogen,summary,,,204,409,50.0,approximate: derived from a rounded %,
+PEI-007,hookworm,helminth,,,67,409,16.3,approximate: derived from a rounded %,
+PEI-007,ascaris,helminth,,,76,409,18.5,approximate: derived from a rounded %,
+PEI-008,entamoeba,protozoa,,,5,57,8.8,derived from reported %,
+PEI-008,giardia,protozoa,,,4,57,7.0,derived from reported %,
+PEI-008,other_cause,other,,,39,57,68.4,derived from reported %,note: any enteropathogen incl. E. coli and Candida
+PEI-009,giardia,protozoa,,,20,170,11.8,reported count,note: duodenal brush cytology or biopsy
+PEI-010,ascaris,helminth,,anti-Ascaris IgG4 ELISA,229,422,54.3,reported count,
+PEI-011,entamoeba,protozoa,,ultrasound-guided FNAC of hepatic lesions,10,128,7.8,reported count,
+PEI-012,toxoplasma,protozoa,,autopsy lung histology,2,143,1.4,reported count,
+PEI-013,filaria,helminth,,,688,4646,14.8,approximate: derived from a rounded %,
+PEI-013,mixed_infection,summary,,,4,4646,0.09,derived from reported %,
+PEI-014,cysticercosis,helminth,,,,,10.4,percentage only,
+PEI-015,any_pathogen,summary,Chitradurga urban,,,,39.6,percentage only,
+PEI-016,cryptosporidium,protozoa,children,,6,202,2.99,derived from reported %,
+PEI-016,cryptosporidium,protozoa,adults,,1,800,0.12,derived from reported %,
+PEI-016,entamoeba,protozoa,,,62,1002,6.18,derived from reported %,
+PEI-016,giardia,protozoa,,,15,1002,1.49,derived from reported %,
+PEI-016,ascaris,helminth,,,15,1002,1.49,derived from reported %,
+PEI-016,hookworm,helminth,,,14,1002,1.39,derived from reported %,
+PEI-016,strongyloides,helminth,,,4,1002,0.39,derived from reported %,
+PEI-016,taenia,helminth,,,1,1002,0.09,derived from reported %,
+PEI-017,other_cause,other,,,19,65,29.2,reported count,"note: any enteric pathogen pretransplant, parasites not given separately"
+PEI-018,leishmania,protozoa,asymptomatic contacts,anti-rK39,55,150,36.7,reported count,
+PEI-019,any_pathogen,summary,,,388,646,60.0,approximate: derived from a rounded %,
+PEI-019,ascaris,helminth,,,348,646,53.9,derived from reported %,
+PEI-019,hookworm,helminth,,,80,646,12.4,derived from reported %,
+PEI-019,trichuris,helminth,,,37,646,5.7,derived from reported %,
+PEI-020,any_pathogen,summary,,,62,110,56.4,derived from reported %,note: stool specimens
+PEI-020,cystoisospora,protozoa,,,16,94,17.0,derived from reported %,
+PEI-020,entamoeba,protozoa,,,14,94,14.9,derived from reported %,
+PEI-020,cryptosporidium,protozoa,,,8,94,8.5,derived from reported %,
+PEI-020,strongyloides,helminth,,,5,94,5.3,derived from reported %,
+PEI-020,giardia,protozoa,,,4,94,4.3,derived from reported %,
+PEI-021,cryptosporidium,protozoa,,,,,6.47,percentage only,
+PEI-022,leishmania,protozoa,,rK39 strip,120,143,83.9,reported count,note: 2 more proven among strip negatives
+PEI-023,any_pathogen,summary,,,36,120,30.0,reported count,
+PEI-023,cryptosporidium,protozoa,,,13,120,10.8,derived from reported %,
+PEI-023,giardia,protozoa,,,10,120,8.3,derived from reported %,
+PEI-023,cyclospora,protozoa,,,4,120,3.3,derived from reported %,
+PEI-023,blastocystis,protozoa,,,4,120,3.3,derived from reported %,
+PEI-023,cystoisospora,protozoa,,,3,120,2.5,derived from reported %,
+PEI-023,other_parasite,other,,,3,120,2.5,derived from reported %,Enterocytozoon bieneusi
+PEI-023,entamoeba,protozoa,,,2,120,1.7,reported count,
+PEI-023,hookworm,helminth,,,1,120,0.8,reported count,
+PEI-024,filaria,helminth,aged 2-9 years,,,,12.7,percentage only,pre-MDA
+PEI-024,filaria,helminth,aged 10-25 years,,,,23.6,percentage only,pre-MDA
+PEI-025,other_parasite,other,under 15 years,,,,17.0,percentage only,Toxocara
+PEI-025,other_parasite,other,over 15 years,,,,4.0,percentage only,Toxocara
+PEI-026,any_pathogen,summary,,,316,939,33.6,approximate: derived from a rounded %,
+PEI-026,hymenolepis,helminth,,,93,939,9.9,derived from reported %,
+PEI-026,ascaris,helminth,,,80,939,8.5,derived from reported %,
+PEI-026,giardia,protozoa,,,79,939,8.4,derived from reported %,
+PEI-026,entamoeba,protozoa,,,35,939,3.7,derived from reported %,note: E. histolytica/dispar
+PEI-027,cysticercosis,helminth,,,592,15000,3.9,reported count,"note: patients screened at health camps, outdoor and indoor"
+PEI-028,cystoisospora,protozoa,HIV with acute or chronic diarrhoea,,14,102,13.7,reported count,
+PEI-028,cryptosporidium,protozoa,acute diarrhoea,,7,43,16.3,reported count,
+PEI-028,cryptosporidium,protozoa,chronic diarrhoea,,7,59,11.9,reported count,
+PEI-028,cryptosporidium,protozoa,HIV without diarrhoea,,4,50,8.0,reported count,
+PEI-028,cyclospora,protozoa,chronic diarrhoea,,1,59,1.7,reported count,
+PEI-028,other_parasite,other,chronic diarrhoea,,1,59,1.7,reported count,Microsporidia
+PEI-029,toxoplasma,protozoa,,IgM ELISA,,,5.4,percentage only,"largest of separate test counts (IgM ELISA, IgG ELISA); combined count not given"
+PEI-030,any_pathogen,summary,rural,,114,125,91.0,derived from reported %,
+PEI-030,ascaris,helminth,rural,,66,125,52.8,derived from reported %,
+PEI-030,trichuris,helminth,rural,,57,125,45.6,derived from reported %,
+PEI-030,hookworm,helminth,rural,,47,125,37.6,derived from reported %,
+PEI-030,strongyloides,helminth,rural,,4,125,3.2,derived from reported %,
+PEI-030,hymenolepis,helminth,rural,,2,125,1.6,derived from reported %,
+PEI-030,giardia,protozoa,rural,,20,125,16.0,derived from reported %,
+PEI-030,entamoeba,protozoa,rural,,5,125,4.0,derived from reported %,
+PEI-030,any_pathogen,summary,urban,,66,199,33.0,approximate: derived from a rounded %,
+PEI-030,giardia,protozoa,urban,,45,199,22.6,derived from reported %,
+PEI-030,entamoeba,protozoa,urban,,21,199,10.6,derived from reported %,
+PEI-030,trichuris,helminth,urban,,4,199,2.01,derived from reported %,
+PEI-030,hymenolepis,helminth,urban,,2,199,1.01,derived from reported %,
+PEI-030,ascaris,helminth,urban,,1,199,0.5,derived from reported %,
+PEI-030,enterobius,helminth,urban,,1,199,0.5,derived from reported %,
+PEI-031,any_pathogen,summary,,,60,258,23.3,reported count,
+PEI-032,any_pathogen,summary,,,473,985,48.0,derived from reported %,
+PEI-033,any_pathogen,summary,diarrhoea,,,,39.0,percentage only,
+PEI-033,any_pathogen,summary,without diarrhoea,,,,14.0,percentage only,
+PEI-033,cystoisospora,protozoa,chronic diarrhoea,,11,59,18.6,reported count,
+PEI-033,cystoisospora,protozoa,acute diarrhoea,,3,41,7.3,reported count,
+PEI-033,cryptosporidium,protozoa,acute diarrhoea,,7,41,17.1,reported count,
+PEI-033,cryptosporidium,protozoa,chronic diarrhoea,,7,59,11.9,reported count,
+PEI-034,cryptosporidium,protozoa,aged 60 years or older,,22,120,18.3,reported count,
+PEI-035,any_pathogen,summary,,thick stool smear wet mount,31,80,38.8,reported count,"largest of separate test counts (thick stool smear wet mount, conventional lacto-phenol cotton blue); combined count not given"
+PEI-036,cryptosporidium,protozoa,,,47,100,47.0,derived from reported %,
+PEI-037,leishmania,protozoa,,,32,207,15.5,reported count,"note: patients identified among villagers, all 32 K39 positive"
+PEI-038,leishmania,protozoa,,rK39 antibody,9,88,10.2,reported count,"largest of separate test counts (antigenaemia and antibody, rK39 antibody); combined count not given"
+PEI-039,any_pathogen,summary,,,680,1000,68.0,reported count,
+PEI-040,leishmania,protozoa,,PCR,12,20,60.0,reported count,"largest of separate test counts (PCR, bone marrow LD body); combined count not given"
+PEI-041,ascaris,helminth,,,125,328,38.0,approximate: derived from a rounded %,
+PEI-041,hookworm,helminth,,,141,328,43.0,derived from reported %,
+PEI-041,trichuris,helminth,,,141,328,43.0,derived from reported %,
+PEI-042,any_pathogen,summary,,,189,204,92.6,reported count,
+PEI-042,ascaris,helminth,,,186,204,91.0,approximate: derived from a rounded %,
+PEI-042,trichuris,helminth,,,147,204,72.0,derived from reported %,
+PEI-042,hookworm,helminth,,,110,204,54.0,derived from reported %,
+PEI-043,giardia,protozoa,,,8,99,8.1,reported count,note: aetiology of malabsorption
+PEI-043,strongyloides,helminth,,,1,99,1.0,reported count,
+PEI-044,toxoplasma,protozoa,,,21,1233,1.7,reported count,note: diagnosed cause of uveitis
+PEI-045,any_pathogen,summary,,,106,550,19.3,derived from reported %,
+PEI-045,ascaris,helminth,,,51,550,9.3,reported count,
+PEI-045,giardia,protozoa,,,33,550,6.0,reported count,
+PEI-046,cryptosporidium,protozoa,,,,,20.0,percentage only,
+PEI-047,filaria,helminth,,,31,656,4.7,reported count,
+PEI-048,cysticercosis,helminth,,,77,204,37.7,reported count,
+PEI-049,any_pathogen,summary,,,248,1010,24.6,reported count,
+PEI-049,ascaris,helminth,,,198,1010,19.6,derived from reported %,
+PEI-049,trichuris,helminth,,,22,1010,2.18,derived from reported %,
+PEI-049,hymenolepis,helminth,,,10,1010,0.99,derived from reported %,
+PEI-049,taenia,helminth,,,2,1010,0.19,derived from reported %,
+PEI-049,hookworm,helminth,,,1,1010,0.09,derived from reported %,
+PEI-049,strongyloides,helminth,,,1,1010,0.09,derived from reported %,
+PEI-049,enterobius,helminth,,,1,1010,0.09,derived from reported %,
+PEI-050,toxoplasma,protozoa,,antigen ELISA,14,100,14.0,derived from reported %,"location in India not stated, largest of separate test counts (IgG, IgM, IgA, antigen ELISA); combined count not given"
+PEI-051,cryptosporidium,protozoa,,,14,609,2.3,reported count,
+PEI-052,cryptosporidium,protozoa,AIDS patients CD4 <200 with diarrhoea,,,,56.5,percentage only,
+PEI-052,other_parasite,other,AIDS patients,,,,30.4,percentage only,microsporidium
+PEI-053,filaria,helminth,,Og4C3 CFA,243,420,57.9,reported count,"largest of separate test counts (Og4C3 CFA, night blood smear); combined count not given"
+PEI-054,leishmania,protozoa,,,3,2203,0.1,reported count,current VL cases; 32 past cases; testing method unclear
+PEI-055,leishmania,protozoa,,DAT,49,234,20.9,reported count,subclinical infection
+PEI-056,any_pathogen,summary,,,322,387,83.2,reported count,"soil-transmitted helminths, Kato-Katz"
+PEI-057,any_pathogen,summary,,,88,600,14.6,approximate: derived from a rounded %,
+PEI-057,giardia,protozoa,,,33,600,5.5,derived from reported %,
+PEI-057,hymenolepis,helminth,,,17,600,2.8,derived from reported %,
+PEI-057,ascaris,helminth,,,16,600,2.7,derived from reported %,
+PEI-058,cysticercosis,helminth,,anti-T. solium IgG ELISA,33,103,32.0,reported count,
+PEI-059,any_pathogen,summary,,,,,100.0,percentage only,number screened not stated
+PEI-060,filaria,helminth,hydrocele patients,,,,14.0,percentage only,serum antigen and antibody; country not stated
+PEI-061,leishmania,protozoa,,,202,26444,0.8,reported count,VL cases identified in 3 years by active surveillance; number tested not stated
+PEI-062,leishmania,protozoa,HIV-positive VCTC attendees,,8,280,2.9,reported count,
+PEI-063,any_pathogen,summary,,,217,332,65.4,reported count,worm infection
+PEI-064,cysticercosis,helminth,,CT scan,46,162,28.4,reported count,"largest of separate test counts (CT scan, EITB); combined count not given"
+PEI-065,filaria,helminth,,,157,1872,8.4,derived from reported %,asymptomatic microfilaraemic
+PEI-066,cryptosporidium,protozoa,children,,52,681,7.6,reported count,
+PEI-066,cryptosporidium,protozoa,adults,,7,804,0.9,reported count,
+PEI-067,any_pathogen,summary,,,31,80,38.8,reported count,
+PEI-067,entamoeba,protozoa,,,30,80,37.5,derived from reported %,
+PEI-067,cryptosporidium,protozoa,,,23,80,28.7,derived from reported %,
+PEI-068,toxoplasma,protozoa,,IgG ELISA,203,1000,20.3,derived from reported %,blood donors
+PEI-069,filaria,helminth,,Og4C3 serum ELISA,13,114,11.4,reported count,"largest of separate test counts (Og4C3 serum ELISA, night blood microscopy); combined count not given"
+PEI-070,any_pathogen,summary,,,91,245,37.1,reported count,
+PEI-070,cystoisospora,protozoa,,,64,245,26.1,derived from reported %,
+PEI-070,entamoeba,protozoa,,,8,245,3.3,derived from reported %,
+PEI-070,cryptosporidium,protozoa,,,7,245,2.9,derived from reported %,
+PEI-070,giardia,protozoa,,,4,245,1.6,derived from reported %,
+PEI-070,strongyloides,helminth,,,3,245,1.2,derived from reported %,
+PEI-071,cysticercosis,helminth,,,8,67,11.9,reported count,CSF antigen or antibody; country not stated
+PEI-072,filaria,helminth,,,11,4534,0.2,reported count,FNAC; abstract text also reads 'A total of 1 positive cases'
+PEI-073,any_pathogen,summary,,,222,312,71.2,reported count,
+PEI-073,ascaris,helminth,,,216,312,69.2,reported count,
+PEI-073,trichuris,helminth,,,96,312,30.8,reported count,
+PEI-073,enterobius,helminth,,,24,312,7.7,reported count,
+PEI-073,taenia,helminth,,,24,312,7.7,reported count,
+PEI-073,mixed_infection,summary,,,117,312,37.5,reported count,
+PEI-074,leishmania,protozoa,,rK39; all 21 confirmed by splenic aspirate,21,25,84.0,reported count,
+PEI-075,cryptosporidium,protozoa,HIV with diarrhoea,,28,111,25.2,reported count,
+PEI-075,cryptosporidium,protozoa,asymptomatic HIV,,20,423,4.7,reported count,
+PEI-076,any_pathogen,summary,,,240,514,46.7,derived from reported %,
+PEI-076,ascaris,helminth,,,146,514,28.4,derived from reported %,
+PEI-076,giardia,protozoa,,,37,514,7.2,derived from reported %,
+PEI-076,trichuris,helminth,,,25,514,4.9,derived from reported %,
+PEI-076,taenia,helminth,,,19,514,3.7,derived from reported %,
+PEI-077,any_pathogen,summary,,,123,1071,11.5,reported count,
+PEI-077,any_pathogen,summary,urban,,,,5.4,percentage only,
+PEI-077,any_pathogen,summary,rural,,,,20.8,percentage only,
+PEI-078,any_pathogen,summary,adults,,40,50,80.0,reported count,country not stated
+PEI-078,any_pathogen,summary,children,,41,50,82.0,reported count,
+PEI-078,giardia,protozoa,adults,,12,50,24.0,reported count,
+PEI-078,giardia,protozoa,children,,8,50,16.0,reported count,
+PEI-078,cryptosporidium,protozoa,children,,7,50,14.0,reported count,
+PEI-079,cysticercosis,helminth,asymptomatic family members of NCC cases,,31,107,29.0,reported count,
+PEI-080,leishmania,protozoa,,DAT and rK39,36,172,20.9,reported count,same individuals
+PEI-081,cryptosporidium,protozoa,,,11,89,12.4,reported count,
+PEI-081,cystoisospora,protozoa,,,3,89,3.4,reported count,
+PEI-081,giardia,protozoa,,,3,89,3.4,reported count,
+PEI-081,entamoeba,protozoa,,,1,89,1.1,reported count,E. histolytica cyst
+PEI-082,any_pathogen,summary,HIV with chronic diarrhoea,,19,34,55.8,derived from reported %,
+PEI-082,any_pathogen,summary,HIV without diarrhoea,,13,79,16.4,derived from reported %,
+PEI-082,cystoisospora,protozoa,chronic diarrhoea,,14,34,41.2,reported count,
+PEI-082,cystoisospora,protozoa,no diarrhoea,,5,79,6.3,reported count,
+PEI-082,cryptosporidium,protozoa,chronic diarrhoea,,7,34,20.6,reported count,
+PEI-082,cryptosporidium,protozoa,no diarrhoea,,2,79,2.5,reported count,
+PEI-083,cryptosporidium,protozoa,HIV seropositive,antigen ELISA,39,206,18.9,reported count,"largest of separate test counts (ZN, antigen ELISA, PCR); combined count not given"
+PEI-083,cryptosporidium,protozoa,HIV seronegative,antigen ELISA,21,153,13.7,reported count,"largest of separate test counts (ZN, antigen ELISA, PCR; country not stated); combined count not given"
+PEI-084,toxoplasma,protozoa,,,22,162,13.6,reported count,febrile episodes in 125 patients with haematological malignancy
+PEI-085,any_pathogen,summary,,,1606,2256,71.18,derived from reported %,
+PEI-085,ascaris,helminth,,,1541,2256,68.3,derived from reported %,
+PEI-085,trichuris,helminth,,,630,2256,27.92,derived from reported %,
+PEI-085,enterobius,helminth,,,286,2256,12.67,derived from reported %,
+PEI-085,taenia,helminth,,,104,2256,4.6,derived from reported %,
+PEI-086,leishmania,protozoa,,,16,94,17.0,reported count,"positive by all serological tests; country not stated, separate test counts also given: rK39 and ELISA"
+PEI-087,cysticercosis,helminth,,,155,1096,14.1,reported count,
+PEI-088,any_pathogen,summary,acute diarrhoea,,88,112,78.5,derived from reported %,
+PEI-088,any_pathogen,summary,chronic diarrhoea,,129,254,50.7,derived from reported %,
+PEI-088,cryptosporidium,protozoa,,,146,366,39.8,approximate: derived from a rounded %,
+PEI-088,other_parasite,other,,,98,366,26.7,derived from reported %,microsporidia
+PEI-089,cryptosporidium,protozoa,children with diarrhoea,,24,158,15.2,derived from reported %,
+PEI-090,other_parasite,other,,,457,909,50.3,reported count,geohelminths treatable by albendazole
+PEI-090,other_parasite,other,,,469,909,51.6,reported count,intestinal parasites non-treatable by albendazole
+PEI-091,cysticercosis,helminth,active epilepsy patients,,44,91,48.4,reported count,
+PEI-092,filaria,helminth,,Og4C3 antigen,199,610,32.6,derived from reported %,"largest of separate test counts (Og4C3 antigen, microfilaraemia); combined count not given"
+PEI-093,leishmania,protozoa,,DAT,150,751,20.0,reported count,incident seroconversion in 1 year
+PEI-094,any_pathogen,summary,,,6,49,12.0,derived from reported %,
+PEI-094,strongyloides,helminth,,,2,49,4.0,derived from reported %,
+PEI-094,hookworm,helminth,,,2,49,4.0,derived from reported %,
+PEI-094,cryptosporidium,protozoa,,,1,49,2.0,derived from reported %,
+PEI-094,entamoeba,protozoa,,,1,49,2.0,derived from reported %,
+PEI-095,giardia,protozoa,,,99,452,21.9,reported count,children with giardial diarrhoea in birth cohort
+PEI-096,leishmania,protozoa,,DAT,230,870,26.4,reported count,"largest of separate test counts (DAT, rK39); combined count not given"
+PEI-097,giardia,protozoa,,,147,1103,13.3,reported count,
+PEI-097,cryptosporidium,protozoa,,,84,1103,7.6,reported count,
+PEI-097,entamoeba,protozoa,,,51,1103,4.6,reported count,
+PEI-098,any_pathogen,summary,,,48,137,35.0,derived from reported %,
+PEI-098,cryptosporidium,protozoa,,,16,137,12.0,approximate: derived from a rounded %,
+PEI-098,cystoisospora,protozoa,,,11,137,8.0,derived from reported %,
+PEI-098,entamoeba,protozoa,,,10,137,7.0,approximate: derived from a rounded %,E. histolytica/dispar
+PEI-098,other_parasite,other,,,1,137,1.0,approximate: derived from a rounded %,microsporidia
+PEI-098,cyclospora,protozoa,,,1,137,0.7,derived from reported %,
+PEI-099,cysticercosis,helminth,,,5,100,5.0,derived from reported %,all methods
+PEI-100,giardia,protozoa,patients with diarrhoea,,,,31.0,percentage only,
+PEI-100,cryptosporidium,protozoa,patients with diarrhoea,,,,17.2,percentage only,
+PEI-101,filaria,helminth,males,,,,6.9,percentage only,
+PEI-101,filaria,helminth,females,,,,1.65,percentage only,
+PEI-102,any_pathogen,summary,HIV seropositive with diarrhoea,,,,20.0,percentage only,
+PEI-103,filaria,helminth,,FNAC,24,250,9.6,reported count,
+PEI-104,filaria,helminth,,Og4C3 antigen,53,119,44.5,derived from reported %,"largest of separate test counts (microfilaria membrane filtration, Og4C3 antigen); combined count not given"
+PEI-105,cryptosporidium,protozoa,HIV-negative relatives,,42,200,21.0,derived from reported %,
+PEI-106,cryptosporidium,protozoa,,microscopy,70,2579,2.7,reported count,
+PEI-107,leishmania,protozoa,,DAT,,,18.0,percentage only,
+PEI-108,filaria,helminth,,,137,1383,9.9,derived from reported %,"asymptomatic microfilaraemic carriers, separate test counts also given: CFA"
+PEI-109,toxoplasma,protozoa,,IgG ELISA,255,493,51.8,approximate: derived from a rounded %,"largest of separate test counts (IgG ELISA, IgM ELISA); combined count not given"
+PEI-110,any_pathogen,summary,,,265,352,75.28,derived from reported %,
+PEI-110,ascaris,helminth,,,251,352,71.18,approximate: derived from a rounded %,
+PEI-110,trichuris,helminth,,,93,352,26.42,derived from reported %,
+PEI-110,enterobius,helminth,,,49,352,13.92,derived from reported %,
+PEI-110,taenia,helminth,,,19,352,5.39,derived from reported %,
+PEI-111,giardia,protozoa,rural,,17,95,17.9,derived from reported %,
+PEI-111,entamoeba,protozoa,rural,,4,95,4.2,derived from reported %,E. histolytica
+PEI-111,blastocystis,protozoa,rural,,14,95,14.7,derived from reported %,
+PEI-111,hymenolepis,helminth,rural,,1,95,1.1,derived from reported %,
+PEI-111,ascaris,helminth,rural,,1,95,1.1,derived from reported %,
+PEI-111,giardia,protozoa,urban,,14,100,14.0,derived from reported %,
+PEI-111,ascaris,helminth,urban,,21,100,21.0,derived from reported %,
+PEI-111,blastocystis,protozoa,urban,,18,100,18.0,derived from reported %,
+PEI-111,trichuris,helminth,urban,,8,100,8.0,derived from reported %,
+PEI-111,hookworm,helminth,urban,,1,100,1.0,derived from reported %,
+PEI-112,leishmania,protozoa,,,50,355,14.1,reported count,"any of rK39, DAT, PCR; asymptomatic"
+PEI-113,entamoeba,protozoa,,microscopy,49,246,19.9,reported count,"E. histolytica/dispar/moshkovskii complex, largest of separate test counts (microscopy, nested multiplex PCR on microscopy positives); combined count not given"
+PEI-114,any_pathogen,summary,,,,,46.7,percentage only,214 positive; 274 rural and 240 urban samples
+PEI-114,ascaris,helminth,,,,,28.0,percentage only,
+PEI-114,giardia,protozoa,,,,,7.0,percentage only,
+PEI-114,trichuris,helminth,,,,,5.0,percentage only,
+PEI-114,taenia,helminth,,,,,4.0,percentage only,
+PEI-115,entamoeba,protozoa,,,90,2500,3.6,derived from reported %,"E. histolytica, about 2500 samples"
+PEI-116,leishmania,protozoa,,,10,111,9.0,derived from reported %,cause of pancytopenia
+PEI-117,toxoplasma,protozoa,HIV-associated tuberculous meningitis,,11,17,64.7,reported count,autopsy
+PEI-118,other_parasite,other,,,405,1172,34.56,derived from reported %,helminths
+PEI-119,filaria,helminth,,indirect haemagglutination,2214,5056,43.8,reported count,
+PEI-120,filaria,helminth,,,42,3428,1.2,reported count,
+PEI-121,any_pathogen,summary,,,13,172,7.56,derived from reported %,
+PEI-122,cysticercosis,helminth,,IgG antibody,169,1064,15.9,reported count,"largest of separate test counts (antigen, IgG antibody); combined count not given"
+PEI-122,taenia,helminth,,coproantigen,6,729,0.8,reported count,
+PEI-123,taenia,helminth,,coproantigen ELISA,2,653,0.3,reported count,
+PEI-124,leishmania,protozoa,,,91,997,9.1,reported count,asymptomatic infection
+PEI-125,other_cause,other,,,60,100,60.0,reported count,any pathogen incl. bacterial and fungal
+PEI-125,cryptosporidium,protozoa,,,20,101,19.8,derived from reported %,share of 101 pathogens detected
+PEI-126,any_pathogen,summary,,,97,310,31.3,reported count,"coccidian parasites, among samples negative on routine examination"
+PEI-126,cryptosporidium,protozoa,,,64,97,66.0,reported count,alone
+PEI-126,mixed_infection,summary,,,30,97,30.9,reported count,Cryptosporidium and Cyclospora
+PEI-126,cyclospora,protozoa,,,3,97,3.1,reported count,alone
+PEI-127,any_pathogen,summary,,,630,1224,51.5,approximate: derived from a rounded %,
+PEI-128,cysticercosis,helminth,,ELISA,163,934,17.5,reported count,"largest of separate test counts (ELISA, EITB); combined count not given"
+PEI-129,any_pathogen,summary,,,128,335,38.2,reported count,
+PEI-129,mixed_infection,summary,,,42,128,32.8,reported count,
+PEI-130,any_pathogen,summary,,,105,198,53.0,reported count,
+PEI-130,strongyloides,helminth,,,17,198,8.6,reported count,
+PEI-130,ascaris,helminth,,,66,198,33.3,derived from reported %,
+PEI-130,trichuris,helminth,,,18,198,9.1,derived from reported %,
+PEI-130,hookworm,helminth,,,14,198,7.1,derived from reported %,
+PEI-130,enterobius,helminth,,,3,198,1.5,derived from reported %,
+PEI-130,giardia,protozoa,,,3,198,1.5,derived from reported %,
+PEI-131,filaria,helminth,,,7,9182,0.1,reported count,"smears; FNA cytology, incidental"
+PEI-132,no_pathogen,summary,,IgM serology,43,50,86.0,reported count,NCC diagnosed clinically and radiologically
+PEI-133,filaria,helminth,,Og4C3 CFA ELISA,,,25.9,percentage only,"largest of separate test counts (night blood microscopy, Og4C3 CFA ELISA); combined count not given"
+PEI-134,filaria,helminth,,,199,5394,3.7,reported count,
+PEI-135,cryptosporidium,protozoa,,,45,45,100.0,reported count,all patients positive
+PEI-136,entamoeba,protozoa,,PCR,151,200,75.5,reported count,"classified ALA, largest of separate test counts (IgG antibody, PCR, lectin antigen); combined count not given"
+PEI-137,cysticercosis,helminth,,CT/MR neuroimaging,10,25,40.0,reported count,among epilepsy patients from 2209 surveyed
+PEI-138,giardia,protozoa,,,13,275,4.7,reported count,
+PEI-138,strongyloides,helminth,,,6,275,2.2,reported count,
+PEI-139,cysticercosis,helminth,active epilepsy,,27,106,25.5,reported count,T. solium antibodies
+PEI-139,cysticercosis,helminth,controls,,13,106,12.3,reported count,T. solium antibodies
+PEI-139,other_parasite,other,active epilepsy,,5,106,4.7,reported count,Toxocara canis
+PEI-139,other_parasite,other,controls,,6,106,5.7,reported count,Toxocara canis
+PEI-140,filaria,helminth,,antigenaemia,,,2.3,percentage only,"largest of separate test counts (Mf microscopy, antigenaemia); combined count not given"
+PEI-141,toxoplasma,protozoa,,,,,19.4,percentage only,"74 positive, IgM, denominator not stated"
+PEI-142,cryptosporidium,protozoa,,,93,154,60.42,derived from reported %,denominator unclear
+PEI-142,cystoisospora,protozoa,,,14,154,9.03,derived from reported %,denominator unclear
+PEI-143,cryptosporidium,protozoa,HIV-seropositive,PCR,40,671,6.0,reported count,"largest of separate test counts (ZN, auramine phenol, antigen ELISA, PCR); combined count not given"
+PEI-143,cryptosporidium,protozoa,HIV-seronegative,auramine phenol,10,353,2.8,reported count,"largest of separate test counts (ZN, auramine phenol, antigen ELISA, PCR); combined count not given"
+PEI-144,any_pathogen,summary,HIV with diarrhoea,,162,266,60.9,reported count,
+PEI-144,any_pathogen,summary,HIV without diarrhoea,,16,100,16.0,reported count,
+PEI-144,cryptosporidium,protozoa,HIV with diarrhoea,,67,266,25.2,derived from reported %,
+PEI-144,cystoisospora,protozoa,HIV with diarrhoea,,29,266,10.9,derived from reported %,
+PEI-145,entamoeba,protozoa,,,13,35,37.1,reported count,amoebiasis on histopathology of perforated colon
+PEI-146,any_pathogen,summary,,,116,224,51.8,reported count,
+PEI-146,mixed_infection,summary,,,30,224,13.4,reported count,
+PEI-146,entamoeba,protozoa,,,33,224,14.73,derived from reported %,E. histolytica
+PEI-146,taenia,helminth,,,12,224,5.35,derived from reported %,
+PEI-146,ascaris,helminth,,,10,224,4.46,derived from reported %,
+PEI-146,hymenolepis,helminth,,,5,224,2.23,derived from reported %,H. nana
+PEI-146,hookworm,helminth,,,2,224,0.89,derived from reported %,
+PEI-146,strongyloides,helminth,,,2,224,0.89,derived from reported %,
+PEI-146,trichuris,helminth,,,1,224,0.44,derived from reported %,
+PEI-147,toxoplasma,protozoa,,,46,350,13.1,reported count,
+PEI-148,any_pathogen,summary,2007,,,,3.9,percentage only,enteropathogens
+PEI-148,any_pathogen,summary,2008,,,,9.8,percentage only,
+PEI-148,any_pathogen,summary,2010,,,,5.1,percentage only,
+PEI-148,any_pathogen,summary,2011,,,,9.4,percentage only,
+PEI-149,any_pathogen,summary,,,,,24.71,percentage only,
+PEI-149,ascaris,helminth,,,,,10.6,percentage only,
+PEI-149,trichuris,helminth,,,,,6.2,percentage only,
+PEI-149,hookworm,helminth,,,,,3.9,percentage only,
+PEI-149,mixed_infection,summary,,,,,0.5,percentage only,
+PEI-150,cryptosporidium,protozoa,,,42,200,21.0,reported count,
+PEI-150,cystoisospora,protozoa,,,12,200,6.0,reported count,
+PEI-150,other_parasite,other,,,6,200,3.0,reported count,helminths
+PEI-150,cyclospora,protozoa,,,1,200,0.5,reported count,
+PEI-150,other_parasite,other,,,1,200,0.5,reported count,other protozoan
+PEI-150,other_cause,other,,,36,200,18.0,reported count,V. cholerae
+PEI-150,other_cause,other,,,17,200,8.5,reported count,Salmonella
+PEI-150,other_cause,other,,,5,200,2.5,reported count,Shigella
+PEI-150,mixed_infection,summary,,,21,200,10.5,reported count,
+PEI-151,any_pathogen,summary,HIV patients,,,,26.5,percentage only,
+PEI-151,any_pathogen,summary,HIV positive with diarrhoea,,,,43.2,percentage only,
+PEI-151,other_parasite,other,,,51,363,14.0,derived from reported %,microsporidia
+PEI-152,entamoeba,protozoa,,LAMP,41,50,82.0,reported count,"largest of separate test counts (conventional PCR, LAMP); combined count not given"
+PEI-153,toxoplasma,protozoa,,,21,25,84.0,reported count,"cerebral toxoplasmosis among HIV focal brain lesions, 14/21 histopathologically confirmed"
+PEI-154,filaria,helminth,adults in two villages,antigen,1,226,0.4,derived from reported %,
+PEI-154,filaria,helminth,children in two other villages,antigen,0,50,0.0,derived from reported %,stated as nil
+PEI-154,filaria,helminth,children 1-7 years in fifth village,antigen,2,44,4.6,derived from reported %,
+PEI-155,any_pathogen,summary,,,28,100,28.0,derived from reported %,
+PEI-155,cystoisospora,protozoa,,,18,100,18.0,derived from reported %,
+PEI-155,giardia,protozoa,,,5,100,5.0,derived from reported %,
+PEI-155,strongyloides,helminth,,,3,100,3.0,derived from reported %,
+PEI-155,cryptosporidium,protozoa,,,2,100,2.0,derived from reported %,
+PEI-156,leishmania,protozoa,,DAT,816,13163,6.2,derived from reported %,"largest of separate test counts (DAT, rK39 ELISA); combined count not given"
+PEI-157,any_pathogen,summary,,,,,15.19,percentage only,
+PEI-158,any_pathogen,summary,,,29,75,38.66,derived from reported %,
+PEI-159,filaria,helminth,,,24,252,9.5,reported count,
+PEI-160,leishmania,protozoa,,rK39 positive on both serum and blood,251,624,40.2,reported count,"largest of separate test counts (rK39 positive on both serum and blood, rK39 serum-positive); combined count not given"
+PEI-161,other_parasite,other,HIV sero-positive,,14,100,14.0,derived from reported %,coccidian parasites
+PEI-161,other_parasite,other,HIV sero-negative,,2,100,2.0,derived from reported %,coccidian parasites
+PEI-162,cryptosporidium,protozoa,HIV seropositive,,15,90,16.7,reported count,
+PEI-162,cryptosporidium,protozoa,seronegative controls,,0,50,0.0,reported count,all negative
+PEI-163,any_pathogen,summary,HIV infected,,39,65,60.0,reported count,
+PEI-163,any_pathogen,summary,HIV uninfected,,38,266,14.3,reported count,
+PEI-163,cystoisospora,protozoa,HIV infected,,18,65,27.7,reported count,
+PEI-163,cryptosporidium,protozoa,HIV infected,,8,65,12.3,reported count,
+PEI-163,entamoeba,protozoa,HIV uninfected,,19,266,7.1,reported count,
+PEI-164,toxoplasma,protozoa,BOH,IgG,36,80,45.0,reported count,"largest of separate test counts (IgG, IgM); combined count not given"
+PEI-165,cysticercosis,helminth,,,3,50,6.0,reported count,"CT imaging, neurocysticercosis"
+PEI-166,any_pathogen,summary,diarrhoea,,78,200,39.0,derived from reported %,
+PEI-166,any_pathogen,summary,no diarrhoea,,15,50,30.0,derived from reported %,
+PEI-166,cystoisospora,protozoa,diarrhoea,,44,200,22.0,derived from reported %,
+PEI-166,cystoisospora,protozoa,no diarrhoea,,2,50,4.0,derived from reported %,
+PEI-166,entamoeba,protozoa,diarrhoea,,16,200,8.0,derived from reported %,E. histolytica/dispar
+PEI-166,entamoeba,protozoa,no diarrhoea,,6,50,12.0,derived from reported %,E. histolytica/dispar
+PEI-166,cryptosporidium,protozoa,diarrhoea,,10,200,5.0,derived from reported %,
+PEI-166,cryptosporidium,protozoa,no diarrhoea,,3,50,6.0,derived from reported %,
+PEI-167,any_pathogen,summary,,,482,1237,39.0,approximate: derived from a rounded %,STH
+PEI-167,hookworm,helminth,,,470,1237,38.0,derived from reported %,
+PEI-167,ascaris,helminth,,,19,1237,1.5,approximate: derived from a rounded %,
+PEI-167,trichuris,helminth,,,0,1237,0.0,derived from reported %,
+PEI-168,any_pathogen,summary,,,33,100,33.0,derived from reported %,
+PEI-168,cystoisospora,protozoa,,,21,100,21.0,reported count,
+PEI-168,entamoeba,protozoa,,,5,100,5.0,reported count,E. histolytica/dispar
+PEI-168,cryptosporidium,protozoa,,,2,100,2.0,reported count,
+PEI-168,hookworm,helminth,,,2,100,2.0,reported count,
+PEI-168,strongyloides,helminth,,,2,100,2.0,reported count,
+PEI-168,giardia,protozoa,,,1,100,1.0,reported count,
+PEI-168,other_parasite,other,,,1,100,1.0,reported count,Microsporidium spp
+PEI-169,any_pathogen,summary,HIV-infected,,53,115,46.1,derived from reported %,
+PEI-169,cystoisospora,protozoa,HIV-infected,,19,115,16.5,reported count,
+PEI-169,cryptosporidium,protozoa,HIV-infected,,14,115,12.2,reported count,
+PEI-169,entamoeba,protozoa,HIV-uninfected,,8,92,8.7,reported count,E. histolytica/dispar
+PEI-169,ascaris,helminth,HIV-uninfected,,3,92,3.3,reported count,
+PEI-170,hookworm,helminth,children,,,,17.9,percentage only,"rainy, largest of several results given for this cause; others: summer; winter"
+PEI-170,hookworm,helminth,adults,,,,27.9,percentage only,"rainy, largest of several results given for this cause; others: summer; winter"
+PEI-171,any_pathogen,summary,,,274,544,50.4,reported count,
+PEI-171,cryptosporidium,protozoa,,,135,544,24.8,reported count,
+PEI-171,cystoisospora,protozoa,,,42,544,7.7,reported count,
+PEI-171,cyclospora,protozoa,,,12,544,2.2,reported count,
+PEI-171,other_parasite,other,,,2,544,0.4,reported count,Microsporidia
+PEI-171,entamoeba,protozoa,,,49,544,9.0,reported count,E. histolytica
+PEI-171,hookworm,helminth,,,34,544,6.2,reported count,
+PEI-172,any_pathogen,summary,schoolchildren,,48,80,60.0,derived from reported %,
+PEI-172,any_pathogen,summary,OPD patients,,41,72,57.0,derived from reported %,
+PEI-172,giardia,protozoa,schoolchildren,,16,80,20.0,derived from reported %,
+PEI-172,giardia,protozoa,OPD patients,,4,72,6.0,approximate: derived from a rounded %,
+PEI-172,entamoeba,protozoa,OPD patients,,30,72,42.0,derived from reported %,E. histolytica/dispar
+PEI-172,entamoeba,protozoa,schoolchildren,,18,80,23.0,approximate: derived from a rounded %,E. histolytica/dispar
+PEI-172,ascaris,helminth,,,17,152,11.0,derived from reported %,
+PEI-173,filaria,helminth,DEC+ALB arm,,,,0.32,percentage only,after six MDAs
+PEI-173,filaria,helminth,DEC alone arm,,,,0.75,percentage only,after six MDAs
+PEI-174,cryptosporidium,protozoa,,nested PCR,45,58,77.6,reported count,"largest of separate test counts (modified ZN, antigen ELISA, nested PCR); combined count not given"
+PEI-175,any_pathogen,summary,,,194,256,75.8,reported count,
+PEI-175,cyclospora,protozoa,,,57,256,22.2,derived from reported %,
+PEI-175,entamoeba,protozoa,,,56,256,21.8,derived from reported %,E. histolytica
+PEI-175,giardia,protozoa,,,37,256,14.4,derived from reported %,
+PEI-175,ascaris,helminth,,,16,256,6.2,derived from reported %,
+PEI-175,trichuris,helminth,,,3,256,1.1,derived from reported %,
+PEI-175,hymenolepis,helminth,,,7,256,2.7,derived from reported %,H. nana
+PEI-176,any_pathogen,summary,,,289,3706,7.8,derived from reported %,STH
+PEI-177,toxoplasma,protozoa,,,328,1464,22.4,derived from reported %,"IgG, largest of several results given for this cause; others: IgM"
+PEI-178,cysticercosis,helminth,active epilepsy,,12,80,15.0,reported count,
+PEI-178,cysticercosis,helminth,controls,,7,68,10.3,reported count,
+PEI-179,any_pathogen,summary,,,1923,5096,37.7,reported count,filarial and/or intestinal helminth
+PEI-180,any_pathogen,summary,,,27,41,65.9,reported count,confirmed
+PEI-180,cysticercosis,helminth,,,21,41,51.2,reported count,
+PEI-180,filaria,helminth,,,5,41,12.2,reported count,
+PEI-180,other_parasite,other,,,1,41,2.4,reported count,hydatid cyst
+PEI-181,any_pathogen,summary,,,,,49.38,percentage only,
+PEI-181,ascaris,helminth,,,,,46.88,percentage only,
+PEI-181,taenia,helminth,,,,,2.1,percentage only,
+PEI-181,hymenolepis,helminth,,,,,0.21,percentage only,H. nana
+PEI-182,cysticercosis,helminth,,,23,61,37.7,reported count,
+PEI-183,entamoeba,protozoa,,,,,73.33,percentage only,amoebic liver abscess
+PEI-184,filaria,helminth,,rWbSXP-1 antigen,98,1106,8.9,reported count,"largest of separate test counts (rWbSXP-1 antigen, microscopy); combined count not given"
+PEI-185,any_pathogen,summary,HIV seropositive,,51,93,54.8,derived from reported %,
+PEI-185,any_pathogen,summary,HIV seronegative,,27,93,29.0,derived from reported %,
+PEI-185,cryptosporidium,protozoa,,stool ELISA,33,186,17.7,reported count,"largest of separate test counts (stool ELISA, modified AF staining); combined count not given"
+PEI-186,cryptosporidium,protozoa,,,76,306,25.0,approximate: derived from a rounded %,
+PEI-187,giardia,protozoa,,,82,4000,2.0,reported count,
+PEI-188,toxoplasma,protozoa,abortions,,17,48,35.4,reported count,IgM
+PEI-188,toxoplasma,protozoa,other obstetric problems,,23,48,47.9,reported count,IgM
+PEI-189,filaria,helminth,,,8,18,44.4,reported count,filarial chyluria
+PEI-190,leishmania,protozoa,,qPCR,511,1469,34.8,reported count,healthy endemic individuals
+PEI-191,giardia,protozoa,,,380,1680,22.6,reported count,
+PEI-192,cryptosporidium,protozoa,,modified ZN microscopy,18,50,36.0,reported count,"largest of separate test counts (modified ZN microscopy, ELISA); combined count not given"
+PEI-193,malaria,protozoa,2011,,190,1018,18.7,reported count,
+PEI-193,malaria,protozoa,2012,,372,2266,16.4,reported count,
+PEI-193,malaria,protozoa,2013,,104,509,20.4,reported count,
+PEI-193,filaria,helminth,2010,,,,7.5,percentage only,
+PEI-193,filaria,helminth,2012,,,,7.6,percentage only,
+PEI-193,filaria,helminth,2013,,,,7.8,percentage only,
+PEI-194,giardia,protozoa,,ELISA,85,360,23.6,derived from reported %,"largest of separate test counts (direct microscopy, ELISA); combined count not given"
+PEI-195,other_parasite,other,,,72,1429,5.0,reported count,"Echinococcus granulosus, IgG ELISA"
+PEI-196,any_pathogen,summary,,,312,6527,4.8,reported count,parasites
+PEI-196,giardia,protozoa,,,148,6527,2.27,derived from reported %,
+PEI-196,ascaris,helminth,,,75,6527,1.15,derived from reported %,
+PEI-196,entamoeba,protozoa,,,42,6527,0.64,derived from reported %,E. histolytica
+PEI-196,other_cause,other,,,581,6527,8.9,reported count,bacterial pathogens
+PEI-197,any_pathogen,summary,,,,,60.0,percentage only,"STH, before treatment"
+PEI-197,any_pathogen,summary,DEC+ALB arm,,,,12.48,percentage only,after seven MDAs
+PEI-197,any_pathogen,summary,DEC alone arm,,,,52.7,percentage only,after seven MDAs
+PEI-198,any_pathogen,summary,,,870,1279,68.0,derived from reported %,STH
+PEI-198,ascaris,helminth,,,665,1279,52.0,derived from reported %,
+PEI-198,hookworm,helminth,,,537,1279,42.0,derived from reported %,
+PEI-198,trichuris,helminth,,,64,1279,5.0,derived from reported %,
+PEI-199,cyclospora,protozoa,,,19,800,2.4,reported count,
+PEI-200,other_parasite,other,renal transplant recipients,,16,272,5.9,reported count,microsporidia
+PEI-200,other_parasite,other,healthy subjects,,0,170,0.0,reported count,microsporidia
+PEI-201,entamoeba,protozoa,,,68,356,19.1,reported count,"E. histolytica and/or E. dispar, multiplex PCR"
+PEI-202,other_cause,other,,,24,77,31.2,reported count,"any stool pathogen, including bacteria, viruses, Giardia, Cryptosporidium"
+PEI-203,any_pathogen,summary,,,10,85,12.0,derived from reported %,Cryptosporidium or Giardia
+PEI-204,cysticercosis,helminth,,,,,43.75,percentage only,serology and imaging
+PEI-205,toxoplasma,protozoa,PLHIV-DM,,4,37,11.0,derived from reported %,cerebral toxoplasmosis
+PEI-205,toxoplasma,protozoa,PLHIV without DM,,5,37,13.5,derived from reported %,cerebral toxoplasmosis
+PEI-206,cryptosporidium,protozoa,,stool PCR during follow-up,94,150,62.7,reported count,
+PEI-207,any_pathogen,summary,,,103,347,29.7,derived from reported %,
+PEI-207,ascaris,helminth,,,28,347,8.1,derived from reported %,single infection
+PEI-207,hookworm,helminth,,,13,347,3.7,derived from reported %,single infection
+PEI-207,trichuris,helminth,,,13,347,3.7,derived from reported %,single infection
+PEI-208,other_parasite,other,,,27,122,22.13,derived from reported %,Toxocara canis
+PEI-208,other_parasite,other,,,7,122,5.73,derived from reported %,Trichinella spiralis
+PEI-208,taenia,helminth,,,14,122,11.47,derived from reported %,
+PEI-209,other_parasite,other,,,58,5123,1.13,derived from reported %,"coccidian parasites, 58 cases"
+PEI-209,cryptosporidium,protozoa,,,56,5123,1.09,derived from reported %,56 cases
+PEI-210,any_pathogen,summary,HIV-positive with diarrhoea,,51,142,35.9,derived from reported %,
+PEI-210,any_pathogen,summary,HIV-negative with diarrhoea,,9,50,18.0,derived from reported %,
+PEI-210,cystoisospora,protozoa,,,22,192,11.5,derived from reported %,
+PEI-210,entamoeba,protozoa,,,9,192,4.7,derived from reported %,
+PEI-210,cryptosporidium,protozoa,,,7,192,3.6,derived from reported %,
+PEI-210,strongyloides,helminth,,,6,192,3.1,derived from reported %,
+PEI-210,giardia,protozoa,,,6,192,3.1,derived from reported %,
+PEI-210,cyclospora,protozoa,,,3,192,1.6,derived from reported %,
+PEI-211,other_parasite,other,,,1,76,1.3,derived from reported %,filariasis with toxoplasmosis
+PEI-212,leishmania,protozoa,,,,,27.5,percentage only,"PKDL among antileishmanial antibody positive cases, 26 cases"
+PEI-213,entamoeba,protozoa,,DNA dot blot,173,1260,13.7,approximate: derived from a rounded %,"largest of separate test counts (microscopy, culture, DNA dot blot); combined count not given"
+PEI-213,other_parasite,other,,,149,1260,11.8,approximate: derived from a rounded %,E. dispar
+PEI-213,other_parasite,other,,,98,1260,7.8,derived from reported %,E. moshkovskii
+PEI-214,filaria,helminth,,,47,634,7.4,reported count,
+PEI-214,other_parasite,other,,,33,575,5.7,reported count,chronic manifestations elephantiasis and hydrocele
+PEI-215,any_pathogen,summary,,,130,400,32.5,reported count,
+PEI-216,cysticercosis,helminth,,,17,64,26.6,reported count,neurocysticercosis on MRI
+PEI-216,other_cause,other,,,12,64,18.8,reported count,tuberculoma
+PEI-216,any_pathogen,summary,,,40,64,62.5,reported count,structural lesions
+PEI-217,leishmania,protozoa,,,87,124,70.2,reported count,"parasitologically confirmed, case-control"
+PEI-218,any_pathogen,summary,,,16,80,20.0,reported count,
+PEI-218,cryptosporidium,protozoa,,,8,16,50.0,reported count,
+PEI-218,cystoisospora,protozoa,,,4,16,25.0,reported count,
+PEI-218,other_parasite,other,,,1,16,6.2,reported count,Microsporidia
+PEI-218,cyclospora,protozoa,,,1,16,6.2,reported count,
+PEI-218,giardia,protozoa,,,1,16,6.2,reported count,
+PEI-219,cryptosporidium,protozoa,,,50,71,70.4,reported count,"C. hominis, largest of several results given for this cause; others: C. parvum"
+PEI-219,mixed_infection,summary,,,2,71,2.8,reported count,
+PEI-220,entamoeba,protozoa,,Taqman real-time PCR,25,50,50.0,derived from reported %,"largest of separate test counts (nested-multiplex PCR, SYBR Green real-time PCR, Taqman real-time PCR); combined count not given"
+PEI-221,entamoeba,protozoa,amebic liver abscess cases,,94,157,59.9,reported count,
+PEI-221,entamoeba,protozoa,suspected amebiasis,,2,13,15.4,reported count,
+PEI-221,entamoeba,protozoa,nonamoebic hepatic disorder,,5,15,33.3,reported count,
+PEI-221,entamoeba,protozoa,other parasitic disorders,,5,39,12.8,reported count,
+PEI-221,entamoeba,protozoa,presumed healthy controls,,2,98,2.0,reported count,
+PEI-222,leishmania,protozoa,,,61,72,84.7,reported count,
+PEI-223,any_pathogen,summary,HIV-seropositive cases,,120,194,61.86,derived from reported %,
+PEI-224,toxoplasma,protozoa,,,46,350,13.14,derived from reported %,
+PEI-225,leishmania,protozoa,,,25,40,62.5,reported count,"LD positive plus rk39 positive, separate test counts also given: bone marrow LD bodies"
+PEI-226,any_pathogen,summary,,,18,200,9.0,reported count,
+PEI-226,cystoisospora,protozoa,,,9,200,4.5,reported count,
+PEI-226,cryptosporidium,protozoa,,,5,200,2.5,reported count,
+PEI-226,other_parasite,other,,,1,200,0.5,reported count,Microsporidium
+PEI-226,other_parasite,other,,,1,200,0.5,reported count,Chilomastix mesnili
+PEI-227,cysticercosis,helminth,,serum anti-cysticercus IgG,34,40,85.0,reported count,"largest of separate test counts (serum anti-cysticercus IgG, saliva anti-cysticercus IgG); combined count not given"
+PEI-228,filaria,helminth,,,77,5133,1.5,reported count,
+PEI-229,leishmania,protozoa,,,561,537153,0.1,reported count,"total cases identified by the study, separate test counts also given: snowball sampling, house-to-house survey"
+PEI-230,cryptosporidium,protozoa,,real time PCR,43,450,9.6,reported count,"largest of separate test counts (microscopy, PCR, dot blot hybridization, real time PCR); combined count not given"
+PEI-231,cysticercosis,helminth,,,127,391,32.5,derived from reported %,
+PEI-232,toxoplasma,protozoa,,,548,1141,48.0,approximate: derived from a rounded %,
+PEI-233,cystoisospora,protozoa,HIV-positive with diarrhoea,,7,27,25.9,derived from reported %,
+PEI-233,cryptosporidium,protozoa,HIV-positive with diarrhoea,,4,27,14.8,derived from reported %,
+PEI-233,cyclospora,protozoa,HIV-positive with diarrhoea,,1,27,3.7,derived from reported %,
+PEI-233,strongyloides,helminth,HIV-positive with diarrhoea,,1,27,3.7,derived from reported %,
+PEI-233,entamoeba,protozoa,HIV-positive with diarrhoea,,1,27,3.7,derived from reported %,
+PEI-234,giardia,protozoa,,,132,2992,4.4,reported count,
+PEI-235,any_pathogen,summary,,,265,352,75.28,derived from reported %,
+PEI-235,ascaris,helminth,,,253,352,71.8,derived from reported %,
+PEI-235,trichuris,helminth,,,93,352,26.4,derived from reported %,
+PEI-235,enterobius,helminth,,,49,352,13.9,derived from reported %,
+PEI-235,taenia,helminth,,,19,352,5.3,approximate: derived from a rounded %,
+PEI-236,giardia,protozoa,,,3,71,4.22,derived from reported %,
+PEI-236,cryptosporidium,protozoa,,,1,71,1.4,derived from reported %,
+PEI-236,entamoeba,protozoa,,,1,71,1.4,derived from reported %,
+PEI-237,cryptosporidium,protozoa,with diarrhoea,,8,38,21.1,reported count,
+PEI-237,cystoisospora,protozoa,with diarrhoea,,3,38,7.9,reported count,
+PEI-237,cyclospora,protozoa,with diarrhoea,,2,38,5.3,reported count,
+PEI-237,giardia,protozoa,with diarrhoea,,4,38,10.5,reported count,
+PEI-237,hymenolepis,helminth,with diarrhoea,,4,38,10.5,reported count,
+PEI-237,strongyloides,helminth,with diarrhoea,,1,38,2.6,reported count,
+PEI-237,blastocystis,protozoa,with diarrhoea,,1,38,2.6,reported count,
+PEI-238,leishmania,protozoa,,,195,5144,3.8,reported count,"recently treated VL, largest of several results given for this cause; others: PKDL cases"
+PEI-239,filaria,helminth,,anti-filarial antibody card test,21,100,21.0,reported count,"largest of separate test counts (anti-filarial antibody card test, night blood smear microscopy); combined count not given"
+PEI-240,cryptosporidium,protozoa,,,397,410,96.8,reported count,
+PEI-241,cryptosporidium,protozoa,,nested PCR,98,1119,8.8,reported count,"largest of separate test counts (microscopy, nested PCR); combined count not given"
+PEI-242,cysticercosis,helminth,,,,,4.5,percentage only,
+PEI-243,leishmania,protozoa,,,185,2603,7.1,reported count,antileishmanial antibody detected
+PEI-244,cryptosporidium,protozoa,,,4,130,3.07,derived from reported %,
+PEI-244,giardia,protozoa,,,1,130,0.77,derived from reported %,
+PEI-245,any_pathogen,summary,,,17,200,8.5,reported count,acid-fast coccidian parasites
+PEI-245,cryptosporidium,protozoa,,,8,200,4.0,reported count,
+PEI-245,cyclospora,protozoa,,,5,200,2.5,reported count,
+PEI-245,cystoisospora,protozoa,,,4,200,2.0,reported count,
+PEI-246,cryptosporidium,protozoa,,PCR,4,73,5.5,reported count,"largest of separate test counts (PCR, ICT, microscopy); combined count not given"
+PEI-247,any_pathogen,summary,,,476,675,70.5,reported count,
+PEI-247,other_parasite,other,,,390,675,57.8,reported count,intestinal protozoa
+PEI-247,other_parasite,other,,,105,675,15.6,reported count,helminths
+PEI-247,giardia,protozoa,,,206,675,30.5,derived from reported %,
+PEI-247,entamoeba,protozoa,,,142,675,21.0,derived from reported %,
+PEI-248,cysticercosis,helminth,,both imaging and serology positive,55,119,46.2,derived from reported %,
+PEI-249,leishmania,protozoa,,qPCR,53,246,21.5,reported count,"largest of separate test counts (qPCR, rK39 strip test); combined count not given"
+PEI-250,any_pathogen,summary,,,158,968,16.3,reported count,parasite or commensal or both
+PEI-250,entamoeba,protozoa,,,59,158,37.57,approximate: derived from a rounded %,
+PEI-250,giardia,protozoa,,,37,158,23.12,approximate: derived from a rounded %,
+PEI-250,hymenolepis,helminth,,,5,158,2.9,approximate: derived from a rounded %,
+PEI-250,ascaris,helminth,,,2,158,1.15,derived from reported %,
+PEI-250,cryptosporidium,protozoa,,modified ZN,1,17,5.9,reported count,
+PEI-250,cystoisospora,protozoa,,modified ZN,1,17,5.9,reported count,
+PEI-250,cyclospora,protozoa,,modified ZN,1,17,5.9,reported count,
+PEI-251,any_pathogen,summary,,,4854,6421,75.6,derived from reported %,
+PEI-251,ascaris,helminth,,,4469,6421,69.6,derived from reported %,
+PEI-251,hookworm,helminth,,,1451,6421,22.6,derived from reported %,
+PEI-251,trichuris,helminth,,,295,6421,4.6,approximate: derived from a rounded %,
+PEI-252,toxoplasma,protozoa,,IgG ELISA,54,275,19.6,reported count,"largest of separate test counts (IgG ELISA, IgM); combined count not given"
+PEI-253,cryptosporidium,protozoa,,PCR,43,450,9.6,reported count,"largest of separate test counts (microscopy, PCR); combined count not given"
+PEI-254,cryptosporidium,protozoa,,both ELISA and microscopy,97,637,15.2,reported count,"largest of separate test counts (both ELISA and microscopy, ELISA only, microscopy only); combined count not given"
+PEI-254,no_pathogen,summary,,,501,637,78.6,reported count,
+PEI-255,entamoeba,protozoa,,serology,690,879,78.5,reported count,anti-E. histolytica IgG antibody
+PEI-256,any_pathogen,summary,anti-FH antibody positive,,,,62.5,percentage only,no denominator given
+PEI-256,any_pathogen,summary,anti-FH antibody negative,,,,31.5,percentage only,no denominator given
+PEI-257,filaria,helminth,,FNAC cytology,22,16738,0.1,reported count,note: 882 fluid cytology samples also reviewed
+PEI-258,cryptosporidium,protozoa,,,30,358,8.4,reported count,
+PEI-259,any_pathogen,summary,,,90,250,36.0,derived from reported %,
+PEI-259,entamoeba,protozoa,,,58,250,23.2,derived from reported %,
+PEI-259,giardia,protozoa,,,13,250,5.2,derived from reported %,
+PEI-259,hookworm,helminth,,,11,250,4.4,derived from reported %,
+PEI-259,ascaris,helminth,,,8,250,3.2,derived from reported %,
+PEI-260,cystoisospora,protozoa,,,64,10233,0.6,reported count,
+PEI-261,filaria,helminth,,,51,916,5.6,reported count,
+PEI-262,giardia,protozoa,,cytology cytospin,23,200,11.5,reported count,"largest of separate test counts (cytology cytospin, tissue sections); combined count not given"
+PEI-262,cryptosporidium,protozoa,,cytology cytospin,1,200,0.5,reported count,
+PEI-263,toxoplasma,protozoa,,,95,256,37.1,reported count,
+PEI-263,other_parasite,other,,,87,256,34.0,reported count,hydatidosis
+PEI-263,cysticercosis,helminth,,,74,256,28.9,reported count,
+PEI-264,leishmania,protozoa,,PCR,42,45,93.3,reported count,"largest of separate test counts (slit skin smear microscopy, PCR); combined count not given"
+PEI-265,entamoeba,protozoa,,,101,115,87.8,reported count,
+PEI-266,other_cause,other,,,63,100,63.0,derived from reported %,"any enteropathogen, bacterial viral or parasitic"
+PEI-266,giardia,protozoa,,,4,100,4.0,derived from reported %,
+PEI-266,entamoeba,protozoa,,,1,100,1.0,derived from reported %,
+PEI-267,cryptosporidium,protozoa,,,18,80,22.5,derived from reported %,
+PEI-268,any_pathogen,summary,,,5,52,9.6,derived from reported %,
+PEI-268,ascaris,helminth,,,4,52,7.7,derived from reported %,
+PEI-268,trichuris,helminth,,,1,52,1.9,derived from reported %,
+PEI-269,any_pathogen,summary,rural,,,,40.4,percentage only,
+PEI-269,any_pathogen,summary,urban,,,,20.3,percentage only,
+PEI-269,giardia,protozoa,rural,,,,21.2,percentage only,
+PEI-269,giardia,protozoa,urban,,,,10.4,percentage only,
+PEI-270,any_pathogen,summary,,,86,300,28.7,derived from reported %,soil-transmitted helminths
+PEI-271,cysticercosis,helminth,,,62,451,13.7,reported count,"note: people with epilepsy, cysticercosis diagnosed on CT"
+PEI-272,giardia,protozoa,,PCR,267,1168,22.9,reported count,
+PEI-272,mixed_infection,summary,,,196,1168,16.8,reported count,"co-existence with Entamoeba, Cryptosporidium, Blastocystis"
+PEI-273,cysticercosis,helminth,,,42,538,7.8,reported count,
+PEI-273,other_parasite,other,,,7,538,1.3,reported count,"hydatid cyst, histology of resected lesions"
+PEI-274,leishmania,protozoa,,clinical skin screening,3,25686,0.0,reported count,no laboratory test stated
+PEI-275,toxoplasma,protozoa,,,1763,8397,21.0,reported count,
+PEI-276,any_pathogen,summary,,Mini Parasep SF concentration,80,150,53.3,reported count,"largest of separate test counts (Mini Parasep SF concentration, formol-ether concentration, direct wet mount); combined count not given"
+PEI-277,cryptosporidium,protozoa,children with SAM,antigen detection,7,70,10.0,reported count,
+PEI-277,cryptosporidium,protozoa,control children,antigen detection,5,70,7.1,reported count,
+PEI-278,cysticercosis,helminth,NCC patients,real-time LAMP on blood,,,74.0,percentage only,
+PEI-279,giardia,protozoa,,,48,100,48.0,derived from reported %,
+PEI-280,filaria,helminth,children,ICT card test in TAS,4,1578,0.3,reported count,
+PEI-280,filaria,helminth,persons over 5 years,microfilaria survey,4,9804,0.0,reported count,
+PEI-281,cysticercosis,helminth,,MRI-based diagnosis,43,79,54.4,reported count,
+PEI-282,filaria,helminth,DEC-salt arm,,,,0.14,percentage only,microfilaria at endpoint
+PEI-282,filaria,helminth,MDA arm,,,,0.74,percentage only,microfilaria at endpoint
+PEI-283,leishmania,protozoa,rK39 sero-positives,DAT,120,308,39.0,reported count,"largest of separate test counts (qPCR, DAT); combined count not given"
+PEI-284,other_parasite,other,,PCR-RFLP,22,57,38.6,reported count,Leptomonas seymouri
+PEI-284,leishmania,protozoa,,,57,57,100.0,reported count,note: L. donovani in all samples
+PEI-285,any_pathogen,summary,,,102,300,33.9,approximate: derived from a rounded %,
+PEI-285,other_parasite,other,,,14,300,4.6,derived from reported %,helminths
+PEI-285,other_parasite,other,,,88,300,29.3,derived from reported %,protozoa
+PEI-286,any_pathogen,summary,,,48,360,13.3,derived from reported %,soil-transmitted helminths
+PEI-287,leishmania,protozoa,,DAT and LST combined,,,44.8,percentage only,"note: asymptomatic relatives of VL patients, largest of separate test counts (DAT and LST combined, DAT alone); combined count not given"
+PEI-288,any_pathogen,summary,,,,,40.99,percentage only,
+PEI-288,cryptosporidium,protozoa,,,,,70.64,percentage only,"share of parasitic infections, not of tested"
+PEI-289,any_pathogen,summary,children,,139,1052,13.2,reported count,
+PEI-290,any_pathogen,summary,,,86,300,28.7,reported count,
+PEI-290,ascaris,helminth,,,42,300,14.0,derived from reported %,
+PEI-291,hookworm,helminth,,Kato-Katz,1284,6000,21.4,derived from reported %,India site
+PEI-292,toxoplasma,protozoa,,IgG serology,22,144,15.2,derived from reported %,note: IgG seropositivity
+PEI-293,any_pathogen,summary,children,,,,54.8,percentage only,soil-transmitted helminths
+PEI-294,leishmania,protozoa,suspected cases,,12,52,23.1,reported count,
+PEI-295,any_pathogen,summary,,,50,294,17.0,derived from reported %,
+PEI-296,toxoplasma,protozoa,,,292,400,73.0,reported count,
+PEI-297,any_pathogen,summary,,,47,610,7.7,derived from reported %,
+PEI-297,ascaris,helminth,,,42,610,6.9,derived from reported %,
+PEI-297,hookworm,helminth,,,4,610,0.7,derived from reported %,
+PEI-297,trichuris,helminth,,,1,610,0.2,derived from reported %,
+PEI-298,any_pathogen,summary,,,90,324,27.8,reported count,note: 335 samples collected
+PEI-299,malaria,protozoa,,,1778,8681,20.5,reported count,"note: P. vivax, largest of several results given for this cause; others: note: slide positivity rate; note: P. falciparum"
+PEI-299,filaria,helminth,,,26,8681,0.3,reported count,note: W. bancrofti microfilaria
+PEI-300,cysticercosis,helminth,,,6,365,1.7,derived from reported %,"percent of diagnosed aetiologies, not of tested"
+PEI-301,cryptosporidium,protozoa,HM patients,,3,101,3.0,reported count,
+PEI-301,cryptosporidium,protozoa,healthy subjects,,0,101,0.0,reported count,
+PEI-301,other_parasite,other,HM patients,,2,101,2.0,reported count,microsporidia
+PEI-302,filaria,helminth,IDA villages,CFA antigen,,,26.4,percentage only,"largest of separate test counts (CFA antigen, microfilaremia); combined count not given"
+PEI-302,filaria,helminth,DA villages,CFA antigen,,,24.5,percentage only,"largest of separate test counts (CFA antigen, microfilaremia); combined count not given"
+PEI-303,leishmania,protozoa,active VL,xenodiagnosis qPCR,60,77,77.9,reported count,"largest of separate test counts (xenodiagnosis microscopy, xenodiagnosis qPCR); combined count not given"
+PEI-303,leishmania,protozoa,PKDL,xenodiagnosis qPCR,23,26,88.5,reported count,"largest of separate test counts (xenodiagnosis microscopy, xenodiagnosis qPCR); combined count not given"
+PEI-304,leishmania,protozoa,asymptomatic,microbiopsy qPCR,4,94,4.3,reported count,
+PEI-304,leishmania,protozoa,PKDL lesions,microbiopsy qPCR,,,85.0,percentage only,
+PEI-305,cysticercosis,helminth,active epilepsy,CT imaging and immunological criteria,19,45,42.2,reported count,
+PEI-305,taenia,helminth,community,microscopy,,,6.6,percentage only,
+PEI-306,toxoplasma,protozoa,,,163,442,36.88,derived from reported %,
+PEI-307,any_pathogen,summary,,,1303,6089,21.4,derived from reported %,"note: weighted, largest of several results given for this cause; others: note: unweighted"
+PEI-307,hookworm,helminth,,,1279,6089,21.0,approximate: derived from a rounded %,note: weighted
+PEI-308,filaria,helminth,2008,,47,4184,1.1,reported count,
+PEI-308,filaria,helminth,2015,,12,4042,0.3,reported count,
+PEI-309,toxoplasma,protozoa,veterinary personnel and abattoir workers,ELISA,,,48.0,percentage only,"largest of separate test counts (ELISA, MAT, IFAT); combined count not given"
+PEI-310,leishmania,protozoa,,PCR,12,12,100.0,reported count,"largest of separate test counts (rK39, imprint microscopy, PCR); combined count not given"
+PEI-311,any_pathogen,summary,,,,,16.3,percentage only,
+PEI-311,ascaris,helminth,,,,,9.4,percentage only,
+PEI-311,hookworm,helminth,,,,,7.4,percentage only,
+PEI-311,trichuris,helminth,,,,,5.3,percentage only,
+PEI-312,filaria,helminth,,,,,0.04,percentage only,
+PEI-313,any_pathogen,summary,,Kato-Katz,,,16.3,percentage only,"three consecutive stools, largest of separate test counts (Kato-Katz, Kato-Katz); combined count not given"
+PEI-314,any_pathogen,summary,,,303,3267,9.3,reported count,
+PEI-314,other_parasite,other,,,93,3267,2.8,reported count,note: helminths
+PEI-314,entamoeba,protozoa,,,81,3267,2.5,reported count,
+PEI-315,leishmania,protozoa,,,53,20968,0.3,reported count,note: PKDL cases
+PEI-316,cryptosporidium,protozoa,,,12,268,4.5,reported count,
+PEI-317,entamoeba,protozoa,,liver aspirate microscopy,30,474,6.4,approximate: derived from a rounded %,"largest of separate test counts (stool microscopy, liver aspirate microscopy); combined count not given"
+PEI-318,cysticercosis,helminth,,,46,115,40.0,derived from reported %,note: denominator unclear
+PEI-319,taenia,helminth,,,,,18.6,percentage only,
+PEI-319,cysticercosis,helminth,asymptomatic individuals,,,,15.0,percentage only,note: neuroimaging
+PEI-320,any_pathogen,summary,,,67,187,36.09,approximate: derived from a rounded %,
+PEI-320,blastocystis,protozoa,,,12,187,6.42,derived from reported %,
+PEI-321,any_pathogen,summary,,,25,187,13.4,reported count,
+PEI-321,other_parasite,other,,,12,187,6.4,reported count,note: soil-transmitted helminths
+PEI-321,other_parasite,other,,,13,187,7.0,reported count,note: intestinal protozoa
+PEI-322,any_pathogen,summary,HIV-positive asymptomatic,,19,75,25.33,derived from reported %,
+PEI-322,any_pathogen,summary,seronegative controls with gastrointestinal discomfort,,3,75,4.0,derived from reported %,
+PEI-323,any_pathogen,summary,,,60,862,7.0,reported count,
+PEI-323,hookworm,helminth,,,57,862,6.6,reported count,
+PEI-324,toxoplasma,protozoa,,,68,165,41.2,derived from reported %,IgM=13.3%; IgG=38.2%
+PEI-325,other_cause,other,,gram stain,22,63,34.9,reported count,bacteria
+PEI-325,entamoeba,protozoa,,PCR,36,63,57.1,reported count,
+PEI-326,leishmania,protozoa,incident VL cases,qPCR,70,74,94.6,reported count,
+PEI-326,leishmania,protozoa,non-VL cases,rK39 RDT,39,15422,0.3,reported count,
+PEI-327,any_pathogen,summary,Chhattisgarh,,1156,1442,80.2,approximate: derived from a rounded %,
+PEI-327,any_pathogen,summary,Telangana,,876,1443,60.7,derived from reported %,
+PEI-327,any_pathogen,summary,Tripura,,256,428,59.8,derived from reported %,
+PEI-328,any_pathogen,summary,IBS patients,,67,120,55.8,reported count,
+PEI-328,any_pathogen,summary,healthy controls,,16,80,20.0,reported count,
+PEI-329,leishmania,protozoa,,,80,553,14.5,reported count,"VL, overall confirmation, largest of several results given for this cause; others: PKDL, slit skin smear"
+PEI-330,giardia,protozoa,rural,PCR,116,500,23.2,reported count,"assemblage B, largest of separate test counts (PCR, PCR, PCR); combined count not given"
+PEI-330,giardia,protozoa,urban,PCR,93,506,18.4,reported count,"assemblage B, largest of separate test counts (PCR, PCR, PCR); combined count not given"
+PEI-331,cysticercosis,helminth,,,93,152,61.2,reported count,"criteria: definitive or probable NCC, separate test counts also given: ELISA and EITB serology"
+PEI-332,entamoeba,protozoa,,,33,631,5.2,derived from reported %,
+PEI-333,other_cause,other,,RT-PCR,13,18,72.2,reported count,Leptomonas seymouri narna-like virus 1
+PEI-334,leishmania,protozoa,,,96,1296,7.4,reported count,"ALI, composite of rK39 ELISA, rK39 RDT and/or qPCR, separate test counts also given: qPCR, rK39 RDT, urinary antigen ELISA"
+PEI-335,any_pathogen,summary,malnourished under-five children,,,,47.2,percentage only,denominator not stated
+PEI-335,ascaris,helminth,,,,,21.1,percentage only,
+PEI-335,trichuris,helminth,,,,,13.0,percentage only,
+PEI-335,hookworm,helminth,,,,,8.1,percentage only,
+PEI-335,enterobius,helminth,,,,,7.3,percentage only,
+PEI-335,giardia,protozoa,,,,,6.5,percentage only,
+PEI-335,cryptosporidium,protozoa,,,,,2.4,percentage only,
+PEI-336,entamoeba,protozoa,,serology IgG ELISA,21,34,61.8,reported count,"note: overall total cases, ALA diagnosed in 20"
+PEI-337,cyclospora,protozoa,,modified Kinyoun stain; group: patients with diarrhoea,10,900,1.1,reported count,
+PEI-338,cryptosporidium,protozoa,,,10,100,10.0,derived from reported %,
+PEI-339,toxoplasma,protozoa,participants; unclear whether 153 includes 74 controls,IgM serology,,,27.63,percentage only,
+PEI-340,toxoplasma,protozoa,,ELISA IgG,9,40,22.5,reported count,"largest of separate test counts (ELISA IgM, ELISA IgG); combined count not given"
+PEI-341,any_pathogen,summary,,,49,650,7.5,reported count,
+PEI-341,ascaris,helminth,,,35,650,5.4,derived from reported %,
+PEI-341,hookworm,helminth,,,12,650,1.8,derived from reported %,
+PEI-341,strongyloides,helminth,,,2,650,0.3,derived from reported %,
+PEI-342,any_pathogen,summary,,,44,454,9.69,derived from reported %,
+PEI-342,ascaris,helminth,,,26,454,5.7,derived from reported %,
+PEI-342,trichuris,helminth,,,15,454,3.3,derived from reported %,
+PEI-342,hookworm,helminth,,,3,454,0.7,derived from reported %,
+PEI-342,enterobius,helminth,,,4,454,0.9,derived from reported %,
+PEI-343,entamoeba,protozoa,,,293,6051,4.84,derived from reported %,
+PEI-343,other_parasite,other,,,189,6051,3.12,derived from reported %,E. moshkovskii
+PEI-344,any_pathogen,summary,,,389,4620,8.4,reported count,
+PEI-345,any_pathogen,summary,HIV-positive children,,51,98,52.0,reported count,
+PEI-345,any_pathogen,summary,HIV-negative children,,88,165,53.3,reported count,
+PEI-345,other_parasite,other,HIV-positive children,,21,98,21.4,reported count,coccidian parasites
+PEI-345,other_parasite,other,HIV-negative children,,7,165,4.2,reported count,coccidian parasites
+PEI-345,other_parasite,other,HIV-positive children,PCR,17,98,17.3,reported count,microsporidia
+PEI-346,any_pathogen,summary,,,,,11.6,percentage only,"Chhattisgarh, cluster-adjusted, all age groups, largest of several results given for this cause; others: Himachal Pradesh, cluster-adjusted"
+PEI-347,giardia,protozoa,,,11,28,39.3,reported count,microbiologically confirmed infective episodes
+PEI-347,cryptosporidium,protozoa,,,6,28,21.4,reported count,microbiologically confirmed infective episodes
+PEI-348,giardia,protozoa,,,,,6.8,percentage only,
+PEI-349,any_pathogen,summary,,,813,7276,11.2,reported count,abstract also states 7267 samples
+PEI-349,giardia,protozoa,,,166,7267,2.28,approximate: derived from a rounded %,
+PEI-349,blastocystis,protozoa,,,275,7267,3.78,approximate: derived from a rounded %,
+PEI-350,any_pathogen,summary,,PCR,58,650,8.9,derived from reported %,"largest of separate test counts (PCR, microscopy); combined count not given"
+PEI-350,ascaris,helminth,,microscopy,35,650,5.4,derived from reported %,"largest of separate test counts (microscopy, PCR); combined count not given"
+PEI-350,hookworm,helminth,,PCR,41,650,6.3,derived from reported %,"Necator americanus, largest of separate test counts (PCR, microscopy); combined count not given"
+PEI-351,giardia,protozoa,,,432,8364,5.2,reported count,
+PEI-352,cysticercosis,helminth,,ELISA scolex antigen,10,26,38.46,derived from reported %,"largest of separate test counts (PCR, ELISA whole cyst antigen, ELISA cystic fluid antigen, ELISA scolex antigen, ELISA excretory-secretory antigen, ELISA membrane-body antigen); combined count not given"
+PEI-353,any_pathogen,summary,,,186,1477,12.59,derived from reported %,
+PEI-354,other_parasite,other,,culture,0,2506,0.0,reported count,free-living amoebae
+PEI-354,other_parasite,other,,PCR,2,275,0.7,reported count,Acanthamoeba
+PEI-355,giardia,protozoa,,real-time LAMP,43,90,47.8,reported count,"largest of separate test counts (microscopy, nested PCR, real-time LAMP); combined count not given"
+PEI-356,toxoplasma,protozoa,,serology,32,150,21.3,reported count,"largest of separate test counts (serology, RE-529 LAMP, RE-529 qPCR, B1 LAMP, B1 qPCR); combined count not given"
+PEI-357,entamoeba,protozoa,,serum cfDNA qPCR,57,62,91.9,reported count,"62 confirmed ALA patients, largest of separate test counts (serum cfDNA qPCR, pus aspirate PCR, urine cfDNA qPCR); combined count not given"
+PEI-358,giardia,protozoa,,microscopy,9,78,11.5,reported count,"largest of separate test counts (microscopy, immunochromatographic rapid test); combined count not given"
+PEI-358,entamoeba,protozoa,,microscopy,2,78,2.6,reported count,
+PEI-359,other_parasite,other,,wet mount,44,175,25.1,derived from reported %,protozoa
+PEI-359,other_parasite,other,,T3 modified trichrome,45,175,25.7,derived from reported %,
+PEI-360,any_pathogen,summary,,Kato-Katz microscopy,35,534,6.55,derived from reported %,
+PEI-361,leishmania,protozoa,post-treatment follow-up,qPCR,10,93,10.8,reported count,
+PEI-362,cysticercosis,helminth,adults with CNS infection,,,,3.0,percentage only,
+PEI-363,any_pathogen,summary,food handlers,,,,6.8,percentage only,denominator not stated
+PEI-364,cysticercosis,helminth,NCC patients,plasma RT-LAMP,,,74.4,percentage only,"largest of separate test counts (plasma RT-LAMP, urine RT-LAMP); combined count not given"
+PEI-364,cysticercosis,helminth,controls,,,,6.1,percentage only,
+PEI-365,any_pathogen,summary,,,133,361,36.8,reported count,
+PEI-366,any_pathogen,summary,,,59,687,8.6,reported count,
+PEI-366,ascaris,helminth,,,27,687,3.9,reported count,
+PEI-366,giardia,protozoa,,,15,687,2.2,reported count,
+PEI-366,entamoeba,protozoa,,,8,687,1.2,reported count,
+PEI-366,trichuris,helminth,,,6,687,0.9,reported count,
+PEI-366,taenia,helminth,,,3,687,0.4,reported count,
+PEI-366,enterobius,helminth,,,2,687,0.3,reported count,
+PEI-366,cystoisospora,protozoa,,,1,687,0.1,reported count,
+PEI-367,leishmania,protozoa,follow-up of treated patients,,42,3026,1.4,reported count,"new PKDL, largest of several results given for this cause; others: recurrent PKDL"
+PEI-368,leishmania,protozoa,currently endemic villages,rK39 ELISA,,,5.21,percentage only,denominator not stated
+PEI-368,leishmania,protozoa,previously endemic villages,rK39 ELISA,,,1.55,percentage only,denominator not stated
+PEI-368,leishmania,protozoa,nonendemic villages,rK39 ELISA,,,0.13,percentage only,denominator not stated
+PEI-369,ascaris,helminth,,microscopy,35,650,5.4,reported count,"largest of separate test counts (microscopy, molecular PCR); combined count not given"
+PEI-370,filaria,helminth,,FTS,310,1227,25.3,reported count,"antigen, largest of separate test counts (QFAT, FTS); combined count not given"
+PEI-371,leishmania,protozoa,,ITS-1 HRM-PCR,68,93,73.1,reported count,"largest of separate test counts (ITS-1 HRM-PCR, 7SL-RNA HRM-PCR); combined count not given"
+PEI-372,any_pathogen,summary,,,58,650,8.9,reported count,
+PEI-373,any_pathogen,summary,,,175,500,35.0,derived from reported %,
+PEI-374,entamoeba,protozoa,,RPA,79,150,52.7,reported count,"largest of separate test counts (RPA, nested PCR); combined count not given"
+PEI-375,any_pathogen,summary,,FAC,82,110,75.0,approximate: derived from a rounded %,"largest of separate test counts (FAC, FEC, wet mount); combined count not given"
+PEI-376,any_pathogen,summary,baseline,,416,1067,39.0,reported count,
+PEI-376,ascaris,helminth,baseline,,414,416,99.52,derived from reported %,
+PEI-377,entamoeba,protozoa,,,13,150,8.7,reported count,"species: E. dispar, largest of several results given for this cause; others: species: E. histolytica; species: E. moshkovskii"
+PEI-378,other_cause,other,,,195,6352,3.1,reported count,"non-H. pylori infections incl. helminths, protozoa, viruses, mycobacteria, fungi"
+PEI-379,filaria,helminth,,filariasis test strips,20,10200,0.2,approximate: derived from a rounded %,community survey
+PEI-380,any_pathogen,summary,leprosy patients,,25,96,26.0,derived from reported %,
+PEI-380,any_pathogen,summary,household contacts,,45,264,17.0,derived from reported %,
+PEI-381,any_pathogen,summary,cases,,8,95,8.4,derived from reported %,
+PEI-381,any_pathogen,summary,controls,,,,2.1,percentage only,
+PEI-382,any_pathogen,summary,,,255,1927,13.2,reported count,
+PEI-383,any_pathogen,summary,,,110,151,72.8,reported count,
+PEI-384,filaria,helminth,,,441,36080,1.2,reported count,
+PEI-385,toxoplasma,protozoa,,,7,340,2.05,derived from reported %,"periconceptional acute infection, separate test counts also given: serology, amniotic fluid PCR"
+PEI-386,entamoeba,protozoa,,PCR,12,204,5.9,reported count,"largest of separate test counts (microscopy, PCR); combined count not given"
+PEI-386,giardia,protozoa,,PCR,10,204,4.9,reported count,"largest of separate test counts (microscopy, PCR); combined count not given"
+PEI-386,any_pathogen,summary,,,22,204,10.7,derived from reported %,
+PEI-387,cysticercosis,helminth,,,44,69,63.8,reported count,
+PEI-388,any_pathogen,summary,,Kato-Katz,203,1246,16.3,reported count,
+PEI-389,any_pathogen,summary,,,43,211,20.4,reported count,
+PEI-390,any_pathogen,summary,,multiplex PCR,36,65,55.4,reported count,"largest of separate test counts (multiplex PCR, conventional microscopy and culture); combined count not given"
+PEI-390,giardia,protozoa,,multiplex PCR,1,65,1.5,reported count,
+PEI-390,cryptosporidium,protozoa,,multiplex PCR,1,65,1.5,reported count,
+PEI-390,cyclospora,protozoa,,multiplex PCR,1,65,1.5,reported count,
+PEI-390,entamoeba,protozoa,,multiplex PCR,1,65,1.5,reported count,
+PEI-391,cyclospora,protozoa,,,,,2.11,percentage only,
+PEI-391,cyclospora,protozoa,children aged >5-12 years,,,,17.8,percentage only,
+PEI-392,toxoplasma,protozoa,,,,,31.1,percentage only,
+PEI-393,any_pathogen,summary,,,34,115,29.6,reported count,
+PEI-393,strongyloides,helminth,,serology,21,115,18.3,derived from reported %,
+PEI-393,other_parasite,other,,serology,13,115,11.3,derived from reported %,Toxocara canis
+PEI-393,other_parasite,other,,serology,7,115,6.1,derived from reported %,Trichinella spiralis
+PEI-393,filaria,helminth,,serology,6,115,5.2,derived from reported %,Wuchereria bancrofti
+PEI-393,other_parasite,other,,serology,6,115,5.2,derived from reported %,Echinococcus granulosus
+PEI-393,cysticercosis,helminth,,serology,2,115,1.7,derived from reported %,
+PEI-394,any_pathogen,summary,,wet mount microscopy,204,7267,2.8,reported count,
+PEI-395,filaria,helminth,,ICT and microfilariae detection,617,3705,16.7,reported count,
+PEI-396,hookworm,helminth,,duplex real-time PCR,15,300,5.0,reported count,"largest of separate test counts (duplex real-time PCR, microscopy); combined count not given"
+PEI-397,any_pathogen,summary,,,8,280,2.9,reported count,
+PEI-398,any_pathogen,summary,,,14,185,7.6,reported count,note: cryptosporidium and cyclospora combined
+PEI-399,any_pathogen,summary,,,69,82,84.1,reported count,
+PEI-399,entamoeba,protozoa,,nested multiplex PCR,41,82,50.0,reported count,"largest of separate test counts (nested multiplex PCR, amoebic serology); combined count not given"
+PEI-400,any_pathogen,summary,,,25,92,27.17,derived from reported %,note: percent of TB patients; stool tested in 92 of 115
+PEI-401,giardia,protozoa,non-IBD,,25,180,13.9,reported count,"assemblage B, largest of several results given for this cause; others: assemblage A; mixed assemblages"
+PEI-401,giardia,protozoa,IBD,,4,80,5.0,reported count,"assemblage A, largest of several results given for this cause; others: assemblage B"
+PEI-402,any_pathogen,summary,,,8,101,7.9,reported count,
+PEI-402,giardia,protozoa,,,6,101,5.9,reported count,
+PEI-402,entamoeba,protozoa,,,2,101,2.0,reported count,
+PEI-403,toxoplasma,protozoa,,,98,2014,4.86,derived from reported %,
+PEI-404,entamoeba,protozoa,,,33,494,6.7,reported count,
+PEI-405,any_pathogen,summary,,,97,5389,1.8,reported count,
+PEI-405,giardia,protozoa,,,46,103,44.7,reported count,"note: share of parasites isolated, not patients"
+PEI-406,any_pathogen,summary,slum housing,,,,48.0,percentage only,
+PEI-406,any_pathogen,summary,in situ slum upgradation housing,,,,34.0,percentage only,
+PEI-407,filaria,helminth,TPE-ABPA overlap,,128,132,97.0,reported count,filarial antigen
+PEI-408,any_pathogen,summary,,,82,800,10.3,approximate: derived from a rounded %,
+PEI-408,taenia,helminth,,,67,800,8.4,derived from reported %,
+PEI-408,giardia,protozoa,,,17,800,2.1,derived from reported %,
+PEI-408,other_parasite,other,,,6,800,0.8,approximate: derived from a rounded %,soil-transmitted helminths
+PEI-408,ascaris,helminth,,,6,800,0.7,approximate: derived from a rounded %,
+PEI-408,hookworm,helminth,,,1,800,0.1,derived from reported %,

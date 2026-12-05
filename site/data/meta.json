@@ -15,7 +15,13 @@
     "zoonotic": 301,
     "vaccinepreventable": 69,
     "respiratory": 298,
-    "entericfever": 94
+    "entericfever": 94,
+    "tuberculosis": 464,
+    "sepsis": 298,
+    "urinary": 169,
+    "sti": 426,
+    "parasitic": 408,
+    "fungal": 322
    }
   }
  }
