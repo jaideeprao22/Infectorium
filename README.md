@@ -10,7 +10,7 @@
 >
 > Built from India's IDSP weekly outbreak reports, 2009 to today.
 
-**Live globe: https://infectorium.vercel.app**
+**Live globe: https://infectorium.jaideeprao.com**
 
 A 3D globe in the browser: every outbreak India's surveillance programme has reported since 2009, one dot each at district level, with a time-lapse from 2009 to today, WHO outbreak news worldwide read live, NASA satellite rain and land-heat layers, weather on tap, and a "near me" summary of what has broken out within 75 km. No sign-up, no API key.
 
