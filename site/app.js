@@ -76,7 +76,9 @@
       if (r[9]) String(r[9]).split(/[,;]/).forEach(x => { x = x.trim(); if (x) a.p[x] = (a.p[x] || 0) + 1; });
     });
     const list = Object.entries(agg).sort((a, b) => b[1].o - a[1].o);
-    $('c-obsum').textContent = T('obsum')(total.toLocaleString(), list.length);
+    const studyOnly = x && !xd.size;
+    $('c-ob').style.display = studyOnly ? 'none' : '';
+    $('c-obsum').textContent = studyOnly ? 'This group is covered by published studies only: see the table below.' : T('obsum')(total.toLocaleString(), list.length);
     $('c-ob').tHead.innerHTML = `<tr><th>${T('disease')}</th><th>${T('nOutbreaks')}</th><th>${T('nCases')}</th><th>${T('nDeaths')}</th><th>${T('posNotes')}</th></tr>`;
     $('c-ob').tBodies[0].innerHTML = list.map(([d, a]) =>
       `<tr><td>${esc(OB.diseases[d])}</td><td>${a.o.toLocaleString()}</td><td>${a.c.toLocaleString()}</td><td>${a.d.toLocaleString()}</td><td>` +
