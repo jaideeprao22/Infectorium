@@ -85,6 +85,12 @@ Dr. Jaideep Rao M. *Infectorium*, version 1.0.0. Zenodo; 2026. MIT License. http
 - Floods and cyclones: GDACS events in India over the past year, read live; each card counts the IDSP outbreaks reported within 200 km in the 8 weeks after.
 - District briefings: the highest-yield tests for that district's outbreaks, pooled from the study tables (state studies when enough exist, otherwise all-India).
 - Live ticker: the latest WHO Disease Outbreak News.
+- Outbreak forecast: chance of at least one IDSP outbreak report in each district over the next 4 weeks, from a logistic model on past seasons and recent reports that allows for the reporting delay (`tools/build_forecast.py`, run by the weekly update). Tested on 2022 onward: AUC 0.76, against 0.70 for past seasons alone.
+- Animal and bird outbreaks: WOAH WAHIS events in India and neighbouring countries, read live.
+- Nearest hospitals: OpenStreetMap through Overpass, in every place card; bloodstream and urine culture results from the study tables.
+- Ask the atlas: a question such as "dengue in Telangana 2023 monsoon" sets the filters, the time window and the camera.
+- Stories: guided tours of past outbreaks (Nipah, Japanese encephalitis, Zika, Kyasanur forest disease, cholera, scrub typhus) built from the table.
+- Trip check: outbreaks reported in chosen states in the travel month in past years, with a link to CDC travel advice.
 - District dots: placed at the district town with the GeoNames town list (CC BY 4.0) by `tools/place_districts.py`; a name that could not be placed is drawn at the state centre. Country centres: Natural Earth (public domain). This project draws no boundaries.
 
 ## MIT License and sources
