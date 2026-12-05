@@ -63,5 +63,5 @@ body.globeOn footer{color:#8b97ab;max-width:none}body.globeOn footer a{color:#7d
 #gTime input[type=range]{flex:1;accent-color:#f2c14e;min-width:60px}
 #gTime select{background:#111a2c;color:#e5e9f0;border:1px solid #334155;border-radius:8px;padding:6px;min-width:0;font-size:12px}
 @media(max-width:760px){#gDate b{font-size:19px}#gDate{top:50px}#gPanel{bottom:92px;top:48px}#gCard{left:12px;right:12px;width:auto;top:auto;bottom:92px;max-height:55%}#gTime{gap:6px;padding:8px}}
-/* The globe uses no Cesium ion service, so its logo is hidden; CesiumJS is credited in the footer and the data credits stay. */
-#globe .cesium-credit-logoContainer{display:none!important}
+/* The engine's on-globe credit line is hidden; every source is credited in the page footer and on About & data. */
+#globe .cesium-viewer-bottom,#globe .cesium-widget-credits,.cesium-credit-lightbox-overlay{display:none!important}
