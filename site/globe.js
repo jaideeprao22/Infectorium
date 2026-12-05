@@ -9,7 +9,7 @@
   const FEVER = ['Fever, cause unspecified', 'Vector-borne', 'Enteric fever', 'Zoonotic', 'Encephalitis and meningitis'];
   const $ = id => document.getElementById(id);
   const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-  let C, viewer, OB, pts, whoPts, started = false;
+  let C, viewer, OB, pts, whoPts, mark = null, started = false;
   let weeks = [], wi = [], order = [], startAt = [], pass = [], pos = [];
   let cur = 0, win = 52, timer = null, speed = 1, base = {}, sky = null, who = [], countries = null;
   const st = { group: '', disease: '', showIdsp: true, showWho: true };
@@ -113,7 +113,11 @@
       <h4>Since 2009</h4><p><b>${near.length}</b> outbreaks.${near.length ? ' Most often: ' + topDiseases(near, 4) + '.' : ''}</p>${near.length ? '<p class="gSmall">Outbreaks by month</p>' + seasonBars(near) : ''}
       <p id="gWx" class="gSmall"></p><p class="gSmall">Counts cover outbreaks whose district could be placed on the map.</p>`);
     weather(lat, lon, 'gWx');
-    viewer.camera.flyTo({ destination: C.Cartesian3.fromDegrees(lon, lat - 2.2, 420000), orientation: { heading: 0, pitch: C.Math.toRadians(-58), roll: 0 }, duration: 1.8 });
+    if (mark) viewer.entities.remove(mark);
+    mark = viewer.entities.add({ position: C.Cartesian3.fromDegrees(lon, lat, 2500), point: { pixelSize: 12, color: C.Color.fromCssColorString('#f2c14e'), outlineColor: C.Color.WHITE, outlineWidth: 2 },
+      label: { text: name, font: '700 14px sans-serif', fillColor: C.Color.WHITE, outlineColor: C.Color.BLACK, outlineWidth: 4, style: C.LabelStyle.FILL_AND_OUTLINE, pixelOffset: new C.Cartesian2(0, -20) },
+      ellipse: { semiMajorAxis: 75000, semiMinorAxis: 75000, height: 1000, fill: false, outline: true, outlineColor: C.Color.fromCssColorString('#f2c14e').withAlpha(0.8) } });
+    viewer.camera.flyTo({ destination: C.Cartesian3.fromDegrees(lon, lat - 3.6, 700000), orientation: { heading: 0, pitch: C.Math.toRadians(-58), roll: 0 }, duration: 1.8 });
   }
 
   // ---------- world: WHO Disease Outbreak News, read live ----------
