@@ -14,7 +14,8 @@
   let C, viewer, OB, pts, whoPts, mark = null, started = false;
   let weeks = [], wi = [], order = [], startAt = [], pass = [], pos = [];
   let cur = 0, win = 52, timer = null, speed = 1, base = {}, sky = null, who = [], countries = null;
-  const st = { group: '', disease: '', showIdsp: true, showWho: true };
+  let rings = null, live = [], anim = 0, tiles = null, mode = null, watch = null, tick = null;
+  const st = { group: '', disease: '', showIdsp: true, showWho: true, spread: true };
 
   function loadCesium() {
     return new Promise((ok, bad) => {
@@ -46,7 +47,7 @@
       const spread = r[14] ? 0.07 : 0.55, a = i * 2.399963, d = spread * Math.sqrt(((i * 9301 + 49297) % 233280) / 233280);
       const lat = r[12] + d * Math.sin(a), lon = r[13] + d * Math.cos(a);
       pos[i] = pts.add({ position: C.Cartesian3.fromDegrees(lon, lat, 1500), pixelSize: 5 + Math.min(13, Math.sqrt(r[4] || 1) / 1.6), color: C.Color.fromCssColorString(COLORS[r[3] % COLORS.length]).withAlpha(0.85),
-        outlineColor: r[5] ? C.Color.WHITE : C.Color.BLACK.withAlpha(0.6), outlineWidth: r[5] ? 1.5 : 1, scaleByDistance: scale, show: false, id: { t: 'ob', i } });
+        outlineColor: r[5] ? C.Color.WHITE : C.Color.BLACK.withAlpha(0.6), outlineWidth: r[5] ? 1.5 : 1, scaleByDistance: scale, disableDepthTestDistance: Number.POSITIVE_INFINITY, show: false, id: { t: 'ob', i } });
     });
     cur = weeks.length - 1;
     $('gSlider').max = weeks.length - 1; $('gSlider').value = cur;
@@ -76,7 +77,7 @@
     if (!on) return;
     if (cur >= weeks.length - 1) cur = 0;
     if (!win) { win = 12; $('gWin').value = '12'; }
-    timer = setInterval(() => { cur++; if (cur >= weeks.length - 1) { cur = weeks.length - 1; play(false); } $('gSlider').value = cur; redraw(); }, 110 / speed);
+    timer = setInterval(() => { cur++; if (cur >= weeks.length - 1) { cur = weeks.length - 1; play(false); } $('gSlider').value = cur; redraw(); pulse(cur); }, 110 / speed);
   }
 
   // ---------- cards ----------
@@ -102,6 +103,7 @@
       <p><a href="${esc(OB.reports[r[10]])}" target="_blank" rel="noopener">Open the government report</a> <span class="gSrc">IDSP, NCDC</span></p>
       ${r[14] ? `<h4>This district since 2009</h4><p><b>${same.length}</b> outbreaks. Most often: ${topDiseases(same)}.</p><p class="gSmall">Outbreaks by month</p>${seasonBars(same)}` : '<p class="gSmall">Drawn at the state centre: this district name could not be placed on the map.</p>'}
       <p id="gWx" class="gSmall"></p>
+      ${syn ? brief([syn], state) : ''}
       ${syn ? `<p><a href="#causes" data-syn="${syn}" data-state="${esc(state)}" class="gCause">What studies found when ${SYN_TEXT[syn]} patients were tested${state ? ' in ' + esc(state) : ''}</a></p>` : ''}`);
     if (r[12] != null) weather(r[12], r[13], 'gWx');
   }
@@ -113,6 +115,7 @@
       <p><b>${recent.length}</b> outbreaks in the last year of reports${recent.length ? ': ' + topDiseases(recent, 4) : ''}.</p>
       <h4>In ${MONTHS[mon]}, in past years</h4><p>${thisMonth.length ? topDiseases(thisMonth, 5) : 'No outbreak on record for this month.'}</p>
       <h4>Since 2009</h4><p><b>${near.length}</b> outbreaks.${near.length ? ' Most often: ' + topDiseases(near, 4) + '.' : ''}</p>${near.length ? '<p class="gSmall">Outbreaks by month</p>' + seasonBars(near) : ''}
+      ${brief(synsFor(thisMonth.length ? thisMonth : near), (near[0] && OB.states[near[0][0]]) || '')}
       <p id="gWx" class="gSmall"></p><p class="gSmall">Counts cover outbreaks whose district could be placed on the map.</p>`);
     weather(lat, lon, 'gWx');
     if (mark) viewer.entities.remove(mark);
@@ -149,6 +152,8 @@
           properties: { t: 'who', key } });
       }));
       viewer.__who = seen;
+      const fresh = who.slice(0, 10); let ti = 0; const showT = () => { const v = fresh[ti++ % fresh.length]; $('gTicker').innerHTML = `<em>LIVE</em><a href="${esc(v.url)}" target="_blank" rel="noopener">WHO · ${esc(v.date)} · ${esc(v.title)}</a>`; };
+      if (fresh.length) { $('gTicker').hidden = false; showT(); clearInterval(tick); tick = setInterval(showT, 6000); }
       $('gWhoList').innerHTML = who.slice(0, 8).map((v, k) => `<a href="${esc(v.url)}" target="_blank" rel="noopener"><b>${esc(v.date)}</b> ${esc(v.title)}</a>`).join('') + '<p class="gSrc">WHO Disease Outbreak News, read live</p>';
       render();
     } catch (e) { $('gWhoList').innerHTML = '<p class="gSmall">World outbreak news could not be read just now.</p>'; }
@@ -179,6 +184,99 @@
     base.night.show = night; base.day.show = !night; render();
   }
 
+  // ---------- spread pulses: a ring grows out of each outbreak in the week it is reported ----------
+  function pulse(k) {
+    if (!st.spread || !st.showIdsp) return;
+    const now = performance.now();
+    for (let j = startAt[k]; j < startAt[k + 1]; j++) {
+      const i = order[j], p = pos[i]; if (!p || !pass[i] || live.length > 400) continue;
+      const r = OB.rows[i], col = C.Color.fromCssColorString(COLORS[r[3] % COLORS.length]);
+      live.push({ born: now, col, big: 18 + Math.min(40, Math.sqrt(r[4] || 1) * 3), q: rings.add({ position: p.position, pixelSize: 6, color: C.Color.TRANSPARENT, outlineColor: col, outlineWidth: 2, disableDepthTestDistance: Number.POSITIVE_INFINITY }) });
+    }
+    if (!anim && live.length) anim = requestAnimationFrame(step);
+  }
+  function step(now) {
+    live = live.filter(o => { const t = (now - o.born) / 1100; if (t >= 1) { rings.remove(o.q); return false; } o.q.pixelSize = 6 + o.big * t; o.q.outlineColor = C.Color.fromAlpha(o.col, 0.95 * (1 - t)); return true; });
+    render(); anim = live.length ? requestAnimationFrame(step) : 0;
+  }
+
+  // ---------- view modes: night vision, thermal, surveillance ----------
+  const HEAD = 'uniform sampler2D colorTexture;\nin vec2 v_textureCoordinates;\nfloat rnd(vec2 c){return fract(sin(dot(c,vec2(12.9898,78.233)))*43758.5453);}\n';
+  const SHADERS = {
+    nv: HEAD + 'void main(){vec2 uv=v_textureCoordinates;vec3 c=texture(colorTexture,uv).rgb;float l=pow(dot(c,vec3(.299,.587,.114)),.75)*1.7;float n=(rnd(uv*vec2(czm_frameNumber*.37+1.,czm_frameNumber*.11+3.))-.5)*.18;float v=1.-smoothstep(.42,.78,length(uv-.5));float s=.92+.08*sin(uv.y*1400.);out_FragColor=vec4(vec3(.18,1.,.32)*(l+n)*v*s,1.);}',
+    thermal: HEAD + 'vec3 pal(float t){return t<.25?mix(vec3(0,0,.15),vec3(.35,0,.6),t*4.):t<.5?mix(vec3(.35,0,.6),vec3(.95,.1,.25),(t-.25)*4.):t<.75?mix(vec3(.95,.1,.25),vec3(1,.62,0),(t-.5)*4.):mix(vec3(1,.62,0),vec3(1,1,.85),(t-.75)*4.);}\nvoid main(){vec3 c=texture(colorTexture,v_textureCoordinates).rgb;float l=dot(c,vec3(.299,.587,.114));float sat=max(c.r,max(c.g,c.b))-min(c.r,min(c.g,c.b));out_FragColor=vec4(pal(clamp(l*1.25+sat*.6,0.,1.)),1.);}',
+    crt: HEAD + 'void main(){vec2 uv=v_textureCoordinates;float r=texture(colorTexture,uv+vec2(.0012,0)).r,g=texture(colorTexture,uv).g,b=texture(colorTexture,uv-vec2(.0012,0)).b;float l=dot(vec3(r,g,b),vec3(.299,.587,.114));vec3 col=mix(vec3(l),vec3(r,g,b),.35)*vec3(.75,1.,1.08);float s=.86+.14*sin(uv.y*1100.+czm_frameNumber*.2);float v=1.-smoothstep(.5,.9,length(uv-.5));float n=(rnd(uv+czm_frameNumber*.01)-.5)*.05;out_FragColor=vec4(col*s*v+n,1.);}'
+  };
+  function setMode(id) {
+    if (mode) { viewer.scene.postProcessStages.remove(mode); mode = null; }
+    if (SHADERS[id]) mode = viewer.scene.postProcessStages.add(new C.PostProcessStage({ fragmentShader: SHADERS[id] }));
+    viewer.scene.requestRenderMode = !mode; render();
+  }
+
+  // ---------- photoreal 3D cities (Google tiles through Cesium ion) ----------
+  async function setPhoto(on) {
+    const key = (window.INFECTORIUM_CONFIG || {}).ionToken;
+    $('gBaseNote').textContent = '';
+    if (on && !key) { $('gBaseNote').textContent = 'Photoreal 3D cities switch on once a free Cesium ion key is added to config.js.'; $('gBase').value = 'day'; return setBase(false); }
+    try {
+      if (on && !tiles) { C.Ion.defaultAccessToken = key; tiles = await C.createGooglePhotorealistic3DTileset(); viewer.scene.primitives.add(tiles); }
+      if (tiles) tiles.show = on;
+      viewer.scene.globe.show = !on;
+      viewer.scene.screenSpaceCameraController.minimumZoomDistance = on ? 150 : 30000;
+      if (on) $('gBaseNote').textContent = 'Photoreal 3D: Google Map Tiles through Cesium ion. Zoom into any city.';
+    } catch (e) { $('gBaseNote').textContent = 'Photoreal 3D could not load just now.'; $('gBase').value = 'day'; setBase(false); }
+    render();
+  }
+
+  // ---------- briefing: what published tests found here ----------
+  const META_LABELS = { any_pathogen: 1, no_pathogen: 1, mixed_infection: 1, other_or_unlisted: 1, contaminant: 1, other_cause: 1, other_virus: 1, other_bacteria: 1, asymptomatic_bacteriuria: 1 };
+  function brief(syns, state) {
+    const EV = window.__EV, LB = window.__LABEL || {}; if (!EV) return '';
+    return syns.filter(k => EV[k]).map(k => {
+      const sid = {}; EV[k].studies.forEach(x => { sid[x.id] = x; });
+      const local = EV[k].studies.filter(x => x.state === state && !x.duplicate_of).length >= 2, ids = new Set(EV[k].studies.filter(x => !x.duplicate_of && (!local || x.state === state)).map(x => x.id));
+      const pool = {};
+      EV[k].results.forEach(r => { if (!ids.has(r[0]) || META_LABELS[r[1]] || !(r[3] > 0) || r[2] == null) return; const o = pool[r[1]] = pool[r[1]] || { p: 0, n: 0, s: new Set() }; o.p += +r[2]; o.n += +r[3]; o.s.add(r[0]); });
+      const top = Object.entries(pool).filter(([, o]) => o.n >= 100 && o.s.size >= 2).map(([l, o]) => [l, o, o.p / o.n]).sort((a, b) => b[2] - a[2]).slice(0, 5);
+      if (!top.length) return '';
+      const name = l => esc(LB[l] || l.replace(/_/g, ' '));
+      return `<h4>When ${esc(SYN_TEXT[k] || k)} patients were tested ${local ? 'in ' + esc(state) : 'across India'}</h4><ol class="gBrief">${top.map(([l, o, f]) => `<li>${name(l)}: <b>${(100 * f).toFixed(0)}%</b> <span class="gSrc">${o.n.toLocaleString()} tested, ${o.s.size} studies</span></li>`).join('')}</ol>
+        <p class="gSmall">Highest-yield tests in published studies: ${top.slice(0, 2).map(t => name(t[0])).join(' and ')}. Pooled positives over patients tested; studies differ in who they tested.</p>`;
+    }).join('');
+  }
+  const synOfGroup = g => (FEVER.includes(OB.groups[g]) ? 'fever' : SYN_OF[OB.groups[g]] || '');
+  function synsFor(rows) { const t = {}; rows.forEach(r => { const k = synOfGroup(r[3]); if (k) t[k] = (t[k] || 0) + 1; }); const out = Object.entries(t).sort((a, b) => b[1] - a[1]).slice(0, 2).map(e => e[0]); return out.length ? out : ['fever']; }
+
+  // ---------- districts to watch: past outbreaks in this season, weighted by rain now ----------
+  const WET = ['Vector-borne', 'Diarrhoeal and foodborne', 'Enteric fever', 'Viral hepatitis', 'Zoonotic'];
+  async function setWatch(on) {
+    if (watch) { viewer.entities.remove(watch); watch = null; }
+    $('gWatch').innerHTML = ''; render();
+    if (!on) return;
+    $('gWatch').innerHTML = '<p class="gSmall">Reading rain for each district…</p>';
+    const wet = new Set(WET.map(g => OB.groups.indexOf(g))), m = new Date().getMonth(), m2 = (m + 1) % 12, by = new Map();
+    OB.rows.forEach(r => { if (!r[14] || !wet.has(r[3])) return; const mo = rowMonth(r); if (mo !== m && mo !== m2) return; const key = r[12].toFixed(2) + ',' + r[13].toFixed(2); const o = by.get(key) || { name: r[1], state: OB.states[r[0]] || '', lat: r[12], lon: r[13], n: 0, g: {} }; o.n++; o.g[r[3]] = (o.g[r[3]] || 0) + 1; by.set(key, o); });
+    const list = [...by.values()].filter(o => o.n >= 3).sort((a, b) => b.n - a.n).slice(0, 120);
+    try {
+      for (let k = 0; k < list.length; k += 40) {
+        const part = list.slice(k, k + 40);
+        const j = await fetch(`https://api.open-meteo.com/v1/forecast?latitude=${part.map(o => o.lat.toFixed(2)).join(',')}&longitude=${part.map(o => o.lon.toFixed(2)).join(',')}&daily=precipitation_sum&past_days=14&forecast_days=14&timezone=auto`).then(r => r.json());
+        (Array.isArray(j) ? j : [j]).forEach((d, q) => { const v = (d.daily && d.daily.precipitation_sum) || []; part[q].past = v.slice(0, 14).reduce((a, b) => a + (b || 0), 0); part[q].next = v.slice(14).reduce((a, b) => a + (b || 0), 0); });
+      }
+    } catch (e) { /* rain unavailable: rank on past seasons alone */ }
+    list.forEach(o => { const rain = (o.past || 0) + (o.next || 0); o.rain = rain; o.score = o.n * (0.6 + Math.min(rain, 300) / 150); });
+    const top = list.sort((a, b) => b.score - a.score).slice(0, 20);
+    if (!$('gRisk').checked) return;
+    watch = viewer.entities.add(new C.Entity());
+    top.forEach((o, k) => viewer.entities.add({ parent: watch, position: C.Cartesian3.fromDegrees(o.lon, o.lat, 2000),
+      ellipse: { semiMajorAxis: 45000 - k * 900, semiMinorAxis: 45000 - k * 900, height: 1500, material: C.Color.fromCssColorString('#ef4444').withAlpha(0.18), outline: true, outlineColor: C.Color.fromCssColorString('#ef4444') },
+      label: { text: `${k + 1}. ${o.name}`, font: '700 12px sans-serif', fillColor: C.Color.fromCssColorString('#fecaca'), outlineColor: C.Color.BLACK, outlineWidth: 3, style: C.LabelStyle.FILL_AND_OUTLINE, pixelOffset: new C.Cartesian2(0, -14), distanceDisplayCondition: new C.DistanceDisplayCondition(0, 6e6), disableDepthTestDistance: Number.POSITIVE_INFINITY } }));
+    $('gWatch').innerHTML = `<h4>Districts to watch, ${MONTHS[m]}–${MONTHS[m2]}</h4>` + top.map((o, k) => `<a data-k="${k}"><b>${k + 1}. ${esc(o.name)}</b><span>${o.n} past · ${o.rain != null ? Math.round(o.rain) + ' mm' : ''}</span></a>`).join('') +
+      '<p class="gSmall">Ranked by vector-borne and water-borne outbreaks reported in these two months in past years, weighted by rain over the last 14 days and the next 14 (Open-Meteo). A season-and-rain rule for planning surveillance, short of a forecast model.</p>';
+    $('gWatch').onclick = e => { const a = e.target.closest('a[data-k]'); if (a) { const o = top[+a.dataset.k]; placeCard(`${o.name}, ${o.state}`, o.lat, o.lon); } };
+    render();
+  }
+
   // ---------- start ----------
   async function start(data) {
     if (started) return; started = true; OB = data;
@@ -193,6 +291,8 @@
     viewer.scene.screenSpaceCameraController.minimumZoomDistance = 30000;
     OB.states.forEach(s => { const c = OB.centre[s]; if (c) viewer.entities.add({ position: C.Cartesian3.fromDegrees(c[1], c[0], 4000), label: { text: s, font: '600 12px sans-serif', fillColor: C.Color.fromCssColorString('#e2e8f0'), outlineColor: C.Color.BLACK, outlineWidth: 3, style: C.LabelStyle.FILL_AND_OUTLINE, distanceDisplayCondition: new C.DistanceDisplayCondition(3e5, 5.5e6) } }); });
     buildPoints();
+    rings = viewer.scene.primitives.add(new C.PointPrimitiveCollection());
+    setTimeout(() => $('gLoad').classList.add('done'), 400);
     // controls
     const fill = (sel, vals, used) => { sel.innerHTML = '<option value="">All</option>' + vals.map((v, i) => (!used || used.has(i) ? `<option value="${i}">${esc(v)}</option>` : '')).join(''); };
     fill($('gGroup'), OB.groups);
@@ -208,7 +308,10 @@
     $('gIdsp').onchange = e => { st.showIdsp = e.target.checked; redraw(); };
     $('gWho').onchange = e => { st.showWho = e.target.checked; if (whoPts) whoPts.show = st.showWho; render(); };
     $('gSky').onchange = e => setSky(e.target.value);
-    $('gBase').onchange = e => setBase(e.target.value === 'night');
+    $('gBase').onchange = e => { const v = e.target.value; if (v === 'photo') return setPhoto(true); if (tiles && tiles.show) setPhoto(false); setBase(v === 'night'); };
+    $('gMode').onchange = e => setMode(e.target.value);
+    $('gSpread').onchange = e => { st.spread = e.target.checked; };
+    $('gRisk').onchange = e => setWatch(e.target.checked);
     $('gPanelBtn').onclick = () => $('gPanel').classList.toggle('shut');
     if (window.innerWidth < 760) $('gPanel').classList.add('shut');
     // find a place

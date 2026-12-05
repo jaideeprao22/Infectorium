@@ -21,7 +21,9 @@
 <section id="view-map" class="view">
   <div id="globeWrap">
     <div id="globe"></div>
+    <div id="gLoad"><b>Infectorium</b><span id="gLoadTxt">Loading 28,000+ outbreaks and 5,198 study cohorts…</span><i></i></div>
     <div id="gDate"></div>
+    <div id="gTicker" hidden></div>
     <button id="gPanelBtn" type="button">Layers</button>
     <aside id="gPanel">
       <p class="gHow"><b>How to use</b> Each dot is one outbreak reported to India's Integrated Disease Surveillance Programme: colour shows the disease group, size the cases, a white rim a death. Press Play to watch 2009 to today. Tap a dot for its report. Blue pins are WHO outbreak news worldwide.</p>
@@ -34,7 +36,14 @@
       </div>
       <label>Satellite layer<select id="gSky"><option value="">None</option><option value="rain">Rain</option><option value="heat">Land heat</option></select></label>
       <p id="gSkyNote" class="gSmall"></p>
-      <label>Globe<select id="gBase"><option value="day">Day</option><option value="night">Night lights</option></select></label>
+      <label>Globe<select id="gBase"><option value="day">Day</option><option value="night">Night lights</option><option value="photo">Photoreal 3D cities</option></select></label>
+      <p id="gBaseNote" class="gSmall"></p>
+      <label>View mode<select id="gMode"><option value="">Standard</option><option value="nv">Night vision</option><option value="thermal">Thermal</option><option value="crt">Surveillance</option></select></label>
+      <div class="gChecks">
+        <label><input type="checkbox" id="gSpread" checked> Spread pulses <span class="gSrc">rings mark new outbreaks as you play</span></label>
+        <label><input type="checkbox" id="gRisk"> Districts to watch <span class="gSrc">past seasons + rain now</span></label>
+      </div>
+      <div id="gWatch"></div>
       <p id="gSum" class="gSum"></p>
       <div id="gLegend"></div>
       <h4>World outbreak news</h4>
@@ -78,6 +87,7 @@
   <span>India's First All-Disease Infection Atlas with an MIT License · © 2026 Dr. Jaideep Rao M.</span>
   <span>Globe: CesiumJS. Imagery: NASA GIBS (Black Marble, Blue Marble, IMERG, MODIS). World news: WHO. Weather: Open-Meteo. Town positions: GeoNames (CC BY 4.0). Dots sit at the district town, or the state centre when the name could not be placed; this project draws no boundaries.</span>
 </footer>
+<script src="config.js"></script>
 <script src="i18n.js"></script>
 <script src="globe.js"></script>
 <script src="app.js"></script>
