@@ -186,7 +186,7 @@
     viewer.scene.globe.baseColor = C.Color.fromCssColorString('#060a12');
     base.day = viewer.imageryLayers.addImageryProvider(gibs('BlueMarble_ShadedRelief_Bathymetry', 'default', 8, 'jpeg', 'Imagery: NASA Blue Marble'));
     base.night = viewer.imageryLayers.addImageryProvider(gibs('VIIRS_Black_Marble', 'default', 8, 'png', 'Imagery: NASA Black Marble'));
-    base.day.show = false;
+    base.night.show = false;
     viewer.cesiumWidget.screenSpaceEventHandler.removeInputAction(C.ScreenSpaceEventType.LEFT_DOUBLE_CLICK);
     viewer.scene.screenSpaceCameraController.minimumZoomDistance = 30000;
     OB.states.forEach(s => { const c = OB.centre[s]; if (c) viewer.entities.add({ position: C.Cartesian3.fromDegrees(c[1], c[0], 4000), label: { text: s, font: '600 12px sans-serif', fillColor: C.Color.fromCssColorString('#e2e8f0'), outlineColor: C.Color.BLACK, outlineWidth: 3, style: C.LabelStyle.FILL_AND_OUTLINE, distanceDisplayCondition: new C.DistanceDisplayCondition(3e5, 5.5e6) } }); });
