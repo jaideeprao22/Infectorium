@@ -17,7 +17,7 @@ A 3D globe in the browser: every outbreak India's surveillance programme has rep
 Infectorium puts two kinds of evidence in one place, both coded by place and time:
 
 1. **Outbreaks** – every outbreak a country's surveillance system publishes, one row per outbreak.
-2. **Causes** – what published studies found when patients with a syndrome (fever, acute diarrhoea, acute hepatitis, suspected dengue, chikungunya, Zika or malaria) were tested for pathogens.
+2. **Causes** – what published studies found when patients with a syndrome (fever, acute diarrhoea, acute hepatitis, suspected dengue, chikungunya, Zika or malaria, encephalitis and meningitis, zoonotic infections, vaccine-preventable and rash illnesses, respiratory infections, enteric fever) were tested for pathogens.
 
 Together they answer two questions for a district and a month: *what has broken out here before, and what was found when patients like these were tested?*
 
@@ -32,6 +32,11 @@ Together they answer two questions for a district and a month: *what has broken 
 | `diarrhoea_studies_v0.1.csv`, `diarrhoea_results_v0.1.csv` | acute diarrhoea study cohort / pathogen result | 364 cohorts, 645 results |
 | `hepatitis_studies_v0.1.csv`, `hepatitis_results_v0.1.csv` | acute hepatitis study cohort / cause result | 165 cohorts, 377 results |
 | `vectorborne_studies_v0.1.csv`, `vectorborne_results_v0.1.csv` | vector-borne fever study cohort / cause result (dengue serotypes and malaria species as shares of positives typed) | 493 cohorts, 1,096 results |
+| `encephalitis_studies_v0.1.csv`, `encephalitis_results_v0.1.csv` | acute encephalitis and meningitis study cohort / cause result | 269 cohorts, 612 results |
+| `zoonotic_studies_v0.1.csv`, `zoonotic_results_v0.1.csv` | zoonotic infection study cohort / cause result (leptospirosis, scrub typhus and other rickettsioses, brucellosis, Q fever, KFD, CCHF, anthrax, rabies) | 301 cohorts, 551 results |
+| `vaccinepreventable_studies_v0.1.csv`, `vaccinepreventable_results_v0.1.csv` | vaccine-preventable and rash illness study cohort / cause result (measles, rubella, mumps, chickenpox, diphtheria, pertussis) | 69 cohorts, 92 results |
+| `respiratory_studies_v0.1.csv`, `respiratory_results_v0.1.csv` | respiratory infection study cohort / cause result (influenza types and subtypes as shares of positives typed) | 298 cohorts, 919 results |
+| `entericfever_studies_v0.1.csv`, `entericfever_results_v0.1.csv` | enteric fever study cohort / cause result | 94 cohorts, 256 results |
 | `*_screening_log_*.csv` | PubMed record screened, with the decision | |
 
 Checks: in the 422 weekly reports that state their own outbreak count, the parsed count matches exactly in 90% and is within 2 in 99%. Methods, checks and limits: `docs/Infectorium India v0.1 Methods and Data Dictionary.docx`.

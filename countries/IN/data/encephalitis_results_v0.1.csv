@@ -1,0 +1,613 @@
+study_id,pathogen,pathogen_group,subgroup,test,n_positive,n_tested,pct,count_basis,note
+EEI-001,measles,virus,,,17,28,60.7,reported count,
+EEI-002,any_pathogen,summary,,,35,100,35.0,derived from reported %,
+EEI-002,h_influenzae,bacterium,,,17,100,17.0,derived from reported %,
+EEI-002,s_pneumoniae,bacterium,,,12,100,12.0,derived from reported %,
+EEI-003,hsv,virus,,,14,28,50.0,reported count,only patients with evidence of HSE; total encephalitis admissions not given
+EEI-004,cryptococcus,fungus,,,31,89,34.8,reported count,
+EEI-005,s_pneumoniae,bacterium,,,15,61,24.6,reported count,"by one or more methods, separate test counts also given: culture, PCR-EIA, latex agglutination"
+EEI-006,s_pneumoniae,bacterium,,,21,54,39.0,derived from reported %,
+EEI-006,h_influenzae,bacterium,,,14,54,26.0,derived from reported %,
+EEI-006,n_meningitidis,bacterium,,,1,54,1.9,reported count,
+EEI-006,no_pathogen,summary,,,10,54,18.5,reported count,
+EEI-007,h_influenzae,bacterium,,PCR,37,107,34.6,reported count,"country not stated, largest of separate test counts (culture, LAT, PCR); combined count not given"
+EEI-008,japanese_encephalitis,virus,,,212,300,70.7,reported count,
+EEI-009,japanese_encephalitis,virus,,,14,26,53.8,reported count,
+EEI-009,hsv,virus,,,1,26,3.8,reported count,
+EEI-010,cryptococcus,fungus,,,54,326,16.6,reported count,
+EEI-011,cryptococcus,fungus,,,39,150,26.0,reported count,
+EEI-012,any_pathogen,summary,,,6,27,22.2,reported count,
+EEI-012,other_bacteria,bacterium,,,1,27,3.7,reported count,name: Pseudomonas aeruginosa
+EEI-012,other_bacteria,bacterium,,,3,27,11.1,reported count,name: Staphylococcus aureus
+EEI-012,other_bacteria,bacterium,,,1,27,3.7,reported count,name: Acinetobacter spp.
+EEI-012,tuberculosis,bacterium,,,1,27,3.7,reported count,
+EEI-013,any_pathogen,summary,,,35,65,53.8,reported count,
+EEI-013,tuberculosis,bacterium,,,10,65,15.4,reported count,
+EEI-014,enterovirus,virus,,,14,25,56.0,reported count,
+EEI-015,japanese_encephalitis,virus,,,,,27.3,percentage only,
+EEI-016,japanese_encephalitis,virus,,,3,55,5.5,reported count,
+EEI-017,chandipura,virus,,RNA detection,9,329,2.7,reported count,"largest of separate test counts (virus isolation, RNA detection); combined count not given"
+EEI-017,japanese_encephalitis,virus,,,0,329,0.0,reported count,
+EEI-017,west_nile,virus,,,0,329,0.0,reported count,
+EEI-017,dengue,virus,,,0,329,0.0,reported count,
+EEI-017,measles,virus,,,0,329,0.0,reported count,
+EEI-017,enterovirus,virus,,,0,329,0.0,reported count,
+EEI-018,japanese_encephalitis,virus,,,17,58,29.3,reported count,
+EEI-019,japanese_encephalitis,virus,,,187,348,53.7,derived from reported %,
+EEI-020,any_pathogen,summary,,LAT,38,204,18.6,reported count,
+EEI-021,any_pathogen,summary,,,21,43,48.8,reported count,
+EEI-021,tuberculosis,bacterium,,,7,43,16.3,reported count,
+EEI-021,h_influenzae,bacterium,,,4,43,9.3,reported count,
+EEI-021,s_pneumoniae,bacterium,,,2,43,4.7,reported count,
+EEI-021,other_bacteria,bacterium,,,1,43,2.3,reported count,name: Listeria monocytogenes
+EEI-021,other_bacteria,bacterium,,,1,43,2.3,reported count,name: Escherichia coli
+EEI-021,other_bacteria,bacterium,,,1,43,2.3,reported count,name: Pseudomonas aeruginosa
+EEI-021,other_bacteria,bacterium,,,1,43,2.3,reported count,name: Staphylococcus aureus
+EEI-022,chandipura,virus,,RNA in acute-phase serum samples,9,20,45.0,reported count,"largest of separate test counts (IgM, RNA in acute-phase serum samples); combined count not given"
+EEI-022,japanese_encephalitis,virus,,,0,26,0.0,reported count,
+EEI-022,west_nile,virus,,,0,26,0.0,reported count,
+EEI-022,dengue,virus,,,0,26,0.0,reported count,
+EEI-023,other_bacteria,bacterium,,,,,10.0,percentage only,name: Staphylococcus aureus
+EEI-023,other_bacteria,bacterium,,,,,9.0,percentage only,name: coagulase negative Staphylococcus
+EEI-024,any_pathogen,summary,,,29,50,58.0,reported count,
+EEI-024,japanese_encephalitis,virus,,,19,50,38.0,reported count,
+EEI-024,west_nile,virus,,,9,50,18.0,reported count,
+EEI-025,nipah,virus,,IgM and IgG,9,18,50.0,reported count,
+EEI-026,tuberculosis,bacterium,,,6,212,2.8,reported count,name: M. tuberculosis
+EEI-026,other_bacteria,bacterium,,,36,212,17.0,reported count,name: M. bovis
+EEI-026,mixed_infection,summary,,,22,212,10.4,reported count,
+EEI-027,japanese_encephalitis,virus,,,77,223,34.5,reported count,
+EEI-028,tuberculosis,bacterium,,culture,136,677,20.1,reported count,
+EEI-029,any_pathogen,summary,,,284,385,73.8,reported count,
+EEI-029,s_pneumoniae,bacterium,,,238,385,61.8,reported count,
+EEI-029,h_influenzae,bacterium,,,7,385,1.8,reported count,
+EEI-029,n_meningitidis,bacterium,,,4,385,1.0,reported count,
+EEI-029,other_bacteria,bacterium,,,19,385,4.9,reported count,other gram negative bacilli
+EEI-029,other_bacteria,bacterium,,,9,385,2.3,reported count,Streptococcus spp.
+EEI-029,other_bacteria,bacterium,,,7,385,1.8,reported count,Staphylococcus aureus
+EEI-030,cryptococcus,fungus,,,39,359,10.9,reported count,
+EEI-031,any_pathogen,summary,,,0,55,0.0,reported count,
+EEI-032,tuberculosis,bacterium,,,256,2325,11.0,reported count,
+EEI-033,other_cause,other,,,4,67,6.0,reported count,cysticercus antigen by Co-A
+EEI-033,other_cause,other,,,6,67,9.0,reported count,cysticercus antibody by ELISA
+EEI-034,any_pathogen,summary,,culture,15,65,23.1,derived from reported %,"largest of separate test counts (LPAT, Gram stain, culture); combined count not given"
+EEI-035,cryptococcus,fungus,,,13,126,10.3,reported count,
+EEI-036,chandipura,virus,,,25,52,48.1,reported count,
+EEI-036,japanese_encephalitis,virus,,,5,52,9.6,reported count,
+EEI-037,dengue,virus,,,39,265,14.7,reported count,"definite dengue infection, separate test counts also given: HI, IgM ELISA, real time PCR"
+EEI-038,cryptococcus,fungus,,,35,378,9.3,reported count,
+EEI-039,cryptococcus,fungus,HIV-reactive cohort,,6,13,46.2,reported count,
+EEI-039,tuberculosis,bacterium,HIV-reactive cohort,,2,13,15.4,reported count,
+EEI-040,cryptococcus,fungus,,,5,17,29.4,reported count,
+EEI-040,tuberculosis,bacterium,,,9,17,52.9,reported count,
+EEI-040,other_cause,other,,,1,17,5.9,reported count,cerebral toxoplasmosis
+EEI-041,japanese_encephalitis,virus,,,13,28,46.4,reported count,"IgM and/or RT-PCR positivity, separate test counts also given: CSF RT-PCR, CSF IgM"
+EEI-042,other_bacteria,bacterium,,,51,151,33.8,reported count,pyogenic meningitis
+EEI-042,tuberculosis,bacterium,,,12,151,7.9,reported count,
+EEI-042,malaria,parasite,,,8,151,5.3,reported count,
+EEI-042,enterovirus,virus,suspected viral encephalitis,,20,57,35.1,reported count,enterovirus 71
+EEI-042,mumps,virus,suspected viral encephalitis,,6,57,10.5,reported count,
+EEI-042,japanese_encephalitis,virus,suspected viral encephalitis,,5,57,8.8,reported count,
+EEI-042,measles,virus,suspected viral encephalitis,,4,57,7.0,reported count,
+EEI-043,any_pathogen,summary,,,18,97,18.6,reported count,proven bacterial meningitis
+EEI-043,h_influenzae,bacterium,,,8,97,8.2,reported count,
+EEI-044,any_pathogen,summary,untreated pyogenic meningitis,latex agglutination,214,236,90.7,reported count,"largest of separate test counts (culture, latex agglutination); combined count not given"
+EEI-044,any_pathogen,summary,pretreated cases,latex agglutination,52,55,94.5,reported count,"largest of separate test counts (culture, latex agglutination); combined count not given"
+EEI-045,n_meningitidis,bacterium,,,55,380,14.5,reported count,"confirmed/probable, separate test counts also given: isolation"
+EEI-046,enterovirus,virus,,,66,306,21.6,reported count,
+EEI-047,other_virus,virus,,,8,58,13.8,reported count,"chikungunya, plasma"
+EEI-048,tuberculosis,bacterium,,,22,100,22.0,reported count,
+EEI-049,japanese_encephalitis,virus,,,31,36,86.1,reported count,"overall positivity, largest of several results given for this cause; others: CSF, one or both tests; serum, one or both tests"
+EEI-050,other_virus,virus,,,8,53,15.1,reported count,"Bagaza virus, neutralizing antibodies"
+EEI-051,japanese_encephalitis,virus,,,21,38,55.3,derived from reported %,
+EEI-052,cryptococcus,fungus,,,16,573,2.79,derived from reported %,
+EEI-053,enterovirus,virus,,,37,87,42.1,approximate: derived from a rounded %,"enterovirus 71, share of etiology-positive cases"
+EEI-053,measles,virus,,,18,87,21.1,approximate: derived from a rounded %,share of etiology-positive cases
+EEI-053,varicella_zoster,virus,,,14,87,15.8,derived from reported %,share of etiology-positive cases
+EEI-053,hsv,virus,,,9,87,10.5,derived from reported %,share of etiology-positive cases
+EEI-053,mumps,virus,,,9,87,10.5,derived from reported %,share of etiology-positive cases
+EEI-053,japanese_encephalitis,virus,,,0,87,0.0,reported count,
+EEI-054,tuberculosis,bacterium,most likely TBM,,12,27,44.4,reported count,
+EEI-054,tuberculosis,bacterium,unconfirmed TBM,,5,27,18.5,reported count,
+EEI-055,japanese_encephalitis,virus,,,44,172,25.6,reported count,
+EEI-055,dengue,virus,,,7,172,4.1,reported count,
+EEI-056,h_influenzae,bacterium,Chandigarh,,2,7,28.6,reported count,purulent CSF
+EEI-056,h_influenzae,bacterium,Kolkata,,6,29,20.7,reported count,purulent CSF
+EEI-056,h_influenzae,bacterium,Vellore,,11,38,28.9,reported count,purulent CSF
+EEI-057,japanese_encephalitis,virus,,,141,209,67.6,derived from reported %,denominator unclear
+EEI-057,dengue,virus,,,24,209,11.3,approximate: derived from a rounded %,denominator unclear
+EEI-057,no_pathogen,summary,,,107,209,51.2,derived from reported %,"nonspecific, denominator unclear"
+EEI-058,tuberculosis,bacterium,,BACTEC,40,60,66.7,reported count,
+EEI-059,japanese_encephalitis,virus,,,22,88,25.0,reported count,
+EEI-059,dengue,virus,,,9,88,10.2,reported count,
+EEI-059,hsv,virus,,,8,88,9.1,reported count,
+EEI-059,other_virus,virus,,,2,88,2.3,reported count,Epstein-Barr virus
+EEI-059,no_pathogen,summary,,,47,88,53.4,reported count,
+EEI-060,chandipura,virus,,,39,78,50.0,reported count,
+EEI-061,tuberculosis,bacterium,clinically suspected TBM,,49,60,81.7,reported count,
+EEI-062,other_cause,other,,,11,17,64.7,reported count,Toxoplasma gondii co-infection in HIV-associated TBM
+EEI-063,tuberculosis,bacterium,,,49,164,29.9,reported count,"at least one culture method, separate test counts also given: direct AFB smear, MGIT 960 culture, LJ medium culture"
+EEI-064,n_meningitidis,bacterium,,,68,73,93.15,derived from reported %,"sensitivity of ctrA PCR, positivity not stated"
+EEI-065,tuberculosis,bacterium,clinically suspected TBM,,78,92,84.78,derived from reported %,
+EEI-066,japanese_encephalitis,virus,,,259,550,47.1,reported count,
+EEI-067,any_pathogen,summary,,,30,67,44.8,reported count,
+EEI-067,s_pneumoniae,bacterium,,,17,67,25.4,reported count,
+EEI-068,tuberculosis,bacterium,ATT responders,,147,155,94.8,reported count,"extrapulmonary TB incl. tubercular meningitis, ascites, lymphadenitis"
+EEI-069,japanese_encephalitis,virus,,serum IgM and IgG,330,649,50.8,reported count,"largest of separate test counts (serum IgM and IgG, CSF IgM); combined count not given"
+EEI-070,japanese_encephalitis,virus,,Mac-ELISA IgM,139,513,27.1,reported count,"largest of separate test counts (Mac-ELISA IgM, RT-PCR); combined count not given"
+EEI-071,japanese_encephalitis,virus,,,22,100,22.0,reported count,
+EEI-071,other_cause,other,,,17,100,17.0,derived from reported %,parasitic or bacteriological aetiology
+EEI-071,no_pathogen,summary,,,61,100,61.0,reported count,
+EEI-072,any_pathogen,summary,,,14,83,16.9,reported count,viral etiology; most common Coxsackie virus and enterovirus
+EEI-073,other_bacteria,bacterium,,,44,120,36.7,derived from reported %,pyogenic meningitis
+EEI-073,any_pathogen,summary,,,34,120,28.33,derived from reported %,acute viral encephalitis
+EEI-073,japanese_encephalitis,virus,,,15,120,12.5,derived from reported %,
+EEI-073,hsv,virus,,,4,120,3.33,derived from reported %,
+EEI-073,other_virus,virus,,,15,120,12.5,derived from reported %,other undetermined viral etiology
+EEI-073,malaria,parasite,,,26,120,21.7,derived from reported %,cerebral malaria
+EEI-073,tuberculosis,bacterium,,,5,120,4.2,derived from reported %,
+EEI-074,japanese_encephalitis,virus,,Mac-ELISA,36,135,26.7,reported count,"largest of separate test counts (Mac-ELISA, RT-PCR); combined count not given"
+EEI-075,cryptococcus,fungus,,,,,12.9,percentage only,
+EEI-076,japanese_encephalitis,virus,,,0,18,0.0,reported count,
+EEI-077,enterovirus,virus,,,51,112,45.5,reported count,
+EEI-078,any_pathogen,summary,,,31,183,16.9,reported count,non-viral etiology
+EEI-078,enterovirus,virus,,,17,152,11.2,reported count,VE suspects
+EEI-078,other_virus,virus,,,8,152,5.3,reported count,"flavivirus, VE suspects"
+EEI-078,varicella_zoster,virus,,,3,152,2.0,reported count,VE suspects
+EEI-078,hsv,virus,,,1,152,0.7,reported count,"herpesvirus, VE suspects"
+EEI-078,mixed_infection,summary,,,2,152,1.3,reported count,VE suspects
+EEI-078,no_pathogen,summary,,,121,152,79.6,reported count,VE suspects
+EEI-079,any_pathogen,summary,,,89,708,12.6,reported count,
+EEI-079,h_influenzae,bacterium,,,62,708,8.8,reported count,
+EEI-079,s_pneumoniae,bacterium,,,12,708,1.7,reported count,
+EEI-079,other_bacteria,bacterium,,,7,708,1.0,reported count,group B Streptococcus
+EEI-079,other_bacteria,bacterium,,,8,708,1.1,reported count,mix of other bacteria
+EEI-080,other_bacteria,bacterium,,culture,7,51,13.7,reported count,"bacterial meningitis cases, largest of separate test counts (culture, gram stain); combined count not given"
+EEI-081,japanese_encephalitis,virus,2007,,,,39.4,percentage only,
+EEI-081,japanese_encephalitis,virus,2008,,,,51.1,percentage only,
+EEI-081,japanese_encephalitis,virus,2009,,,,51.3,percentage only,
+EEI-082,japanese_encephalitis,virus,,Mac-ELISA,39,98,39.7,derived from reported %,"patients presenting ≤15 days' febrile illness, largest of separate test counts (Mac-ELISA, RT-PCR); combined count not given"
+EEI-083,cryptococcus,fungus,,,12,66,18.2,reported count,
+EEI-084,japanese_encephalitis,virus,2011,,,,22.76,percentage only,
+EEI-084,japanese_encephalitis,virus,2012,,,,5.0,percentage only,
+EEI-085,any_pathogen,summary,,,31,100,31.0,reported count,"separate test counts also given: culture, Gram stain, LAT"
+EEI-086,japanese_encephalitis,virus,,,67,223,30.0,reported count,
+EEI-087,any_pathogen,summary,,culture,200,252,79.4,reported count,"largest of separate test counts (Gram stained smears, culture); combined count not given"
+EEI-087,s_pneumoniae,bacterium,,,120,200,60.0,reported count,culture positive cases
+EEI-088,tuberculosis,bacterium,,CSF PCR,34,50,68.0,derived from reported %,"largest of separate test counts (Ziehl-Neelsen staining, culture, CSF PCR); combined count not given"
+EEI-089,mixed_infection,summary,,,129,1410,9.1,reported count,"co-positive for anti-DV and anti-JEV IgM, separate test counts also given: RT-PCR"
+EEI-090,any_pathogen,summary,,,91,526,17.3,reported count,
+EEI-090,hsv,virus,,,85,526,16.1,approximate: derived from a rounded %,
+EEI-090,measles,virus,,,14,526,2.6,approximate: derived from a rounded %,
+EEI-090,japanese_encephalitis,virus,,,8,526,1.5,derived from reported %,
+EEI-090,dengue,virus,,,3,526,0.57,derived from reported %,
+EEI-090,varicella_zoster,virus,,,2,526,0.38,derived from reported %,
+EEI-090,enterovirus,virus,,,1,526,0.19,derived from reported %,
+EEI-090,mixed_infection,summary,,,7,526,1.3,reported count,HSV I and measles
+EEI-091,japanese_encephalitis,virus,,,256,1578,16.2,approximate: derived from a rounded %,
+EEI-091,dengue,virus,,,170,1578,10.8,approximate: derived from a rounded %,
+EEI-091,hsv,virus,,,147,1578,9.3,derived from reported %,
+EEI-091,measles,virus,,,140,1578,8.9,approximate: derived from a rounded %,
+EEI-091,mumps,virus,,,137,1578,8.7,derived from reported %,
+EEI-091,varicella_zoster,virus,,,69,1578,4.4,approximate: derived from a rounded %,
+EEI-091,enterovirus,virus,,,0,1578,0.0,derived from reported %,
+EEI-091,mixed_infection,summary,,,12,1578,0.8,reported count,
+EEI-092,any_pathogen,summary,,,24,100,24.0,reported count,"separate test counts also given: culture, Gram staining, LAT"
+EEI-093,any_pathogen,summary,,JE and WNV IgM capture ELISA,47,208,22.6,reported count,
+EEI-093,west_nile,virus,,serum neutralization,32,42,76.2,reported count,IgM-positive sera
+EEI-094,scrub_typhus,bacterium,,,6,20,30.0,reported count,
+EEI-095,cryptococcus,fungus,,,16,112,14.3,reported count,
+EEI-096,japanese_encephalitis,virus,,,194,424,45.8,reported count,
+EEI-097,tuberculosis,bacterium,,PCR,42,118,35.6,reported count,"largest of separate test counts (PCR, culture, microscopy); combined count not given"
+EEI-098,other_bacteria,bacterium,,latex particle agglutination,40,250,16.0,reported count,name: Group B streptococcus
+EEI-099,japanese_encephalitis,virus,,MAC-ELISA IgM,111,441,25.2,reported count,"largest of separate test counts (MAC-ELISA IgM, RT-PCR); combined count not given"
+EEI-100,japanese_encephalitis,virus,,virus isolation,2,121,1.7,reported count,
+EEI-101,any_pathogen,summary,,CSF culture,7,71,9.86,derived from reported %,
+EEI-101,other_bacteria,bacterium,,,5,71,7.0,reported count,name: Pseudomonas aeruginosa
+EEI-101,other_bacteria,bacterium,,,1,71,1.4,reported count,name: Escherichia coli
+EEI-101,other_bacteria,bacterium,,,1,71,1.4,reported count,name: Klebsiella pneumoniae
+EEI-102,tuberculosis,bacterium,,real-time PCR,92,110,83.63,derived from reported %,"largest of separate test counts (smear, culture, real-time PCR); combined count not given"
+EEI-103,japanese_encephalitis,virus,,,41,393,10.4,reported count,
+EEI-104,japanese_encephalitis,virus,,IgM,13,94,13.8,reported count,"blood samples, largest of separate test counts (IgM, RNA); combined count not given"
+EEI-105,tuberculosis,bacterium,,ELISA,111,240,46.2,reported count,"largest of separate test counts (ELISA, Western blot); combined count not given"
+EEI-106,chandipura,virus,,,4,21,19.0,reported count,
+EEI-107,japanese_encephalitis,virus,2011,,,,26.9,percentage only,
+EEI-107,japanese_encephalitis,virus,2012,,,,9.9,percentage only,
+EEI-107,japanese_encephalitis,virus,2013,,,,14.8,percentage only,
+EEI-108,other_cause,other,,,6,20,30.0,reported count,name: anti-NMDA receptor antibodies
+EEI-109,tuberculosis,bacterium,,GeneXpert,13,34,38.24,derived from reported %,"largest of separate test counts (GeneXpert, Bactec culture); combined count not given"
+EEI-110,tuberculosis,bacterium,,multitargeted LAMP,132,150,88.0,derived from reported %,"largest of separate test counts (microscopy, IS6110 PCR, IS6110 LAMP, MPB64 LAMP, multitargeted LAMP); combined count not given"
+EEI-111,japanese_encephalitis,virus,,,134,271,49.4,reported count,
+EEI-112,cryptococcus,fungus,,latex agglutination,46,200,23.0,reported count,"largest of separate test counts (latex agglutination, nested PCR, culture, India ink); combined count not given"
+EEI-113,japanese_encephalitis,virus,,,137,272,50.4,reported count,
+EEI-113,other_cause,other,JE positive cases,,20,137,14.6,derived from reported %,name: cysticercosis
+EEI-113,other_cause,other,non-JE acute encephalitis controls,,5,135,3.7,derived from reported %,name: cysticercosis
+EEI-114,other_cause,other,,,10,149,6.7,reported count,Acanthamoeba spp.
+EEI-115,tuberculosis,bacterium,,,176,698,25.2,reported count,
+EEI-116,hsv,virus,,,12,164,7.3,reported count,
+EEI-116,japanese_encephalitis,virus,,,12,164,7.3,reported count,
+EEI-116,dengue,virus,,,17,164,10.4,reported count,
+EEI-116,mumps,virus,,,1,164,0.6,reported count,
+EEI-116,measles,virus,,,1,164,0.6,reported count,
+EEI-116,varicella_zoster,virus,,,1,164,0.6,reported count,
+EEI-116,scrub_typhus,bacterium,,,48,164,29.3,reported count,
+EEI-116,malaria,parasite,,,6,164,3.7,reported count,falciparum
+EEI-116,leptospira,bacterium,,,3,164,1.8,reported count,
+EEI-116,other_bacteria,bacterium,,,7,164,4.3,reported count,bacterial
+EEI-116,no_pathogen,summary,,,56,164,34.1,reported count,
+EEI-117,any_pathogen,summary,,,130,210,61.9,reported count,
+EEI-117,mixed_infection,summary,,,36,210,17.1,reported count,
+EEI-117,hsv,virus,94 after excluding co-infections,,12,94,12.8,reported count,
+EEI-117,japanese_encephalitis,virus,94 after excluding co-infections,,8,94,8.5,reported count,
+EEI-117,scrub_typhus,bacterium,94 after excluding co-infections,,42,94,44.7,reported count,
+EEI-117,dengue,virus,94 after excluding co-infections,,20,94,21.3,reported count,
+EEI-117,malaria,parasite,94 after excluding co-infections,,6,94,6.4,reported count,
+EEI-117,leptospira,bacterium,94 after excluding co-infections,,6,94,6.4,reported count,
+EEI-118,s_pneumoniae,bacterium,,,361,4377,8.2,reported count,note: 78 of 226 with clinical data presented with meningitis
+EEI-119,s_pneumoniae,bacterium,,,40,120,33.3,reported count,
+EEI-120,tuberculosis,bacterium,,,40,91,43.9,derived from reported %,
+EEI-120,cryptococcus,fungus,,,13,91,14.2,derived from reported %,
+EEI-120,other_cause,other,,,6,91,6.59,derived from reported %,neurosyphilis
+EEI-121,tuberculosis,bacterium,,,26,74,35.1,reported count,separate test counts also given: culture
+EEI-122,tuberculosis,bacterium,,,40,143,28.0,reported count,
+EEI-123,tuberculosis,bacterium,,MGIT-960 culture,52,267,19.5,reported count,"largest of separate test counts (MGIT-960 culture, Xpert MTB/RIF); combined count not given"
+EEI-124,tuberculosis,bacterium,,peripheral blood PCR,20,50,39.0,approximate: derived from a rounded %,"largest of separate test counts (CSF IS6110 PCR, culture, peripheral blood PCR); combined count not given"
+EEI-125,cryptococcus,fungus,,,19,153,12.4,reported count,
+EEI-126,tuberculosis,bacterium,,culture,317,790,40.13,derived from reported %,
+EEI-127,any_pathogen,summary,,,46,110,42.18,approximate: derived from a rounded %,
+EEI-128,other_cause,other,,,57,147,39.0,approximate: derived from a rounded %,aseptic
+EEI-128,tuberculosis,bacterium,,,41,147,28.0,derived from reported %,
+EEI-128,other_bacteria,bacterium,,,41,147,28.0,derived from reported %,pyogenic
+EEI-128,other_cause,other,,,4,147,3.0,approximate: derived from a rounded %,fungal
+EEI-128,other_cause,other,,,3,147,2.0,derived from reported %,others
+EEI-129,chandipura,virus,,,11,45,24.44,derived from reported %,
+EEI-130,any_pathogen,summary,,,11,50,22.0,reported count,note: confirmed diagnosis
+EEI-130,other_cause,other,,,7,50,14.0,reported count,confirmed or probable viral agent
+EEI-130,other_bacteria,bacterium,,,2,50,4.0,reported count,bacterial agent
+EEI-130,other_cause,other,,,2,50,4.0,reported count,non-infectious
+EEI-131,other_bacteria,bacterium,,,39,125,31.2,reported count,"acute pyogenic meningitis, biochemical methods"
+EEI-131,any_pathogen,summary,39 confirmed acute pyogenic meningitis,,10,39,25.6,reported count,note: positive for the three organisms tested
+EEI-132,japanese_encephalitis,virus,,,696,1707,40.8,reported count,
+EEI-133,any_pathogen,summary,,,702,3088,22.7,reported count,
+EEI-133,hsv,virus,,,261,3088,8.5,reported count,
+EEI-133,other_virus,virus,,,173,3088,5.6,reported count,EBV
+EEI-133,varicella_zoster,virus,,,97,3088,3.1,reported count,
+EEI-133,other_virus,virus,,,68,3088,2.2,reported count,CMV
+EEI-133,enterovirus,virus,,,32,3088,1.0,reported count,
+EEI-133,mumps,virus,,,27,3088,0.9,reported count,
+EEI-133,dengue,virus,,,28,3088,0.9,reported count,
+EEI-133,measles,virus,,,19,3088,0.6,reported count,
+EEI-133,other_virus,virus,,,6,3088,0.2,reported count,Rubella
+EEI-134,japanese_encephalitis,virus,,,327,4092,8.0,approximate: derived from a rounded %,
+EEI-134,dengue,virus,,,327,4092,8.0,approximate: derived from a rounded %,
+EEI-134,scrub_typhus,bacterium,,,1301,4092,31.8,derived from reported %,subset with sufficient CSF
+EEI-134,h_influenzae,bacterium,,,40,4092,0.97,approximate: derived from a rounded %,subset
+EEI-134,s_pneumoniae,bacterium,,,38,4092,0.94,approximate: derived from a rounded %,subset
+EEI-134,n_meningitidis,bacterium,,,0,4092,0.0,derived from reported %,subset
+EEI-134,mixed_infection,summary,,,48,4092,1.2,reported count,
+EEI-135,other_cause,other,,,73,100,73.0,reported count,probable viral encephalitis
+EEI-135,hsv,virus,,,23,73,31.5,derived from reported %,
+EEI-135,other_virus,virus,,,8,73,10.95,derived from reported %,Adenovirus
+EEI-135,other_virus,virus,,,2,73,2.73,derived from reported %,Parvovirus
+EEI-135,japanese_encephalitis,virus,,,1,73,1.36,derived from reported %,
+EEI-135,enterovirus,virus,,,1,73,1.36,derived from reported %,
+EEI-135,other_virus,virus,,,1,73,1.36,derived from reported %,EBV
+EEI-135,mixed_infection,summary,,,1,73,1.36,derived from reported %,note: HSV & EBV
+EEI-136,dengue,virus,,,105,182,57.7,reported count,note: dengue IgG positive; 50 dengue IgG-negative after excluding equivocal cases
+EEI-137,no_pathogen,summary,,,36,90,40.0,derived from reported %,about
+EEI-138,tuberculosis,bacterium,,,96,116,82.6,derived from reported %,
+EEI-139,any_pathogen,summary,,,180,540,33.3,reported count,
+EEI-139,mixed_infection,summary,,,42,180,23.3,derived from reported %,
+EEI-139,scrub_typhus,bacterium,,,135,540,25.0,derived from reported %,
+EEI-139,japanese_encephalitis,virus,,,44,540,8.1,derived from reported %,
+EEI-139,west_nile,virus,,,37,540,6.8,derived from reported %,
+EEI-139,dengue,virus,,,33,540,6.1,derived from reported %,
+EEI-139,other_virus,virus,,,24,540,4.5,approximate: derived from a rounded %,chikungunya
+EEI-140,japanese_encephalitis,virus,,,45,96,46.9,reported count,
+EEI-141,scrub_typhus,bacterium,,,266,407,65.4,reported count,
+EEI-141,japanese_encephalitis,virus,,,42,407,10.3,reported count,
+EEI-141,dengue,virus,,,29,407,7.1,reported count,
+EEI-141,other_bacteria,bacterium,,,4,407,1.0,reported count,spotted fever group Rickettsia
+EEI-142,any_pathogen,summary,,,257,3104,8.3,reported count,
+EEI-142,s_pneumoniae,bacterium,,,213,257,82.9,derived from reported %,
+EEI-142,h_influenzae,bacterium,,,37,257,14.4,derived from reported %,
+EEI-142,n_meningitidis,bacterium,,,7,257,2.7,derived from reported %,
+EEI-143,other_virus,virus,,,367,2515,14.6,derived from reported %,hepatitis A
+EEI-144,other_bacteria,bacterium,,,40,81,49.3,derived from reported %,"group B Streptococcus, 40 patients, among clinically confirmed ABM"
+EEI-144,s_pneumoniae,bacterium,,,19,81,23.4,derived from reported %,19
+EEI-144,other_bacteria,bacterium,,,6,81,7.4,derived from reported %,"Staphylococcus aureus, 6"
+EEI-144,h_influenzae,bacterium,,,5,81,6.1,derived from reported %,5
+EEI-144,other_bacteria,bacterium,,,5,81,6.1,derived from reported %,"Escherichia coli, 5"
+EEI-144,other_bacteria,bacterium,,,5,81,6.1,derived from reported %,"Klebsiella pneumoniae, 5"
+EEI-144,n_meningitidis,bacterium,,,1,81,1.2,derived from reported %,1
+EEI-145,tuberculosis,bacterium,,MPCR,157,180,87.2,reported count,"largest of separate test counts (GXpert, MPCR); combined count not given"
+EEI-146,any_pathogen,summary,,SES,160,207,77.3,reported count,"largest of separate test counts (SES, conventional serological/molecular assays); combined count not given"
+EEI-147,japanese_encephalitis,virus,,,105,230,45.65,derived from reported %,
+EEI-148,any_pathogen,summary,,,101,969,10.4,reported count,
+EEI-148,enterovirus,virus,,,23,969,2.4,reported count,
+EEI-148,varicella_zoster,virus,,,14,969,1.4,reported count,
+EEI-148,hsv,virus,,,9,969,0.9,reported count,HSV1
+EEI-148,s_pneumoniae,bacterium,,,26,969,2.7,reported count,
+EEI-148,cryptococcus,fungus,,,7,969,0.7,reported count,
+EEI-148,mixed_infection,summary,,,1,969,0.1,reported count,
+EEI-149,west_nile,virus,,,3,75,4.0,reported count,
+EEI-150,nipah,virus,,,18,23,78.3,reported count,
+EEI-151,any_pathogen,summary,,,4973,10107,49.2,approximate: derived from a rounded %,
+EEI-151,japanese_encephalitis,virus,,,1617,10107,16.0,derived from reported %,
+EEI-151,scrub_typhus,bacterium,,,1617,10107,16.0,derived from reported %,
+EEI-151,dengue,virus,,,526,10107,5.2,approximate: derived from a rounded %,separate test counts also given: among JEV IgM-negative tested
+EEI-152,any_pathogen,summary,,,136,834,16.3,reported count,viral etiology only
+EEI-153,other_virus,virus,,real-time PCR,20,78,25.6,reported count,"human parvovirus 4, CSF"
+EEI-153,other_virus,virus,,real-time PCR,6,31,19.4,reported count,"human parvovirus 4, plasma"
+EEI-154,other_bacteria,bacterium,,,51,364,14.0,reported count,bacterial isolates
+EEI-154,tuberculosis,bacterium,,,21,364,5.8,reported count,
+EEI-154,cryptococcus,fungus,,,4,364,1.1,reported count,
+EEI-155,tuberculosis,bacterium,,CSF GeneXpert,6,28,21.4,reported count,"largest of separate test counts (CSF GeneXpert, smear for acid-fast bacilli); combined count not given"
+EEI-156,any_pathogen,summary,,,96,820,11.7,reported count,viral etiology
+EEI-156,mixed_infection,summary,,,20,820,2.4,reported count,measles IgM and HSV-1 DNA
+EEI-157,japanese_encephalitis,virus,,,251,1770,14.2,reported count,
+EEI-158,tuberculosis,bacterium,,,29,50,58.0,reported count,
+EEI-159,cryptococcus,fungus,,,5,10,50.0,reported count,
+EEI-160,other_bacteria,bacterium,,,278,473,58.8,reported count,"brucella, serum and/or CSF"
+EEI-160,other_bacteria,bacterium,,,51,473,10.8,reported count,"brucella, serum and CSF, neurobrucellosis"
+EEI-161,tuberculosis,bacterium,,,14,110,12.7,reported count,"CSF examination alone, microbiologically confirmed"
+EEI-162,tuberculosis,bacterium,,protein antigen b PCR,35,45,77.8,reported count,"largest of separate test counts (protein antigen b PCR, IS6110 PCR); combined count not given"
+EEI-163,scrub_typhus,bacterium,,,66,352,18.8,reported count,
+EEI-164,japanese_encephalitis,virus,,,4741,47509,9.98,approximate: derived from a rounded %,
+EEI-165,any_pathogen,summary,,,21,150,14.0,reported count,
+EEI-165,other_virus,virus,,,4,150,3.0,approximate: derived from a rounded %,EBV
+EEI-165,other_virus,virus,,,2,150,1.0,approximate: derived from a rounded %,CMV
+EEI-165,varicella_zoster,virus,,,8,150,5.0,approximate: derived from a rounded %,
+EEI-165,japanese_encephalitis,virus,,,8,150,5.0,approximate: derived from a rounded %,
+EEI-166,tuberculosis,bacterium,,CSF GeneXpert,12,33,36.4,reported count,
+EEI-167,tuberculosis,bacterium,,,85,224,37.9,reported count,"M. tuberculosis, 32.9%"
+EEI-167,other_cause,other,,,18,224,8.0,reported count,"M. bovis, 7%"
+EEI-168,any_pathogen,summary,,,365,401,91.0,reported count,
+EEI-168,tuberculosis,bacterium,,,207,401,51.5,approximate: derived from a rounded %,
+EEI-168,other_virus,virus,,,56,401,13.9,derived from reported %,viral meningoencephalitis
+EEI-168,other_bacteria,bacterium,,,39,401,9.7,derived from reported %,community-acquired bacterial meningitis
+EEI-168,cryptococcus,fungus,,,25,401,6.2,derived from reported %,
+EEI-168,scrub_typhus,bacterium,,,7,401,1.7,derived from reported %,
+EEI-168,other_cause,other,,,7,401,1.7,derived from reported %,neurocysticercosis
+EEI-168,other_cause,other,,,7,401,1.7,derived from reported %,fungal brain abscess
+EEI-169,dengue,virus,,,3,92,3.3,reported count,
+EEI-169,hsv,virus,,,4,92,4.3,reported count,"HSV1, largest of several results given for this cause; others: HSV2"
+EEI-169,other_virus,virus,,,22,92,23.9,reported count,EBV
+EEI-169,japanese_encephalitis,virus,,,27,92,29.3,reported count,
+EEI-169,leptospira,bacterium,,,30,92,32.6,reported count,
+EEI-169,scrub_typhus,bacterium,,,11,92,12.0,reported count,
+EEI-170,any_pathogen,summary,,,586,12941,4.5,reported count,
+EEI-170,s_pneumoniae,bacterium,,,435,586,74.2,derived from reported %,
+EEI-170,h_influenzae,bacterium,,,130,586,22.2,derived from reported %,
+EEI-170,n_meningitidis,bacterium,,,21,586,3.6,derived from reported %,
+EEI-171,tuberculosis,bacterium,,CSF CBNAAT,3,47,6.4,derived from reported %,
+EEI-172,scrub_typhus,bacterium,,OT IgM ELISA,1264,2529,50.0,approximate: derived from a rounded %,"largest of separate test counts (OT IgM ELISA, nested PCR); combined count not given"
+EEI-173,tuberculosis,bacterium,,CSF culture,15,55,27.3,reported count,"largest of separate test counts (CSF Gene XPERT, CSF culture); combined count not given"
+EEI-174,any_pathogen,summary,,culture,,,28.0,percentage only,"largest of separate test counts (culture, direct microscopy); combined count not given"
+EEI-175,any_pathogen,summary,,,31,140,22.1,reported count,viral etiologies
+EEI-175,japanese_encephalitis,virus,,,22,140,15.7,reported count,
+EEI-175,other_virus,virus,,,5,140,3.6,reported count,chikungunya
+EEI-175,dengue,virus,,,2,140,1.4,reported count,
+EEI-175,chandipura,virus,,,2,140,1.4,reported count,
+EEI-176,japanese_encephalitis,virus,vaccinated districts,,88,945,9.3,reported count,
+EEI-176,japanese_encephalitis,virus,unvaccinated districts,,254,1807,14.1,reported count,
+EEI-177,any_pathogen,summary,,FA-ME multiplex PCR,61,259,23.6,reported count,"largest of separate test counts (FA-ME multiplex PCR, CSF bacterial culture); combined count not given"
+EEI-177,enterovirus,virus,,,29,259,11.2,reported count,
+EEI-177,varicella_zoster,virus,,,11,259,4.2,reported count,
+EEI-177,s_pneumoniae,bacterium,,,9,259,3.5,reported count,
+EEI-178,any_pathogen,summary,,multiplex-PCR,17,113,15.0,reported count,"largest of separate test counts (multiplex-PCR, culture); combined count not given"
+EEI-178,s_pneumoniae,bacterium,,,3,113,2.7,reported count (tested = group size),culture negative samples
+EEI-179,any_pathogen,summary,2014-2016,,1921,5786,33.2,reported count,
+EEI-179,any_pathogen,summary,2017,,1484,4321,34.3,reported count,
+EEI-179,japanese_encephalitis,virus,,,1023,5786,17.7,reported count,
+EEI-179,scrub_typhus,bacterium,,,645,3489,18.5,reported count,
+EEI-179,dengue,virus,,,161,3124,5.2,reported count,
+EEI-180,other_bacteria,bacterium,,,28,59,47.5,reported count,"postoperative bacterial meningitis, CSF culture positive"
+EEI-181,any_pathogen,summary,,,37,216,17.1,reported count,"definite or probable meningitis, largest of several results given for this cause; others: definite meningitis"
+EEI-182,tuberculosis,bacterium,,culture,40,125,32.0,reported count,"largest of separate test counts (culture, GeneXpert); combined count not given"
+EEI-183,scrub_typhus,bacterium,,IgM-ELISA,12,36,33.3,reported count,"largest of separate test counts (IgM-ELISA, PCR); combined count not given"
+EEI-183,mixed_infection,summary,,,3,36,8.3,reported count (tested = group size),two strains of OT
+EEI-184,hsv,virus,,,1,13,7.7,reported count,
+EEI-184,other_virus,virus,,,1,13,7.7,reported count,cytomegalovirus
+EEI-184,s_pneumoniae,bacterium,,,1,13,7.7,reported count,
+EEI-185,any_pathogen,summary,,,71,127,55.9,reported count,
+EEI-185,scrub_typhus,bacterium,,,31,127,24.4,derived from reported %,
+EEI-186,other_cause,other,,,11,156,7.1,reported count,free-living amoebae
+EEI-186,other_cause,other,,,6,156,3.8,reported count,Acanthamoeba spp.
+EEI-186,other_cause,other,,,3,156,1.9,reported count,Balamuthia mandrillaris
+EEI-186,other_cause,other,,,2,156,1.3,reported count,Naegleria fowleri
+EEI-187,any_pathogen,summary,,,150,1986,7.6,reported count,culture-confirmed bacterial meningitis
+EEI-188,japanese_encephalitis,virus,,,24,56,42.9,reported count,
+EEI-189,tuberculosis,bacterium,,Xpert,15,217,6.9,reported count,"definite TBM, largest of separate test counts (Xpert, RT-PCR, MPCR, MGIT); combined count not given"
+EEI-190,hsv,virus,,,4,31,12.9,reported count,"probable HSE, 3 by MRI, 1 by serology"
+EEI-191,tuberculosis,bacterium,,MGIT culture,11,100,11.0,reported count,"largest of separate test counts (MGIT culture, GeneXpert MTB/RIF, AFB staining); combined count not given"
+EEI-192,japanese_encephalitis,virus,,,28,110,25.5,reported count,
+EEI-193,any_pathogen,summary,,,1480,5136,28.8,reported count,
+EEI-193,mixed_infection,summary,,,52,1480,3.5,derived from reported %,
+EEI-194,tuberculosis,bacterium,,,27,105,25.7,reported count,
+EEI-194,other_bacteria,bacterium,,,18,105,17.1,reported count,acute pyogenic meningitis
+EEI-194,other_virus,virus,,,12,105,11.4,reported count,probable viral encephalitis
+EEI-194,other_cause,other,,,10,105,9.5,reported count,septic encephalopathy
+EEI-194,scrub_typhus,bacterium,,,8,105,7.6,reported count,
+EEI-194,hsv,virus,,,6,105,5.7,reported count,
+EEI-194,dengue,virus,,,4,105,3.8,reported count,
+EEI-194,leptospira,bacterium,,,3,105,2.9,reported count,
+EEI-195,hsv,virus,,,33,105,31.4,derived from reported %,HSV-1
+EEI-196,any_pathogen,summary,,,150,1986,7.6,reported count,bacterial culture
+EEI-196,other_bacteria,bacterium,,,45,150,30.0,derived from reported %,Acinetobacter species
+EEI-197,any_pathogen,summary,,,43,101,42.6,derived from reported %,
+EEI-197,hsv,virus,,,22,101,21.8,derived from reported %,
+EEI-197,other_virus,virus,,,5,101,5.0,derived from reported %,chikungunya
+EEI-197,japanese_encephalitis,virus,,,4,101,4.0,derived from reported %,
+EEI-197,other_virus,virus,,,3,101,3.0,derived from reported %,rabies
+EEI-197,dengue,virus,,,1,101,1.0,derived from reported %,
+EEI-197,varicella_zoster,virus,,,1,101,1.0,derived from reported %,
+EEI-198,other_cause,other,,,2,275,0.7,reported count,Acanthamoeba 18S rRNA by PCR
+EEI-198,no_pathogen,summary,,,0,2506,0.0,reported count,culture
+EEI-199,scrub_typhus,bacterium,,IgM ELISA,41,100,41.0,reported count,
+EEI-200,any_pathogen,summary,,,50,130,38.5,reported count,
+EEI-200,japanese_encephalitis,virus,,,11,130,8.46,derived from reported %,
+EEI-200,other_virus,virus,,,9,130,6.92,derived from reported %,adenovirus
+EEI-200,other_virus,virus,,,7,130,5.38,derived from reported %,influenza
+EEI-200,dengue,virus,,,5,130,3.85,derived from reported %,
+EEI-200,other_virus,virus,,,4,130,3.08,derived from reported %,Parvo B-19
+EEI-200,scrub_typhus,bacterium,,,4,130,3.08,derived from reported %,
+EEI-200,hsv,virus,,,2,130,1.54,derived from reported %,
+EEI-200,measles,virus,,,2,130,1.54,derived from reported %,
+EEI-200,varicella_zoster,virus,,,2,130,1.54,derived from reported %,
+EEI-201,tuberculosis,bacterium,,,36,100,36.0,derived from reported %,tubercular meningitis
+EEI-201,other_cause,other,,,14,100,14.0,derived from reported %,tuberculoma
+EEI-201,other_bacteria,bacterium,,,23,100,23.0,derived from reported %,pyogenic bacterial
+EEI-201,other_cause,other,,,9,100,9.0,derived from reported %,mucormycosis
+EEI-201,cryptococcus,fungus,,,1,100,1.0,derived from reported %,
+EEI-201,other_virus,virus,,,4,100,4.0,derived from reported %,viral encephalitis
+EEI-201,other_cause,other,,,3,100,3.0,derived from reported %,neurocysticercosis
+EEI-202,s_pneumoniae,bacterium,,qPCR,22,73,30.1,reported count,"CSF, largest of separate test counts (qPCR, qLAMP); combined count not given"
+EEI-203,other_virus,virus,,IgM ELISA,12,238,5.04,derived from reported %,"chikungunya, largest of separate test counts (IgM ELISA, RT-PCR); combined count not given"
+EEI-203,mixed_infection,summary,,,2,12,16.7,reported count,CHIKV and OT
+EEI-204,any_pathogen,summary,,,141,250,56.4,derived from reported %,
+EEI-204,other_virus,virus,,,76,250,30.4,derived from reported %,viral
+EEI-204,other_bacteria,bacterium,,,55,250,22.0,derived from reported %,bacterial
+EEI-204,scrub_typhus,bacterium,,,28,250,11.2,derived from reported %,
+EEI-204,dengue,virus,,,22,250,9.0,approximate: derived from a rounded %,
+EEI-205,japanese_encephalitis,virus,,JEV IgM ELISA,18,128,14.1,reported count,samples analyzed
+EEI-206,tuberculosis,bacterium,,Xpert Ultra,48,239,20.1,reported count,"largest of separate test counts (TB LAMP, Xpert Ultra, MGIT culture, AFB smear); combined count not given"
+EEI-207,tuberculosis,bacterium,,,32,50,64.0,reported count,composite reference standard
+EEI-208,any_pathogen,summary,,,49,157,31.2,reported count,
+EEI-208,other_virus,virus,,,31,157,19.7,reported count,Enterovirus
+EEI-208,other_virus,virus,,,9,157,5.7,reported count,Human herpes virus 6
+EEI-208,varicella_zoster,virus,,,1,157,0.6,reported count,
+EEI-208,other_virus,virus,,,1,157,0.6,reported count,Cytomegalovirus
+EEI-208,s_pneumoniae,bacterium,,,2,157,1.3,reported count,
+EEI-208,other_bacteria,bacterium,,,2,157,1.3,reported count,Streptococcus agalactiae
+EEI-208,h_influenzae,bacterium,,,1,157,0.6,reported count,
+EEI-208,other_bacteria,bacterium,,,1,157,0.6,reported count,Escherischia coli
+EEI-208,cryptococcus,fungus,,,1,157,0.6,reported count,
+EEI-209,japanese_encephalitis,virus,,,461,3173,14.5,reported count,
+EEI-209,any_pathogen,summary,non-JE AES,,221,334,66.2,derived from reported %,
+EEI-209,scrub_typhus,bacterium,,,86,334,25.7,derived from reported %,
+EEI-209,mumps,virus,,,65,334,19.5,derived from reported %,
+EEI-209,measles,virus,,,14,334,4.2,derived from reported %,
+EEI-209,other_virus,virus,,,13,334,3.9,derived from reported %,Parvovirus B19
+EEI-209,malaria,parasite,,,9,334,2.7,derived from reported %,Plasmodium
+EEI-209,hsv,virus,,,8,334,2.4,derived from reported %,
+EEI-209,other_virus,virus,,,7,334,2.1,derived from reported %,EBV
+EEI-209,s_pneumoniae,bacterium,,,7,334,2.1,derived from reported %,
+EEI-209,other_bacteria,bacterium,,,4,334,1.2,derived from reported %,Salmonella
+EEI-209,other_virus,virus,,,4,334,1.2,derived from reported %,HHV 6
+EEI-210,tuberculosis,bacterium,,pyrosequencing,17,20,85.0,reported count,"largest of separate test counts (tNGS, pyrosequencing); combined count not given"
+EEI-211,tuberculosis,bacterium,,CSF Gene Xpert MTB/RIF,75,200,37.5,reported count,
+EEI-212,varicella_zoster,virus,,serum anti-VZV IgG,29,30,96.7,reported count,"largest of separate test counts (CSF anti-VZV IgG, serum anti-VZV IgG, CSF VZV DNA PCR); combined count not given"
+EEI-213,other_virus,virus,,,,,5.0,percentage only,parvovirus B19
+EEI-214,tuberculosis,bacterium,,,11,75,14.7,reported count,"definite TBM, laboratory confirmed"
+EEI-215,tuberculosis,bacterium,,,61,600,10.2,reported count,"CNS tuberculosis: TBM 47, tuberculoma 14"
+EEI-216,japanese_encephalitis,virus,,CSF IgM,32,116,27.6,reported count,
+EEI-217,scrub_typhus,bacterium,,,38,204,18.6,reported count,
+EEI-217,dengue,virus,,,41,204,20.1,reported count,
+EEI-218,other_cause,other,,,37,867,4.3,reported count,"autoimmune encephalitis, anti-NMDAR"
+EEI-218,any_pathogen,summary,,,409,867,47.2,reported count,evidence of viral infection
+EEI-218,hsv,virus,,HSV IgM,254,867,29.3,reported count,
+EEI-219,other_virus,virus,,,28,102,27.5,reported count,viral
+EEI-219,other_bacteria,bacterium,,,11,102,10.8,reported count,pyogenic
+EEI-219,tuberculosis,bacterium,,,32,102,31.4,reported count,
+EEI-219,scrub_typhus,bacterium,,,4,102,3.9,reported count,rickettsial
+EEI-219,other_bacteria,bacterium,,,4,102,3.9,reported count,atypical bacterial
+EEI-219,other_cause,other,,,4,102,3.9,reported count,fungal
+EEI-219,other_cause,other,,,3,102,2.9,reported count,parasitic
+EEI-220,west_nile,virus,,IgM ELISA,324,8957,3.6,reported count,
+EEI-221,other_virus,virus,,,33,98,33.7,derived from reported %,"acute viral encephalitis, unclassified"
+EEI-221,scrub_typhus,bacterium,,,24,98,24.5,derived from reported %,
+EEI-221,japanese_encephalitis,virus,,,12,98,12.2,derived from reported %,
+EEI-222,tuberculosis,bacterium,,,,,16.7,percentage only,
+EEI-222,leptospira,bacterium,,,,,15.1,percentage only,
+EEI-222,scrub_typhus,bacterium,,,,,11.9,percentage only,
+EEI-223,japanese_encephalitis,virus,,JEV IgM,193,2195,8.8,reported count,
+EEI-224,mixed_infection,summary,,,105,1180,8.9,derived from reported %,JE-ST coinfection
+EEI-225,japanese_encephalitis,virus,hot-dry period,,8,39,20.5,reported count,
+EEI-225,japanese_encephalitis,virus,hot-wet period,,31,88,35.2,reported count,
+EEI-226,tuberculosis,bacterium,,,50,1627,3.1,reported count,
+EEI-227,tuberculosis,bacterium,,MGIT-960 culture,108,571,18.9,derived from reported %,"largest of separate test counts (ZN microscopy, LJ culture, MGIT-960 culture, PCR); combined count not given"
+EEI-228,other_virus,virus,,,20,376,5.3,reported count,chikungunya
+EEI-229,japanese_encephalitis,virus,,,,,6.09,percentage only,526 cases positive; 8131 CSF and 504 serum samples tested
+EEI-230,scrub_typhus,bacterium,,,78,264,29.5,reported count,
+EEI-231,mumps,virus,,,70,317,22.1,reported count,
+EEI-232,scrub_typhus,bacterium,,,78,264,29.5,derived from reported %,
+EEI-233,scrub_typhus,bacterium,,CSF IgM,,,36.0,percentage only,"largest of separate test counts (CSF IgM, serum IgM); combined count not given"
+EEI-233,leptospira,bacterium,,,11,203,5.4,reported count,
+EEI-233,other_virus,virus,,,17,314,5.4,reported count,chikungunya
+EEI-234,other_virus,virus,,,12,204,5.9,reported count,"HHV-6, denominator unclear"
+EEI-235,japanese_encephalitis,virus,,,99,761,13.0,reported count,
+EEI-236,any_pathogen,summary,non-referred,,35,38,92.1,derived from reported %,
+EEI-236,any_pathogen,summary,referred,,14,50,28.0,derived from reported %,
+EEI-237,any_pathogen,summary,,,48,193,24.9,reported count,viral
+EEI-237,other_virus,virus,,,11,193,5.7,derived from reported %,EBV
+EEI-238,tuberculosis,bacterium,,,25,75,33.0,derived from reported %,
+EEI-239,japanese_encephalitis,virus,,,,,38.6,percentage only,denominator unclear; 51 AES and 32 JE cases
+EEI-240,chandipura,virus,,,,,23.45,percentage only,
+EEI-241,any_pathogen,summary,,,273,2004,13.6,approximate: derived from a rounded %,
+EEI-241,s_pneumoniae,bacterium,,,204,2004,10.2,approximate: derived from a rounded %,
+EEI-241,h_influenzae,bacterium,,,46,2004,2.3,derived from reported %,
+EEI-241,n_meningitidis,bacterium,,,20,2004,1.0,derived from reported %,
+EEI-242,any_pathogen,summary,,multiplex PCR,116,1248,9.3,derived from reported %,"largest of separate test counts (multiplex PCR, culture, Gram stain); combined count not given"
+EEI-242,h_influenzae,bacterium,,,13,1248,1.0,reported count (tested = group size),
+EEI-242,s_pneumoniae,bacterium,,,7,1248,0.6,reported count (tested = group size),
+EEI-242,n_meningitidis,bacterium,,,1,1248,0.1,reported count (tested = group size),
+EEI-242,other_bacteria,bacterium,,,1,1248,0.1,reported count (tested = group size),S. agalactiae
+EEI-243,any_pathogen,summary,,,77,395,19.5,reported count,non-JE etiologies
+EEI-243,dengue,virus,,,32,371,8.6,reported count,
+EEI-243,scrub_typhus,bacterium,,,16,348,4.6,reported count,
+EEI-243,leptospira,bacterium,,,10,362,2.8,reported count,
+EEI-244,other_virus,virus,,,38,181,21.0,derived from reported %,cytomegalovirus
+EEI-244,other_virus,virus,CSF samples,,1,14,7.1,reported count,EBV
+EEI-244,enterovirus,virus,CSF samples,,2,14,14.3,reported count,
+EEI-244,varicella_zoster,virus,CSF samples,,1,14,7.1,reported count,
+EEI-245,scrub_typhus,bacterium,,,,,11.0,percentage only,
+EEI-246,any_pathogen,summary,,,17,107,15.9,reported count,31/231 samples showed growth
+EEI-246,other_bacteria,bacterium,,,55,107,51.6,derived from reported %,Klebsiella pneumoniae
+EEI-246,other_bacteria,bacterium,,,21,107,19.35,derived from reported %,Pseudomonas aeruginosa
+EEI-246,other_bacteria,bacterium,,,10,107,9.68,approximate: derived from a rounded %,Acinetobacter baumannii
+EEI-247,any_pathogen,summary,,,20357,124890,16.3,derived from reported %,
+EEI-247,japanese_encephalitis,virus,,,12489,124890,10.0,derived from reported %,
+EEI-248,japanese_encephalitis,virus,,NIV JE IgM ELISA,102,131,77.9,derived from reported %,"largest of separate test counts (NIV JE IgM ELISA, Inbios JE detect); combined count not given"
+EEI-248,dengue,virus,,NIV differential testing,22,102,21.6,reported count,"reclassified, largest of separate test counts (NIV differential testing, Inbios differential testing); combined count not given"
+EEI-249,any_pathogen,summary,,,424,557,76.1,reported count,
+EEI-250,tuberculosis,bacterium,,,9,50,18.0,derived from reported %,
+EEI-251,scrub_typhus,bacterium,,,11,69,15.8,derived from reported %,
+EEI-251,other_cause,other,,,10,69,14.4,derived from reported %,viral meningitis
+EEI-251,tuberculosis,bacterium,,,8,69,11.1,approximate: derived from a rounded %,
+EEI-252,japanese_encephalitis,virus,,,20,100,20.0,derived from reported %,
+EEI-252,scrub_typhus,bacterium,,,16,100,16.0,derived from reported %,
+EEI-252,dengue,virus,,,14,100,14.0,derived from reported %,
+EEI-252,no_pathogen,summary,,,44,100,44.0,derived from reported %,undiagnosed
+EEI-253,other_virus,virus,,,17,100,17.0,derived from reported %,"viral encephalitis, unspecified"
+EEI-253,dengue,virus,,,12,100,12.0,derived from reported %,
+EEI-254,scrub_typhus,bacterium,,,144,274,52.6,reported count,
+EEI-255,tuberculosis,bacterium,,,35,105,33.0,approximate: derived from a rounded %,
+EEI-256,tuberculosis,bacterium,,,42,278,15.1,derived from reported %,
+EEI-256,other_cause,other,,,86,278,30.9,derived from reported %,bacterial meningitis
+EEI-256,other_virus,virus,,,111,278,39.9,derived from reported %,"viral encephalitis, unspecified"
+EEI-257,s_pneumoniae,bacterium,,,303,12971,2.3,reported count,
+EEI-258,japanese_encephalitis,virus,,,340,4581,7.4,reported count,
+EEI-259,dengue,virus,,,28,60,46.7,derived from reported %,
+EEI-259,other_virus,virus,,,6,60,10.0,derived from reported %,chikungunya
+EEI-259,west_nile,virus,,,14,60,23.0,derived from reported %,
+EEI-260,tuberculosis,bacterium,,CBNAAT,812,8926,9.1,reported count,"largest of separate test counts (CBNAAT, culture); combined count not given"
+EEI-261,any_pathogen,summary,,,6,19,31.6,reported count,culture-positive
+EEI-261,no_pathogen,summary,,,13,19,68.4,reported count,
+EEI-262,other_cause,other,,,4,188,2.1,reported count,anti-NMDAR autoimmune encephalitis
+EEI-262,other_virus,virus,,,2,188,1.1,reported count,Parvovirus B19
+EEI-263,cryptococcus,fungus,,culture,8,60,13.3,reported count,
+EEI-264,any_pathogen,summary,,,123,380,32.4,reported count,
+EEI-264,enterovirus,virus,,,33,380,8.7,reported count,
+EEI-265,tuberculosis,bacterium,definite TBM,,23,80,28.8,reported count,
+EEI-265,tuberculosis,bacterium,probable TBM,,46,80,57.5,reported count,
+EEI-266,other_bacteria,bacterium,,,53,246,21.5,reported count,"bacterial DNA, any"
+EEI-267,tuberculosis,bacterium,,,41,100,41.0,derived from reported %,
+EEI-268,japanese_encephalitis,virus,vaccinated,,46,189,24.3,derived from reported %,
+EEI-268,japanese_encephalitis,virus,unvaccinated,,,,46.2,percentage only,
+EEI-269,any_pathogen,summary,,,1026,5124,20.0,reported count,
+EEI-269,dengue,virus,,,213,5124,4.15,approximate: derived from a rounded %,
+EEI-269,hsv,virus,,,206,5124,4.03,approximate: derived from a rounded %,
+EEI-269,scrub_typhus,bacterium,,,185,5124,3.61,derived from reported %,
+EEI-269,tuberculosis,bacterium,,,179,5124,3.49,derived from reported %,
+EEI-269,mixed_infection,summary,,,64,5124,1.2,reported count,

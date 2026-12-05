@@ -1,0 +1,257 @@
+study_id,pathogen,pathogen_group,subgroup,test,n_positive,n_tested,pct,count_basis,note
+TEI-001,salmonella_typhi,bacterium,,,11,47,23.4,reported count,patients with jaundice and encephalopathy
+TEI-002,salmonella_typhi,bacterium,,,988,7866,12.6,reported count,
+TEI-003,salmonella_typhi,bacterium,,,715,5410,13.2,reported count,
+TEI-004,salmonella_typhi,bacterium,,,32,140,22.9,reported count,ciprofloxacin non-responders
+TEI-005,salmonella_typhi,bacterium,,,336,1454,23.1,reported count,
+TEI-006,salmonella_typhi,bacterium,,,338,1491,22.7,reported count,
+TEI-007,salmonella_typhi,bacterium,,,254,4378,5.8,reported count,
+TEI-008,salmonella_typhi,bacterium,,,157,1296,12.1,reported count,
+TEI-009,salmonella_enteric,bacterium,patients with infections,,7,23,30.0,derived from reported %,
+TEI-010,salmonella_typhi,bacterium,,,95,3605,2.6,reported count,
+TEI-010,malaria,parasite,,,93,3605,2.6,reported count,
+TEI-011,salmonella_typhi,bacterium,,,56,673,8.3,reported count,
+TEI-011,salmonella_paratyphi_a,bacterium,,,5,673,0.7,reported count,
+TEI-012,salmonella_typhi,bacterium,,Typhidot and blood culture both positive,36,563,6.4,reported count,
+TEI-012,salmonella_paratyphi_a,bacterium,,Typhidot,9,563,1.6,reported count,
+TEI-013,salmonella_typhi,bacterium,,latex agglutination for two or more antigens,9,100,9.0,reported count,"largest of separate test counts (latex agglutination for two or more antigens, culture); combined count not given"
+TEI-014,typhoid_serology,serology,,Widal,80,80,100.0,reported count,
+TEI-014,salmonella_typhi,bacterium,,Salmonella culture,32,80,40.0,reported count,
+TEI-015,salmonella_typhi,bacterium,,nested PCR blood,43,52,82.7,derived from reported %,"largest of separate test counts (nested PCR blood, nested PCR urine, blood culture, urine culture); combined count not given"
+TEI-015,typhoid_serology,serology,,Widal,26,52,50.0,derived from reported %,
+TEI-016,salmonella_typhi,bacterium,,,431,25953,1.7,reported count,
+TEI-016,salmonella_paratyphi_a,bacterium,,,198,25953,0.8,reported count,
+TEI-017,salmonella_typhi,bacterium,,,3,47,6.3,derived from reported %,
+TEI-017,salmonella_paratyphi_a,bacterium,,,2,47,4.2,derived from reported %,
+TEI-017,other_bacteria,bacterium,,,11,47,23.4,derived from reported %,Escherichia coli
+TEI-017,other_bacteria,bacterium,,,10,47,21.3,derived from reported %,Enterococcus faecalis
+TEI-018,salmonella_enteric,bacterium,,,,,52.6,percentage only,
+TEI-019,salmonella_enteric,bacterium,,,9,100,9.0,reported count,
+TEI-019,malaria,parasite,,,22,100,22.0,reported count,
+TEI-020,salmonella_enteric,bacterium,,,,,7.0,percentage only,
+TEI-021,leptospira,bacterium,,,49,86,57.0,reported count,
+TEI-021,salmonella_enteric,bacterium,,,0,86,0.0,reported count,
+TEI-021,malaria,parasite,,,0,86,0.0,reported count,
+TEI-021,dengue,virus,,,0,86,0.0,reported count,
+TEI-022,salmonella_typhi,bacterium,,blood culture,5,98,5.43,approximate: derived from a rounded %,
+TEI-022,typhoid_serology,serology,,Widal,86,98,87.8,reported count,
+TEI-023,salmonella_typhi,bacterium,,blood culture,1,4,25.0,reported count,four blood specimens collected
+TEI-023,typhoid_serology,serology,,Widal 1:80 or above,65,103,63.1,reported count,
+TEI-024,salmonella_typhi,bacterium,,blood culture,41,105,39.0,reported count,
+TEI-024,typhoid_serology,serology,,Typhidot-M,78,105,74.3,reported count,"largest of separate test counts (Widal, Typhidot-M); combined count not given"
+TEI-025,salmonella_paratyphi_a,bacterium,,blood culture,1,18,5.6,reported count,
+TEI-025,typhoid_serology,serology,,Widal,9,18,50.0,reported count,
+TEI-026,salmonella_typhi,bacterium,,nested PCR,,,4.7,percentage only,"largest of separate test counts (nested PCR, blood culture); combined count not given"
+TEI-026,salmonella_typhi,bacterium,rural patients,nested PCR,,,4.35,percentage only,
+TEI-026,salmonella_typhi,bacterium,peri-urban individuals,nested PCR,,,5.32,percentage only,
+TEI-027,malaria,parasite,,,30,602,5.0,reported count,
+TEI-027,salmonella_enteric,bacterium,,,11,602,1.8,reported count,
+TEI-027,mixed_infection,summary,,,7,602,1.2,reported count,
+TEI-027,leptospira,bacterium,,,27,602,4.5,reported count,
+TEI-027,dengue,virus,,,81,602,13.5,reported count,
+TEI-028,typhoid_serology,serology,,,43,70,61.4,reported count,
+TEI-029,salmonella_typhi,bacterium,,,5,1000,0.5,reported count,
+TEI-029,salmonella_paratyphi_b,bacterium,,,3,1000,0.3,reported count,
+TEI-030,scrub_typhus,bacterium,,,189,398,47.5,derived from reported %,
+TEI-030,malaria,parasite,,,68,398,17.1,derived from reported %,
+TEI-030,salmonella_enteric,bacterium,,,32,398,8.0,derived from reported %,
+TEI-030,dengue,virus,,,28,398,7.0,derived from reported %,
+TEI-030,leptospira,bacterium,,,12,398,3.0,derived from reported %,
+TEI-030,other_cause,other,,,7,398,1.8,derived from reported %,spotted fever rickettsiosis
+TEI-030,other_cause,other,,,1,398,0.3,derived from reported %,Hantavirus
+TEI-031,salmonella_typhi,bacterium,,blood culture,,,27.3,percentage only,
+TEI-031,typhoid_serology,serology,,typhidot M,,,89.1,percentage only,"largest of separate test counts (Widal, typhidot M, Diazo); combined count not given"
+TEI-032,salmonella_enteric,bacterium,,,298,5340,5.6,reported count,
+TEI-033,salmonella_typhi,bacterium,,,17,109,15.6,reported count,
+TEI-034,any_pathogen,summary,,Enterocheck WB or blood culture positive,100,450,22.2,reported count,
+TEI-034,salmonella_typhi,bacterium,,both positive,47,450,10.4,reported count,
+TEI-035,salmonella_typhi,bacterium,,urine nested PCR,21,22,95.5,reported count,"largest of separate test counts (urine nested PCR, blood PCR, stool PCR, culture); combined count not given"
+TEI-036,salmonella_typhi,bacterium,,,85,9053,0.9,reported count,
+TEI-036,salmonella_paratyphi_a,bacterium,,,16,9053,0.2,reported count,
+TEI-036,salmonella_paratyphi_b,bacterium,,,2,9053,0.0,reported count,
+TEI-036,salmonella_enteric,bacterium,,,103,9053,1.1,reported count,
+TEI-037,other_cause,other,,,19,100,19.0,derived from reported %,tuberculosis
+TEI-037,malaria,parasite,,,5,100,5.0,derived from reported %,
+TEI-037,scrub_typhus,bacterium,,,5,100,5.0,derived from reported %,
+TEI-037,salmonella_enteric,bacterium,,,4,100,4.0,derived from reported %,typhoid fever
+TEI-037,other_cause,other,,,4,100,4.0,derived from reported %,cryptococcal meningitis
+TEI-037,no_pathogen,summary,,,13,100,13.0,derived from reported %,cause of fever remained unknown
+TEI-038,salmonella_typhi,bacterium,,,10,305,3.3,reported count,
+TEI-038,other_bacteria,bacterium,,,10,305,3.3,reported count,Burkholderia pseudomallei
+TEI-038,other_bacteria,bacterium,,,18,305,5.9,reported count,Mycobacterium tuberculosis
+TEI-038,mixed_infection,summary,,,3,305,1.0,reported count,"M. tuberculosis and B. pseudomallei, largest of several results given for this cause; others: S. typhi and B. pseudomallei"
+TEI-039,salmonella_typhi,bacterium,,blood culture,7,100,7.0,reported count,
+TEI-039,typhoid_serology,serology,clinically consistent,Widal,42,100,42.0,reported count,
+TEI-039,typhoid_serology,serology,not clinically consistent,Widal,12,100,12.0,reported count,
+TEI-040,mixed_infection,summary,,Widal,68,800,8.5,reported count,Typhidot and malaria card
+TEI-040,other_bacteria,bacterium,,blood culture,15,68,22.1,reported count,bacterial pathogens
+TEI-040,salmonella_typhi,bacterium,,stool culture,8,68,11.8,reported count,"largest of separate test counts (blood culture, stool culture); combined count not given"
+TEI-040,salmonella_paratyphi_a,bacterium,,stool culture,5,68,7.4,reported count,"largest of separate test counts (blood culture, stool culture); combined count not given"
+TEI-040,malaria,parasite,,peripheral blood smear,36,68,52.9,reported count,
+TEI-041,dengue,virus,,,812,1141,71.2,reported count,
+TEI-041,malaria,parasite,,,146,1141,12.8,reported count,
+TEI-041,salmonella_enteric,bacterium,,,92,1141,8.1,reported count,"typhoid, culture positive only"
+TEI-041,scrub_typhus,bacterium,,,69,1141,6.0,reported count,
+TEI-041,mixed_infection,summary,,,22,1141,1.9,reported count,
+TEI-042,salmonella_enteric,bacterium,,,44,1320,3.3,approximate: derived from a rounded %,"enteric fever, malaria associated category"
+TEI-043,salmonella_typhi,bacterium,acute typhoid patients,after acid exposure,70,90,77.7,derived from reported %,"largest of separate test counts (after acid exposure, conventional method); combined count not given"
+TEI-044,salmonella_typhi,bacterium,,,7,6527,0.1,reported count,
+TEI-044,other_bacteria,bacterium,,,159,6527,2.4,reported count,Vibrio cholera
+TEI-044,other_bacteria,bacterium,,,126,6527,1.9,reported count,Shigella spp.
+TEI-044,other_bacteria,bacterium,,,6,6527,0.1,reported count,Salmonella Typhimurium
+TEI-044,other_bacteria,bacterium,,,3,6527,0.0,reported count,Aeromonas hydrophila
+TEI-044,other_cause,other,,,312,6527,4.8,reported count,parasites
+TEI-045,dengue,virus,,,956,2547,37.54,derived from reported %,
+TEI-045,salmonella_enteric,bacterium,,,420,2547,16.5,derived from reported %,enteric fever
+TEI-045,scrub_typhus,bacterium,,,367,2547,14.42,derived from reported %,
+TEI-045,other_bacteria,bacterium,,,262,2547,10.3,approximate: derived from a rounded %,bacterial sepsis
+TEI-045,malaria,parasite,,,173,2547,6.8,derived from reported %,
+TEI-045,other_cause,other,,,48,2547,1.9,approximate: derived from a rounded %,hepatitis A
+TEI-045,other_cause,other,,,36,2547,1.4,approximate: derived from a rounded %,hepatitis E
+TEI-045,leptospira,bacterium,,,4,2547,0.14,approximate: derived from a rounded %,
+TEI-045,no_pathogen,summary,,,280,2547,11.0,derived from reported %,
+TEI-045,mixed_infection,summary,,,48,2547,1.9,reported count,
+TEI-046,salmonella_typhi,bacterium,,any assay,81,110,73.6,reported count,"country unstated, largest of separate test counts (blood culture, any assay); combined count not given"
+TEI-047,salmonella_enteric,bacterium,,,167,1488,11.2,reported count,
+TEI-048,salmonella_enteric,bacterium,,,46,8413,0.5,reported count,
+TEI-048,other_bacteria,bacterium,,,1027,8413,12.2,reported count,any culture positive
+TEI-049,salmonella_enteric,bacterium,,blood culture,16,163,9.8,reported count,
+TEI-049,typhoid_serology,serology,,composite reference standard,104,163,63.8,reported count,"largest of separate test counts (Tube Widal, Dot EIA IgM, Dot EIA IgG, composite reference standard); combined count not given"
+TEI-050,any_pathogen,summary,,,1038,1258,82.5,derived from reported %,
+TEI-050,scrub_typhus,bacterium,,,452,1258,35.9,approximate: derived from a rounded %,
+TEI-050,dengue,virus,,,385,1258,30.6,derived from reported %,
+TEI-050,malaria,parasite,,,131,1258,10.4,derived from reported %,
+TEI-050,salmonella_enteric,bacterium,,,47,1258,3.7,approximate: derived from a rounded %,enteric fever
+TEI-050,leptospira,bacterium,,,8,1258,0.6,approximate: derived from a rounded %,
+TEI-051,salmonella_typhi,bacterium,,blood culture,6,13,46.2,reported count,
+TEI-051,typhoid_serology,serology,,Widal,10,13,76.9,reported count,performed on 10 of 13
+TEI-052,salmonella_typhi,bacterium,,fliC PCR,115,250,46.0,reported count,country not stated
+TEI-053,salmonella_enteric,bacterium,,,483,77713,0.6,reported count,
+TEI-053,salmonella_typhi,bacterium,,,389,77713,0.5,approximate: derived from a rounded %,408 cases
+TEI-053,salmonella_paratyphi_a,bacterium,,,78,77713,0.1,derived from reported %,73 cases
+TEI-054,scrub_typhus,bacterium,,,127,270,47.0,reported count,
+TEI-054,malaria,parasite,,,33,270,12.2,reported count,
+TEI-054,dengue,virus,,,47,270,17.4,reported count,
+TEI-054,salmonella_enteric,bacterium,,,12,270,4.4,reported count,enteric fever
+TEI-054,leptospira,bacterium,,,5,270,1.9,reported count,
+TEI-054,no_pathogen,summary,,,18,270,6.7,reported count,
+TEI-054,other_cause,other,,,28,270,10.4,reported count,other infections
+TEI-055,malaria,parasite,,,65,230,28.3,derived from reported %,
+TEI-055,other_cause,other,,,53,230,23.0,derived from reported %,acute gastroenteritis
+TEI-055,dengue,virus,,,38,230,16.5,derived from reported %,
+TEI-055,leptospira,bacterium,,,30,230,13.0,derived from reported %,
+TEI-055,no_pathogen,summary,,,24,230,10.4,derived from reported %,undifferentiated fever
+TEI-055,mixed_infection,summary,,,12,230,5.4,approximate: derived from a rounded %,
+TEI-055,salmonella_enteric,bacterium,,,8,230,3.5,derived from reported %,enteric fever
+TEI-056,any_pathogen,summary,,,187,217,86.2,reported count,
+TEI-056,other_cause,other,,,54,217,24.9,reported count,acute central nervous system infections
+TEI-056,scrub_typhus,bacterium,,,23,217,10.6,reported count,
+TEI-056,malaria,parasite,,,14,217,6.5,reported count,
+TEI-056,salmonella_enteric,bacterium,,,14,217,6.5,reported count,typhoid
+TEI-056,other_cause,other,,,13,217,6.0,reported count,viral hepatitis
+TEI-056,salmonella_typhi,bacterium,,blood culture,6,217,2.8,reported count,
+TEI-056,other_bacteria,bacterium,,,5,217,2.3,reported count,Staphylococcus aureus
+TEI-057,salmonella_typhi,bacterium,,,,,0.43,percentage only,
+TEI-057,salmonella_paratyphi_a,bacterium,,,,,0.1,percentage only,
+TEI-058,salmonella_enteric,bacterium,,,1418,267536,0.5,reported count,
+TEI-059,salmonella_enteric,bacterium,,,782,29184,2.7,reported count,
+TEI-060,salmonella_typhi,bacterium,,,2,99,2.0,reported count,
+TEI-060,salmonella_paratyphi_a,bacterium,,,1,99,1.0,reported count,
+TEI-061,salmonella_paratyphi_a,bacterium,,,19,43,44.2,reported count,
+TEI-062,malaria,parasite,,,0,53,0.0,reported count,
+TEI-062,dengue,virus,,,2,53,3.8,reported count,
+TEI-062,typhoid_serology,serology,,IgM Typhidot,8,53,15.1,reported count,
+TEI-062,leptospira,bacterium,,,6,53,11.3,reported count,
+TEI-062,scrub_typhus,bacterium,,,5,53,9.4,reported count,
+TEI-062,salmonella_typhi,bacterium,,blood culture,1,24,4.2,reported count,performed in 24 cases
+TEI-062,mixed_infection,summary,,,2,53,3.8,reported count,
+TEI-063,salmonella_enteric,bacterium,,,58,128,45.0,approximate: derived from a rounded %,
+TEI-064,salmonella_enteric,bacterium,,,51,1430,3.6,reported count,
+TEI-065,salmonella_enteric,bacterium,,blood culture,100,166,60.2,reported count,
+TEI-065,salmonella_typhi,bacterium,,,78,166,47.0,reported count,
+TEI-065,salmonella_paratyphi_a,bacterium,,,22,166,13.3,reported count,
+TEI-066,salmonella_typhi,bacterium,,,2,19,10.5,reported count,"jaundice cases, number cultured unclear"
+TEI-066,other_bacteria,bacterium,,,1,19,5.3,reported count,Salmonella Poona
+TEI-066,other_cause,other,,,18,19,94.7,reported count,hepatitis A IgM
+TEI-067,salmonella_typhi,bacterium,,blood culture,67,121,55.4,reported count,
+TEI-068,salmonella_typhi,bacterium,,,66,1962,3.4,reported count,
+TEI-068,salmonella_paratyphi_a,bacterium,,,5,1962,0.3,reported count,
+TEI-069,salmonella_typhi,bacterium,,,30,112,26.8,reported count,
+TEI-070,typhoid_serology,serology,,,,,39.5,percentage only,
+TEI-070,scrub_typhus,bacterium,,,,,18.6,percentage only,
+TEI-070,malaria,parasite,,,,,9.2,percentage only,
+TEI-070,dengue,virus,,,,,13.5,percentage only,
+TEI-070,leptospira,bacterium,,,,,4.8,percentage only,
+TEI-070,other_cause,other,,,,,5.3,percentage only,chikungunya
+TEI-070,no_pathogen,summary,,,,,9.1,percentage only,
+TEI-071,typhoid_serology,serology,,Widal O antigen,27,40,67.5,reported count,"largest of separate test counts (ICT IgM, Widal O antigen); combined count not given"
+TEI-072,salmonella_enteric,bacterium,,,218,5703,3.8,reported count,
+TEI-073,salmonella_enteric,bacterium,,,81,14650,0.6,reported count,fever episodes with blood culture
+TEI-074,salmonella_enteric,bacterium,,,26,10737,0.2,reported count,
+TEI-075,salmonella_enteric,bacterium,,blood culture,58,180,32.2,reported count,
+TEI-076,salmonella_typhi,bacterium,,,,,0.9,percentage only,
+TEI-077,any_pathogen,summary,,,27,152,17.8,reported count,concurrent infections
+TEI-077,salmonella_enteric,bacterium,concurrent infections,,2,27,7.4,derived from reported %,
+TEI-077,dengue,virus,concurrent infections,,11,27,40.7,derived from reported %,
+TEI-078,salmonella_enteric,bacterium,,,80,5916,1.4,reported count,
+TEI-079,salmonella_typhi,bacterium,,,42,511,8.2,reported count,
+TEI-079,salmonella_paratyphi_a,bacterium,,,2,511,0.4,reported count,
+TEI-079,salmonella_paratyphi_b,bacterium,,,2,511,0.4,reported count,
+TEI-080,salmonella_typhi,bacterium,,,35,4051,0.9,reported count,
+TEI-080,salmonella_paratyphi_a,bacterium,,,10,4051,0.2,reported count,
+TEI-081,typhoid_serology,serology,moth-toxin IgE positive,,3,44,6.8,reported count,
+TEI-081,dengue,virus,moth-toxin IgE positive,,24,44,54.5,reported count,
+TEI-081,leptospira,bacterium,moth-toxin IgE positive,,2,44,4.5,reported count,
+TEI-082,salmonella_enteric,bacterium,,blood culture,58,180,32.2,reported count,
+TEI-083,salmonella_typhi,bacterium,,,299,24062,1.2,reported count,"cohort children, 46, 959 child-years"
+TEI-083,salmonella_paratyphi_a,bacterium,,,33,24062,0.1,reported count,Paratyphi isolated from 33 children
+TEI-084,salmonella_enteric,bacterium,acute hepatitis due to tropical infections,,17,50,34.0,derived from reported %,
+TEI-084,dengue,virus,,,13,50,26.0,derived from reported %,
+TEI-084,scrub_typhus,bacterium,,,10,50,20.0,derived from reported %,
+TEI-084,leptospira,bacterium,,,8,50,16.0,derived from reported %,
+TEI-085,salmonella_enteric,bacterium,,,51,400,12.7,derived from reported %,
+TEI-085,dengue,virus,,,126,400,31.5,derived from reported %,
+TEI-085,scrub_typhus,bacterium,,,36,400,9.0,derived from reported %,
+TEI-085,malaria,parasite,,,24,400,6.0,derived from reported %,
+TEI-085,other_cause,other,,,74,400,18.5,derived from reported %,COVID-19
+TEI-085,no_pathogen,summary,,,76,400,19.0,reported count,
+TEI-086,salmonella_enteric,bacterium,,,20,150,13.3,derived from reported %,
+TEI-086,scrub_typhus,bacterium,,,38,150,25.3,derived from reported %,
+TEI-086,dengue,virus,,,23,150,15.3,derived from reported %,
+TEI-086,malaria,parasite,,,18,150,12.0,derived from reported %,
+TEI-086,salmonella_typhi,bacterium,,blood culture,5,150,3.3,derived from reported %,reported together with Staphylococcus aureus
+TEI-087,salmonella_enteric,bacterium,,,33,1711,1.92,derived from reported %,
+TEI-087,dengue,virus,,,655,1711,38.3,approximate: derived from a rounded %,
+TEI-087,leptospira,bacterium,,,428,1711,25.0,derived from reported %,
+TEI-087,scrub_typhus,bacterium,,,409,1711,23.9,derived from reported %,
+TEI-087,malaria,parasite,,,216,1711,12.6,approximate: derived from a rounded %,
+TEI-088,salmonella_enteric,bacterium,,,15,276,5.4,reported count,
+TEI-088,dengue,virus,,,32,276,11.6,reported count,
+TEI-088,other_cause,other,,,68,276,24.6,reported count,chikungunya
+TEI-088,malaria,parasite,,,2,276,0.7,reported count,
+TEI-088,scrub_typhus,bacterium,,,4,276,1.4,reported count,
+TEI-088,leptospira,bacterium,,,24,276,8.7,reported count,
+TEI-088,mixed_infection,summary,,,43,276,15.6,reported count,
+TEI-089,salmonella_enteric,bacterium,,,4917,38869,12.65,derived from reported %,
+TEI-089,dengue,virus,,,2865,38869,7.37,approximate: derived from a rounded %,
+TEI-089,scrub_typhus,bacterium,,,560,38869,1.44,derived from reported %,
+TEI-089,malaria,parasite,,,70,38869,0.18,derived from reported %,
+TEI-090,salmonella_enteric,bacterium,,,29,132,21.9,derived from reported %,
+TEI-090,other_cause,other,,,49,132,37.1,derived from reported %,acute viral hepatitis
+TEI-090,other_cause,other,,,11,132,8.3,reported count (tested = group size),non-hepatotropic viruses
+TEI-091,dengue,virus,,,38,165,23.0,derived from reported %,
+TEI-091,other_cause,other,,,35,165,21.2,derived from reported %,hepatitis A virus
+TEI-091,salmonella_enteric,bacterium,,,22,165,13.3,derived from reported %,
+TEI-091,any_pathogen,summary,,,137,165,83.03,derived from reported %,
+TEI-092,salmonella_typhi,bacterium,,,578,67085,0.9,reported count,
+TEI-092,salmonella_paratyphi_a,bacterium,,,179,67085,0.3,reported count,
+TEI-092,salmonella_paratyphi_b,bacterium,,,4,67085,0.0,reported count,
+TEI-092,salmonella_enteric,bacterium,,,761,67085,1.1,reported count,
+TEI-093,salmonella_enteric,bacterium,,,424,16052,2.6,reported count,
+TEI-093,salmonella_typhi,bacterium,,,353,16052,2.2,reported count,
+TEI-093,salmonella_paratyphi_a,bacterium,,,71,16052,0.4,reported count,note: S. Paratyphi A and B reported together
+TEI-093,other_bacteria,bacterium,,,485,16052,3.0,reported count,non-typhoidal blood culture isolates
+TEI-094,salmonella_enteric,bacterium,,,42,6862,0.6,reported count,
+TEI-094,salmonella_typhi,bacterium,,,21,42,50.0,derived from reported %,
+TEI-094,salmonella_paratyphi_a,bacterium,,,15,42,36.0,derived from reported %,
+TEI-094,other_bacteria,bacterium,,,6,42,14.0,derived from reported %,"S. Cholerasuis, S. Typhimurium, S. Gallinarum"

@@ -1,0 +1,920 @@
+study_id,pathogen,pathogen_group,subgroup,test,n_positive,n_tested,pct,count_basis,note
+REI-001,any_pathogen,summary,,,89,200,44.5,reported count,
+REI-001,rsv,virus,,,34,200,17.0,reported count,
+REI-001,influenza,virus,,,29,200,14.5,reported count,
+REI-001,parainfluenza,virus,,,23,200,11.5,reported count,
+REI-001,adenovirus,virus,,,3,200,1.5,reported count,
+REI-001,mixed_infection,summary,,,8,200,4.0,reported count,
+REI-002,mycoplasma,bacterium,,,22,62,35.5,reported count,
+REI-003,legionella,bacterium,,,9,60,15.0,reported count,
+REI-003,other_bacteria,bacterium,,,8,60,13.3,reported count,conventional bacterial aetiology
+REI-004,any_pathogen,summary,,,89,95,94.0,derived from reported %,
+REI-004,other_virus,virus,,,36,95,37.9,reported count,unspecified viruses
+REI-004,other_bacteria,bacterium,,,15,95,15.8,reported count,blood culture isolates
+REI-004,mycoplasma,bacterium,,,23,95,24.2,reported count,
+REI-004,chlamydophila,bacterium,,,10,95,10.5,reported count,
+REI-004,mixed_infection,summary,,,8,95,8.4,reported count,
+REI-005,rsv,virus,,PCR,45,200,22.5,reported count,"largest of separate test counts (PCR, culture); combined count not given"
+REI-005,other_virus,virus,,,15,45,33.3,reported count,"RSV group A, typed"
+REI-005,other_virus,virus,,,29,45,64.4,reported count,"RSV group B, typed"
+REI-005,mixed_infection,summary,,,1,45,2.2,reported count,typed
+REI-006,any_pathogen,summary,,,53,70,75.7,reported count,
+REI-006,no_pathogen,summary,,,17,70,24.3,reported count,
+REI-006,mixed_infection,summary,,,12,70,17.1,reported count,
+REI-006,s_pneumoniae,bacterium,,,19,70,27.1,reported count,
+REI-006,k_pneumoniae,bacterium,,,12,70,17.1,reported count,
+REI-006,s_aureus,bacterium,,,9,70,12.9,reported count,
+REI-006,mycoplasma,bacterium,,,8,70,11.4,reported count,
+REI-006,other_bacteria,bacterium,,,6,70,8.6,reported count,Escherichia coli
+REI-006,other_bacteria,bacterium,,,4,70,5.7,reported count,beta-haemolytic streptococci
+REI-006,other_bacteria,bacterium,,,5,70,7.1,reported count,other Gram-negative bacilli
+REI-007,any_pathogen,summary,,,89,200,44.5,reported count,
+REI-007,no_pathogen,summary,,,111,200,55.5,reported count,
+REI-008,other_bacteria,bacterium,,,16,80,20.0,reported count,beta haemolytic streptococci
+REI-008,other_bacteria,bacterium,,,8,80,10.0,reported count,group A streptococci
+REI-009,any_pathogen,summary,HIV reactive,,,,63.0,percentage only,culture positive
+REI-009,any_pathogen,summary,HIV nonreactive,,,,33.3,percentage only,culture positive
+REI-009,other_bacteria,bacterium,pathogens isolated from HIV reactive,,31,70,44.3,derived from reported %,
+REI-009,tuberculosis,bacterium,pathogens isolated from HIV reactive,,30,70,42.9,derived from reported %,Mycobacteria
+REI-009,other_cause,other,pathogens isolated from HIV reactive,,9,70,12.8,derived from reported %,fungi
+REI-010,chlamydophila,bacterium,,,24,60,40.0,reported count,"Chlamydia spp IgG, largest of several results given for this cause; others: Chlamydia spp antigen; C. pneumoniae antigen; C. pneumoniae IgG; recent infection"
+REI-010,other_cause,other,,,1,60,1.7,reported count,C. trachomatis antigen
+REI-011,mycoplasma,bacterium,,,22,93,23.96,derived from reported %,
+REI-012,influenza,virus,,,30,240,12.5,reported count,
+REI-012,influenza_a,subtype,,,24,30,80.0,reported count,"share of positives typed, A/H3N2/Panama/2000/99, typed"
+REI-012,influenza_b,subtype,,,4,30,13.3,reported count,"share of positives typed, B/Sichuan/379/99, typed"
+REI-012,mixed_infection,summary,,,2,30,6.7,reported count,typed
+REI-013,influenza,virus,,,37,763,4.8,reported count,
+REI-013,h3n2,subtype,,,23,37,62.2,reported count,"share of positives typed, typed"
+REI-013,influenza_b,subtype,,,14,37,37.8,reported count,"share of positives typed, typed, Yamagata lineage"
+REI-014,rsv,virus,,,0,48,0.0,reported count,
+REI-015,hmpv,virus,,,12,97,12.0,approximate: derived from a rounded %,
+REI-015,hmpv,virus,hospitalized with ARI,,,,13.0,percentage only,
+REI-016,chlamydophila,bacterium,,,4,73,5.5,reported count,breakdown also given: C. pneumoniae antibodies; C. pneumoniae DNA
+REI-016,other_cause,other,,,2,73,2.7,reported count,C. trachomatis antibodies
+REI-017,mycoplasma,bacterium,HIV-positive,,,,17.0,percentage only,"induced sputum culture, largest of several results given for this cause; others: throat swab culture; IgM ELISA; gelatin microparticle agglutination"
+REI-017,s_pneumoniae,bacterium,subjects with lower respiratory disease,,,,28.0,percentage only,
+REI-017,s_aureus,bacterium,upper respiratory symptomatic cases,,,,15.0,percentage only,
+REI-018,any_pathogen,summary,,,143,385,37.1,reported count,
+REI-018,rsv,virus,,,100,385,26.0,reported count,
+REI-018,influenza,virus,,,21,385,5.5,reported count,
+REI-018,parainfluenza,virus,,,8,385,2.1,reported count,
+REI-018,adenovirus,virus,,,3,385,0.8,reported count,
+REI-018,mixed_infection,summary,,,1,385,0.3,reported count,
+REI-018,rsv,virus,hospitalized children,,,,39.8,percentage only,
+REI-019,k_pneumoniae,bacterium,,,23,70,32.2,approximate: derived from a rounded %,
+REI-019,s_pneumoniae,bacterium,,,7,70,10.0,derived from reported %,
+REI-019,other_bacteria,bacterium,,,7,70,10.0,derived from reported %,E. coli
+REI-019,other_bacteria,bacterium,,,4,70,5.7,derived from reported %,P. aeruginosa
+REI-019,s_aureus,bacterium,,,2,70,2.8,derived from reported %,
+REI-019,h_influenzae,bacterium,,,1,70,1.4,derived from reported %,
+REI-019,any_pathogen,summary,children <1 year,,,,73.7,percentage only,
+REI-019,any_pathogen,summary,children >1 year,,,,56.2,percentage only,
+REI-020,mycoplasma,bacterium,,,24,243,9.9,reported count,
+REI-021,any_pathogen,summary,,multiplex PCR,106,301,35.2,reported count,"largest of separate test counts (multiplex PCR, CEC-IIF); combined count not given"
+REI-021,rsv,virus,,,61,301,20.3,reported count,
+REI-021,parainfluenza,virus,,,22,301,7.3,reported count,"PIV3, largest of several results given for this cause; others: PIV2; PIV1"
+REI-021,hmpv,virus,,,11,301,3.7,reported count,
+REI-021,influenza_a,virus,,,9,301,3.0,reported count,positives among all patients tested
+REI-021,mixed_infection,summary,children with viral infections,,20,106,18.8,derived from reported %,
+REI-022,rsv,virus,,,177,1720,10.3,reported count,
+REI-022,other_virus,virus,2005-2006,,76,80,95.0,derived from reported %,RSV group B
+REI-022,other_virus,virus,2005-2006,,4,80,5.0,derived from reported %,RSV group A
+REI-022,other_virus,virus,consecutive years,,92,97,94.84,derived from reported %,RSV group A
+REI-022,other_virus,virus,consecutive years,,5,97,5.16,derived from reported %,RSV group B
+REI-023,any_pathogen,summary,,qPCR,275,1091,25.2,reported count,"influenza or RSV, largest of separate test counts (qPCR, RT-PCR); combined count not given"
+REI-023,influenza_a,virus,,,121,1091,11.1,reported count,positives among all patients tested
+REI-023,influenza_b,virus,,,59,1091,5.4,reported count,positives among all patients tested
+REI-023,rsv,virus,,,95,1091,8.7,reported count,
+REI-024,h1n1pdm09,subtype,,,194,197,98.5,reported count (denominator: the study's positive patients),share of positives typed
+REI-024,influenza,virus,,,197,1096,18.0,reported count,seasonal influenza viruses
+REI-025,legionella,bacterium,,,31,113,27.4,reported count,"separate test counts also given: IgG, IgM, IgA, urinary antigen, culture"
+REI-026,h1n1pdm09,virus,,,21,37,56.8,reported count,positives among all patients tested
+REI-027,bocavirus,virus,,,22,305,7.2,reported count,
+REI-027,mixed_infection,summary,,,2,305,0.7,reported count,
+REI-028,legionella,bacterium,,,12,470,2.6,reported count,
+REI-029,rsv,virus,,,59,126,46.66,derived from reported %,
+REI-029,no_pathogen,summary,,,73,126,58.33,approximate: derived from a rounded %,
+REI-030,any_pathogen,summary,,,29,100,29.0,derived from reported %,
+REI-030,no_pathogen,summary,,,71,100,71.0,reported count,
+REI-030,other_bacteria,bacterium,,,19,29,65.5,reported count,gram negative organisms
+REI-030,other_bacteria,bacterium,,,10,29,34.5,reported count,gram positive
+REI-030,other_bacteria,bacterium,,,10,29,34.5,reported count,Pseudomonas aeruginosa
+REI-030,s_aureus,bacterium,,,7,29,24.1,reported count,
+REI-030,other_bacteria,bacterium,,,6,29,20.7,reported count,Escherichia coli
+REI-030,k_pneumoniae,bacterium,,,3,29,10.3,reported count,
+REI-030,other_bacteria,bacterium,,,1,29,3.4,reported count,Streptococcus pyogenes
+REI-030,s_pneumoniae,bacterium,,,1,29,3.4,reported count,
+REI-030,other_bacteria,bacterium,,,1,29,3.4,reported count,Acinetobacter spp.
+REI-031,influenza_a,virus,,,309,2844,10.9,reported count,positives among all patients tested
+REI-031,h1n1pdm09,subtype,,,110,309,35.6,reported count,"share of positives typed, typed, H1N1"
+REI-031,h3n2,subtype,,,199,309,64.4,reported count,"share of positives typed, typed"
+REI-032,h1n1pdm09,virus,,,15,82,18.3,reported count,positives among all patients tested
+REI-032,influenza_a,virus,,,6,82,7.3,reported count,positives among all patients tested
+REI-032,influenza_b,virus,,,1,82,1.2,reported count,positives among all patients tested
+REI-032,h1n1pdm09,subtype,community serosurvey,,,,9.0,percentage only,"share of positives typed, HI antibodies"
+REI-033,h1n1pdm09,virus,,,25,100,25.0,reported count,positives among all patients tested
+REI-033,influenza_a,virus,,,9,100,9.0,reported count,"positives among all patients tested, seasonal influenza A"
+REI-034,h1n1pdm09,subtype,,,274,499,54.9,reported count (denominator: the study's positive patients),"share of positives typed, typed"
+REI-034,influenza,virus,,,499,773,64.6,reported count,"typed, seasonal influenza"
+REI-035,any_pathogen,summary,,,228,250,91.2,reported count,
+REI-035,s_aureus,bacterium,,,104,228,45.61,derived from reported %,
+REI-035,other_bacteria,bacterium,,,51,228,22.51,approximate: derived from a rounded %,β hemolytic streptococci
+REI-035,k_pneumoniae,bacterium,,,34,228,14.9,reported count,
+REI-035,other_bacteria,bacterium,,,19,228,8.3,reported count,Pseudomonas aeruginosa
+REI-036,influenza_a,subtype,,,212,438,48.4,reported count,share of positives typed
+REI-036,h1n1pdm09,subtype,,,139,438,31.7,reported count,share of positives typed
+REI-036,influenza,virus,,,73,438,16.7,reported count,seasonal
+REI-037,h1n1pdm09,virus,,real-time RTPCR,116,239,48.5,reported count,"positives among all patients tested, largest of separate test counts (real-time RTPCR, RTLAMP); combined count not given"
+REI-038,hmpv,virus,,,118,2309,5.1,reported count,
+REI-038,other_virus,virus,,,1778,2309,77.0,derived from reported %,"hMPV subgroup A2, typed"
+REI-039,h1n1pdm09,subtype,pregnant/puerperal,,20,79,25.3,reported count,share of positives typed
+REI-039,h1n1pdm09,subtype,nonpregnant,,144,487,29.6,reported count,share of positives typed
+REI-040,h1n1pdm09,subtype,,,61,106,57.5,reported count,share of positives typed
+REI-041,h1n1pdm09,virus,,,20,92,21.7,reported count,positives among all patients tested
+REI-042,other_cause,other,,PCR concordant with staining,7,50,14.0,reported count,Pneumocystis jirovecii
+REI-042,other_cause,other,,PCR only,10,50,20.0,reported count,"Pneumocystis jirovecii, staining negative"
+REI-043,other_virus,virus,,,9,13,69.2,reported count,viral inflammation on histomorphology
+REI-043,other_virus,virus,,,5,13,38.5,reported count,"adenovirus, respiratory syncytial virus and cytomegalovirus identified"
+REI-044,rsv,virus,,,17,77,22.1,reported count,
+REI-045,influenza,virus,,,21,194,10.8,reported count,
+REI-045,h1n1pdm09,subtype,,,13,21,61.9,reported count,"share of positives typed, typed"
+REI-045,h3n2,subtype,,,6,21,28.6,reported count,"share of positives typed, typed"
+REI-045,influenza_b,subtype,,,2,21,9.5,reported count,"share of positives typed, typed"
+REI-046,influenza,virus,,,494,3035,16.3,reported count,
+REI-046,influenza_b,subtype,,,244,494,49.4,reported count (denominator: the study's positive patients),share of positives typed
+REI-047,influenza_a,virus,,,475,1401,33.9,reported count,"positives among all patients tested, breakdown also given: typed, seasonal influenza A; typed, A/H1"
+REI-047,h1n1pdm09,subtype,,,412,475,86.7,reported count,"share of positives typed, typed"
+REI-047,h3n2,subtype,,,49,475,10.3,reported count,"share of positives typed, typed"
+REI-047,h1n1pdm09,subtype,>5- to 18-year age group,,,,41.2,percentage only,share of positives typed
+REI-048,hmpv,virus,,,21,662,3.2,reported count,
+REI-049,other_cause,other,,,12,50,24.0,reported count,Chlamydia trachomatis
+REI-049,other_cause,other,up to 2 months,,,,25.0,percentage only,C. trachomatis
+REI-049,other_cause,other,2-4 months,,,,31.81,percentage only,C. trachomatis
+REI-049,other_cause,other,4-6 months,,,,15.0,percentage only,C. trachomatis
+REI-050,influenza,virus,,,617,13928,4.4,reported count,
+REI-050,h3n2,subtype,,,184,617,29.8,derived from reported %,"share of positives typed, typed"
+REI-050,influenza_b,subtype,,,261,617,42.3,derived from reported %,"share of positives typed, typed"
+REI-051,h1n1pdm09,virus,,,92,775,11.9,reported count,positives among all patients tested
+REI-052,influenza,virus,,,541,3264,16.6,reported count,
+REI-052,h1n1pdm09,subtype,,,221,541,40.9,reported count,"share of positives typed, typed"
+REI-052,influenza_a,subtype,,,168,541,31.1,reported count,"share of positives typed, typed, seasonal influenza A"
+REI-052,influenza_b,subtype,,,152,541,28.1,reported count,"share of positives typed, typed"
+REI-053,influenza,virus,,,11,100,11.0,reported count,
+REI-053,influenza_a,subtype,,,1,11,9.1,reported count (denominator: the study's positive patients),"share of positives typed, H1"
+REI-053,h3n2,subtype,,,5,11,45.5,reported count (denominator: the study's positive patients),share of positives typed
+REI-053,influenza_b,subtype,,,5,11,45.5,reported count (denominator: the study's positive patients),share of positives typed
+REI-054,h1n1pdm09,virus,,,129,440,29.3,reported count,positives among all patients tested
+REI-055,h1n1pdm09,virus,,,7943,33751,23.5,reported count,positives among all patients tested
+REI-055,influenza_a,virus,,,3759,33751,11.1,reported count,"positives among all patients tested, seasonal flu"
+REI-056,influenza_a,virus,,,699,2588,27.0,reported count,positives among all patients tested
+REI-056,h1n1pdm09,subtype,,,557,699,79.7,reported count,"share of positives typed, typed"
+REI-057,h1n1pdm09,virus,,,34,119,28.6,reported count,positives among all patients tested
+REI-058,h1n1pdm09,virus,,,464,1902,24.4,reported count,positives among all patients tested
+REI-059,influenza,virus,,,665,3179,20.9,reported count,
+REI-060,h1n1pdm09,virus,,,67,247,27.1,reported count,positives among all patients tested
+REI-061,other_bacteria,bacterium,,,6,150,4.0,derived from reported %,S. pseudopneumoniae
+REI-062,h1n1pdm09,subtype,,,108,365,29.6,reported count,share of positives typed
+REI-063,h1n1pdm09,virus,,,127,638,19.9,reported count,positives among all patients tested
+REI-064,influenza,virus,,,74,1043,7.1,reported count,
+REI-064,h1n1pdm09,subtype,,,28,74,37.8,reported count (denominator: the study's positive patients),share of positives typed
+REI-065,any_pathogen,summary,,mRT-PCR,503,843,59.7,reported count,"largest of separate test counts (mRT-PCR, rRT-PCR); combined count not given"
+REI-065,mixed_infection,summary,,mRT-PCR,41,843,4.9,reported count,
+REI-065,rhinovirus,virus,,,145,843,17.2,derived from reported %,
+REI-065,rsv,virus,,,130,843,15.4,derived from reported %,
+REI-065,h1n1pdm09,subtype,,,,,8.54,percentage only,share of positives typed
+REI-065,parainfluenza,virus,,,49,843,5.8,derived from reported %,
+REI-065,hmpv,virus,,,44,843,5.2,derived from reported %,
+REI-066,any_pathogen,summary,,,1616,2737,59.0,reported count,
+REI-066,influenza,virus,,,649,2737,23.72,derived from reported %,
+REI-066,other_virus,virus,,,5,2737,0.18,derived from reported %,influenza C
+REI-067,any_pathogen,summary,outdoor,,,,30.0,percentage only,
+REI-067,any_pathogen,summary,indoor,,,,25.0,percentage only,
+REI-067,influenza_b,virus,outdoor,,126,880,14.3,reported count,positives among all patients tested
+REI-067,rsv,virus,indoor,,18,880,2.0,reported count,
+REI-067,h1n1pdm09,virus,outdoor,,29,880,3.3,reported count,positives among all patients tested
+REI-067,h1n1pdm09,virus,indoor,,1,880,0.1,reported count,positives among all patients tested
+REI-068,influenza,virus,,,665,3179,20.9,reported count,"breakdown also given: typed, seasonal"
+REI-068,h1n1pdm09,subtype,,,340,665,51.1,reported count,"share of positives typed, typed"
+REI-068,h3n2,subtype,,,106,665,16.0,approximate: derived from a rounded %,"share of positives typed, typed"
+REI-068,influenza_a,subtype,,,20,665,3.0,derived from reported %,"share of positives typed, typed, A/H1"
+REI-068,influenza_b,subtype,,,200,665,30.0,approximate: derived from a rounded %,"share of positives typed, typed"
+REI-069,any_pathogen,summary,,,1615,2737,59.0,derived from reported %,
+REI-069,influenza_b,subtype,,,,,12.0,percentage only,share of positives typed
+REI-069,influenza_a,subtype,,,,,11.7,percentage only,share of positives typed
+REI-069,rsv,virus,,,194,2737,7.1,approximate: derived from a rounded %,
+REI-069,parainfluenza,virus,,,164,2737,6.0,derived from reported %,
+REI-069,hmpv,virus,,,82,2737,3.0,derived from reported %,
+REI-069,other_virus,virus,,,5,2737,0.2,approximate: derived from a rounded %,influenza C
+REI-069,rhinovirus,virus,,,5,2737,0.2,approximate: derived from a rounded %,
+REI-070,rsv,virus,,,39,493,7.9,reported count,
+REI-071,h1n1pdm09,virus,,,19,106,17.9,reported count,positives among all patients tested
+REI-071,influenza_a,virus,,,78,106,73.6,reported count,"positives among all patients tested, seasonal"
+REI-072,mycoplasma,bacterium,,,43,134,32.1,reported count,"all methods combined, separate test counts also given: serology, qRT-PCR, conventional PCR"
+REI-073,influenza,virus,,,1410,7571,18.6,reported count,
+REI-073,h1n1pdm09,subtype,,,749,1410,53.1,reported count,"share of positives typed, typed"
+REI-073,influenza_b,subtype,,,643,1410,45.6,reported count,"share of positives typed, typed"
+REI-073,h3n2,subtype,,,18,1410,1.3,reported count,"share of positives typed, typed"
+REI-074,rsv,virus,,,159,854,18.6,reported count,breakdown also given: RSV-B; RSV-A
+REI-075,h1n1pdm09,subtype,,,511,1215,42.1,reported count (denominator: the study's positive patients),"share of positives typed, typed"
+REI-075,influenza,virus,,,1215,1726,70.4,reported count,"typed, seasonal influenza"
+REI-076,h1n1pdm09,virus,,,1480,6527,22.7,reported count,positives among all patients tested
+REI-077,h1n1pdm09,virus,,,115,495,23.2,reported count,positives among all patients tested
+REI-078,influenza,virus,,,822,4796,17.1,reported count,
+REI-078,h1n1pdm09,subtype,,,443,822,53.9,reported count,"share of positives typed, typed"
+REI-078,influenza_b,subtype,,,373,822,45.4,reported count,"share of positives typed, typed"
+REI-079,influenza_b,virus,,,12,84,14.3,reported count,positives among all patients tested
+REI-080,influenza,virus,,,184,751,24.5,reported count,
+REI-080,influenza_a,subtype,,,106,184,57.6,reported count,"share of positives typed, typed"
+REI-080,h1n1pdm09,subtype,,,105,184,57.1,reported count,"share of positives typed, typed"
+REI-080,h3n2,subtype,,,1,184,0.5,reported count,"share of positives typed, typed"
+REI-080,influenza_b,subtype,,,78,184,42.4,reported count,"share of positives typed, typed"
+REI-081,rsv,virus,,,63,440,14.3,derived from reported %,
+REI-081,hmpv,virus,,,16,440,3.63,derived from reported %,
+REI-082,any_pathogen,summary,,,98,245,40.0,reported count,
+REI-083,any_pathogen,summary,,,86,188,45.7,derived from reported %,
+REI-083,rsv,virus,,,40,188,21.3,derived from reported %,
+REI-083,other_virus,virus,,,16,188,8.5,derived from reported %,measles
+REI-083,influenza_a,subtype,,,,,7.4,percentage only,share of positives typed
+REI-083,adenovirus,virus,,,10,188,5.3,derived from reported %,
+REI-083,influenza_b,subtype,,,,,1.6,percentage only,share of positives typed
+REI-083,hmpv,virus,,,2,188,1.1,derived from reported %,
+REI-083,bocavirus,virus,,,1,188,0.5,derived from reported %,
+REI-084,h1n1pdm09,virus,,,253,784,32.3,reported count,positives among all patients tested
+REI-085,h1n1pdm09,virus,,,63,216,29.2,reported count,positives among all patients tested
+REI-085,influenza_a,virus,,,47,216,21.8,reported count,positives among all patients tested
+REI-085,no_pathogen,summary,,,106,216,49.1,reported count,
+REI-086,h1n1pdm09,subtype,,,81,388,20.9,reported count,share of positives typed
+REI-087,h1n1pdm09,virus,,,134,2818,4.8,reported count,positives among all patients tested
+REI-088,influenza,virus,,,423,2669,15.8,reported count,
+REI-088,influenza_a,subtype,,,192,423,45.4,reported count (denominator: the study's positive patients),share of positives typed
+REI-088,influenza_b,subtype,,,231,423,54.6,reported count (denominator: the study's positive patients),share of positives typed
+REI-088,h1n1pdm09,subtype,,,129,192,67.2,reported count,"share of positives typed, typed"
+REI-088,h3n2,subtype,,,63,192,32.8,reported count,"share of positives typed, typed"
+REI-089,h1n1pdm09,virus,,,39,123,31.7,reported count,positives among all patients tested
+REI-089,influenza_a,virus,,,12,123,9.8,reported count,positives among all patients tested
+REI-089,no_pathogen,summary,,,72,123,58.5,reported count,
+REI-090,any_pathogen,summary,,,39,100,39.0,reported count,
+REI-090,mixed_infection,summary,,,12,100,12.0,reported count,
+REI-090,s_pneumoniae,bacterium,,,31,100,31.0,derived from reported %,
+REI-090,other_bacteria,bacterium,,,15,100,15.0,derived from reported %,Pseudomonas pyogens
+REI-090,k_pneumoniae,bacterium,,,13,100,13.0,derived from reported %,
+REI-090,tuberculosis,bacterium,,,6,100,6.0,reported count,
+REI-091,h1n1pdm09,subtype,,,6,6,100.0,reported count,share of positives typed
+REI-092,hmpv,virus,,,20,276,7.2,reported count,
+REI-093,any_pathogen,summary,,,149,464,32.1,reported count,
+REI-093,s_pneumoniae,bacterium,,,68,149,45.6,reported count,
+REI-093,other_bacteria,bacterium,,,69,149,46.3,reported count,Gram-negative bacilli
+REI-093,other_bacteria,bacterium,,,31,69,44.9,reported count,Pseudomonas aeruginosa
+REI-093,k_pneumoniae,bacterium,,,29,69,42.0,reported count,
+REI-093,s_aureus,bacterium,,,12,149,8.1,reported count,
+REI-094,influenza,virus,,,24,193,12.4,reported count,
+REI-094,influenza_a,subtype,,,13,24,54.2,reported count (denominator: the study's positive patients),share of positives typed
+REI-094,influenza_b,subtype,,,10,24,41.7,reported count (denominator: the study's positive patients),share of positives typed
+REI-094,mixed_infection,summary,,,1,193,0.5,reported count,
+REI-095,influenza,virus,Vadu 2010,,900,4287,21.0,derived from reported %,
+REI-095,influenza,virus,Ballabgarh 2010,,86,1717,5.0,derived from reported %,
+REI-095,influenza,virus,Vadu 2011,,772,4287,18.0,approximate: derived from a rounded %,
+REI-095,influenza,virus,Ballabgarh 2011,,86,1717,5.0,derived from reported %,
+REI-095,influenza,virus,Vadu 2012,,986,4287,23.0,derived from reported %,
+REI-095,influenza,virus,Ballabgarh 2012,,86,1717,5.0,derived from reported %,
+REI-096,other_cause,other,,,,,12.6,percentage only,Pneumocystis jirovecii
+REI-097,influenza,virus,,,40,498,8.0,reported count,
+REI-098,h1n1pdm09,subtype,ILI,,21,109,19.3,reported count,share of positives typed
+REI-098,h1n1pdm09,subtype,ARI,,16,91,17.6,reported count,share of positives typed
+REI-098,rsv,virus,ILI,,1,109,0.9,reported count,
+REI-098,rsv,virus,ARI,,1,91,1.1,reported count,
+REI-098,mixed_infection,summary,ILI,,16,109,14.7,reported count,viral
+REI-098,mixed_infection,summary,ARI,,4,91,4.4,reported count,viral
+REI-098,s_pneumoniae,bacterium,,,11,200,5.5,reported count,
+REI-099,influenza,virus,,RT-PCR,136,544,25.0,reported count,"largest of separate test counts (RT-PCR, virus culture); combined count not given"
+REI-099,influenza_a,subtype,,,86,136,63.2,reported count,"share of positives typed, typed, largest of several results given for this cause; others: typed, seasonal A/H1N1"
+REI-099,influenza_b,subtype,,,47,136,34.6,reported count,"share of positives typed, typed"
+REI-099,mixed_infection,summary,,,3,136,2.2,reported count,typed
+REI-099,h1n1pdm09,subtype,,,22,86,25.6,reported count,"share of positives typed, typed"
+REI-099,h3n2,subtype,,,16,86,18.6,reported count,"share of positives typed, typed"
+REI-100,s_pneumoniae,bacterium,,,8,31,25.8,reported count,
+REI-101,influenza,virus,,RT-PCR,186,600,31.0,reported count,"largest of separate test counts (RT-PCR, QuickVue); combined count not given"
+REI-101,h1n1pdm09,subtype,,,90,186,48.4,reported count (denominator: the study's positive patients),share of positives typed
+REI-101,h3n2,subtype,,,7,186,3.8,reported count (denominator: the study's positive patients),share of positives typed
+REI-101,influenza_b,subtype,,,89,186,47.8,reported count (denominator: the study's positive patients),share of positives typed
+REI-102,h3n2,virus,,,96,204,47.1,reported count,positives among all patients tested
+REI-102,h1n1pdm09,virus,,,6,204,2.9,reported count,positives among all patients tested
+REI-103,influenza,virus,,,6193,44127,14.0,reported count,
+REI-104,h1n1pdm09,virus,,,287,2247,12.8,reported count,positives among all patients tested
+REI-104,h3n2,virus,,,92,2247,4.1,reported count,positives among all patients tested
+REI-104,influenza_b,subtype,subset tested for influenza B,,24,557,4.3,reported count,share of positives typed
+REI-105,other_bacteria,bacterium,,,322,2345,13.7,reported count,"any bacteria, NPA culture"
+REI-105,other_bacteria,bacterium,,,49,2345,2.1,reported count,"any bacteria, blood culture"
+REI-105,mycoplasma,bacterium,,,101,2345,4.3,derived from reported %,
+REI-105,chlamydophila,bacterium,,,26,2345,1.1,derived from reported %,
+REI-105,any_pathogen,summary,,multiplex PCR,422,428,98.6,reported count,NPA subgroup
+REI-105,mixed_infection,summary,,multiplex PCR,352,428,82.2,reported count,NPA subgroup
+REI-106,rsv,virus,,,82,505,16.2,reported count,
+REI-107,parainfluenza,virus,,mRT-PCR,26,232,11.2,reported count,"largest of separate test counts (mRT-PCR, culture); combined count not given"
+REI-108,any_pathogen,summary,,,13,107,12.1,reported count,
+REI-108,mycoplasma,bacterium,,,7,107,6.5,reported count,
+REI-108,chlamydophila,bacterium,,,6,107,5.6,reported count,
+REI-108,legionella,bacterium,,,0,107,0.0,reported count,
+REI-109,any_pathogen,summary,,mRT-PCR,193,310,62.3,reported count,"largest of separate test counts (mRT-PCR, real time monoplex RT-PCR, xTAG RVP fast); combined count not given"
+REI-110,coronavirus_other,virus,,,9,864,1.0,reported count,
+REI-110,other_virus,virus,,,4,864,0.5,reported count,HCoV OC43
+REI-110,other_virus,virus,,,3,864,0.3,reported count,HCoV NL63
+REI-110,other_virus,virus,,,2,864,0.2,reported count,HCoV 229E
+REI-111,hmpv,virus,,,23,447,5.1,reported count,
+REI-112,h1n1pdm09,virus,,,412,1083,38.0,reported count,positives among all patients tested
+REI-113,any_pathogen,summary,,,154,200,77.0,derived from reported %,
+REI-113,k_pneumoniae,bacterium,,,71,193,36.8,reported count,
+REI-113,other_bacteria,bacterium,,,43,193,22.3,reported count,coagulase positive Staphylococci
+REI-114,s_pneumoniae,bacterium,,,108,377,28.6,derived from reported %,
+REI-114,h_influenzae,bacterium,,,36,377,9.6,derived from reported %,
+REI-114,mixed_infection,summary,,,32,377,8.5,derived from reported %,
+REI-114,rsv,virus,,,102,377,27.0,derived from reported %,
+REI-115,influenza,virus,,,50,266,18.8,reported count,
+REI-115,h1n1pdm09,subtype,,,41,50,82.0,reported count (denominator: the study's positive patients),share of positives typed
+REI-115,h3n2,subtype,,,8,50,16.0,reported count (denominator: the study's positive patients),share of positives typed
+REI-115,influenza_b,subtype,,,1,50,2.0,reported count (denominator: the study's positive patients),share of positives typed
+REI-116,h1n1pdm09,subtype,,,,,9.39,percentage only,share of positives typed
+REI-116,influenza,virus,,,114,969,11.76,derived from reported %,seasonal influenza
+REI-117,h1n1pdm09,virus,,,81,333,24.3,reported count,positives among all patients tested
+REI-117,influenza_a,virus,,,18,333,5.4,reported count,"positives among all patients tested, seasonal influenza A strains"
+REI-118,adenovirus,virus,,PCR,14,235,6.0,reported count,"largest of separate test counts (PCR, culture); combined count not given"
+REI-119,other_bacteria,bacterium,,,116,180,64.4,derived from reported %,any bacterial pathogen
+REI-120,h3n2,virus,,,8,24,33.3,reported count,positives among all patients tested
+REI-121,any_pathogen,summary,,custom multiplex real time RT-PCR,268,356,75.3,reported count,"largest of separate test counts (custom multiplex real time RT-PCR, FTD kit); combined count not given"
+REI-122,influenza,virus,,,319,6581,4.8,reported count,
+REI-123,rsv,virus,,,22,100,22.0,reported count,
+REI-124,other_cause,other,,,155,180,86.1,reported count,any fungal species
+REI-124,other_cause,other,,,57,180,31.7,derived from reported %,Candida albicans
+REI-124,other_cause,other,,,32,180,17.7,derived from reported %,Aspergillus niger
+REI-124,other_cause,other,,,18,180,10.0,derived from reported %,Aspergillus flavus
+REI-125,legionella,bacterium,,serology,32,134,23.9,reported count,"largest of separate test counts (qRT-PCR, conventional PCR, serology); combined count not given"
+REI-126,any_pathogen,summary,,,53,356,14.9,reported count,
+REI-126,other_virus,virus,,,8,53,15.1,reported count,"HRSVA, typed"
+REI-126,other_virus,virus,,,33,53,62.3,reported count,"HRSVB, typed"
+REI-126,hmpv,virus,,,12,53,22.6,reported count,typed
+REI-126,mixed_infection,summary,,,17,53,32.1,reported count,typed
+REI-127,any_pathogen,summary,,,248,300,82.7,reported count,
+REI-128,any_pathogen,summary,,,113,155,72.9,derived from reported %,
+REI-128,mixed_infection,summary,,,30,155,19.5,derived from reported %,
+REI-128,hmpv,virus,,,40,155,25.7,derived from reported %,
+REI-128,h1n1pdm09,subtype,,,,,19.9,percentage only,share of positives typed
+REI-128,rhinovirus,virus,,,17,155,11.0,derived from reported %,
+REI-128,adenovirus,virus,,,14,155,8.8,approximate: derived from a rounded %,
+REI-129,h1n1pdm09,virus,,,6203,18187,34.1,reported count,positives among all patients tested
+REI-130,influenza_a,subtype,,,,,32.2,percentage only,share of positives typed
+REI-130,h1n1pdm09,subtype,,,,,19.0,percentage only,share of positives typed
+REI-130,rsv,virus,,,198,1653,12.0,approximate: derived from a rounded %,
+REI-131,any_pathogen,summary,,,108,332,32.5,reported count,
+REI-131,rhinovirus,virus,,,82,332,24.7,reported count,
+REI-131,rsv,virus,,,14,332,4.2,reported count,
+REI-131,parainfluenza,virus,,,7,332,2.1,reported count,
+REI-131,hmpv,virus,,,7,332,2.1,reported count,
+REI-132,any_pathogen,summary,,,250,395,63.3,reported count,one or more viruses
+REI-132,mixed_infection,summary,,,72,395,18.2,reported count,viral coinfections
+REI-132,rhinovirus,virus,,,105,250,42.0,reported count,typed
+REI-132,rsv,virus,,,50,250,20.0,reported count,typed
+REI-132,parainfluenza,virus,,,42,250,16.8,reported count,typed
+REI-132,coronavirus_other,virus,,,44,250,17.6,reported count,typed
+REI-133,influenza,virus,,,33,300,11.0,reported count,
+REI-133,h3n2,subtype,,,13,33,39.4,reported count (denominator: the study's positive patients),share of positives typed
+REI-133,h1n1pdm09,subtype,,,9,33,27.3,reported count (denominator: the study's positive patients),share of positives typed
+REI-133,influenza_b,subtype,,,11,33,33.3,reported count (denominator: the study's positive patients),share of positives typed
+REI-133,other_virus,virus,,,0,300,0.0,reported count,MERS-CoV
+REI-134,any_pathogen,summary,,,46,233,19.7,reported count,
+REI-135,influenza,virus,,,10,150,6.7,reported count,
+REI-135,tuberculosis,bacterium,,,2,150,1.3,reported count,
+REI-135,other_cause,other,,,33,150,22.0,reported count,scrub typhus
+REI-135,other_cause,other,,,11,150,7.3,reported count,leptospirosis
+REI-135,other_cause,other,,,6,150,4.0,reported count,malaria
+REI-135,other_cause,other,,,1,150,0.7,reported count,dengue
+REI-136,rsv,virus,,,,,25.4,percentage only,
+REI-136,other_virus,virus,,,,,20.03,percentage only,RSV B
+REI-136,other_virus,virus,,,,,2.9,percentage only,RSV A
+REI-136,mixed_infection,summary,,,,,2.47,percentage only,RSV AB mixed
+REI-137,rsv,virus,,,62,526,11.8,reported count,
+REI-138,rsv,virus,,,49,130,37.7,reported count,
+REI-138,other_virus,virus,,,32,49,65.3,reported count,"RSV-A, typed"
+REI-138,other_virus,virus,,,17,49,34.7,reported count,"RSV-B, typed"
+REI-139,other_bacteria,bacterium,,PCR,32,525,6.0,approximate: derived from a rounded %,"Burkholderia pseudomallei, largest of separate test counts (conventional culture, enrichment culture, PCR); combined count not given"
+REI-140,other_cause,other,,,7,71,9.9,reported count,pulmonary aspergillosis
+REI-140,other_cause,other,,,4,7,57.1,reported count,"Aspergillus flavus, typed"
+REI-140,other_cause,other,,,2,7,28.6,reported count,"Aspergillus fumigatus, typed"
+REI-140,other_cause,other,,,1,7,14.3,reported count,"Aspergillus niger, typed"
+REI-141,any_pathogen,summary,,,21,75,28.57,approximate: derived from a rounded %,
+REI-141,rsv,virus,,,26,75,35.0,derived from reported %,among virus-positive
+REI-141,parainfluenza,virus,,,15,75,20.0,derived from reported %,among virus-positive
+REI-141,bocavirus,virus,,,8,75,10.0,approximate: derived from a rounded %,among virus-positive
+REI-141,rhinovirus,virus,,,4,75,5.0,derived from reported %,among virus-positive
+REI-141,mixed_infection,summary,,,22,75,30.0,approximate: derived from a rounded %,among virus-positive
+REI-142,h1n1pdm09,virus,,,1607,3625,44.3,reported count,positives among all patients tested
+REI-143,other_virus,virus,,,3,2530,0.1,reported count,influenza C
+REI-143,influenza_a,virus,,,105,2530,4.2,reported count,positives among all patients tested
+REI-143,influenza_b,virus,,,31,2530,1.2,reported count,positives among all patients tested
+REI-144,other_virus,virus,,,8,107,7.5,reported count,cytomegalovirus
+REI-145,mycoplasma,bacterium,,serology IgM,52,453,11.5,reported count,"largest of separate test counts (serology IgM, culture, PCR); combined count not given"
+REI-145,legionella,bacterium,,serology IgM,50,453,11.0,reported count,"largest of separate test counts (serology IgM, PCR); combined count not given"
+REI-146,h1n1pdm09,virus,,,2406,7365,32.7,reported count,positives among all patients tested
+REI-147,influenza_a,virus,,RT-LAMP,30,167,18.0,reported count,"positives among all patients tested, largest of separate test counts (RT-LAMP, conventional RT-PCR); combined count not given"
+REI-147,h1n1pdm09,subtype,,RT-LAMP,21,30,70.0,reported count,"share of positives typed, typed"
+REI-147,h3n2,subtype,,RT-LAMP,7,30,23.3,reported count,"share of positives typed, typed"
+REI-147,other_virus,virus,,RT-LAMP,2,30,6.7,reported count,"seasonal H1, typed"
+REI-148,h1n1pdm09,virus,,,35,110,31.8,reported count,positives among all patients tested
+REI-149,mycoplasma,bacterium,,,18,130,13.8,reported count,"by any test, separate test counts also given: culture, serology IgM, conventional PCR, real-time PCR"
+REI-150,rsv,virus,,,90,500,18.0,derived from reported %,
+REI-151,s_pneumoniae,bacterium,,,69,225,30.5,approximate: derived from a rounded %,
+REI-151,legionella,bacterium,,,39,225,17.5,approximate: derived from a rounded %,
+REI-151,influenza,virus,,,35,225,15.4,approximate: derived from a rounded %,
+REI-151,mycoplasma,bacterium,,,16,225,7.2,derived from reported %,
+REI-151,chlamydophila,bacterium,,,12,225,5.5,approximate: derived from a rounded %,
+REI-151,tuberculosis,bacterium,,,11,225,4.8,derived from reported %,
+REI-151,k_pneumoniae,bacterium,,,11,225,4.8,derived from reported %,
+REI-151,s_aureus,bacterium,,,8,225,3.5,derived from reported %,"MRSA, largest of several results given for this cause; others: MSSA"
+REI-151,other_bacteria,bacterium,,,7,225,3.1,derived from reported %,Pseudomonas aeruginosa
+REI-151,other_bacteria,bacterium,,,2,225,0.8,derived from reported %,Acinetobacter sp.
+REI-151,mixed_infection,summary,,,9,225,4.0,derived from reported %,
+REI-152,other_bacteria,bacterium,,,27,94,28.7,reported count,bacteriological diagnosis by culture
+REI-152,any_pathogen,summary,culture-negative children tested by Pneumoslide,,38,67,56.7,reported count,
+REI-152,other_bacteria,bacterium,culture-negative children,,23,67,34.3,reported count,atypical bacteria
+REI-152,other_virus,virus,culture-negative children,,19,67,28.4,reported count,any virus
+REI-152,mixed_infection,summary,culture-negative children,,5,67,7.5,reported count,
+REI-153,mycoplasma,bacterium,,,84,280,30.0,reported count,"ELISA/PA test together, separate test counts also given: ELISA, PA"
+REI-154,rsv,virus,,,53,85,62.4,reported count,
+REI-155,influenza,virus,,,126,1372,9.2,reported count,
+REI-155,h3n2,subtype,,,72,126,57.1,reported count,"share of positives typed, typed"
+REI-155,influenza_b,subtype,,,54,126,42.9,reported count,"share of positives typed, typed"
+REI-156,any_pathogen,summary,,,765,997,76.7,reported count,
+REI-156,other_virus,virus,,,598,997,60.0,reported count,any virus
+REI-156,other_bacteria,bacterium,,,167,997,16.8,reported count,any bacteria
+REI-157,influenza,virus,,,533,1780,29.9,reported count,
+REI-157,influenza_a,subtype,,,517,533,97.0,reported count (denominator: the study's positive patients),share of positives typed
+REI-157,h1n1pdm09,subtype,,,437,533,82.0,reported count (denominator: the study's positive patients),share of positives typed
+REI-157,h3n2,subtype,,,78,533,14.6,reported count (denominator: the study's positive patients),share of positives typed
+REI-157,influenza_b,subtype,,,16,533,3.0,reported count (denominator: the study's positive patients),share of positives typed
+REI-157,other_virus,virus,,,15,1780,0.8,reported count,influenza B/Yamagata
+REI-157,mixed_infection,summary,,,2,1780,0.1,reported count,
+REI-158,any_pathogen,summary,,,97,300,32.3,reported count,
+REI-158,influenza,virus,,,33,300,11.0,reported count,
+REI-158,coronavirus_other,virus,,,26,300,8.7,reported count,
+REI-158,rhinovirus,virus,,,20,300,6.7,reported count,
+REI-158,adenovirus,virus,,,8,300,2.7,reported count,
+REI-158,parainfluenza,virus,,,7,300,2.3,reported count,
+REI-158,rsv,virus,,,3,300,1.0,reported count,
+REI-158,bocavirus,virus,,,2,300,0.7,reported count,
+REI-159,influenza_b,virus,,,299,6879,4.3,reported count,positives among all patients tested
+REI-159,other_virus,virus,,,106,299,35.5,reported count,"influenza B/Victoria lineage, typed"
+REI-159,other_virus,virus,,,161,299,53.8,reported count,"influenza B/Yamagata lineage, typed"
+REI-160,other_bacteria,bacterium,,,50,512,9.8,derived from reported %,any bacteria isolated
+REI-160,other_bacteria,bacterium,,,215,512,42.0,derived from reported %,beta-hemolytic Streptococcus
+REI-160,other_bacteria,bacterium,,,154,512,30.0,approximate: derived from a rounded %,group G Streptococcus
+REI-160,other_bacteria,bacterium,,,102,512,20.0,approximate: derived from a rounded %,group A Streptococcus
+REI-161,influenza_a,virus,,,109,1286,8.5,reported count,"positives among all patients tested, unsubtypable"
+REI-161,h1n1pdm09,virus,,,356,1286,27.7,reported count,positives among all patients tested
+REI-161,h3n2,virus,,,38,1286,3.0,reported count,positives among all patients tested
+REI-161,influenza_b,virus,,,19,1286,1.5,reported count,positives among all patients tested
+REI-161,other_virus,virus,,,2,1286,0.2,reported count,influenza B/Victoria
+REI-161,other_virus,virus,,,17,1286,1.3,reported count,influenza B/Yamagata
+REI-162,any_pathogen,summary,,,82,100,82.0,reported count,
+REI-162,rsv,virus,,,29,82,35.4,derived from reported %,
+REI-162,rhinovirus,virus,,,21,82,25.6,derived from reported %,
+REI-162,adenovirus,virus,,,18,82,22.0,derived from reported %,
+REI-162,parainfluenza,virus,,,9,82,11.0,derived from reported %,
+REI-162,bocavirus,virus,,,8,82,9.8,derived from reported %,
+REI-162,hmpv,virus,,,7,82,8.5,derived from reported %,
+REI-162,h1n1pdm09,subtype,,,5,82,6.1,derived from reported %,share of positives typed
+REI-162,other_virus,virus,,,3,82,3.7,derived from reported %,parechovirus
+REI-162,coronavirus_other,virus,,,3,82,3.66,derived from reported %,
+REI-162,h_influenzae,bacterium,,,5,82,6.1,derived from reported %,
+REI-162,chlamydophila,bacterium,,,2,82,2.4,derived from reported %,
+REI-162,mycoplasma,bacterium,,,2,82,2.4,derived from reported %,
+REI-162,mixed_infection,summary,,,34,100,34.0,derived from reported %,
+REI-163,influenza_a,virus,,,22,267,8.2,reported count,positives among all patients tested
+REI-163,influenza_b,virus,,,6,267,2.2,reported count,positives among all patients tested
+REI-164,h1n1pdm09,subtype,,,22,110,20.0,reported count,share of positives typed
+REI-165,other_virus,virus,,,130,383,33.9,reported count,any respiratory virus
+REI-165,rsv,virus,,,94,383,24.5,reported count,
+REI-165,mixed_infection,summary,,,21,383,5.5,reported count,
+REI-166,influenza_a,virus,,,58,309,18.8,reported count,positives among all patients tested
+REI-166,h1n1pdm09,virus,,,22,309,7.1,reported count,positives among all patients tested
+REI-166,other_virus,virus,,,36,309,11.7,reported count,seasonal influenza A
+REI-167,influenza_a,virus,,,425,3715,11.4,reported count,positives among all patients tested
+REI-167,h1n1pdm09,subtype,,,176,425,41.4,reported count,"share of positives typed, typed"
+REI-168,any_pathogen,summary,cases with ARI,,,,76.5,percentage only,
+REI-168,any_pathogen,summary,controls without ARI,,,,48.6,percentage only,
+REI-168,mixed_infection,summary,cases,,,,26.0,percentage only,
+REI-168,rhinovirus,virus,,,30,81,36.8,derived from reported %,
+REI-168,rsv,virus,,,11,81,13.6,derived from reported %,
+REI-169,h1n1pdm09,subtype,,,,,21.1,percentage only,share of positives typed
+REI-170,rsv,virus,,,33,75,44.0,reported count,
+REI-170,mycoplasma,bacterium,,,26,75,34.7,reported count,
+REI-171,rsv,virus,,,57,267,21.3,reported count,
+REI-171,other_virus,virus,,,19,267,7.1,derived from reported %,HRSV A
+REI-171,other_virus,virus,,,38,267,14.2,derived from reported %,HRSV B
+REI-172,influenza_a,virus,,,24,144,16.7,reported count,positives among all patients tested
+REI-172,h1n1pdm09,subtype,,,13,24,54.2,reported count,"share of positives typed, typed"
+REI-172,h3n2,subtype,,,11,24,45.8,reported count,"share of positives typed, typed"
+REI-173,h1n1pdm09,subtype,influenza A positives during 2009 pandemic,,,,95.16,percentage only,"share of positives typed, typed"
+REI-174,influenza,virus,,,17,192,8.9,derived from reported %,
+REI-175,influenza,virus,,,50,350,14.3,reported count,
+REI-176,other_virus,virus,,,64,241,26.6,reported count,PARV4
+REI-176,other_virus,virus,healthy controls,,1,146,0.7,reported count,PARV4
+REI-177,h1n1pdm09,virus,,,677,4106,16.5,reported count,positives among all patients tested
+REI-178,any_pathogen,summary,,,287,648,44.3,reported count,
+REI-178,influenza,virus,,,179,648,27.6,reported count,
+REI-178,rsv,virus,,,34,648,5.2,reported count,
+REI-178,hmpv,virus,,,24,648,3.7,reported count,
+REI-178,parainfluenza,virus,,,20,648,3.1,reported count,PIV-3
+REI-179,other_bacteria,bacterium,,,769,1775,43.3,reported count,"bacterial pathogens isolated, not patients; includes VAP, HAP, COPD, cystic fibrosis"
+REI-180,h1n1pdm09,subtype,,,5,42,11.9,reported count,"share of positives typed, only those with fever and cough swabbed"
+REI-180,tuberculosis,bacterium,,,1,42,2.4,reported count,
+REI-181,coronavirus_other,virus,,,,,6.5,percentage only,of ARI episodes; country not stated
+REI-182,any_pathogen,summary,,,261,513,50.9,reported count,
+REI-182,h1n1pdm09,subtype,,,,,26.0,percentage only,share of positives typed
+REI-182,rhinovirus,virus,,,110,513,21.5,derived from reported %,rhinovirus/enterovirus
+REI-182,h3n2,subtype,,,,,17.0,percentage only,share of positives typed
+REI-182,hmpv,virus,,,48,513,9.4,derived from reported %,
+REI-182,influenza_b,subtype,,,,,6.6,percentage only,share of positives typed
+REI-182,coronavirus_other,virus,,,25,513,4.9,derived from reported %,
+REI-182,parainfluenza,virus,,,23,513,4.5,derived from reported %,
+REI-182,rsv,virus,,,16,513,3.1,derived from reported %,
+REI-182,adenovirus,virus,,,11,513,2.1,derived from reported %,"percentages, base unclear"
+REI-183,h1n1pdm09,virus,,,334,1111,30.1,reported count,positives among all patients tested
+REI-183,h3n2,virus,,,9,1111,0.8,reported count,positives among all patients tested
+REI-183,influenza_b,virus,,,10,1111,0.9,reported count,positives among all patients tested
+REI-183,other_virus,virus,,,135,1111,12.2,reported count,parvovirus 4; country not stated
+REI-184,other_virus,virus,,,43,74,58.1,reported count,"viral infection only, AECOPD"
+REI-184,other_bacteria,bacterium,,,32,74,43.2,reported count,bacterial infection
+REI-184,mixed_infection,summary,,,20,74,27.0,reported count,bacterial-viral coinfection
+REI-184,no_pathogen,summary,,,19,74,25.7,reported count,
+REI-184,influenza_a,subtype,,,22,43,51.2,reported count,"share of positives typed, among virus-positive"
+REI-185,hmpv,virus,,,9,88,10.2,reported count,ARI episodes in post-HSCT adults
+REI-186,any_pathogen,summary,,,,,10.1,percentage only,
+REI-186,influenza,virus,,,,,3.8,percentage only,
+REI-186,rsv,virus,,,,,3.0,percentage only,
+REI-187,coronavirus_other,virus,,,13,137,9.5,reported count,among virus-positive samples
+REI-188,other_virus,virus,,,13,959,1.4,reported count,"enterovirus, influenza-negative samples"
+REI-188,other_virus,virus,,,3,13,23.1,reported count,"EV-D68, typed"
+REI-189,h1n1pdm09,virus,,,338,1126,30.0,reported count,positives among all patients tested
+REI-190,other_bacteria,bacterium,,,33,196,16.8,reported count,"Burkholderia pseudomallei, sepsis or CAP"
+REI-190,other_bacteria,bacterium,CAP without sepsis,,3,94,3.2,reported count,
+REI-191,rsv,virus,,,20,147,13.6,reported count,
+REI-192,sars_cov_2,virus,,,95,212,44.8,reported count,
+REI-192,influenza_a,virus,,,5,212,2.4,reported count,positives among all patients tested
+REI-192,other_cause,other,,,57,212,26.9,reported count,community-acquired pneumonia
+REI-193,any_pathogen,summary,,,266,574,46.3,reported count,
+REI-193,k_pneumoniae,bacterium,,,89,266,33.6,approximate: derived from a rounded %,
+REI-193,s_pneumoniae,bacterium,,,88,266,32.9,approximate: derived from a rounded %,
+REI-193,other_bacteria,bacterium,,,40,266,15.1,derived from reported %,"Mycoplasma, Legionella, Chlamydia atypical agents"
+REI-194,rsv,virus,severe LRTI episodes,,271,2064,13.1,reported count,
+REI-194,rsv,virus,very severe LRTI episodes,,195,1732,11.3,reported count,
+REI-195,any_pathogen,summary,,,185,250,74.0,derived from reported %,
+REI-195,rsv,virus,,,92,254,36.2,reported count,
+REI-195,rhinovirus,virus,,,49,254,19.3,reported count,rhino/entero
+REI-195,parainfluenza,virus,,,24,254,9.4,reported count,
+REI-195,influenza,virus,,,21,254,8.3,reported count,"A, B, C"
+REI-195,adenovirus,virus,,,16,254,6.3,reported count,adenovirus & HBoV
+REI-195,coronavirus_other,virus,,,11,254,4.3,reported count,
+REI-195,h1n1pdm09,subtype,,,12,21,57.1,reported count (denominator: the study's positive patients),share of positives typed
+REI-195,hmpv,virus,,,2,254,0.8,reported count,
+REI-195,mixed_infection,summary,,,85,250,34.0,derived from reported %,
+REI-196,influenza,virus,,,336,1219,27.6,reported count,
+REI-196,influenza_b,subtype,,,167,336,49.7,reported count,"share of positives typed, typed, B/Victoria"
+REI-196,h1n1pdm09,subtype,,,155,336,46.1,reported count,"share of positives typed, typed"
+REI-196,h3n2,subtype,,,15,336,4.5,reported count,"share of positives typed, typed"
+REI-197,rsv,virus,,,142,349,40.7,reported count,
+REI-197,hmpv,virus,,,23,349,6.6,reported count,
+REI-197,mixed_infection,summary,,,5,349,1.4,reported count,both RSV and hMPV
+REI-198,hmpv,virus,,,14,350,4.0,reported count,
+REI-198,mixed_infection,summary,,,1,350,0.3,reported count,hmpv with influenza B
+REI-199,any_pathogen,summary,,,,,21.3,percentage only,"atypical agents, denominator not given"
+REI-200,sars_cov_2,virus,,,43,186,23.1,reported count,
+REI-200,any_pathogen,summary,SARS-CoV-2 negative,,35,143,24.5,reported count,
+REI-200,other_virus,virus,SARS-CoV-2 negative,,28,143,19.6,reported count,"non-SARS-CoV-2 respiratory viruses, most common rhinovirus"
+REI-200,mixed_infection,summary,SARS-CoV-2 positive,,2,43,4.7,reported count,rhinovirus or RSV
+REI-201,influenza,virus,pre-COVID-19 2015-2019,,,,29.0,percentage only,
+REI-201,influenza,virus,COVID-19 2020-2021,,,,30.0,percentage only,
+REI-202,any_pathogen,summary,,,256,412,62.1,reported count,
+REI-202,rsv,virus,,,118,412,28.6,reported count,
+REI-202,rhinovirus,virus,,,88,412,21.4,reported count,HRV/enteroviruses
+REI-202,parainfluenza,virus,,,31,412,7.5,reported count,
+REI-202,influenza,virus,,,18,412,4.4,reported count,
+REI-202,bocavirus,virus,,,15,412,3.6,reported count,
+REI-202,coronavirus_other,virus,,,16,412,3.9,reported count,
+REI-202,adenovirus,virus,,,14,412,3.4,reported count,
+REI-202,hmpv,virus,,,9,412,2.2,reported count,
+REI-202,mixed_infection,summary,,,54,412,13.1,reported count,
+REI-203,influenza,virus,,,38,90,42.2,derived from reported %,
+REI-203,influenza_a,subtype,,,,,84.2,percentage only,"share of positives typed, typed"
+REI-203,h1n1pdm09,subtype,,,,,76.3,percentage only,"share of positives typed, typed"
+REI-203,influenza_b,subtype,,,,,15.8,percentage only,"share of positives typed, typed, Victoria"
+REI-203,h3n2,subtype,,,,,7.9,percentage only,"share of positives typed, typed"
+REI-204,other_bacteria,bacterium,,,3,45,6.7,reported count,Bordetella pertussis
+REI-204,other_bacteria,bacterium,,,3,45,6.7,reported count,Bordetella holmesii
+REI-205,mycoplasma,bacterium,,,7,27,25.9,reported count,"microarray, country not stated"
+REI-206,sars_cov_2,virus,,,71,300,23.7,reported count,
+REI-206,mixed_infection,summary,SARS-CoV-2 positive,,17,71,23.9,reported count,
+REI-207,other_bacteria,bacterium,,,109,206,53.0,derived from reported %,"any bacterial, most common staphylococcus"
+REI-207,other_cause,other,,,29,206,14.0,derived from reported %,fungal
+REI-208,rsv,virus,,,,,72.58,percentage only,denominator not given
+REI-209,mixed_infection,summary,,,458,16338,2.8,reported count,
+REI-209,influenza,virus,ARI,,1378,8947,15.4,derived from reported %,
+REI-209,rhinovirus,virus,ARI,,555,8947,6.2,derived from reported %,
+REI-209,rsv,virus,ARI,,447,8947,5.0,approximate: derived from a rounded %,
+REI-209,hmpv,virus,ARI,,304,8947,3.4,derived from reported %,
+REI-209,parainfluenza,virus,ARI,,295,8947,3.3,derived from reported %,
+REI-209,adenovirus,virus,ARI,,277,8947,3.1,approximate: derived from a rounded %,
+REI-209,influenza,virus,SARI,,939,7391,12.7,approximate: derived from a rounded %,
+REI-209,rsv,virus,SARI,,606,7391,8.2,derived from reported %,
+REI-209,rhinovirus,virus,SARI,,451,7391,6.1,derived from reported %,
+REI-209,parainfluenza,virus,SARI,,296,7391,4.0,approximate: derived from a rounded %,
+REI-209,hmpv,virus,SARI,,192,7391,2.6,derived from reported %,
+REI-209,adenovirus,virus,SARI,,155,7391,2.1,derived from reported %,
+REI-210,any_pathogen,summary,,,26,45,57.8,reported count,
+REI-210,rhinovirus,virus,,,7,26,26.9,reported count,among positives
+REI-210,sars_cov_2,virus,,,5,26,19.2,reported count,among positives
+REI-210,no_pathogen,summary,,,19,45,42.2,reported count,
+REI-210,mixed_infection,summary,,,5,45,11.5,derived from reported %,"febrile neutropenia cohort, respiratory syndrome unclear"
+REI-211,rsv,virus,,,69,145,47.6,reported count,country not stated
+REI-212,any_pathogen,summary,,,50,94,53.2,reported count,
+REI-212,rhinovirus,virus,,,14,94,14.9,reported count,
+REI-212,s_pneumoniae,bacterium,,,14,94,14.9,reported count,
+REI-212,s_aureus,bacterium,,,10,94,10.6,reported count,
+REI-212,mixed_infection,summary,,,15,94,16.0,reported count,"two pathogens, largest of several results given for this cause; others: three pathogens"
+REI-213,influenza,virus,,,91,693,13.1,reported count,
+REI-213,h1n1pdm09,subtype,,,,,63.2,percentage only,"share of positives typed, typed"
+REI-214,mixed_infection,summary,,,54,293,18.4,reported count,COVID-19 with other viruses
+REI-214,adenovirus,virus,,,39,293,13.3,reported count (tested = group size),14.0%
+REI-215,any_pathogen,summary,,,136,180,75.6,reported count,
+REI-215,rhinovirus,virus,,,100,180,55.8,approximate: derived from a rounded %,among positives
+REI-215,rsv,virus,,,42,180,23.5,derived from reported %,among positives
+REI-215,mixed_infection,summary,,,21,180,11.7,reported count,"two viruses, largest of several results given for this cause; others: three viruses"
+REI-216,adenovirus,virus,,,,,40.4,percentage only,denominator not given
+REI-217,any_pathogen,summary,pre-pandemic,,131,166,78.9,reported count,
+REI-217,any_pathogen,summary,mid-pandemic,,100,189,52.9,reported count,
+REI-217,rsv,virus,pre-pandemic,,85,166,51.2,derived from reported %,
+REI-217,rsv,virus,Delta,,8,78,10.3,derived from reported %,
+REI-217,rsv,virus,Omicron,,1,111,0.9,derived from reported %,
+REI-217,rhinovirus,virus,pre-pandemic,,65,166,39.2,derived from reported %,
+REI-217,rhinovirus,virus,Delta,,33,78,42.3,derived from reported %,
+REI-217,rhinovirus,virus,Omicron,,63,111,56.8,derived from reported %,
+REI-217,bocavirus,virus,pre-pandemic,,2,166,1.2,derived from reported %,
+REI-217,bocavirus,virus,Delta,,4,78,5.1,derived from reported %,
+REI-217,bocavirus,virus,Omicron,,10,111,9.0,derived from reported %,
+REI-218,s_pneumoniae,bacterium,cases,,155,1910,8.1,derived from reported %,nasopharyngeal carriage
+REI-219,adenovirus,virus,,,,,6.8,percentage only,no denominator given
+REI-220,bocavirus,virus,,,10,237,4.2,reported count,mono-infection 4
+REI-221,any_pathogen,summary,,,449,1577,28.5,reported count,
+REI-221,other_virus,virus,,,329,449,73.3,reported count,non-influenza viruses
+REI-222,other_bacteria,bacterium,,,34,400,8.5,reported count,Bordetella pertussis
+REI-222,other_bacteria,bacterium,0-3 mo,,21,248,8.5,reported count,Bordetella pertussis
+REI-222,other_bacteria,bacterium,4-6 mo,,13,152,8.6,reported count,Bordetella pertussis
+REI-223,influenza,virus,,,67,242,27.7,reported count,
+REI-224,sars_cov_2,virus,SARI,,198,620,31.9,reported count,
+REI-224,sars_cov_2,virus,ARI,,352,860,40.9,reported count,
+REI-224,other_virus,virus,SARS-CoV-2 negative,,222,930,23.9,reported count,respiratory viruses other than SARS-CoV-2
+REI-224,mixed_infection,summary,SARS-CoV-2 positive,,7,550,1.3,reported count,
+REI-225,any_pathogen,summary,,,320,1391,23.0,derived from reported %,
+REI-226,s_pneumoniae,bacterium,,qPCR,32,96,33.3,reported count,"blood, largest of separate test counts (qPCR, qLAMP); combined count not given"
+REI-227,influenza,virus,,,134,1090,12.3,derived from reported %,
+REI-227,rsv,virus,,,24,1090,2.2,derived from reported %,
+REI-227,other_virus,virus,,,69,1090,6.3,approximate: derived from a rounded %,other respiratory viruses
+REI-228,h1n1pdm09,virus,,,135,633,21.3,reported count,positives among all patients tested
+REI-228,h3n2,virus,,,23,633,3.6,reported count,positives among all patients tested
+REI-228,mixed_infection,summary,,,5,633,0.8,reported count,H1N1pdm09 and SARS-CoV-2
+REI-229,influenza_a,subtype,pre-COVID era,,,,17.7,percentage only,"share of positives typed, n=3201"
+REI-229,influenza_a,subtype,COVID era,,,,9.57,percentage only,"share of positives typed, n=1263"
+REI-229,influenza_b,subtype,pre-COVID era,,,,3.74,percentage only,"share of positives typed, n=3201"
+REI-229,influenza_b,subtype,COVID era,,,,2.61,percentage only,"share of positives typed, n=1263"
+REI-230,rhinovirus,virus,,,52,245,21.2,reported count,breakdown also given: mono-infection
+REI-231,any_pathogen,summary,,,209,471,44.4,reported count,
+REI-231,mixed_infection,summary,,,8,209,3.8,reported count,
+REI-232,any_pathogen,summary,,,65,100,65.0,reported count,
+REI-232,k_pneumoniae,bacterium,,,28,65,43.1,reported count,
+REI-232,s_pneumoniae,bacterium,,,18,65,27.7,reported count,
+REI-233,hmpv,virus,,,4,100,4.0,reported count,
+REI-234,any_pathogen,summary,,,84,84,100.0,derived from reported %,
+REI-235,any_pathogen,summary,cases,,,,69.0,percentage only,
+REI-235,rsv,virus,,,257,840,30.6,reported count,
+REI-235,influenza_a,virus,,,24,840,2.9,reported count,positives among all patients tested
+REI-235,influenza_b,virus,,,5,840,0.6,reported count,positives among all patients tested
+REI-236,any_pathogen,summary,,,21,36,58.3,reported count,
+REI-236,rhinovirus,virus,,,7,36,19.44,derived from reported %,
+REI-236,mixed_infection,summary,,,2,36,5.6,reported count,"dual infections, largest of several results given for this cause; others: triple infections"
+REI-237,influenza_a,subtype,,,,,11.4,percentage only,share of positives typed
+REI-237,h3n2,subtype,,,,,5.1,percentage only,share of positives typed
+REI-237,h1n1pdm09,subtype,,,,,3.1,percentage only,share of positives typed
+REI-237,influenza_b,subtype,,,,,2.02,percentage only,share of positives typed
+REI-237,rsv,virus,,,2,444,0.5,derived from reported %,
+REI-238,parainfluenza,virus,,,105,943,11.1,reported count,
+REI-238,adenovirus,virus,,,82,943,8.7,reported count,
+REI-238,rsv,virus,,,68,943,7.2,reported count,"RSV-B, largest of several results given for this cause; others: RSV-A"
+REI-238,influenza_a,virus,,,46,943,4.9,reported count,positives among all patients tested
+REI-238,h1n1pdm09,virus,,,29,943,3.1,reported count,positives among all patients tested
+REI-238,h3n2,virus,,,14,943,1.5,reported count,positives among all patients tested
+REI-238,sars_cov_2,virus,,,28,943,3.0,reported count,
+REI-238,hmpv,virus,,,13,943,1.4,reported count,
+REI-238,influenza_b,virus,,,1,943,0.1,reported count,positives among all patients tested
+REI-239,mycoplasma,bacterium,,,39,200,19.5,reported count,
+REI-240,hmpv,virus,,,113,4519,2.5,reported count,
+REI-241,bocavirus,virus,,,21,136,15.4,reported count,
+REI-242,no_pathogen,summary,,,48,100,48.0,derived from reported %,
+REI-242,s_pneumoniae,bacterium,,,100,100,100.0,reported count (tested = group size),"most common organism overall, no count given"
+REI-243,any_pathogen,summary,,,245,372,65.9,reported count,
+REI-243,sars_cov_2,virus,viral isolates,,115,235,48.9,reported count,
+REI-243,h1n1pdm09,subtype,viral isolates,,82,235,34.9,reported count,share of positives typed
+REI-243,rhinovirus,virus,viral isolates,,17,235,7.2,reported count,
+REI-243,adenovirus,virus,viral isolates,,9,235,3.8,reported count,
+REI-243,influenza_a,subtype,viral isolates,,8,235,3.4,reported count,share of positives typed
+REI-243,influenza_b,subtype,viral isolates,,4,235,1.7,reported count,share of positives typed
+REI-244,influenza,virus,,,13,93,13.62,approximate: derived from a rounded %,
+REI-245,any_pathogen,summary,,,91,390,23.3,derived from reported %,
+REI-245,rsv,virus,,,49,390,12.6,derived from reported %,
+REI-245,influenza,virus,,,26,390,6.6,derived from reported %,
+REI-245,sars_cov_2,virus,,,3,390,0.77,derived from reported %,
+REI-245,h3n2,subtype,,,,,50.0,percentage only,"share of positives typed, typed"
+REI-245,h1n1pdm09,subtype,,,,,34.6,percentage only,"share of positives typed, typed"
+REI-245,influenza_b,subtype,,,,,15.4,percentage only,"share of positives typed, typed"
+REI-245,s_pneumoniae,bacterium,,,216,390,55.5,approximate: derived from a rounded %,
+REI-245,h_influenzae,bacterium,,,113,390,29.0,derived from reported %,
+REI-245,other_bacteria,bacterium,,,14,390,3.7,approximate: derived from a rounded %,Moraxella catarrhalis
+REI-245,parainfluenza,virus,,,17,390,4.4,derived from reported %,
+REI-245,bocavirus,virus,,,14,390,3.7,approximate: derived from a rounded %,
+REI-245,adenovirus,virus,,,12,390,3.0,approximate: derived from a rounded %,
+REI-245,mixed_infection,summary,,,78,390,20.0,derived from reported %,viral-bacterial co-detections
+REI-246,rsv,virus,,,9,16,56.2,reported count,episodes
+REI-247,influenza,virus,,,121,1009,12.0,reported count,
+REI-247,rsv,virus,,,21,1009,2.1,reported count,
+REI-248,any_pathogen,summary,PICU admitted,,305,441,69.2,reported count,
+REI-248,bocavirus,virus,PICU admitted,,17,441,3.9,reported count,
+REI-249,any_pathogen,summary,,,84,191,44.0,reported count,
+REI-249,rsv,virus,,,60,190,31.6,reported count,
+REI-249,influenza,virus,,,12,190,6.3,reported count,
+REI-249,sars_cov_2,virus,,,2,191,1.0,reported count,
+REI-249,h3n2,subtype,,,6,16,37.5,reported count,"share of positives typed, typed"
+REI-249,h1n1pdm09,subtype,,,5,16,31.2,reported count,"share of positives typed, typed"
+REI-249,influenza_b,subtype,,,4,16,25.0,reported count,"share of positives typed, typed"
+REI-249,other_virus,virus,,,1,16,6.2,reported count,"influenza C, typed"
+REI-249,h_influenzae,bacterium,,,19,81,23.45,derived from reported %,
+REI-249,s_pneumoniae,bacterium,,,18,81,22.0,derived from reported %,
+REI-249,rhinovirus,virus,,,11,81,13.6,derived from reported %,
+REI-249,parainfluenza,virus,,,5,81,6.1,derived from reported %,
+REI-249,s_aureus,bacterium,,,7,81,8.6,derived from reported %,
+REI-249,other_bacteria,bacterium,,,4,81,5.0,derived from reported %,Moraxella catarrhalis
+REI-249,bocavirus,virus,,,3,81,3.7,derived from reported %,
+REI-249,adenovirus,virus,,,3,81,3.7,derived from reported %,
+REI-249,chlamydophila,bacterium,,,1,81,1.0,derived from reported %,
+REI-249,other_bacteria,bacterium,,,1,81,1.0,derived from reported %,Bordetella
+REI-250,other_bacteria,bacterium,,,757,2389,31.7,reported count,non-fermenting gram-negative bacilli
+REI-250,other_bacteria,bacterium,,,401,757,53.0,reported count,A. baumannii
+REI-250,other_bacteria,bacterium,,,248,757,32.8,reported count,P. aeruginosa
+REI-250,other_bacteria,bacterium,,,108,757,14.3,reported count,B. cepacia
+REI-251,any_pathogen,summary,,,61,158,38.6,reported count,episodes
+REI-251,rhinovirus,virus,,,19,61,31.1,derived from reported %,
+REI-251,parainfluenza,virus,,,12,61,19.6,derived from reported %,
+REI-251,hmpv,virus,,,10,61,16.3,derived from reported %,
+REI-251,rsv,virus,,,11,61,18.0,derived from reported %,
+REI-251,influenza,virus,,,9,61,14.7,derived from reported %,
+REI-251,mixed_infection,summary,,,5,158,3.2,reported count,episodes
+REI-252,hmpv,virus,2019-2023,,1030,20625,5.0,reported count,
+REI-252,hmpv,virus,2024,,367,11155,3.3,reported count,
+REI-252,hmpv,virus,aged 1-2 years 2019-2023,,128,2864,4.5,reported count,
+REI-252,hmpv,virus,aged 1-2 years 2024,,70,1508,4.6,reported count,
+REI-252,hmpv,virus,MIST SARI 2022-2023,,28,3599,0.8,reported count,
+REI-253,rsv,virus,,,,,31.8,percentage only,
+REI-253,other_virus,virus,,,,,30.3,percentage only,RSV A
+REI-253,other_virus,virus,,,,,1.5,percentage only,RSV B
+REI-254,other_virus,virus,,,36,106,34.0,derived from reported %,RSV-A
+REI-255,influenza,virus,,,598,7231,8.3,reported count,
+REI-255,influenza_a,subtype,,,500,598,83.6,reported count,"share of positives typed, typed"
+REI-255,influenza_b,subtype,,,98,598,16.4,reported count,"share of positives typed, typed"
+REI-256,any_pathogen,summary,,,22,80,28.0,approximate: derived from a rounded %,
+REI-256,s_aureus,bacterium,,,10,22,45.0,derived from reported %,
+REI-256,other_bacteria,bacterium,,,5,22,22.7,derived from reported %,Escherichia coli
+REI-256,s_pneumoniae,bacterium,,,3,22,13.6,derived from reported %,
+REI-257,parainfluenza,virus,,,217,12409,1.7,reported count,
+REI-257,other_virus,virus,,,108,217,49.77,derived from reported %,HPIV-3
+REI-257,other_virus,virus,,,41,217,18.9,derived from reported %,HPIV-4
+REI-257,other_virus,virus,,,38,217,17.52,derived from reported %,HPIV-2
+REI-257,other_virus,virus,,,30,217,13.83,derived from reported %,HPIV-1
+REI-258,any_pathogen,summary,,,259,355,73.0,derived from reported %,
+REI-259,any_pathogen,summary,,,125,209,59.8,reported count,viral
+REI-259,rhinovirus,virus,,,44,209,21.05,derived from reported %,
+REI-259,rsv,virus,,,34,209,16.26,derived from reported %,
+REI-259,other_bacteria,bacterium,,,95,209,45.5,reported count,bacterial pathogens
+REI-259,h_influenzae,bacterium,,,23,209,11.0,derived from reported %,
+REI-259,k_pneumoniae,bacterium,,,16,209,7.65,derived from reported %,
+REI-259,mixed_infection,summary,,,18,209,8.61,derived from reported %,"bacterial co-infection, largest of several results given for this cause; others: viral co-infection"
+REI-260,any_pathogen,summary,,,152,210,72.4,reported count,
+REI-261,influenza,virus,,,598,7231,8.3,reported count,
+REI-261,h3n2,subtype,,,379,598,63.4,reported count,"share of positives typed, typed"
+REI-261,h1n1pdm09,subtype,,,121,598,20.2,reported count,"share of positives typed, typed"
+REI-261,influenza_b,subtype,,,98,598,16.4,reported count,"share of positives typed, typed, B/Victoria"
+REI-262,no_pathogen,summary,,,138,162,85.18,derived from reported %,sterile sputum culture
+REI-262,k_pneumoniae,bacterium,,,10,162,6.2,derived from reported %,
+REI-262,s_pneumoniae,bacterium,,,10,162,6.2,derived from reported %,
+REI-263,any_pathogen,summary,,multiplex PCR,205,251,81.7,derived from reported %,"largest of separate test counts (multiplex PCR, culture); combined count not given"
+REI-263,other_bacteria,bacterium,,,74,251,29.5,derived from reported %,Acinetobacter baumannii
+REI-263,k_pneumoniae,bacterium,,,62,251,24.7,derived from reported %,
+REI-263,other_bacteria,bacterium,,,50,251,19.9,derived from reported %,Pseudomonas aeruginosa
+REI-263,rhinovirus,virus,,,38,251,15.1,derived from reported %,rhinovirus/enterovirus
+REI-263,influenza_a,subtype,,,,,13.1,percentage only,share of positives typed
+REI-264,any_pathogen,summary,,,50,117,42.7,derived from reported %,sputum culture
+REI-265,any_pathogen,summary,,,112,160,70.0,reported count,
+REI-265,rsv,virus,,,45,112,40.2,derived from reported %,
+REI-265,rhinovirus,virus,,,29,112,25.9,derived from reported %,
+REI-265,adenovirus,virus,,,22,112,19.6,derived from reported %,
+REI-266,rhinovirus,virus,,,354,2642,13.4,reported count,
+REI-266,other_virus,virus,,,172,354,48.7,approximate: derived from a rounded %,HRV-C
+REI-266,other_virus,virus,,,136,354,38.4,derived from reported %,HRV-A
+REI-266,other_virus,virus,,,27,354,7.6,derived from reported %,HRV-B
+REI-267,any_pathogen,summary,,,33,52,63.5,reported count,
+REI-267,mixed_infection,summary,,,6,52,11.5,reported count,
+REI-267,rhinovirus,virus,,,13,33,39.4,derived from reported %,
+REI-267,rsv,virus,,,11,33,33.3,derived from reported %,
+REI-267,parainfluenza,virus,,,7,33,21.2,derived from reported %,
+REI-267,other_virus,virus,,,4,33,12.1,derived from reported %,enterovirus
+REI-267,influenza,virus,,,2,33,6.1,derived from reported %,
+REI-267,hmpv,virus,,,1,33,3.0,derived from reported %,
+REI-267,coronavirus_other,virus,,,1,33,3.0,derived from reported %,
+REI-268,any_pathogen,summary,,multiplex PCR,213,303,70.3,derived from reported %,"largest of separate test counts (multiplex PCR, culture); combined count not given"
+REI-268,other_bacteria,bacterium,,,61,303,20.08,derived from reported %,Pseudomonas aeruginosa
+REI-268,k_pneumoniae,bacterium,,,52,303,17.15,derived from reported %,
+REI-268,h_influenzae,bacterium,,,49,303,16.31,approximate: derived from a rounded %,
+REI-268,rhinovirus,virus,,,57,303,18.81,derived from reported %,rhinovirus/enterovirus
+REI-268,influenza_a,subtype,,,,,9.24,percentage only,share of positives typed
+REI-269,h3n2,virus,,,122,607,20.1,reported count,positives among all patients tested
+REI-270,influenza_b,virus,,,1025,22670,4.5,reported count,positives among all patients tested
+REI-270,other_virus,virus,,,988,1025,96.4,reported count,"IBV Victoria lineage, typed"
+REI-270,other_virus,virus,,,37,1025,3.6,reported count,"IBV Yamagata lineage, typed"
+REI-270,influenza_b,subtype,ILI,,,,6.5,percentage only,share of positives typed
+REI-270,influenza_b,subtype,hospitalized SARI,,,,1.35,percentage only,share of positives typed
+REI-271,any_pathogen,summary,,,286,476,60.1,reported count,
+REI-271,other_bacteria,bacterium,,,211,476,44.3,reported count,bacterial species
+REI-271,influenza,virus,,,79,476,16.6,reported count,influenza A and influenza B
+REI-272,other_bacteria,bacterium,,BAL culture,55,253,21.7,reported count,"significant bacterial growth, largest of separate test counts (sputum culture, BAL culture); combined count not given"
+REI-273,h3n2,subtype,,,,,30.3,percentage only,share of positives typed
+REI-273,parainfluenza,virus,,,3,132,2.3,derived from reported %,
+REI-273,rhinovirus,virus,,,2,132,1.5,derived from reported %,
+REI-274,any_pathogen,summary,,,1216,7240,16.8,approximate: derived from a rounded %,
+REI-274,influenza,virus,,,637,7240,8.8,derived from reported %,
+REI-274,rhinovirus,virus,,,195,7240,2.7,approximate: derived from a rounded %,
+REI-275,influenza_a,virus,,,950,7099,13.4,reported count,positives among all patients tested
+REI-275,h3n2,subtype,January to March 2023,,333,2900,11.5,reported count,share of positives typed
+REI-276,rhinovirus,virus,,,53,154,34.4,reported count,
+REI-276,other_virus,virus,,,7,154,4.5,reported count (tested = group size),"HRV-C, sequenced"
+REI-276,other_virus,virus,,,5,154,3.2,reported count (tested = group size),"HRV-A, sequenced"
+REI-276,other_virus,virus,,,1,154,0.6,reported count (tested = group size),"HRV-B, sequenced"
+REI-277,any_pathogen,summary,,,63,148,42.6,reported count,
+REI-277,adenovirus,virus,viral isolates,,31,63,49.2,reported count,
+REI-277,other_virus,virus,viral isolates,,32,63,50.8,reported count,non-adenovirus viruses
+REI-278,mycoplasma,bacterium,,,30,81,37.0,reported count,culture and/or serology and/or PCR
+REI-279,mixed_infection,summary,,,2,4948,0.0,reported count,
+REI-280,rsv,virus,,,23,100,23.0,derived from reported %,
+REI-281,hmpv,virus,,,59,4149,1.4,reported count,
+REI-282,any_pathogen,summary,,,200,326,61.3,reported count,
+REI-282,rsv,virus,,,111,326,34.0,reported count,"RSV-B, largest of several results given for this cause; others: RSV-A"
+REI-282,h1n1pdm09,virus,,,12,326,3.7,reported count,positives among all patients tested
+REI-282,h3n2,virus,,,6,326,1.8,reported count,positives among all patients tested
+REI-282,influenza_b,virus,,,21,326,6.4,reported count,"positives among all patients tested, Victoria lineage"
+REI-283,hmpv,virus,,,112,3597,3.1,reported count,
+REI-284,influenza_a,virus,,,645,2860,22.6,reported count,positives among all patients tested
+REI-284,influenza_b,virus,,,96,2860,3.4,reported count,positives among all patients tested
+REI-284,rsv,virus,,,86,2860,3.0,reported count,
+REI-284,sars_cov_2,virus,,,199,2860,7.0,reported count,
+REI-284,no_pathogen,summary,,,1852,2860,64.8,reported count,
+REI-284,mixed_infection,summary,,,18,2860,0.6,reported count,
+REI-285,any_pathogen,summary,,FilmArray Pneumonia Plus,92,103,89.3,reported count,"largest of separate test counts (FilmArray Pneumonia Plus, culture); combined count not given"
+REI-286,any_pathogen,summary,,,101,130,77.7,reported count,
+REI-286,s_pneumoniae,bacterium,,,40,130,30.8,reported count,
+REI-286,k_pneumoniae,bacterium,,,27,130,20.8,reported count,
+REI-286,other_bacteria,bacterium,,,24,130,18.5,reported count,Escherichia coli
+REI-286,s_aureus,bacterium,,,8,130,6.2,reported count,
+REI-286,other_bacteria,bacterium,,,2,130,1.5,reported count,Pseudomonas aeruginosa
+REI-287,rsv,virus,,,7,283,2.5,reported count,"RSV-B, molecular cohort 2"
+REI-288,sars_cov_2,virus,,,9,24,37.5,reported count,"rapid antigen tests, among 26 episodes tested"
+REI-289,other_bacteria,bacterium,,,87,1340,6.5,reported count,"Burkholderia pseudomallei, culture-confirmed melioidosis CAP"
+REI-290,rsv,virus,,,67,239,28.0,reported count,RSV-B
+REI-291,other_bacteria,bacterium,,,,,15.7,percentage only,Enterobacter cloacae complex
+REI-292,any_pathogen,summary,,multiplex PCR,81,117,69.2,derived from reported %,
+REI-292,other_cause,other,,,40,117,34.2,reported count,"positive blood cultures, predominantly methicillin-sensitive Staphylococcus aureus"
+REI-293,any_pathogen,summary,,,24,70,34.3,reported count,
+REI-293,coronavirus_other,virus,,,15,70,21.0,approximate: derived from a rounded %,
+REI-293,rhinovirus,virus,,,12,70,17.0,derived from reported %,
+REI-293,parainfluenza,virus,,,9,70,13.0,derived from reported %,
+REI-293,influenza_a,subtype,,,,,13.0,percentage only,share of positives typed
+REI-293,adenovirus,virus,,,9,70,13.0,derived from reported %,
+REI-293,mixed_infection,summary,,,3,24,13.0,derived from reported %,
+REI-293,no_pathogen,summary,,,46,70,66.0,derived from reported %,
+REI-294,any_pathogen,summary,children who received antibiotics,,,,35.0,percentage only,
+REI-295,any_pathogen,summary,,,,,62.2,percentage only,
+REI-295,mixed_infection,summary,,,62,117,53.0,derived from reported %,
+REI-296,any_pathogen,summary,,,22,110,20.0,reported count,
+REI-296,rsv,virus,,,6,22,27.3,reported count,typed
+REI-296,influenza_b,subtype,,,9,22,40.9,reported count,"share of positives typed, typed"
+REI-296,h3n2,subtype,,,4,22,18.2,reported count,"share of positives typed, typed"
+REI-296,h1n1pdm09,subtype,,,3,22,13.6,reported count,"share of positives typed, typed"
+REI-297,hmpv,virus,,,14,1210,1.2,reported count,
+REI-298,any_pathogen,summary,,,264,476,55.5,reported count,
+REI-298,rsv,virus,,,117,264,44.3,derived from reported %,
+REI-298,rhinovirus,virus,,,77,264,29.2,derived from reported %,
+REI-298,mixed_infection,summary,,,50,264,18.9,derived from reported %,

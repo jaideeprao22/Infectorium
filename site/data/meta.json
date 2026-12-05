@@ -10,7 +10,12 @@
     "fever": 189,
     "diarrhoea": 364,
     "hepatitis": 165,
-    "vector": 493
+    "vector": 493,
+    "encephalitis": 269,
+    "zoonotic": 301,
+    "vaccinepreventable": 69,
+    "respiratory": 298,
+    "entericfever": 94
    }
   }
  }
