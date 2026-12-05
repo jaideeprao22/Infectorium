@@ -76,3 +76,10 @@ body.globeOn footer{color:#8b97ab;max-width:none}body.globeOn footer a{color:#7d
 #gWatch a{display:flex;justify-content:space-between;gap:6px;padding:4px 0;border-bottom:1px solid #1e293b;color:#e5e9f0;text-decoration:none;font-size:12px;cursor:pointer}#gWatch a span{color:#fca5a5;white-space:nowrap}
 .gBrief li{margin:2px 0}.gBrief b{color:#f2c14e}
 @media(max-width:760px){#gTicker{top:96px;max-width:90vw}}
+
+.gAsk,.gTrip{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:6px}.gAsk input,.gTrip input{flex:1 1 150px;background:#111a2c;color:#e5e9f0;border:1px solid #334155;border-radius:8px;padding:7px;font-size:13px}
+.gAsk button,.gTrip button,.gBtns button{background:#f2c14e;color:#111;border:0;border-radius:8px;padding:7px 10px;font-weight:700;cursor:pointer}
+.gTrip select{background:#111a2c;color:#e5e9f0;border:1px solid #334155;border-radius:8px;padding:6px}
+.gBtns{display:flex;flex-wrap:wrap;gap:6px}.gBtns button{background:#1e293b;color:#e5e9f0;border:1px solid #334155;font-weight:600;font-size:12px}
+#gFcList a{display:flex;justify-content:space-between;gap:6px;padding:4px 0;border-bottom:1px solid #1e293b;color:#e5e9f0;text-decoration:none;font-size:12px;cursor:pointer}#gFcList a span{color:#fdba74}
+#gCaption{position:absolute;left:50%;bottom:96px;transform:translateX(-50%);max-width:min(720px,86vw);background:#0b1220e8;border:1px solid #f2c14e;border-radius:12px;padding:10px 14px;color:#e5e9f0;font-size:15px;z-index:4;text-align:center}

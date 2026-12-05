@@ -8,7 +8,7 @@
   const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
   const FEVER = ['Fever, cause unspecified'];
   const SYN_OF = { 'Diarrhoeal and foodborne': 'diarrhoea', 'Viral hepatitis': 'hepatitis', 'Vector-borne': 'vector', 'Encephalitis and meningitis': 'encephalitis', 'Zoonotic': 'zoonotic', 'Vaccine-preventable and rash': 'vaccinepreventable', 'Respiratory': 'respiratory', 'Enteric fever': 'entericfever' };
-  const SYN_TEXT = { fever: 'fever', diarrhoea: 'diarrhoea', hepatitis: 'acute hepatitis', vector: 'suspected dengue, chikungunya, Zika or malaria', encephalitis: 'encephalitis or meningitis', zoonotic: 'suspected zoonotic infection', vaccinepreventable: 'suspected measles, rubella, mumps, chickenpox, diphtheria or pertussis', respiratory: 'respiratory infection', entericfever: 'suspected enteric fever' };
+  const SYN_TEXT = { sepsis: 'suspected sepsis or bloodstream infection', urinary: 'suspected urinary tract infection', fever: 'fever', diarrhoea: 'diarrhoea', hepatitis: 'acute hepatitis', vector: 'suspected dengue, chikungunya, Zika or malaria', encephalitis: 'encephalitis or meningitis', zoonotic: 'suspected zoonotic infection', vaccinepreventable: 'suspected measles, rubella, mumps, chickenpox, diphtheria or pertussis', respiratory: 'respiratory infection', entericfever: 'suspected enteric fever' };
   const $ = id => document.getElementById(id);
   const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   let C, viewer, OB, pts, whoPts, mark = null, started = false;
@@ -116,8 +116,10 @@
       <h4>In ${MONTHS[mon]}, in past years</h4><p>${thisMonth.length ? topDiseases(thisMonth, 5) : 'No outbreak on record for this month.'}</p>
       <h4>Since 2009</h4><p><b>${near.length}</b> outbreaks.${near.length ? ' Most often: ' + topDiseases(near, 4) + '.' : ''}</p>${near.length ? '<p class="gSmall">Outbreaks by month</p>' + seasonBars(near) : ''}
       ${brief(synsFor(thisMonth.length ? thisMonth : near), (near[0] && OB.states[near[0][0]]) || '')}
+      ${brief(['sepsis', 'urinary'], (near[0] && OB.states[near[0][0]]) || '')}
+      <div id="gHosp"><p class="gSmall">Finding hospitals nearby…</p></div>
       <p id="gWx" class="gSmall"></p><p class="gSmall">Counts cover outbreaks whose district could be placed on the map.</p>`);
-    weather(lat, lon, 'gWx');
+    weather(lat, lon, 'gWx'); hospitals(lat, lon, 'gHosp');
     if (mark) viewer.entities.remove(mark);
     mark = viewer.entities.add({ position: C.Cartesian3.fromDegrees(lon, lat, 2500), point: { pixelSize: 12, color: C.Color.fromCssColorString('#f2c14e'), outlineColor: C.Color.WHITE, outlineWidth: 2 },
       label: { text: name, font: '700 14px sans-serif', fillColor: C.Color.WHITE, outlineColor: C.Color.BLACK, outlineWidth: 4, style: C.LabelStyle.FILL_AND_OUTLINE, pixelOffset: new C.Cartesian2(0, -20) },
@@ -319,6 +321,154 @@
       <p class="gSmall">The pin sits where GDACS places the event. Outbreak counts come from IDSP reports with a start date in that window.</p>`);
   }
 
+  // ---------- outbreak forecast (tools/build_forecast.py) ----------
+  let fc = null, fcEnt = null, ani = null, aniList = [], hosp = null, storyOn = false;
+  async function setForecast(on) {
+    if (fcEnt) { viewer.entities.remove(fcEnt); fcEnt = null; }
+    $('gFcList').innerHTML = ''; render();
+    if (!on) return;
+    try { if (!fc) fc = await fetch('data/forecast_IND.json').then(r => r.json()); } catch (e) { $('gFcList').innerHTML = '<p class="gSmall">The forecast file could not be read.</p>'; return; }
+    fcEnt = viewer.entities.add(new C.Entity());
+    const top = fc.rows.slice(0, 60);
+    top.forEach((o, k) => {
+      const col = C.Color.fromHsl(Math.max(0, 0.14 - 0.14 * o.p), 1, 0.5, 0.85), h = 40000 + 420000 * o.p;
+      viewer.entities.add({ parent: fcEnt, position: C.Cartesian3.fromDegrees(o.lon, o.lat, h / 2), cylinder: { length: h, topRadius: 9000, bottomRadius: 9000, material: col },
+        label: k < 15 ? { text: `${Math.round(o.p * 100)}% ${o.n}`, font: '700 12px sans-serif', fillColor: C.Color.WHITE, outlineColor: C.Color.BLACK, outlineWidth: 3, style: C.LabelStyle.FILL_AND_OUTLINE, pixelOffset: new C.Cartesian2(0, -10), eyeOffset: new C.Cartesian3(0, 0, -h / 2), distanceDisplayCondition: new C.DistanceDisplayCondition(0, 7e6), disableDepthTestDistance: Number.POSITIVE_INFINITY } : undefined,
+        properties: { t: 'fc', k } });
+    });
+    const pct = x => Math.round(x * 100) + '%';
+    $('gFcList').innerHTML = `<h4>Chance of an outbreak report, ${esc(fc.from)} to ${esc(fc.to)}</h4>` + fc.rows.slice(0, 20).map((o, k) => `<a data-k="${k}"><b>${k + 1}. ${esc(o.n)}</b><span>${pct(o.p)}</span></a>`).join('') +
+      `<p class="gSmall">Logistic model on 17 years of IDSP reports: this district's past seasons, its recent reports and its state's, allowing for the ${fc.lag_weeks}-week reporting delay (latest report ${esc(fc.last_report_week)}). Tested on 2022 onward: AUC ${fc.auc_model}, against ${fc.auc_season_only} for past seasons alone. Refreshed by the weekly update.</p>`;
+    $('gFcList').onclick = e => { const a = e.target.closest('a[data-k]'); if (a) fcCard(+a.dataset.k); };
+    render();
+  }
+  function fcCard(k) {
+    const o = fc.rows[k];
+    card(`<span class="gTag" style="background:#fb923c;color:#111">Forecast · next 4 weeks</span><h3>${esc(o.n)}, ${esc(o.s)}</h3>
+      <p><b>${Math.round(o.p * 100)}%</b> chance that IDSP reports at least one outbreak here between ${esc(fc.from)} and ${esc(fc.to)}.</p>
+      ${o.d.length ? `<p>Reported here most often at this time of year: ${o.d.map(esc).join(', ')}.</p>` : ''}
+      <p class="gSmall">Model AUC ${fc.auc_model} on 2022 onward. Of districts given 40–50%, about ${Math.round(((fc.calibration.find(c => c[0] === 0.4) || [0, 0, 0, 0.47])[3]) * 100)}% had a reported outbreak.</p>`);
+    viewer.camera.flyTo({ destination: C.Cartesian3.fromDegrees(o.lon, o.lat - 3.2, 650000), orientation: { heading: 0, pitch: C.Math.toRadians(-55), roll: 0 }, duration: 1.6 });
+  }
+
+  // ---------- animal and bird outbreaks: WOAH WAHIS, read live ----------
+  const NEAR = /India|Bangladesh|Nepal|Pakistan|Sri Lanka|Bhutan|Myanmar|China|Maldives|Afghanistan/;
+  async function loadAnimal() {
+    try {
+      const body = JSON.stringify({ eventIds: [], reportIds: [], countries: [], firstDiseases: [], secondDiseases: [], typeStatuses: [], reasons: [], eventStatuses: [], reportTypes: [], reportStatuses: [], eventStartDate: null, submissionDate: null, animalTypes: [], sortColumn: 'submissionDate', sortOrder: 'desc', pageNumber: 0, pageSize: 500 });
+      const j = await fetch('https://wahis.woah.org/api/v1/pi/event/filtered-list?language=en', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body }).then(r => r.json());
+      const cutoff = new Date(Date.now() - 365 * 864e5).toISOString().slice(0, 10), seen = {};
+      aniList = (j.list || []).filter(x => NEAR.test(x.country) && String(x.eventStartDate || '').slice(0, 10) >= cutoff && !seen[x.eventId] && (seen[x.eventId] = 1))
+        .map(x => ({ country: x.country, disease: String(x.disease || '').replace(/\s*\(Inf\. with\)\s*/g, ' ').replace(/\s+/g, ' ').trim(), sub: x.subType && !/not sampled/i.test(x.subType) ? x.subType : '', start: String(x.eventStartDate || '').slice(0, 10), status: x.eventStatus || '', url: `https://wahis.woah.org/#/in-event/${x.eventId}/dashboard` }));
+      if (!countries) countries = await fetch('data/countries.json').then(r => r.json());
+      ani = viewer.entities.add(new C.Entity()); ani.show = $('gAni').checked;
+      const by = {};
+      aniList.forEach(a => { const c = countries[a.country.toLowerCase()]; if (!c) return; (by[a.country] = by[a.country] || { c, list: [] }).list.push(a); });
+      Object.entries(by).forEach(([name, o], k) => viewer.entities.add({ parent: ani, position: C.Cartesian3.fromDegrees(o.c[1] + 1.2, o.c[0] - 1.2, 3000),
+        point: { pixelSize: 13, color: C.Color.fromCssColorString('#a3e635'), outlineColor: C.Color.WHITE, outlineWidth: 2, disableDepthTestDistance: Number.POSITIVE_INFINITY },
+        label: { text: `Animal: ${o.list.length} in ${name}`, font: '600 12px sans-serif', fillColor: C.Color.fromCssColorString('#d9f99d'), outlineColor: C.Color.BLACK, outlineWidth: 3, style: C.LabelStyle.FILL_AND_OUTLINE, pixelOffset: new C.Cartesian2(0, -18), distanceDisplayCondition: new C.DistanceDisplayCondition(0, 1.4e7), disableDepthTestDistance: Number.POSITIVE_INFINITY },
+        properties: { t: 'ani', key: name } }));
+      viewer.__ani = by; render();
+    } catch (e) { /* WAHIS unavailable */ }
+  }
+  function aniCard(name) {
+    const o = viewer.__ani[name];
+    card(`<span class="gTag" style="background:#a3e635;color:#111">Animal and bird outbreaks</span><h3>${esc(name)}</h3><p class="gSub">Events reported to WOAH that started in the last year</p>` +
+      o.list.map(a => `<p><b>${esc(a.disease)}</b>${a.sub ? ' · ' + esc(a.sub) : ''}<br>Started ${esc(a.start)} · ${esc(a.status)} · <a href="${esc(a.url)}" target="_blank" rel="noopener">WAHIS event</a></p>`).join('') +
+      '<p class="gSrc">World Organisation for Animal Health, WAHIS. The pin sits near the country centre.</p>');
+  }
+
+  // ---------- hospitals near a place: OpenStreetMap through Overpass ----------
+  const OVP = ['https://overpass-api.de/api/interpreter', 'https://overpass.private.coffee/api/interpreter', 'https://overpass.kumi.systems/api/interpreter'];
+  async function hospitals(lat, lon, slot) {
+    const q = `[out:json][timeout:20];nwr[amenity=hospital](around:25000,${lat.toFixed(4)},${lon.toFixed(4)});out center 60;`;
+    let j = null;
+    for (const u of OVP) { try { const r = await fetch(u, { method: 'POST', body: 'data=' + encodeURIComponent(q) }); if (r.ok) { j = await r.json(); break; } } catch (e) { /* next mirror */ } }
+    const el = $(slot); if (!el) return;
+    if (!j) { el.innerHTML = '<p class="gSmall">The hospital map could not be read just now.</p>'; return; }
+    const list = (j.elements || []).map(e => { const la = e.lat || (e.center && e.center.lat), lo = e.lon || (e.center && e.center.lon); return { name: (e.tags && (e.tags.name || e.tags['name:en'])) || 'Hospital', la, lo, km: km(lat, lon, la, lo) }; })
+      .filter(h => h.la).sort((a, b) => a.km - b.km).slice(0, 6);
+    if (hosp) viewer.entities.remove(hosp);
+    hosp = viewer.entities.add(new C.Entity());
+    list.forEach(h => viewer.entities.add({ parent: hosp, position: C.Cartesian3.fromDegrees(h.lo, h.la, 300), point: { pixelSize: 9, color: C.Color.fromCssColorString('#60a5fa'), outlineColor: C.Color.WHITE, outlineWidth: 2, disableDepthTestDistance: Number.POSITIVE_INFINITY },
+      label: { text: '+ ' + h.name.slice(0, 30), font: '600 11px sans-serif', fillColor: C.Color.fromCssColorString('#bfdbfe'), outlineColor: C.Color.BLACK, outlineWidth: 3, style: C.LabelStyle.FILL_AND_OUTLINE, pixelOffset: new C.Cartesian2(0, -14), distanceDisplayCondition: new C.DistanceDisplayCondition(0, 4e5), disableDepthTestDistance: Number.POSITIVE_INFINITY } }));
+    el.innerHTML = list.length ? `<h4>Nearest hospitals</h4>${list.map(h => `<p>${esc(h.name)} <span class="gSrc">${h.km.toFixed(1)} km</span></p>`).join('')}<p class="gSrc">OpenStreetMap contributors (ODbL). Call before going: listings can be out of date.</p>` : '<p class="gSmall">No hospital is mapped within 25 km in OpenStreetMap.</p>';
+    render();
+  }
+
+  // ---------- ask the atlas ----------
+  const SEASONS = { monsoon: [6, 9], rainy: [6, 9], 'post-monsoon': [10, 11], winter: [12, 2], summer: [3, 5] };
+  const MON = ['january', 'february', 'march', 'april', 'may', 'june', 'july', 'august', 'september', 'october', 'november', 'december'];
+  function ask(q) {
+    const t = ' ' + q.toLowerCase().replace(/[^a-z0-9 -]/g, ' ') + ' ', out = [];
+    const dis = OB.diseases.map((d, i) => [d.toLowerCase(), i]).filter(([d]) => d.length > 3).sort((a, b) => b[0].length - a[0].length).find(([d]) => t.includes(' ' + d.split(/[ ,]/)[0] + ' ') || t.includes(d));
+    const grp = dis ? null : OB.groups.map((g, i) => [g.toLowerCase(), i]).find(([g]) => t.includes(g.split(/[ ,]/)[0]));
+    const state = OB.states.find(s => t.includes(' ' + s.toLowerCase() + ' '));
+    const places = [...new Set(OB.rows.filter(r => r[14]).map(r => r[1]))];
+    const place = !state ? places.find(p => p.length > 3 && t.includes(' ' + p.toLowerCase() + ' ')) : null;
+    const yr = (t.match(/ (20[0-2][0-9]) /) || [])[1];
+    let mon = null; Object.entries(SEASONS).forEach(([k, v]) => { if (t.includes(k)) mon = v; }); MON.forEach((m, i) => { if (t.includes(m.slice(0, 3))) mon = mon || [i + 1, i + 1]; });
+    st.group = grp ? String(grp[1]) : ''; st.disease = dis ? String(dis[1]) : '';
+    if (dis) st.group = String(OB.rows.find(r => r[2] === dis[1])[3]);
+    $('gGroup').value = st.group; $('gGroup').dispatchEvent(new Event('change')); if (dis) { $('gDisease').value = st.disease; st.disease = String(dis[1]); }
+    refilter();
+    if (yr || mon) {
+      const y = +(yr || Math.floor(weeks[weeks.length - 1] / 100)), endM = mon ? mon[1] : 12, endY = mon && mon[0] > mon[1] ? y + 1 : y, endW = Math.min(52, Math.round(endM * 4.35));
+      let k = weeks.findIndex(w => w >= endY * 100 + endW); if (k < 0) k = weeks.length - 1;
+      cur = k; win = mon ? Math.max(5, Math.round(((mon[1] - mon[0] + 12) % 12 + 1) * 4.35)) : 52; $('gWin').value = String(win === 52 ? 52 : 12); $('gSlider').value = cur;
+    }
+    redraw();
+    if (state && OB.centre[state]) { const c = OB.centre[state]; viewer.camera.flyTo({ destination: C.Cartesian3.fromDegrees(c[1], c[0] - 4, 1100000), orientation: { heading: 0, pitch: C.Math.toRadians(-58), roll: 0 }, duration: 1.8 }); }
+    else if (place) { const r = OB.rows.find(x => x[14] && x[1] === place); placeCard(`${place}, ${OB.states[r[0]] || ''}`, r[12], r[13]); }
+    let n = 0, cases = 0; for (let i = 0; i < OB.rows.length; i++) { const r = OB.rows[i]; if (pass[i] && inWin(i) && (!state || OB.states[r[0]] === state)) { n++; cases += r[4] || 0; } }
+    out.push(dis ? OB.diseases[dis[1]] : grp ? OB.groups[grp[1]] : 'All diseases'); if (state) out.push(state); if (place) out.push(place); if (yr || mon) out.push(weekLabel(cur));
+    $('gAskOut').innerHTML = `${esc(out.join(' · '))}: <b>${n.toLocaleString()}</b> outbreaks, <b>${cases.toLocaleString()}</b> cases in view.`;
+  }
+
+  // ---------- stories: guided tours of past outbreaks, built from the table ----------
+  const STORIES = [['Nipah, Kerala', 'Nipah virus disease', 'Kerala'], ['Japanese encephalitis, Assam', 'Japanese encephalitis', 'Assam'], ['Zika, Maharashtra', 'Zika', 'Maharashtra'],
+    ['Kyasanur forest disease, Karnataka', 'Kyasanur forest disease', 'Karnataka'], ['Cholera, Karnataka', 'Cholera', 'Karnataka'], ['Scrub typhus, India', 'Scrub typhus', '']];
+  async function story(n) {
+    if (storyOn) return; storyOn = true; play(false);
+    const [title, dName, state] = STORIES[n], d = OB.diseases.indexOf(dName);
+    const rows = OB.rows.map((r, i) => [r, i]).filter(([r]) => r[2] === d && (!state || OB.states[r[0]] === state));
+    if (!rows.length) { storyOn = false; return; }
+    const byYear = {}; rows.forEach(([r]) => { byYear[r[7]] = byYear[r[7]] || { n: 0, c: 0, dd: 0, dist: {} }; const o = byYear[r[7]]; o.n++; o.c += r[4] || 0; o.dd += r[5] || 0; o.dist[r[1]] = (o.dist[r[1]] || 0) + 1; });
+    const yrs = Object.keys(byYear).map(Number).sort(), peak = yrs.reduce((a, b) => (byYear[b].n > byYear[a].n ? b : a), yrs[0]);
+    st.group = String(rows[0][0][3]); $('gGroup').value = st.group; $('gGroup').dispatchEvent(new Event('change')); $('gDisease').value = String(d); st.disease = String(d); refilter();
+    const cap = $('gCaption'), say = (h, ms) => new Promise(ok => { cap.innerHTML = h; cap.hidden = false; setTimeout(ok, ms); });
+    const tot = rows.reduce((a, [r]) => [a[0] + (r[4] || 0), a[1] + (r[5] || 0)], [0, 0]);
+    const c = state && OB.centre[state] ? OB.centre[state] : [21, 80];
+    viewer.camera.flyTo({ destination: C.Cartesian3.fromDegrees(c[1], c[0] - (state ? 4 : 12), state ? 1200000 : 4200000), orientation: { heading: 0, pitch: C.Math.toRadians(-55), roll: 0 }, duration: 2.5 });
+    cur = weeks.length - 1; win = 0; $('gWin').value = '0'; redraw();
+    await say(`<b>${esc(title)}</b><br>${rows.length} outbreaks reported to IDSP since ${yrs[0]}: ${tot[0].toLocaleString()} cases, ${tot[1].toLocaleString()} deaths.`, 4500);
+    win = 52; $('gWin').value = '52';
+    for (const y of yrs) {
+      const k = weeks.findIndex(w => Math.floor(w / 100) > y); cur = k < 0 ? weeks.length - 1 : k - 1; $('gSlider').value = cur; redraw();
+      const o = byYear[y], top = Object.entries(o.dist).sort((a, b) => b[1] - a[1]).slice(0, 3).map(e => e[0]).join(', ');
+      pulse(cur);
+      await say(`<b>${y}</b> · ${o.n} outbreak${o.n > 1 ? 's' : ''}, ${o.c.toLocaleString()} cases${o.dd ? ', ' + o.dd + ' deaths' : ''}${y === peak ? ' · <b>the peak year</b>' : ''}<br><span class="gSrc">${esc(top)}</span>`, y === peak ? 3800 : 2200);
+    }
+    await say(`<b>${esc(title)}</b> · tap any dot for its government report.`, 3500);
+    cap.hidden = true; storyOn = false;
+  }
+
+  // ---------- trip check ----------
+  function trip() {
+    const want = $('gTripS').value.split(',').map(x => x.trim().toLowerCase()).filter(Boolean), m = $('gTripM').value;
+    const states = OB.states.filter(s => want.some(w => s.toLowerCase().startsWith(w)));
+    if (!states.length || m === '') return card('<h3>Trip check</h3><p>Type one or more states from the list and pick the month of travel.</p>');
+    const mo = +m, near = [mo, (mo + 1) % 12];
+    const rows = OB.rows.filter(r => states.includes(OB.states[r[0]]) && near.includes(rowMonth(r))), yrs = new Set(rows.map(r => r[7])).size || 1;
+    const t = {}; rows.forEach(r => { const k = OB.diseases[r[2]]; t[k] = (t[k] || 0) + 1; });
+    const top = Object.entries(t).sort((a, b) => b[1] - a[1]).slice(0, 8);
+    card(`<span class="gTag" style="background:#f2c14e;color:#111">Trip check</span><h3>${esc(states.join(', '))}</h3><p class="gSub">${MONTHS[mo]}–${MONTHS[(mo + 1) % 12]}, in past years</p>
+      ${top.length ? '<ol class="gBrief">' + top.map(([k, n]) => `<li>${esc(k)}: <b>${n}</b> outbreaks <span class="gSrc">about ${(n / yrs).toFixed(1)} a year</span></li>`).join('') + '</ol>' : '<p>No outbreak on record for these months.</p>'}
+      ${brief(synsFor(rows), states.length === 1 ? states[0] : '')}
+      <p>Vaccines and medicines for travel: <a href="https://wwwnc.cdc.gov/travel/destinations/traveler/none/india" target="_blank" rel="noopener">CDC travel page for India</a>; see a travel clinic 4–6 weeks before going.</p>
+      <p class="gSmall">Counts are IDSP outbreak reports from 2009 onward in the chosen states, in the travel month and the month after.</p>`);
+  }
+
   // ---------- start ----------
   async function start(data) {
     if (started) return; started = true; OB = data;
@@ -354,6 +504,11 @@
     $('gMode').onchange = e => setMode(e.target.value);
     $('gSpread').onchange = e => { st.spread = e.target.checked; };
     $('gRisk').onchange = e => setWatch(e.target.checked);
+    $('gFc').onchange = e => setForecast(e.target.checked);
+    $('gAni').onchange = e => { if (ani) { ani.show = e.target.checked; render(); } };
+    $('gAskGo').onclick = () => ask($('gAskIn').value); $('gAskIn').onkeydown = e => { if (e.key === 'Enter') ask($('gAskIn').value); };
+    $('gStories').innerHTML = STORIES.map((x, k) => `<button type="button" data-k="${k}">${esc(x[0])}</button>`).join(''); $('gStories').onclick = e => { const b = e.target.closest('button[data-k]'); if (b) story(+b.dataset.k); };
+    $('gStatesL').innerHTML = OB.states.map(s => `<option value="${esc(s)}">`).join(''); $('gTripM').innerHTML += MONTHS.map((m, i) => `<option value="${i}">${m}</option>`).join(''); $('gTripGo').onclick = trip;
     $('gDis').onchange = e => { if (dis) { dis.show = e.target.checked; render(); } };
     $('gPanelBtn').onclick = () => $('gPanel').classList.toggle('shut');
     if (window.innerWidth < 760) $('gPanel').classList.add('shut');
@@ -369,12 +524,12 @@
     $('gNear').onclick = () => { if (!navigator.geolocation) return card('<h3>Location is unavailable on this device</h3>'); navigator.geolocation.getCurrentPosition(p => placeCard('Around you', p.coords.latitude, p.coords.longitude), () => card('<h3>Location was not shared</h3><p>Type a district in the box instead.</p>')); };
     // tap a pin
     const h = new C.ScreenSpaceEventHandler(viewer.scene.canvas);
-    h.setInputAction(ev => { const p = viewer.scene.pick(ev.position); if (!p) { $('gCard').hidden = true; return; } if (p.id && p.id.t === 'ob') obCard(p.id.i); else if (p.id && p.id.properties && p.id.properties.t && p.id.properties.t.getValue() === 'dis') disCard(p.id.properties.k.getValue()); else if (p.id && p.id.properties && p.id.properties.t && p.id.properties.t.getValue() === 'who') whoCard(p.id.properties.key.getValue()); }, C.ScreenSpaceEventType.LEFT_CLICK);
+    h.setInputAction(ev => { const p = viewer.scene.pick(ev.position); if (!p) { $('gCard').hidden = true; return; } if (p.id && p.id.t === 'ob') obCard(p.id.i); else if (p.id && p.id.properties && p.id.properties.t && p.id.properties.t.getValue() === 'dis') disCard(p.id.properties.k.getValue()); else if (p.id && p.id.properties && p.id.properties.t && p.id.properties.t.getValue() === 'fc') fcCard(p.id.properties.k.getValue()); else if (p.id && p.id.properties && p.id.properties.t && p.id.properties.t.getValue() === 'ani') aniCard(p.id.properties.key.getValue()); else if (p.id && p.id.properties && p.id.properties.t && p.id.properties.t.getValue() === 'who') whoCard(p.id.properties.key.getValue()); }, C.ScreenSpaceEventType.LEFT_CLICK);
     $('gCard').addEventListener('click', e => { const a = e.target.closest('.gCause'); if (a && window.AtlasCauses) window.AtlasCauses(a.dataset.syn, a.dataset.state); });
     refilter();
     viewer.camera.setView({ destination: C.Cartesian3.fromDegrees(80, 20, 2.2e7) });
     viewer.camera.flyTo({ destination: C.Cartesian3.fromDegrees(80.5, 3.5, 3600000), orientation: { heading: 0, pitch: C.Math.toRadians(-62), roll: 0 }, duration: 3 });
-    loadDisasters().then(loadWho);
+    loadDisasters().then(loadWho); loadAnimal();
   }
   window.AtlasGlobe = { start, resize: () => { if (viewer) { viewer.resize(); render(); } } };
 })();
