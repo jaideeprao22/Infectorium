@@ -148,6 +148,7 @@
 
   async function init() {
     [OB, EV, META] = await Promise.all(['data/outbreaks_IND.json', 'data/evidence_IND.json', 'data/meta.json'].map(u => fetch(u).then(r => r.json())));
+    window.__EV = EV; window.__LABEL = LABEL;
     $('c-syn').addEventListener('change', renderCauses);
     $('c-state').addEventListener('change', renderCauses);
     fillGroups(); applyText();
