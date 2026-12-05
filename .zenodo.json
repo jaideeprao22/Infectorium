@@ -1,14 +1,14 @@
 {
  "title": "Infectorium: an all-disease infection atlas of outbreaks and their causes",
  "upload_type": "software",
- "version": "1.0.0",
+ "version": "1.1.0",
  "creators": [
   {
    "name": "Rao M., Jaideep",
    "orcid": "0009-0003-7421-8280"
   }
  ],
- "description": "<p><strong>Infectorium</strong> is India's First All-Disease Infection Atlas with an MIT License. First released on 5 December 2026.</p><p>It holds every outbreak reported in the weekly outbreak reports of India's Integrated Disease Surveillance Programme (IDSP) from 2009 onward, one row per outbreak (28,109 outbreaks in this version), placed at district level on a 3D globe with a week-by-week time-lapse, together with tables of what published Indian studies found when patients with fever or acute diarrhoea were tested for pathogens. The archive contains the data tables, the code that reads the government reports, the website and the methods document.</p><p>Live globe: https://infectorium.vercel.app</p>",
+ "description": "<p><strong>Infectorium</strong> is India's First All-Disease Infection Atlas with an MIT License. First released on 5 December 2026.</p><p>It holds every outbreak reported in the weekly outbreak reports of India's Integrated Disease Surveillance Programme (IDSP) from 2009 onward, one row per outbreak (28,109 outbreaks in this version), placed at district level on a 3D globe with a week-by-week time-lapse, together with tables of what 5,198 published Indian study cohorts found when patients were tested, across 15 disease groups: fever, acute diarrhoea, acute hepatitis, vector-borne fevers, encephalitis and meningitis, zoonotic infections, vaccine-preventable and rash illnesses, respiratory infections, enteric fever, tuberculosis, sepsis and bloodstream infection, urinary tract infection, sexually transmitted infections, parasitic and fungal infections. The archive contains the data tables, the code that reads the government reports, the website and the methods document.</p><p>Live globe: https://infectorium.vercel.app</p>",
  "license": "MIT",
  "access_right": "open",
  "keywords": [
