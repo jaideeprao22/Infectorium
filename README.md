@@ -17,7 +17,7 @@ A 3D globe in the browser: every outbreak India's surveillance programme has rep
 Infectorium puts two kinds of evidence in one place, both coded by place and time:
 
 1. **Outbreaks** – every outbreak a country's surveillance system publishes, one row per outbreak.
-2. **Causes** – what published studies found when patients with a syndrome (fever, acute diarrhoea, …) were tested for pathogens.
+2. **Causes** – what published studies found when patients with a syndrome (fever, acute diarrhoea, acute hepatitis, suspected dengue, chikungunya, Zika or malaria) were tested for pathogens.
 
 Together they answer two questions for a district and a month: *what has broken out here before, and what was found when patients like these were tested?*
 
@@ -30,6 +30,8 @@ Together they answer two questions for a district and a month: *what has broken 
 | `district_points_v0.1.csv` | district name as written, with where it is drawn on the globe and how it was placed | 2,493 |
 | `fever_studies_v0.2.csv`, `fever_results_v0.2.csv` | fever study cohort / pathogen result | 189 cohorts |
 | `diarrhoea_studies_v0.1.csv`, `diarrhoea_results_v0.1.csv` | acute diarrhoea study cohort / pathogen result | 364 cohorts, 645 results |
+| `hepatitis_studies_v0.1.csv`, `hepatitis_results_v0.1.csv` | acute hepatitis study cohort / cause result | 165 cohorts, 377 results |
+| `vectorborne_studies_v0.1.csv`, `vectorborne_results_v0.1.csv` | vector-borne fever study cohort / cause result (dengue serotypes and malaria species as shares of positives typed) | 493 cohorts, 1,096 results |
 | `*_screening_log_*.csv` | PubMed record screened, with the decision | |
 
 Checks: in the 422 weekly reports that state their own outbreak count, the parsed count matches exactly in 90% and is within 2 in 99%. Methods, checks and limits: `docs/Infectorium India v0.1 Methods and Data Dictionary.docx`.
@@ -40,7 +42,7 @@ Checks: in the 422 weekly reports that state their own outbreak count, the parse
 
 ## Website
 
-`site/` is a static site (Leaflet map). `tools/build_site_data.py` turns the CSVs into the JSON the site reads. Deploy on Vercel with the root directory set to `site`.
+`site/` is a static site (3D globe). `tools/build_site_data.py` turns the CSVs into the JSON the site reads. Deploy on Vercel with the root directory set to `site`.
 
 ## Layout
 

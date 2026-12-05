@@ -1,0 +1,1097 @@
+study_id,pathogen,pathogen_group,subgroup,test,n_positive,n_tested,pct,count_basis,note
+VEI-001,malaria,parasite,,,,,25.1,percentage only,"slide positivity rate, no denominator"
+VEI-001,p_falciparum,species,,,,,64.2,percentage only,"share of positives typed, of infections"
+VEI-002,malaria,parasite,children,,139,1945,7.1,reported count,
+VEI-002,malaria,parasite,adults,,349,2885,12.1,reported count,
+VEI-003,dengue,virus,fever 2-5 days,virus isolation,5,26,19.2,reported count,
+VEI-003,dengue,virus,fever 6-12 days,IgM,34,182,18.7,reported count,
+VEI-003,denv1,serotype,,,5,5,100.0,reported count,share of positives typed
+VEI-004,malaria,parasite,febrile,,,,56.7,percentage only,"slide positivity rate, no denominator"
+VEI-004,malaria,parasite,afebrile,,,,13.32,percentage only,
+VEI-005,malaria,parasite,,,,,28.0,percentage only,21 fever cases positive
+VEI-005,p_falciparum,species,,,17,21,81.0,reported count,share of positives typed
+VEI-005,p_vivax,species,,,4,21,19.0,reported count,share of positives typed
+VEI-006,malaria,parasite,,,,,68.0,percentage only,"slide positivity rate, no denominator"
+VEI-006,p_falciparum,species,,,,,40.0,percentage only,"share of positives typed, slide falciparum rate"
+VEI-007,malaria,parasite,,,,,33.8,percentage only,"slide positivity rate, no denominator"
+VEI-007,p_falciparum,species,,,,,88.4,percentage only,"share of positives typed, of positives"
+VEI-008,dengue,virus,,NIV MAC-ELISA,60,154,38.9,derived from reported %,"largest of separate test counts (NIV MAC-ELISA, PanBio Rapid, PanBio IgM ELISA); combined count not given"
+VEI-008,other_arbovirus,virus,,IgM,31,68,45.6,reported count,"dengue, JE or West Nile"
+VEI-009,malaria,parasite,,,59,2616,2.3,reported count,
+VEI-009,p_vivax,species,,,30,59,50.8,reported count,share of positives typed
+VEI-009,p_falciparum,species,,,29,59,49.2,reported count,share of positives typed
+VEI-010,malaria,parasite,,,56,1394,4.0,reported count,unclear all tested
+VEI-010,p_vivax,species,,,,,4.3,percentage only,share of positives typed
+VEI-010,p_falciparum,species,,,,,2.8,percentage only,share of positives typed
+VEI-011,dengue,virus,Kadumuchandiram,Dengue Duo rapid,14,31,45.2,reported count,"largest of separate test counts (MAC ELISA, Dengue Duo rapid); combined count not given"
+VEI-011,dengue,virus,Mampatti,MAC ELISA,14,52,26.9,reported count,"largest of separate test counts (MAC ELISA, Dengue Duo rapid); combined count not given"
+VEI-012,p_vivax,species,,,,,69.6,percentage only,"share of positives typed, 1998, of infections"
+VEI-012,p_falciparum,species,,,,,30.4,percentage only,"share of positives typed, 1998, of infections"
+VEI-013,dengue,virus,,IgM/IgG,203,312,65.0,derived from reported %,
+VEI-014,malaria,parasite,,,,,84.7,percentage only,"slide positivity rate, no denominator"
+VEI-014,p_falciparum,species,,,,,82.2,percentage only,"share of positives typed, slide falciparum rate"
+VEI-015,malaria,parasite,,PBF,70,100,70.0,reported count,"largest of separate test counts (PBF, intradermal smear); combined count not given"
+VEI-015,p_falciparum,species,,,59,70,84.3,reported count,share of positives typed
+VEI-015,p_vivax,species,,,11,70,15.7,reported count,share of positives typed
+VEI-016,p_falciparum,species,,,,,87.0,percentage only,"share of positives typed, of malaria"
+VEI-016,malaria,parasite,inhabitants Nov 1999,,,,58.0,percentage only,
+VEI-017,japanese_encephalitis,virus,acute fever sera,,,,33.3,percentage only,n=204 not clearly tested
+VEI-017,japanese_encephalitis,virus,convalescent sera,,,,22.1,percentage only,
+VEI-018,malaria,parasite,,,70,184,38.0,reported count,
+VEI-019,dengue,virus,,,39,51,76.5,reported count,
+VEI-020,dengue,virus,,,143,192,74.5,reported count,
+VEI-021,malaria,parasite,,blood film,122,232,52.6,reported count,"largest of separate test counts (blood film, OptiMAL); combined count not given"
+VEI-021,p_falciparum,species,,,26,122,21.3,reported count,share of positives typed
+VEI-021,p_vivax,species,,,96,122,78.7,reported count,share of positives typed
+VEI-022,dengue,virus,,,456,874,52.2,reported count,
+VEI-023,dengue,virus,,,423,1426,29.7,reported count,"breakdown also given: IgG positive, secondary infection"
+VEI-024,dengue,virus,,,893,1550,57.6,reported count,
+VEI-025,leptospira,bacterium,,,15,90,16.7,reported count,
+VEI-025,dengue,virus,,,16,90,17.8,reported count,
+VEI-026,dengue,virus,,,88,128,68.8,reported count,
+VEI-027,dengue,virus,,anti-dengue antibodies,53,76,69.7,reported count,"largest of separate test counts (anti-dengue antibodies, IgM, RT-PCR); combined count not given"
+VEI-028,dengue,virus,,,20,40,50.0,reported count,
+VEI-029,dengue,virus,,multiplex RT-PCR,66,200,33.0,reported count,"largest of separate test counts (multiplex RT-PCR, IgM/IgG rapid strip); combined count not given"
+VEI-030,malaria,parasite,,,160,310,51.6,reported count,
+VEI-030,p_falciparum,species,,Giemsa,63,160,39.4,reported count,"share of positives typed, largest of separate test counts (Giemsa, PCR); combined count not given"
+VEI-031,malaria,parasite,,,30,179,16.8,reported count,
+VEI-031,p_falciparum,species,,,30,30,100.0,reported count (denominator: the study's positive patients),share of positives typed
+VEI-032,dengue,virus,,,76,218,34.9,reported count,IgM capture n=57 or isolation n=17 or both n=2
+VEI-033,dengue,virus,,,143,192,74.5,reported count,
+VEI-034,dengue,virus,,,2,5,40.0,reported count,
+VEI-035,dengue,virus,,,17,19,89.5,reported count,"high titre to dengue antigen, separate test counts also given: IgM"
+VEI-036,malaria,parasite,,,93,3605,2.6,reported count,
+VEI-036,p_vivax,species,,,90,93,96.8,reported count,share of positives typed
+VEI-036,p_falciparum,species,,,2,93,2.2,reported count,share of positives typed
+VEI-036,p_other,species,,,1,93,1.1,reported count,"share of positives typed, P. malariae"
+VEI-036,salmonella_typhi,bacterium,,,95,3605,2.6,reported count,
+VEI-037,p_falciparum,parasite,,Leishman stain,81,443,18.28,derived from reported %,"positives among all patients tested, largest of separate test counts (Leishman stain, Field's stain, acridine orange, antigen based); combined count not given"
+VEI-038,dengue,virus,,,79,162,49.0,approximate: derived from a rounded %,IgM alone 11% plus IgM with IgG 38%
+VEI-039,dengue,virus,,,15,76,19.7,reported count,
+VEI-040,dengue,virus,,,44,100,44.0,derived from reported %,
+VEI-041,dengue,virus,,,811,1820,44.6,reported count,
+VEI-042,dengue,virus,,,225,874,25.7,approximate: derived from a rounded %,IgM alone 8.9% plus IgM with IgG 16.8%
+VEI-042,no_pathogen,summary,,,189,874,21.6,derived from reported %,
+VEI-043,dengue,virus,,,124,256,48.4,reported count,separate test counts also given: IgM
+VEI-044,malaria,parasite,,,,,39.1,percentage only,"slide positivity rate, no denominator"
+VEI-044,p_falciparum,species,,,,,97.1,percentage only,"share of positives typed, of infections"
+VEI-044,malaria,parasite,males,,,,43.2,percentage only,
+VEI-044,malaria,parasite,females,,,,34.5,percentage only,
+VEI-045,chikungunya,virus,,serology,367,540,68.0,derived from reported %,"largest of separate test counts (serology, pcr); combined count not given"
+VEI-046,dengue,virus,,,168,426,39.4,reported count,
+VEI-047,malaria,parasite,,,264,1781,14.8,approximate: derived from a rounded %,
+VEI-047,p_falciparum,species,,,,,53.9,percentage only,share of positives typed
+VEI-048,chikungunya,virus,,HI,12,40,30.0,reported count,"largest of separate test counts (HI, IgM); combined count not given"
+VEI-049,dengue,virus,,,48,69,69.6,reported count,
+VEI-049,denv_multiple,serotype,,,9,48,18.8,reported count,share of positives typed
+VEI-050,dengue,virus,,,23,34,68.5,derived from reported %,
+VEI-051,dengue,virus,,IgM,13,27,48.1,reported count,"largest of separate test counts (IgM, pcr); combined count not given"
+VEI-052,dengue,virus,,,118,563,21.0,reported count,
+VEI-053,chikungunya,virus,,culture,10,13,76.9,reported count,"acute sera, largest of separate test counts (culture, HI); combined count not given"
+VEI-053,dengue,virus,,IgM,1,17,5.9,reported count,convalescent sera
+VEI-054,malaria,parasite,,,,,50.4,percentage only,
+VEI-054,p_falciparum,species,,,,,28.3,percentage only,share of positives typed
+VEI-055,dengue,virus,,IgM,56,298,18.8,reported count,"largest of separate test counts (IgM, pcr); combined count not given"
+VEI-056,chikungunya,virus,,,5,20,25.0,reported count,
+VEI-057,p_other,parasite,,microscopy confirmed by pcr,9,1995,0.5,reported count,"positives among all patients tested, P. malariae"
+VEI-058,leptospira,bacterium,,,49,86,57.0,reported count,
+VEI-058,malaria,parasite,,,0,86,0.0,reported count,
+VEI-058,dengue,virus,,,0,86,0.0,reported count,
+VEI-058,salmonella_typhi,bacterium,,,0,86,0.0,reported count,
+VEI-059,malaria,parasite,2000,,,,8.1,percentage only,
+VEI-059,malaria,parasite,2004,,,,11.9,percentage only,
+VEI-059,p_falciparum,species,2000,,,,62.0,percentage only,share of positives typed
+VEI-059,p_falciparum,species,2004,,,,77.0,percentage only,share of positives typed
+VEI-060,chikungunya,virus,,,321,800,40.1,reported count,
+VEI-061,chikungunya,virus,,,87,166,52.4,reported count,
+VEI-062,chikungunya,virus,,,17,69,24.6,reported count,
+VEI-062,mixed_infection,summary,,,6,69,8.7,reported count,dengue with chikungunya
+VEI-063,dengue,virus,,IgM,6293,12059,52.2,reported count,
+VEI-064,malaria,parasite,,pcr,197,242,81.4,derived from reported %,"largest of separate test counts (pcr, microscopy); combined count not given"
+VEI-064,p_other,species,,pcr,108,197,54.8,reported count (denominator: the study's positive patients),"share of positives typed, P. malariae, largest of separate test counts (pcr, microscopy); combined count not given"
+VEI-065,chikungunya,virus,,,19,21,90.5,reported count,
+VEI-066,chikungunya,virus,Kendrapara,,64,101,63.4,reported count,
+VEI-066,chikungunya,virus,Cuttack,,47,116,40.5,reported count,
+VEI-067,p_falciparum,parasite,,,137,463,29.6,reported count,positives among all patients tested
+VEI-068,dengue,virus,,,221,372,59.4,reported count,
+VEI-068,denv_multiple,serotype,,,1,221,0.5,reported count,"share of positives typed, dual infection"
+VEI-069,dengue,virus,,,50,145,34.5,reported count,
+VEI-070,dengue,virus,,,320,600,53.3,reported count,"both assays together, separate test counts also given: NS1, IgM"
+VEI-071,dengue,virus,,,81,602,13.5,reported count,
+VEI-071,malaria,parasite,,,30,602,5.0,reported count,
+VEI-071,leptospira,bacterium,,,27,602,4.5,reported count,
+VEI-071,salmonella_typhi,bacterium,,,11,602,1.8,reported count,
+VEI-071,mixed_infection,summary,,,7,602,1.2,reported count,
+VEI-072,dengue,virus,,,80,320,25.0,reported count,
+VEI-072,denv1,serotype,,,8,80,10.0,reported count,share of positives typed
+VEI-072,denv2,serotype,,,35,80,43.8,reported count,share of positives typed
+VEI-072,denv3,serotype,,,27,80,33.8,reported count,share of positives typed
+VEI-072,denv4,serotype,,,10,80,12.5,reported count,share of positives typed
+VEI-073,chikungunya,virus,,,,,62.2,percentage only,"seropositivity, no denominator given"
+VEI-074,chikungunya,virus,,,14,118,11.9,reported count,
+VEI-075,malaria,parasite,,,0,100,0.0,reported count,"episodes of febrile neutropenia, India not stated"
+VEI-076,chikungunya,virus,,IgM,157,162,97.0,derived from reported %,
+VEI-077,malaria,parasite,,,145,1994,7.3,reported count,
+VEI-077,p_vivax,species,,,105,145,72.47,derived from reported %,share of positives typed
+VEI-077,p_falciparum,species,,,35,145,24.1,derived from reported %,share of positives typed
+VEI-077,p_mixed,species,,,5,145,3.44,derived from reported %,share of positives typed
+VEI-078,scrub_typhus,bacterium,,,188,367,51.2,derived from reported %,
+VEI-078,p_falciparum,species,,,,,10.4,percentage only,share of positives typed
+VEI-078,salmonella_typhi,bacterium,,,32,367,8.7,derived from reported %,
+VEI-078,dengue,virus,,,28,367,7.6,derived from reported %,
+VEI-078,p_mixed,species,,,,,6.5,percentage only,share of positives typed
+VEI-078,leptospira,bacterium,,,12,367,3.3,derived from reported %,
+VEI-078,no_pathogen,summary,,,31,367,8.4,derived from reported %,
+VEI-078,other_cause,other,,,14,367,3.8,derived from reported %,
+VEI-079,chikungunya,virus,,IgM,10,10,100.0,reported count,
+VEI-080,dengue,virus,,NS1,678,1886,35.9,reported count,
+VEI-081,dengue,virus,,,320,2104,15.2,reported count,
+VEI-082,chikungunya,virus,,,97,181,53.6,reported count,
+VEI-083,chikungunya,virus,,,804,6467,12.4,reported count,
+VEI-084,malaria,parasite,,,70,430,16.3,reported count,
+VEI-084,p_vivax,species,,,49,70,70.0,reported count,share of positives typed
+VEI-084,p_falciparum,species,,,18,70,25.7,reported count,share of positives typed
+VEI-084,p_mixed,species,,,3,70,4.3,reported count,share of positives typed
+VEI-085,dengue,virus,,IgM and IgG,79,200,39.5,reported count,"largest of separate test counts (IgM and IgG, IgM only); combined count not given"
+VEI-086,chikungunya,virus,,,148,324,45.7,reported count,
+VEI-087,malaria,parasite,,,143,590,24.2,reported count,
+VEI-087,p_vivax,species,,,74,143,51.7,reported count,share of positives typed
+VEI-087,p_falciparum,species,,,69,143,48.3,reported count,share of positives typed
+VEI-088,dengue,virus,,IgG only,123,249,49.4,reported count,"largest of separate test counts (IgM only, IgG only, IgM and IgG); combined count not given"
+VEI-088,no_pathogen,summary,,,91,249,36.5,reported count,
+VEI-089,malaria,parasite,,,41,416,9.9,reported count,
+VEI-089,p_falciparum,species,,,21,41,51.2,reported count,share of positives typed
+VEI-089,p_vivax,species,,,20,41,48.8,reported count,share of positives typed
+VEI-090,dengue,virus,,,3,36,8.3,reported count,
+VEI-091,chikungunya,virus,,IgG immunofluorescence,316,509,62.0,approximate: derived from a rounded %,"largest of separate test counts (IgM rapid, IgG immunofluorescence); combined count not given"
+VEI-092,dengue,virus,,,135,219,61.6,reported count,
+VEI-093,chikungunya,virus,,IgM,25,170,14.7,reported count,"largest of separate test counts (IgM, antigen); combined count not given"
+VEI-093,dengue,virus,,IgM,30,170,17.6,reported count,
+VEI-093,west_nile,virus,,IgM ELISA,35,105,33.3,reported count,"seronegative subset, largest of separate test counts (IgM ELISA, RT-PCR, real-time RT-PCR and RT-LAMP); combined count not given"
+VEI-094,dengue,virus,,,80,516,15.5,reported count,
+VEI-094,denv1,serotype,,,3,5,60.0,reported count,share of positives typed
+VEI-094,denv2,serotype,,,2,5,40.0,reported count,share of positives typed
+VEI-095,chikungunya,virus,,,403,2134,18.9,reported count,
+VEI-095,dengue,virus,,,199,2134,9.3,reported count,
+VEI-096,p_falciparum,species,,,45,59,76.3,reported count,share of positives typed
+VEI-096,p_vivax,species,,,10,59,16.9,reported count,share of positives typed
+VEI-096,p_mixed,species,,,4,59,6.8,reported count,share of positives typed
+VEI-097,chikungunya,virus,,,137,540,25.37,derived from reported %,
+VEI-098,dengue,virus,,,605,2971,20.4,reported count,
+VEI-098,mixed_infection,summary,,,46,2971,1.5,reported count,dengue with malaria
+VEI-098,p_vivax,species,co-infected,,28,46,60.9,reported count,share of positives typed
+VEI-098,p_falciparum,species,co-infected,,18,46,39.1,reported count,share of positives typed
+VEI-099,chikungunya,virus,,,131,550,23.8,reported count,
+VEI-099,dengue,virus,,,104,550,18.9,reported count,
+VEI-099,mixed_infection,summary,,,68,550,12.4,reported count,chikungunya and dengue
+VEI-100,dengue,virus,,IgM ELISA,173,378,45.8,reported count,"largest of separate test counts (IgM ELISA, RT-PCR); combined count not given"
+VEI-100,denv_multiple,serotype,,,33,108,30.6,reported count,"share of positives typed, DENV-2 and DENV-3"
+VEI-101,malaria,parasite,,,38,1680,2.3,reported count,
+VEI-101,p_vivax,species,severe malaria,,24,27,88.9,reported count,share of positives typed
+VEI-102,dengue,virus,,,2366,7846,30.2,reported count,
+VEI-103,malaria,parasite,,,42,172,24.4,derived from reported %,
+VEI-103,p_falciparum,species,,,,,81.0,percentage only,share of positives typed
+VEI-104,chikungunya,virus,,ELISA,20,151,13.2,reported count,"largest of separate test counts (ELISA, cell culture, PCR); combined count not given"
+VEI-105,dengue,virus,,NS1,19,75,25.3,reported count,"largest of separate test counts (NS1, RT-PCR); combined count not given"
+VEI-105,denv1,serotype,,,11,11,100.0,reported count,share of positives typed
+VEI-106,p_falciparum,parasite,,,90,107,84.1,reported count,"positives among all patients tested, mono-infection"
+VEI-107,dengue,virus,,,1600,8138,19.7,reported count,
+VEI-108,chikungunya,virus,,,62,70,88.6,reported count,"positive by at least one assay, separate test counts also given: IgM ELISA, RT-PCR, TaqMan real-time PCR, RT-LAMP"
+VEI-109,dengue,virus,,IgM ELISA,18,89,20.2,reported count,"largest of separate test counts (IgM ELISA, IgG ELISA); combined count not given"
+VEI-109,denv4,serotype,,,1,1,100.0,reported count,share of positives typed
+VEI-110,dengue,virus,2008,IgM,217,398,54.5,derived from reported %,
+VEI-110,dengue,virus,2009,IgM,311,599,51.9,derived from reported %,
+VEI-110,dengue,virus,2010,IgM,1040,1602,64.9,approximate: derived from a rounded %,
+VEI-111,malaria,parasite,,placental smear,11,500,2.2,derived from reported %,"largest of separate test counts (peripheral smear, placental smear); combined count not given"
+VEI-112,malaria,parasite,,,29,80,36.2,reported count,
+VEI-113,malaria,parasite,,,506,1182,42.8,reported count,
+VEI-114,p_mixed,species,,,118,888,13.3,reported count,share of positives typed
+VEI-114,p_falciparum,species,,,770,888,86.7,reported count,share of positives typed
+VEI-115,dengue,virus,,ELISA,64,107,59.8,reported count,"largest of separate test counts (ELISA, RT-PCR); combined count not given"
+VEI-116,malaria,parasite,,,148,2251,6.6,reported count,
+VEI-116,p_vivax,species,,,128,148,86.5,reported count,share of positives typed
+VEI-116,p_falciparum,species,,,20,148,13.5,reported count,share of positives typed
+VEI-117,p_other,species,,,19,22,86.4,reported count,"share of positives typed, P. malariae, microscopy-suspected cases confirmed by PCR"
+VEI-117,p_mixed,species,,,5,19,26.3,reported count,"share of positives typed, 3 with P. falciparum, 2 with P. vivax"
+VEI-118,denv3,virus,,,22,709,3.1,reported count,positives among all patients tested
+VEI-119,p_falciparum,species,,,,,26.0,percentage only,share of positives typed
+VEI-119,p_vivax,species,,,,,17.0,percentage only,share of positives typed
+VEI-120,dengue,virus,,IgM,128,713,18.0,approximate: derived from a rounded %,"largest of separate test counts (RT-PCR, IgM); combined count not given"
+VEI-120,chikungunya,virus,,,15,713,2.06,approximate: derived from a rounded %,co-infection
+VEI-121,dengue,virus,,IgM,61,104,58.7,reported count,"serum and filter paper, largest of separate test counts (IgM, NS1); combined count not given"
+VEI-122,malaria,parasite,,,93,3371,2.8,reported count,
+VEI-122,p_vivax,species,,,89,93,95.7,reported count,share of positives typed
+VEI-122,other_cause,other,,,256,3371,7.6,reported count,bacteraemia
+VEI-122,mixed_infection,summary,,,6,89,6.7,reported count,P. vivax with bacteraemia
+VEI-123,dengue,virus,,,42,72,58.3,reported count,
+VEI-123,denv_multiple,serotype,,,18,42,42.9,reported count,share of positives typed
+VEI-124,malaria,parasite,,,5,100,5.0,derived from reported %,
+VEI-124,p_mixed,species,,,3,5,60.0,reported count,"share of positives typed, mixed P. vivax"
+VEI-124,scrub_typhus,bacterium,,,5,100,5.0,derived from reported %,
+VEI-124,salmonella_typhi,bacterium,,,4,100,4.0,derived from reported %,
+VEI-125,chikungunya,virus,,,84,193,43.5,reported count,
+VEI-126,p_vivax,species,,,130,230,56.5,reported count,share of positives typed
+VEI-126,p_falciparum,species,,,90,230,39.1,reported count,share of positives typed
+VEI-126,p_mixed,species,,,10,230,4.3,reported count,share of positives typed
+VEI-127,p_other,species,,,3,256,1.2,reported count,"share of positives typed, P. ovale"
+VEI-128,p_vivax,species,,,25,33,75.0,derived from reported %,share of positives typed
+VEI-129,dengue,virus,,IgM,412,2169,19.0,reported count,
+VEI-130,dengue,virus,,,91,282,32.3,reported count,
+VEI-131,malaria,parasite,,peripheral blood smear,86,170,50.6,reported count,"largest of separate test counts (peripheral blood smear, OptiMAL, PCR); combined count not given"
+VEI-132,chikungunya,virus,,RT-PCR,15,52,29.0,derived from reported %,
+VEI-133,chikungunya,virus,,,174,678,25.7,reported count,
+VEI-133,dengue,virus,,,15,678,2.2,reported count,
+VEI-133,mixed_infection,summary,,,2,678,0.3,reported count,chikungunya and dengue
+VEI-134,p_vivax,species,,,,,21.0,percentage only,share of positives typed
+VEI-135,chikungunya,virus,,PCR,130,199,65.3,reported count,"largest of separate test counts (PCR, IgM); combined count not given"
+VEI-136,dengue,virus,,,107,1464,7.3,reported count,
+VEI-137,p_vivax,species,,,731,1191,61.41,approximate: derived from a rounded %,share of positives typed
+VEI-137,p_falciparum,species,,,434,1191,36.41,approximate: derived from a rounded %,share of positives typed
+VEI-137,p_mixed,species,,,26,1191,2.18,derived from reported %,share of positives typed
+VEI-138,malaria,parasite,,microscopy,187,327,57.2,reported count,
+VEI-138,p_vivax,species,,microscopy,130,187,69.5,reported count,share of positives typed
+VEI-138,p_falciparum,species,,microscopy,57,187,30.5,reported count,share of positives typed
+VEI-138,p_mixed,species,,18S n-PCR,10,187,5.3,reported count,share of positives typed
+VEI-139,malaria,parasite,,,97,324,29.9,reported count,
+VEI-140,malaria,parasite,,RDT,135,677,19.9,reported count,"largest of separate test counts (RDT, microscopy); combined count not given"
+VEI-141,mixed_infection,summary,,card tests,68,800,8.5,reported count,malaria and typhoid
+VEI-141,malaria,parasite,,microscopy,36,68,52.9,reported count,among card-positive co-infected
+VEI-142,dengue,virus,,,725,1892,38.3,reported count,
+VEI-143,p_vivax,species,,,45,100,45.0,reported count,share of positives typed
+VEI-143,p_falciparum,species,,,38,100,38.0,reported count,share of positives typed
+VEI-143,p_mixed,species,,,17,100,17.0,reported count,share of positives typed
+VEI-144,dengue,virus,,,812,1141,71.2,reported count,
+VEI-144,malaria,parasite,,,146,1141,12.8,reported count,
+VEI-144,salmonella_typhi,bacterium,,,92,1141,8.1,reported count,
+VEI-144,scrub_typhus,bacterium,,,69,1141,6.0,reported count,
+VEI-144,mixed_infection,summary,,,22,1141,1.9,reported count,
+VEI-145,dengue,virus,,,78,127,61.4,reported count,
+VEI-146,dengue,virus,,NS1,513,1020,50.3,reported count,"largest of separate test counts (NS1, RT-PCR); combined count not given"
+VEI-146,denv1,serotype,,,6,48,12.5,reported count,share of positives typed
+VEI-146,denv2,serotype,,,39,48,81.2,reported count,share of positives typed
+VEI-146,denv3,serotype,,,3,48,6.2,reported count,share of positives typed
+VEI-147,chikungunya,virus,,IgM,86,132,65.0,derived from reported %,"largest of separate test counts (IgM, IgG); combined count not given"
+VEI-148,dengue,virus,,,43,87,49.0,approximate: derived from a rounded %,
+VEI-148,chikungunya,virus,,,25,87,29.0,derived from reported %,
+VEI-148,mixed_infection,summary,,,9,87,10.0,derived from reported %,dengue and chikungunya
+VEI-149,dengue,virus,,,58,189,30.7,reported count,
+VEI-150,malaria,parasite,,Giemsa,111,1180,9.4,reported count,"largest of separate test counts (Giemsa, Leishman); combined count not given"
+VEI-151,dengue,virus,,,1074,5102,21.1,reported count,
+VEI-152,dengue,virus,,,268,378,71.0,approximate: derived from a rounded %,
+VEI-152,denv2,serotype,,,,,86.0,percentage only,share of positives typed
+VEI-152,denv1,serotype,,,,,19.0,percentage only,share of positives typed
+VEI-152,denv3,serotype,,,,,8.0,percentage only,share of positives typed
+VEI-152,denv_multiple,serotype,,,,,14.0,percentage only,share of positives typed
+VEI-153,dengue,virus,,,141,659,21.4,reported count,
+VEI-153,mixed_infection,summary,,,11,141,7.8,reported count,dengue with enteric fever
+VEI-154,p_falciparum,species,,,110,183,60.1,reported count,share of positives typed
+VEI-154,p_vivax,species,,,73,183,39.9,reported count,share of positives typed
+VEI-155,malaria,parasite,2011,,190,1018,18.7,reported count,
+VEI-155,malaria,parasite,2012,,372,2266,16.4,reported count,
+VEI-155,malaria,parasite,2013,,104,509,20.4,reported count,
+VEI-156,dengue,virus,,,21,138,15.2,reported count,
+VEI-156,chikungunya,virus,,,13,119,10.9,reported count,dengue-negative samples
+VEI-157,dengue,virus,,NS1,79,100,79.0,reported count,"largest of separate test counts (NS1, IgM MAC-ELISA); combined count not given"
+VEI-158,dengue,virus,,,253,903,28.0,reported count,
+VEI-159,dengue,virus,Korea district,,,,37.3,percentage only,
+VEI-159,dengue,virus,Narsinghpur district,,,,59.0,percentage only,
+VEI-160,dengue,virus,,,136,433,31.4,reported count,
+VEI-160,denv1,serotype,,,26,136,19.1,reported count,share of positives typed
+VEI-160,denv2,serotype,,,77,136,56.6,reported count,share of positives typed
+VEI-160,denv3,serotype,,,33,136,24.3,reported count,share of positives typed
+VEI-161,dengue,virus,,,250,300,83.3,reported count,
+VEI-162,p_falciparum,parasite,,,106,281,37.7,reported count,positives among all patients tested
+VEI-163,dengue,virus,,,62,520,11.9,reported count,"separate test counts also given: NS1, IgM, IgG"
+VEI-164,dengue,virus,,,1700,4370,38.9,reported count,
+VEI-165,dengue,virus,,,22,300,7.3,reported count,
+VEI-166,dengue,virus,,,49,331,14.8,reported count,
+VEI-166,chikungunya,virus,,,55,331,16.6,reported count,
+VEI-167,malaria,parasite,,,74,145,51.0,reported count,
+VEI-167,p_falciparum,species,,,46,74,62.2,reported count,share of positives typed
+VEI-168,malaria,parasite,Baiga Chak,,,,28.2,percentage only,
+VEI-168,malaria,parasite,Bichhia,,,,9.6,percentage only,
+VEI-169,dengue,virus,,,321,648,49.5,reported count,
+VEI-170,chikungunya,virus,,,23,64,35.9,reported count,
+VEI-171,chikungunya,virus,,,33,500,6.6,reported count,
+VEI-172,dengue,virus,,,50,204,24.5,reported count,DENV only
+VEI-172,chikungunya,virus,,,28,204,13.7,reported count,CHIKV only
+VEI-172,mixed_infection,summary,,,28,204,13.7,reported count,dengue with chikungunya
+VEI-173,dengue,virus,,,,,37.5,percentage only,
+VEI-174,dengue,virus,,,416,604,68.87,derived from reported %,
+VEI-174,denv1,serotype,,,,,25.48,percentage only,share of positives typed
+VEI-174,denv2,serotype,,,,,79.56,percentage only,share of positives typed
+VEI-174,denv3,serotype,,,,,11.29,percentage only,share of positives typed
+VEI-174,denv_multiple,serotype,,,,,18.26,percentage only,share of positives typed
+VEI-175,p_vivax,species,severe malaria,,21,40,52.5,derived from reported %,share of positives typed
+VEI-175,p_falciparum,species,severe malaria,,10,40,25.0,derived from reported %,share of positives typed
+VEI-175,p_mixed,species,severe malaria,,9,40,22.5,derived from reported %,share of positives typed
+VEI-176,dengue,virus,,,1803,4366,41.3,derived from reported %,
+VEI-177,dengue,virus,,,69,163,42.3,reported count,
+VEI-178,dengue,virus,,,886,4019,22.0,reported count,
+VEI-179,chikungunya,virus,,,249,723,34.4,reported count,"separate test counts also given: IgM ELISA, RT-PCR"
+VEI-180,mixed_infection,summary,,,22,1980,1.1,reported count,dengue with malaria
+VEI-180,p_falciparum,species,,,12,22,54.5,reported count,share of positives typed
+VEI-180,p_vivax,species,,,10,22,45.5,reported count,share of positives typed
+VEI-181,dengue,virus,,RNA,433,712,60.8,reported count,
+VEI-182,p_falciparum,species,,,81,134,60.4,reported count,share of positives typed
+VEI-182,p_vivax,species,,,48,134,35.8,reported count,share of positives typed
+VEI-182,p_mixed,species,,,5,134,3.7,reported count,share of positives typed
+VEI-183,chikungunya,virus,,,76,206,36.9,reported count,
+VEI-184,chikungunya,virus,,,31,33,93.9,reported count,
+VEI-185,malaria,parasite,,RDT,92,561,16.4,reported count,"largest of separate test counts (microscopy, RDT, PCR); combined count not given"
+VEI-185,p_falciparum,species,,,47,78,60.3,reported count,share of positives typed
+VEI-185,p_vivax,species,,,28,78,35.9,reported count,share of positives typed
+VEI-185,p_mixed,species,,,3,78,3.8,reported count,share of positives typed
+VEI-186,dengue,virus,,,94,112,83.9,reported count,
+VEI-186,denv3,serotype,,,24,24,100.0,reported count,share of positives typed
+VEI-187,chikungunya,virus,,,25,200,12.5,derived from reported %,
+VEI-187,mixed_infection,summary,,,19,200,9.5,derived from reported %,chikungunya with dengue
+VEI-188,chikungunya,virus,dengue IgM negative,,66,666,9.91,derived from reported %,
+VEI-189,malaria,parasite,,PCR,268,1412,19.0,reported count,
+VEI-189,p_falciparum,species,,,123,268,46.0,derived from reported %,share of positives typed
+VEI-189,p_vivax,species,,,102,268,38.0,derived from reported %,share of positives typed
+VEI-189,p_mixed,species,,,29,268,11.0,approximate: derived from a rounded %,share of positives typed
+VEI-189,p_other,species,,,13,268,5.0,approximate: derived from a rounded %,"share of positives typed, P. malariae"
+VEI-190,dengue,virus,,,2358,7177,32.9,reported count,
+VEI-191,malaria,parasite,,,44,300,14.7,reported count,
+VEI-191,p_falciparum,species,,,22,44,50.0,reported count,share of positives typed
+VEI-191,p_vivax,species,,,22,44,50.0,reported count,share of positives typed
+VEI-192,malaria,parasite,,QBC,25,30,83.3,reported count,"largest of separate test counts (nested PCR, QBC); combined count not given"
+VEI-192,p_vivax,species,,,23,25,92.0,reported count (denominator: the study's positive patients),share of positives typed
+VEI-192,p_falciparum,species,,,4,25,16.0,reported count (denominator: the study's positive patients),share of positives typed
+VEI-192,p_mixed,species,,,3,25,12.0,reported count (denominator: the study's positive patients),share of positives typed
+VEI-193,dengue,virus,,IgM,177,300,59.0,reported count,"largest of separate test counts (IgM, RT-PCR); combined count not given"
+VEI-193,chikungunya,virus,,RT-PCR,105,300,35.0,reported count,"largest of separate test counts (IgM, RT-PCR); combined count not given"
+VEI-193,mixed_infection,summary,,RT-PCR,30,300,10.0,reported count,"dengue with chikungunya, largest of separate test counts (IgM, RT-PCR); combined count not given"
+VEI-193,no_pathogen,summary,,IgM,97,300,32.3,reported count,
+VEI-194,p_vivax,species,,,249,320,77.8,reported count,share of positives typed
+VEI-194,p_falciparum,species,,,43,320,13.4,reported count,share of positives typed
+VEI-194,p_mixed,species,,,28,320,8.8,reported count,share of positives typed
+VEI-195,dengue,virus,,,85,156,54.5,reported count,
+VEI-195,malaria,parasite,,,55,156,35.3,reported count,
+VEI-195,mixed_infection,summary,,,16,156,10.3,reported count,dengue with malaria
+VEI-195,p_falciparum,species,,,23,55,41.8,reported count,share of positives typed
+VEI-195,p_vivax,species,,,16,55,29.1,reported count,share of positives typed
+VEI-195,p_mixed,species,,,16,55,29.1,reported count,share of positives typed
+VEI-196,malaria,parasite,,,6287,74571,8.4,reported count,
+VEI-196,p_vivax,species,,,838,1088,77.0,derived from reported %,share of positives typed
+VEI-196,p_falciparum,species,,,228,1088,21.0,approximate: derived from a rounded %,share of positives typed
+VEI-196,p_mixed,species,,,22,1088,2.0,derived from reported %,share of positives typed
+VEI-197,dengue,virus,,,2449,10774,22.7,reported count,
+VEI-198,any_pathogen,summary,,,1790,5781,31.0,reported count,
+VEI-198,dengue,virus,,,1016,1790,56.77,derived from reported %,
+VEI-199,dengue,virus,MAC-ELISA and NS1 non-reactive,,9,57,15.8,reported count,GAC-ELISA reactive
+VEI-200,dengue,virus,,,,,80.0,percentage only,
+VEI-200,denv1,serotype,,,,,77.0,percentage only,share of positives typed
+VEI-200,denv2,serotype,,,,,60.0,percentage only,share of positives typed
+VEI-200,denv_multiple,serotype,,,,,43.0,percentage only,share of positives typed
+VEI-201,dengue,virus,,,1927,10099,19.1,reported count,
+VEI-202,scrub_typhus,bacterium,,,33,150,22.0,reported count,
+VEI-202,leptospira,bacterium,,,11,150,7.3,reported count,
+VEI-202,malaria,parasite,,,6,150,4.0,reported count,
+VEI-202,dengue,virus,,,1,150,0.7,reported count,
+VEI-203,dengue,virus,,,27,62,43.5,reported count,
+VEI-203,denv3,serotype,,,1,1,100.0,reported count,share of positives typed
+VEI-204,dengue,virus,,,56,150,37.3,reported count,
+VEI-205,dengue,virus,,serology,121,171,70.8,reported count,"largest of separate test counts (serology, RT-PCR, RT-PCR); combined count not given"
+VEI-205,denv_multiple,serotype,,,8,120,6.7,reported count,share of positives typed
+VEI-206,malaria,parasite,,light microscopy,111,300,37.0,reported count,"largest of separate test counts (light microscopy, LED fluorescence microscopy, RDT); combined count not given"
+VEI-207,dengue,virus,,NS1,100,120,83.3,reported count,"largest of separate test counts (NS1, RT-PCR); combined count not given"
+VEI-207,denv_multiple,serotype,,,26,26,100.0,reported count,share of positives typed
+VEI-208,chikungunya,virus,,,222,482,46.0,derived from reported %,
+VEI-209,malaria,parasite,,nested PCR,257,317,81.1,reported count,
+VEI-209,p_falciparum,species,,,133,257,51.8,reported count,share of positives typed
+VEI-209,p_vivax,species,,,124,257,48.2,reported count,share of positives typed
+VEI-209,p_mixed,species,,nested PCR,10,257,3.9,reported count,"share of positives typed, largest of separate test counts (nested PCR, species-specific LAMP); combined count not given"
+VEI-210,dengue,virus,,,32,282,11.3,reported count,separate test counts also given: C-PrM PCR
+VEI-210,denv2,serotype,,,13,13,100.0,reported count,share of positives typed
+VEI-211,dengue,virus,,,126,150,84.0,reported count,2009 WHO clinical case definition
+VEI-212,west_nile,virus,,RT-PCR,141,574,24.6,reported count,"DENV- and CHIKV-negative samples, largest of separate test counts (ELISA, RT-PCR); combined count not given"
+VEI-213,dengue,virus,,NS1 and/or IgM,83,285,29.1,reported count,"largest of separate test counts (NS1 and/or IgM, multiplex real-time RT-PCR); combined count not given"
+VEI-214,dengue,virus,,,23,148,15.5,reported count,separate test counts also given: multiplex RT-PCR
+VEI-214,denv4,serotype,,,1,5,20.0,reported count,share of positives typed
+VEI-214,denv2,serotype,,,2,5,40.0,reported count,share of positives typed
+VEI-214,denv_multiple,serotype,,,2,5,40.0,reported count,share of positives typed
+VEI-215,dengue,virus,,,32,158,20.0,approximate: derived from a rounded %,"separate test counts also given: NS1, IgM, IgG"
+VEI-216,dengue,virus,,,41,120,34.2,reported count,
+VEI-216,denv_multiple,serotype,,,15,41,36.6,reported count,share of positives typed
+VEI-217,dengue,virus,,,176,326,54.0,derived from reported %,
+VEI-217,chikungunya,virus,,,108,326,33.0,approximate: derived from a rounded %,
+VEI-217,mixed_infection,summary,,,75,326,23.0,derived from reported %,"dengue with chikungunya, denominator as written 'among whom'"
+VEI-218,dengue,virus,,,18,224,8.0,derived from reported %,
+VEI-218,leptospira,bacterium,,,7,224,3.0,derived from reported %,
+VEI-219,dengue,virus,,NS1,443,568,78.0,derived from reported %,"largest of separate test counts (NS1, IgM, IgG); combined count not given"
+VEI-220,dengue,virus,,RT-PCR,1685,6767,24.9,reported count,"largest of separate test counts (RT-PCR, NS1 and PCR both positive, RT-PCR positive); combined count not given"
+VEI-221,malaria,parasite,,,268,1564,17.1,reported count,
+VEI-221,p_falciparum,species,,,145,268,54.0,derived from reported %,share of positives typed
+VEI-221,dengue,virus,,,244,1564,15.6,reported count,
+VEI-221,other_cause,other,,,124,1564,7.9,reported count,bacteraemia
+VEI-221,salmonella_typhi,bacterium,,,43,124,35.0,approximate: derived from a rounded %,S. typhi or S. paratyphi
+VEI-221,scrub_typhus,bacterium,,,156,1564,10.0,approximate: derived from a rounded %,
+VEI-221,leptospira,bacterium,,,109,1564,7.0,approximate: derived from a rounded %,
+VEI-221,chikungunya,virus,,,94,1564,6.0,derived from reported %,
+VEI-221,mixed_infection,summary,,,25,98,25.5,reported count,chikungunya-positive also dengue-positive
+VEI-222,chikungunya,virus,,,62,112,55.4,reported count,
+VEI-223,chikungunya,virus,,RT-PCR,7,42,16.7,reported count,"largest of separate test counts (IgM, RT-PCR); combined count not given"
+VEI-224,dengue,virus,,,859,8364,10.3,reported count,
+VEI-224,malaria,parasite,,,434,8364,5.2,reported count,
+VEI-224,mixed_infection,summary,,,27,8364,0.3,reported count (tested = group size),dengue with malaria
+VEI-225,malaria,parasite,,,7,50,14.0,reported count,
+VEI-226,chikungunya,virus,,IgM,420,600,70.0,derived from reported %,"largest of separate test counts (IgM, qPCR); combined count not given"
+VEI-226,zika,virus,,,0,600,0.0,reported count,
+VEI-226,mixed_infection,summary,,,152,600,25.33,derived from reported %,dengue with chikungunya
+VEI-227,malaria,parasite,Darbha,microscopy,,,29.4,percentage only,
+VEI-227,malaria,parasite,Kilepal,microscopy,,,21.5,percentage only,
+VEI-227,p_mixed,species,Darbha,,,,7.4,percentage only,share of positives typed
+VEI-227,p_mixed,species,Kilepal,,,,1.6,percentage only,share of positives typed
+VEI-228,p_falciparum,parasite,,,75,249,30.1,reported count,positives among all patients tested
+VEI-229,malaria,parasite,febrile,,,,32.4,percentage only,
+VEI-229,p_falciparum,species,febrile,,,,28.9,percentage only,share of positives typed
+VEI-229,malaria,parasite,afebrile,,,,29.0,percentage only,
+VEI-229,p_falciparum,species,afebrile,,,,26.0,percentage only,share of positives typed
+VEI-230,dengue,virus,,,1106,3312,33.4,derived from reported %,
+VEI-231,any_pathogen,summary,,,365,456,80.0,reported count,
+VEI-231,dengue,virus,,,105,456,23.0,reported count,
+VEI-231,scrub_typhus,bacterium,,,83,456,18.2,reported count,
+VEI-231,malaria,parasite,,,37,456,8.1,reported count,
+VEI-231,other_cause,other,,,44,456,9.6,reported count,encephalitis/meningitis
+VEI-231,other_cause,other,,,32,456,7.0,reported count,bacterial sepsis
+VEI-232,p_falciparum,parasite,,,75,249,30.1,reported count,positives among all patients tested
+VEI-233,scrub_typhus,bacterium,,,127,270,47.0,reported count,
+VEI-233,malaria,parasite,,,33,270,12.2,reported count,
+VEI-233,dengue,virus,,,47,270,17.4,reported count,
+VEI-233,salmonella_typhi,bacterium,,,12,270,4.4,reported count,
+VEI-233,leptospira,bacterium,,,5,270,1.9,reported count,
+VEI-233,other_cause,other,,,28,270,10.4,reported count,
+VEI-233,no_pathogen,summary,,,18,270,6.7,reported count,
+VEI-234,p_falciparum,species,Khuntpani block,,338,1002,33.7,reported count,share of positives typed
+VEI-234,p_vivax,species,Khuntpani block,,12,1002,1.2,reported count,share of positives typed
+VEI-234,p_falciparum,species,Dhurki block,,65,631,10.3,reported count,share of positives typed
+VEI-234,p_vivax,species,Dhurki block,,23,631,3.6,reported count,share of positives typed
+VEI-235,dengue,virus,,,93,160,58.1,reported count,
+VEI-236,malaria,parasite,,PCR,110,1589,6.9,reported count,"largest of separate test counts (PCR, microscopy); combined count not given"
+VEI-236,p_falciparum,species,,,42,110,38.2,reported count,share of positives typed
+VEI-236,p_vivax,species,,,35,110,31.8,reported count,share of positives typed
+VEI-236,p_other,species,,,10,110,9.1,reported count,"share of positives typed, P. malariae"
+VEI-236,p_mixed,species,,,23,110,20.9,reported count,share of positives typed
+VEI-237,any_pathogen,summary,,,108,186,58.1,reported count,
+VEI-237,chikungunya,virus,,,23,186,12.4,reported count,
+VEI-237,dengue,virus,,,57,186,30.6,reported count,
+VEI-237,mixed_infection,summary,,,28,186,15.1,reported count,chikungunya with dengue
+VEI-238,malaria,parasite,2009,,,,27.0,percentage only,
+VEI-238,malaria,parasite,2014,,,,3.0,percentage only,
+VEI-238,p_falciparum,species,2009,,,,23.6,percentage only,share of positives typed
+VEI-238,p_falciparum,species,2014,,,,2.4,percentage only,share of positives typed
+VEI-239,dengue,virus,,RT-PCR,733,1980,37.0,reported count,
+VEI-239,denv_multiple,serotype,,,77,733,10.5,reported count,"share of positives typed, breakdown also given: DENV-2 and DENV-3; DENV-1, DENV-2 and DENV-3"
+VEI-240,leptospira,bacterium,,,23,40,57.5,reported count,
+VEI-240,dengue,virus,,,11,40,27.5,reported count,
+VEI-241,denv2,serotype,,,26,64,40.6,derived from reported %,share of positives typed
+VEI-242,dengue,virus,,NS1 rapid,69,100,69.0,reported count,"largest of separate test counts (NS1 rapid, consensus RT-PCR, single tube multiplex RT-PCR, CDC multiplex real-time PCR); combined count not given"
+VEI-243,denv1,serotype,,,,,90.9,percentage only,share of positives typed
+VEI-243,denv2,serotype,,,,,7.5,percentage only,share of positives typed
+VEI-244,chikungunya,virus,,,37,119,31.1,reported count,
+VEI-245,dengue,virus,,,20,70,28.6,reported count,
+VEI-245,zika,virus,,,0,70,0.0,reported count,
+VEI-245,denv_multiple,serotype,,,4,20,20.0,reported count,"share of positives typed, DENV2-3 or DENV1-3"
+VEI-246,west_nile,virus,,,27,105,25.7,reported count,
+VEI-247,chikungunya,virus,,,26,65,40.0,reported count,
+VEI-247,dengue,virus,,,48,120,40.0,reported count,
+VEI-248,any_pathogen,summary,,,121,1800,6.7,reported count,
+VEI-248,dengue,virus,,,102,1800,5.7,reported count,
+VEI-248,chikungunya,virus,,,6,1800,0.3,reported count,
+VEI-248,mixed_infection,summary,,,13,1800,0.7,reported count,dengue with chikungunya
+VEI-249,dengue,virus,,,150,398,37.7,reported count,
+VEI-249,denv2,serotype,,,39,96,41.0,approximate: derived from a rounded %,"share of positives typed, NS1-positive samples serotyped"
+VEI-249,denv4,serotype,,,36,96,37.0,approximate: derived from a rounded %,share of positives typed
+VEI-249,denv3,serotype,,,12,96,12.0,approximate: derived from a rounded %,share of positives typed
+VEI-249,denv1,serotype,,,10,96,10.0,approximate: derived from a rounded %,share of positives typed
+VEI-250,dengue,virus,,,135,242,55.8,reported count,
+VEI-250,denv3,serotype,,,71,135,52.6,reported count,share of positives typed
+VEI-250,denv2,serotype,,,44,135,32.6,reported count,share of positives typed
+VEI-251,dengue,virus,,,1536,5536,27.7,reported count,
+VEI-251,denv_multiple,serotype,,,10,60,16.7,reported count,share of positives typed
+VEI-252,denv1,serotype,Nashik,,171,472,36.2,derived from reported %,share of positives typed
+VEI-252,denv2,serotype,Nashik,,61,472,12.9,derived from reported %,share of positives typed
+VEI-252,denv3,serotype,Nashik,,167,472,35.4,derived from reported %,share of positives typed
+VEI-252,denv4,serotype,Nashik,,38,472,8.0,derived from reported %,share of positives typed
+VEI-252,denv_multiple,serotype,Nashik,,35,472,7.4,derived from reported %,share of positives typed
+VEI-252,denv1,serotype,Pune,,30,109,27.5,derived from reported %,share of positives typed
+VEI-252,denv2,serotype,Pune,,12,109,11.0,derived from reported %,share of positives typed
+VEI-252,denv3,serotype,Pune,,57,109,52.3,derived from reported %,share of positives typed
+VEI-252,denv4,serotype,Pune,,5,109,4.6,derived from reported %,share of positives typed
+VEI-252,denv_multiple,serotype,Pune,,5,109,4.6,derived from reported %,share of positives typed
+VEI-253,p_falciparum,parasite,,microscopy,384,1058,36.3,reported count,"positives among all patients tested, mono-infection"
+VEI-254,dengue,virus,,,,,25.23,percentage only,
+VEI-254,denv1,serotype,,,,,72.7,percentage only,share of positives typed
+VEI-254,denv2,serotype,,,,,12.1,percentage only,share of positives typed
+VEI-254,denv_multiple,serotype,,,,,15.1,percentage only,share of positives typed
+VEI-255,dengue,virus,,,2178,3160,68.9,reported count,
+VEI-255,chikungunya,virus,,,127,373,34.0,reported count,
+VEI-255,mixed_infection,summary,,,27,283,9.5,reported count,dengue with chikungunya
+VEI-256,malaria,parasite,,RDT,183,1173,15.6,reported count,
+VEI-256,p_falciparum,species,,,78,183,42.6,reported count,"share of positives typed, separate test counts also given: nested PCR"
+VEI-257,chikungunya,virus,,IgM,8,116,6.9,reported count,"largest of separate test counts (IgM, RT-PCR); combined count not given"
+VEI-258,chikungunya,virus,,,26,119,22.22,approximate: derived from a rounded %,
+VEI-258,dengue,virus,,,18,119,15.38,approximate: derived from a rounded %,
+VEI-258,other_cause,other,,,47,119,39.75,approximate: derived from a rounded %,Weil-Felix test
+VEI-259,dengue,virus,,,141,648,21.8,reported count,
+VEI-259,chikungunya,virus,,,22,648,3.4,reported count,
+VEI-260,malaria,parasite,,pcr,338,1227,27.5,reported count,clinically suspected cases
+VEI-261,dengue,virus,,,85,98,86.7,reported count,
+VEI-261,denv2,serotype,,,,,55.0,percentage only,share of positives typed
+VEI-261,denv_multiple,serotype,,,,,39.0,percentage only,share of positives typed
+VEI-262,denv3,serotype,2012-13,,44,113,38.9,reported count,share of positives typed
+VEI-262,denv2,serotype,2012-13,,43,113,38.1,reported count,share of positives typed
+VEI-262,denv1,serotype,2012-13,,22,113,19.5,reported count,share of positives typed
+VEI-262,denv4,serotype,2012-13,,1,113,0.9,reported count,share of positives typed
+VEI-262,denv_multiple,serotype,2012-13,,3,113,2.7,derived from reported %,share of positives typed
+VEI-262,denv1,serotype,2014-15,,329,499,65.9,reported count,share of positives typed
+VEI-262,denv2,serotype,2014-15,,97,499,19.4,reported count,share of positives typed
+VEI-262,denv3,serotype,2014-15,,36,499,7.2,reported count,share of positives typed
+VEI-262,denv4,serotype,2014-15,,10,499,2.0,reported count,share of positives typed
+VEI-262,denv_multiple,serotype,2014-15,,27,499,5.4,derived from reported %,share of positives typed
+VEI-263,dengue,virus,,,60047,211432,28.4,approximate: derived from a rounded %,
+VEI-264,dengue,virus,,NS1 or IgM,82,868,9.4,reported count,"largest of separate test counts (NS1 or IgM, PCR); combined count not given"
+VEI-265,dengue,virus,,NS1,324,918,35.34,approximate: derived from a rounded %,"largest of separate test counts (NS1, IgM); combined count not given"
+VEI-266,chikungunya,virus,,,54,338,16.0,reported count,
+VEI-267,chikungunya,virus,,,10123,49380,20.5,derived from reported %,
+VEI-268,dengue,virus,,RT-PCR,75,166,45.2,reported count,
+VEI-268,denv_multiple,serotype,,,,,15.5,percentage only,share of positives typed
+VEI-269,dengue,virus,,,1072,4216,25.4,reported count,
+VEI-270,malaria,parasite,,,0,53,0.0,reported count,
+VEI-270,dengue,virus,,,2,53,3.8,reported count,
+VEI-270,salmonella_typhi,bacterium,,IgM Typhidot,8,53,15.1,reported count,"largest of separate test counts (IgM Typhidot, blood culture); combined count not given"
+VEI-270,leptospira,bacterium,,,6,53,11.3,reported count,
+VEI-270,scrub_typhus,bacterium,,,5,53,9.4,reported count,
+VEI-270,mixed_infection,summary,,,2,53,3.8,reported count,
+VEI-271,malaria,parasite,experimental villages,,,,22.3,percentage only,
+VEI-271,malaria,parasite,control villages,,,,36.4,percentage only,
+VEI-272,malaria,parasite,,,54,954,5.7,reported count,
+VEI-272,dengue,virus,,,74,293,25.3,reported count,
+VEI-272,chikungunya,virus,,,17,293,5.8,reported count,
+VEI-272,scrub_typhus,bacterium,,,10,287,3.5,reported count,
+VEI-272,mixed_infection,summary,,,17,290,5.9,reported count,
+VEI-273,chikungunya,virus,,RT-PCR,37,142,26.1,reported count,"largest of separate test counts (IgM ELISA, RT-PCR); combined count not given"
+VEI-274,denv3,serotype,,,33,71,46.5,reported count,share of positives typed
+VEI-275,dengue,virus,,,34,200,17.0,reported count,
+VEI-275,chikungunya,virus,,,77,200,38.5,reported count,
+VEI-275,mixed_infection,summary,,,23,77,29.9,derived from reported %,
+VEI-276,scrub_typhus,bacterium,,,114,432,26.4,reported count,
+VEI-276,dengue,virus,,,83,432,19.2,reported count,
+VEI-276,no_pathogen,summary,,,167,432,38.6,derived from reported %,
+VEI-277,p_vivax,species,Chennai community,,17,24,70.8,derived from reported %,share of positives typed
+VEI-277,p_vivax,species,Nadiad community,,38,56,67.9,derived from reported %,share of positives typed
+VEI-277,p_falciparum,species,Rourkela community,,78,101,77.3,derived from reported %,share of positives typed
+VEI-278,dengue,virus,,NS1,2830,5320,53.2,derived from reported %,"largest of separate test counts (IgM, NS1); combined count not given"
+VEI-279,dengue,virus,,,135,268,50.4,reported count,
+VEI-280,denv4,serotype,,,44,68,64.0,approximate: derived from a rounded %,share of positives typed
+VEI-280,denv_multiple,serotype,,,18,68,26.5,reported count,share of positives typed
+VEI-281,dengue,virus,,,44,158,27.8,reported count,
+VEI-282,dengue,virus,,,163,213,76.5,reported count,
+VEI-282,denv1,serotype,,,44,83,53.0,reported count,share of positives typed
+VEI-282,denv2,serotype,,,19,83,22.9,reported count,share of positives typed
+VEI-282,denv4,serotype,,,13,83,15.7,reported count,share of positives typed
+VEI-282,denv3,serotype,,,7,83,8.4,reported count,share of positives typed
+VEI-283,chikungunya,virus,,,19,509,3.7,derived from reported %,
+VEI-284,dengue,virus,,,,,42.9,percentage only,
+VEI-285,denv1,serotype,,,25,70,35.7,reported count,share of positives typed
+VEI-285,denv2,serotype,,,17,70,24.3,reported count,share of positives typed
+VEI-285,denv3,serotype,,,6,70,8.6,reported count,share of positives typed
+VEI-285,denv4,serotype,,,22,70,31.4,reported count,share of positives typed
+VEI-286,dengue,virus,,NS1,30,44,68.2,reported count,
+VEI-287,chikungunya,virus,,,158,641,24.64,derived from reported %,
+VEI-288,dengue,virus,,,978,4252,23.0,reported count,
+VEI-289,dengue,virus,,,461,900,51.2,reported count,
+VEI-290,dengue,virus,,,295,1026,28.8,reported count,
+VEI-291,dengue,virus,,,272,1689,16.1,reported count,
+VEI-292,dengue,virus,,Panbio NS1/IgM ELISA,312,809,38.6,derived from reported %,
+VEI-293,dengue,virus,,,21260,78744,27.0,reported count,
+VEI-294,chikungunya,virus,,,494,4019,12.3,reported count,
+VEI-295,dengue,virus,,,7,49,14.3,reported count,
+VEI-296,malaria,parasite,,,19386,198612,9.8,reported count,
+VEI-297,dengue,virus,,,464,2502,18.5,reported count,
+VEI-298,dengue,virus,,,137,313,43.8,reported count,
+VEI-299,leptospira,bacterium,,,110,389,28.3,reported count,
+VEI-299,dengue,virus,non-leptospirosis acute febrile illness,,109,279,39.0,derived from reported %,
+VEI-300,malaria,parasite,Nadiad,pcr,56,796,7.0,derived from reported %,
+VEI-300,malaria,parasite,Chennai,pcr,24,928,2.6,derived from reported %,
+VEI-300,malaria,parasite,Rourkela,pcr,101,1307,7.7,approximate: derived from a rounded %,
+VEI-301,malaria,parasite,,,48,1281,3.7,reported count,
+VEI-301,p_vivax,species,,,41,48,85.4,reported count,share of positives typed
+VEI-301,p_falciparum,species,,,6,48,12.5,reported count,share of positives typed
+VEI-301,p_mixed,species,,,1,48,2.1,reported count,share of positives typed
+VEI-302,dengue,virus,,,,,44.0,percentage only,"of total infections, among malaria patients"
+VEI-303,dengue,virus,,,206,348,59.2,reported count,
+VEI-304,other_cause,other,,,48,163,29.4,reported count,presumed rickettsial
+VEI-304,chikungunya,virus,,,5,163,3.1,reported count,
+VEI-304,dengue,virus,,,3,163,1.8,reported count,
+VEI-304,salmonella_typhi,bacterium,,,6,163,3.7,reported count,
+VEI-305,malaria,parasite,,,679,357143,0.19,approximate: derived from a rounded %,
+VEI-305,malaria,parasite,2017-18,,,,0.33,percentage only,
+VEI-305,malaria,parasite,2018-19,,,,0.13,percentage only,
+VEI-305,malaria,parasite,2019-20,,,,0.06,percentage only,
+VEI-306,dengue,virus,,,565,958,59.0,reported count,
+VEI-307,dengue,virus,,,325,485,67.0,reported count,
+VEI-307,denv2,serotype,,,198,325,61.0,derived from reported %,share of positives typed
+VEI-307,denv3,serotype,,,65,325,20.0,derived from reported %,share of positives typed
+VEI-308,zika,virus,,,153,2043,7.5,reported count,breakdown also given: routine surveillance
+VEI-309,malaria,parasite,,,202,1339,15.1,reported count,
+VEI-309,p_vivax,species,,,182,202,90.1,reported count,share of positives typed
+VEI-309,p_falciparum,species,,,18,202,8.9,reported count,share of positives typed
+VEI-309,p_mixed,species,,,2,202,1.0,reported count,share of positives typed
+VEI-309,dengue,virus,,,210,1339,15.7,reported count,
+VEI-310,denv3,serotype,,,56,106,52.8,reported count,share of positives typed
+VEI-310,denv_multiple,serotype,,,27,106,25.5,reported count,"share of positives typed, DENV-3 and DENV-4 coinfection"
+VEI-311,chikungunya,virus,,,771,3240,23.8,reported count,
+VEI-312,p_vivax,species,,,118,130,90.8,reported count,share of positives typed
+VEI-312,p_falciparum,species,,,12,130,9.2,reported count,share of positives typed
+VEI-313,p_vivax,parasite,,,1778,8681,20.5,reported count,positives among all patients tested
+VEI-313,p_falciparum,parasite,,,328,8681,3.8,reported count,positives among all patients tested
+VEI-313,other_cause,other,,,26,8681,0.3,reported count,Wuchereria bancrofti microfilaria
+VEI-314,dengue,virus,,,60096,211432,28.4,reported count,
+VEI-315,dengue,virus,,multiplex RT-PCR,107,157,68.2,reported count,in ELISA-positive samples
+VEI-315,denv1,serotype,,,74,107,69.2,reported count,share of positives typed
+VEI-315,denv2,serotype,,,32,107,29.9,reported count,share of positives typed
+VEI-315,denv3,serotype,,,1,107,0.9,reported count,share of positives typed
+VEI-316,denv2,serotype,,,210,322,65.2,reported count,share of positives typed
+VEI-317,dengue,virus,,,735,4948,14.9,reported count,
+VEI-317,denv3,serotype,,,22,40,55.0,reported count,"share of positives typed, serotyped subset"
+VEI-318,p_vivax,parasite,,,31,86,36.0,reported count,positives among all patients tested
+VEI-319,dengue,virus,,RT-PCR whole blood,57,80,71.25,derived from reported %,"largest of separate test counts (RT-PCR whole blood, RT-PCR plasma); combined count not given"
+VEI-320,chikungunya,virus,,,118,325,36.3,reported count,
+VEI-321,dengue,virus,,,44,216,20.4,reported count,
+VEI-322,malaria,parasite,,,50,439,11.4,reported count,
+VEI-322,p_falciparum,species,,,8,50,16.0,reported count,share of positives typed
+VEI-322,p_vivax,species,,,42,50,84.0,reported count,share of positives typed
+VEI-323,p_vivax,species,,,184,214,86.0,reported count,share of positives typed
+VEI-324,dengue,virus,,,82,292,28.1,reported count,
+VEI-324,chikungunya,virus,,,186,292,63.7,reported count,
+VEI-324,mixed_infection,summary,,,19,292,6.5,reported count,dengue with chikungunya
+VEI-325,malaria,parasite,,PCR,323,422,76.5,reported count,"largest of separate test counts (PCR, microscopy, RDT); combined count not given"
+VEI-326,dengue,virus,,,2,92,2.2,derived from reported %,
+VEI-326,malaria,parasite,,,2,92,2.2,derived from reported %,
+VEI-327,dengue,virus,,,203,355,57.2,reported count,
+VEI-327,denv4,serotype,,,46,47,97.87,derived from reported %,"share of positives typed, 2016"
+VEI-327,denv2,serotype,,,4,47,8.51,derived from reported %,"share of positives typed, 2016"
+VEI-327,denv3,serotype,,,2,47,4.25,derived from reported %,"share of positives typed, 2016"
+VEI-327,denv_multiple,serotype,,,4,47,8.5,reported count,"share of positives typed, 2016"
+VEI-328,denv2,serotype,,,34,100,34.0,derived from reported %,share of positives typed
+VEI-328,denv_multiple,serotype,,,4,100,4.0,reported count,share of positives typed
+VEI-329,p_vivax,parasite,,,66,262,25.2,reported count,positives among all patients tested
+VEI-329,p_falciparum,parasite,,,45,262,17.2,reported count,positives among all patients tested
+VEI-329,other_cause,other,,,3,29,10.3,reported count,COVID-19 alone
+VEI-329,mixed_infection,summary,,,2,29,6.9,reported count,COVID-19 with P. vivax
+VEI-330,dengue,virus,,,,,4.32,percentage only,
+VEI-331,dengue,virus,,NS1,1753,4154,42.2,derived from reported %,"largest of separate test counts (NS1, IgM); combined count not given"
+VEI-331,chikungunya,virus,,IgM,260,1816,14.3,approximate: derived from a rounded %,
+VEI-331,zika,virus,,,0,1684,0.0,reported count,
+VEI-332,dengue,virus,,,18,212,8.5,reported count,
+VEI-332,other_cause,other,,,118,212,55.7,reported count,Covid-19 only
+VEI-332,mixed_infection,summary,,,5,212,2.4,reported count,Covid-19 with dengue
+VEI-332,no_pathogen,summary,,,71,212,33.5,reported count,
+VEI-333,dengue,virus,,,382,1612,23.7,reported count,
+VEI-333,leptospira,bacterium,,,119,811,14.7,reported count,
+VEI-333,mixed_infection,summary,,,9,284,3.2,reported count,dengue with Leptospira
+VEI-334,dengue,virus,,,76,135,56.3,reported count,
+VEI-334,denv1,serotype,,,14,76,18.4,reported count,share of positives typed
+VEI-334,denv2,serotype,,,22,76,28.9,reported count,share of positives typed
+VEI-334,denv3,serotype,,,7,76,9.2,reported count,share of positives typed
+VEI-334,denv4,serotype,,,33,76,43.4,reported count,share of positives typed
+VEI-335,scrub_typhus,bacterium,,,,,18.6,percentage only,
+VEI-335,salmonella_typhi,bacterium,,,,,39.5,percentage only,
+VEI-335,malaria,parasite,,,,,9.2,percentage only,
+VEI-335,dengue,virus,,,,,13.5,percentage only,
+VEI-335,leptospira,bacterium,,,,,4.8,percentage only,
+VEI-335,chikungunya,virus,,,,,5.3,percentage only,
+VEI-335,other_cause,other,,RT-PCR,,,3.9,percentage only,COVID-19
+VEI-335,no_pathogen,summary,,,,,9.1,percentage only,
+VEI-336,any_pathogen,summary,,,50,104,48.1,reported count,
+VEI-336,dengue,virus,,,34,104,32.7,reported count,
+VEI-336,chikungunya,virus,,,10,104,9.6,reported count,
+VEI-336,mixed_infection,summary,,,6,104,5.8,reported count,
+VEI-336,zika,virus,,,0,104,0.0,reported count,
+VEI-337,dengue,virus,,,,,33.6,percentage only,
+VEI-337,mixed_infection,summary,,,57,975,5.8,reported count,
+VEI-337,chikungunya,virus,,,41,57,71.9,derived from reported %,
+VEI-338,malaria,parasite,,,72,150,48.0,reported count,
+VEI-338,p_falciparum,species,,,6,72,8.3,reported count,share of positives typed
+VEI-338,p_vivax,species,,,40,72,55.6,reported count,share of positives typed
+VEI-338,p_mixed,species,,,26,72,36.1,reported count,share of positives typed
+VEI-339,malaria,parasite,,,122,1880,6.5,reported count,
+VEI-339,p_falciparum,species,,,114,122,93.4,reported count,share of positives typed
+VEI-339,p_vivax,species,,,6,122,4.9,reported count,share of positives typed
+VEI-339,p_mixed,species,,,2,122,1.6,reported count,share of positives typed
+VEI-340,p_falciparum,parasite,,,85,203,41.9,reported count,positives among all patients tested
+VEI-341,dengue,virus,,,170,647,26.3,reported count,
+VEI-342,denv1,serotype,cases with neurological manifestations,,2,33,6.1,reported count,share of positives typed
+VEI-342,denv2,serotype,cases with neurological manifestations,,4,33,12.1,reported count,share of positives typed
+VEI-343,dengue,virus,,,77,108,71.3,reported count,
+VEI-343,mixed_infection,summary,,,9,108,8.3,reported count,
+VEI-344,any_pathogen,summary,,,16,51,31.4,reported count,
+VEI-344,dengue,virus,,,12,51,23.5,reported count,
+VEI-344,chikungunya,virus,,,1,51,2.0,reported count,
+VEI-344,mixed_infection,summary,,,3,51,5.9,reported count,
+VEI-344,other_cause,other,,,0,51,0.0,reported count,CCHF
+VEI-345,dengue,virus,,,97,299,32.4,reported count,
+VEI-346,dengue,virus,,,113,333,33.9,reported count,
+VEI-347,dengue,virus,,IgM,15,260,5.8,reported count,"largest of separate test counts (IgM, NS1); combined count not given"
+VEI-347,japanese_encephalitis,virus,,,6,260,2.3,reported count,
+VEI-347,chikungunya,virus,,,12,260,4.6,reported count,
+VEI-347,scrub_typhus,bacterium,,,9,260,3.5,reported count,
+VEI-347,leptospira,bacterium,,,3,260,1.2,reported count,
+VEI-347,mixed_infection,summary,,,12,260,4.6,reported count,
+VEI-348,p_falciparum,parasite,,,1192,8221,14.5,reported count,positives among all patients tested
+VEI-348,p_vivax,parasite,,,280,8221,3.4,reported count,positives among all patients tested
+VEI-348,p_mixed,parasite,,,52,8221,0.6,reported count,positives among all patients tested
+VEI-349,dengue,virus,,,87,168,51.8,reported count,
+VEI-350,dengue,virus,,,74,1250,5.9,reported count,separate test counts also given: PCR
+VEI-350,denv3,serotype,,,15,24,62.5,reported count,share of positives typed
+VEI-351,dengue,virus,,RT-PCR,50,58,87.0,approximate: derived from a rounded %,
+VEI-352,dengue,virus,,,,,7.1,percentage only,
+VEI-353,dengue,virus,,NS1,949,1509,62.9,derived from reported %,"acute samples, largest of separate test counts (IgM, NS1, PCR); combined count not given"
+VEI-353,denv2,serotype,,,6,7,85.7,reported count,share of positives typed
+VEI-353,denv3,serotype,,,1,7,14.3,reported count,share of positives typed
+VEI-354,zika,virus,,,67,1475,4.5,reported count,
+VEI-354,dengue,virus,,,121,1475,8.2,reported count,
+VEI-354,chikungunya,virus,,,10,1475,0.7,reported count,
+VEI-355,malaria,parasite,,,2136,8188,26.1,reported count,
+VEI-355,p_falciparum,species,,,,,81.2,percentage only,share of positives typed
+VEI-356,denv_multiple,serotype,,,22,196,11.2,reported count,share of positives typed
+VEI-357,mixed_infection,summary,,,27,152,17.8,reported count,
+VEI-357,dengue,virus,,,11,27,40.7,derived from reported %,
+VEI-357,leptospira,bacterium,,,1,27,3.7,derived from reported %,
+VEI-357,chikungunya,virus,,,1,27,3.7,derived from reported %,
+VEI-357,salmonella_typhi,bacterium,,,2,27,7.4,derived from reported %,
+VEI-358,malaria,parasite,,microscopy,179,948,18.9,reported count,"largest of separate test counts (RDT, microscopy); combined count not given"
+VEI-358,p_falciparum,species,,microscopy,154,179,86.0,reported count (denominator: the study's positive patients),"share of positives typed, largest of separate test counts (RDT, microscopy); combined count not given"
+VEI-358,p_vivax,species,,microscopy,17,179,9.5,reported count (denominator: the study's positive patients),"share of positives typed, largest of separate test counts (RDT, microscopy); combined count not given"
+VEI-358,p_mixed,species,,microscopy,3,179,1.7,reported count (denominator: the study's positive patients),share of positives typed
+VEI-358,p_other,species,,microscopy,5,179,2.8,reported count (denominator: the study's positive patients),"share of positives typed, P. malariae"
+VEI-359,dengue,virus,,,1306,2256,57.9,reported count,
+VEI-359,denv_multiple,serotype,,,608,1306,46.6,reported count,share of positives typed
+VEI-359,denv2,serotype,,,392,798,49.1,reported count,share of positives typed
+VEI-359,denv3,serotype,,,218,798,27.3,reported count,share of positives typed
+VEI-360,dengue,virus,,,21,440,4.8,reported count,separate test counts also given: RT-PCR
+VEI-360,denv3,serotype,,,8,8,100.0,reported count,share of positives typed
+VEI-361,malaria,parasite,,,865,36892,2.3,reported count,
+VEI-361,p_vivax,species,,,832,865,96.2,derived from reported %,share of positives typed
+VEI-361,p_falciparum,species,,,30,865,3.5,derived from reported %,share of positives typed
+VEI-361,p_mixed,species,,,3,865,0.3,approximate: derived from a rounded %,share of positives typed
+VEI-362,denv_multiple,serotype,,,15,36,41.7,reported count,"share of positives typed, dual 14, triple 1"
+VEI-363,other_cause,other,,,44,234,18.8,reported count,moth-toxin IgE
+VEI-363,dengue,virus,moth-IgE positive,,24,44,54.5,reported count,
+VEI-363,leptospira,bacterium,moth-IgE positive,,2,44,4.5,reported count,
+VEI-363,other_cause,other,moth-IgE positive,,2,44,4.5,reported count,rickettsial
+VEI-363,salmonella_typhi,bacterium,moth-IgE positive,,3,44,6.8,reported count,Widal
+VEI-364,malaria,parasite,,PCR,436,17405,2.5,reported count,"largest of separate test counts (PCR, RDT, microscopy); combined count not given"
+VEI-365,dengue,virus,,,9374,24474,38.3,approximate: derived from a rounded %,
+VEI-366,dengue,virus,,NS1,763,2892,26.4,reported count,
+VEI-367,dengue,virus,,PCR,17,83,20.5,reported count,
+VEI-368,denv2,serotype,,,27,61,44.3,reported count,share of positives typed
+VEI-368,denv3,serotype,,,20,61,32.8,reported count,share of positives typed
+VEI-368,denv1,serotype,,,10,61,16.4,reported count,share of positives typed
+VEI-368,denv4,serotype,,,4,61,6.6,reported count,share of positives typed
+VEI-369,p_falciparum,parasite,,,14,250,5.6,reported count,positives among all patients tested
+VEI-369,p_vivax,parasite,,,11,250,4.4,reported count,positives among all patients tested
+VEI-369,p_other,parasite,,,0,250,0.0,reported count,"positives among all patients tested, P. knowlesi and P. cynomolgi"
+VEI-370,dengue,virus,,NS1,100,141,70.9,reported count,"largest of separate test counts (NS1, IgM, IgG); combined count not given"
+VEI-371,dengue,virus,,NS1,222,279,79.6,reported count,"largest of separate test counts (NS1, IgM, IgG); combined count not given"
+VEI-371,chikungunya,virus,,IgM,16,279,5.7,reported count,
+VEI-371,mixed_infection,summary,,,4,279,1.4,reported count,dengue NS1 with CHIKV IgM
+VEI-372,chikungunya,virus,,ELISA,23,50,46.0,reported count,"largest of separate test counts (immunochromatography, ELISA, culture); combined count not given"
+VEI-373,dengue,virus,,,20,89,22.5,derived from reported %,
+VEI-374,p_falciparum,parasite,,,138,1000,13.8,reported count,positives among all patients tested
+VEI-375,malaria,parasite,,,257,14888,1.7,reported count,
+VEI-376,denv1,serotype,,,295,1277,23.12,derived from reported %,share of positives typed
+VEI-376,denv2,serotype,,,575,1277,45.0,approximate: derived from a rounded %,share of positives typed
+VEI-376,denv3,serotype,,,371,1277,29.06,derived from reported %,share of positives typed
+VEI-376,denv4,serotype,,,19,1277,1.5,derived from reported %,share of positives typed
+VEI-377,dengue,virus,,,28,68,41.17,derived from reported %,"separate test counts also given: PCR, NS1, IgM ELISA"
+VEI-377,any_pathogen,summary,,,14,68,20.58,derived from reported %,other agents
+VEI-377,scrub_typhus,bacterium,,,3,68,4.41,derived from reported %,
+VEI-377,leptospira,bacterium,,,5,68,7.35,derived from reported %,
+VEI-377,other_cause,other,,,7,68,10.29,derived from reported %,Brucella
+VEI-378,dengue,virus,,NS1 FIA,203,300,67.7,reported count,"largest of separate test counts (NS1 FIA, NS1 ELISA, rapid ICT); combined count not given"
+VEI-379,malaria,parasite,,,69,300,23.0,reported count,
+VEI-379,p_falciparum,species,,,54,69,78.3,reported count (denominator: the study's positive patients),"share of positives typed, separate test counts also given: PCR confirmed"
+VEI-380,dengue,virus,,NS1,157,250,62.8,reported count,"largest of separate test counts (NS1, IgG, IgM); combined count not given"
+VEI-381,dengue,virus,,ELISA NS1 or IgM,88,107,82.2,reported count,"largest of separate test counts (ELISA NS1 or IgM, NS1 only, IgM only, both NS1 and IgM); combined count not given"
+VEI-382,malaria,parasite,,,,,5.53,percentage only,2014
+VEI-382,chikungunya,virus,2014,,,,6.57,percentage only,
+VEI-382,chikungunya,virus,2015,,,,7.29,percentage only,
+VEI-382,chikungunya,virus,2016,,,,23.67,percentage only,
+VEI-382,dengue,virus,,,,,40.19,percentage only,2019
+VEI-382,p_vivax,species,,,,,81.67,percentage only,share of positives typed
+VEI-382,mixed_infection,summary,,,,,5.79,percentage only,dengue with chikungunya
+VEI-383,dengue,virus,,,78,165,47.3,reported count,
+VEI-384,p_vivax,parasite,,,45,221,20.4,reported count,positives among all patients tested
+VEI-385,dengue,virus,,,45,58,77.6,reported count,
+VEI-385,japanese_encephalitis,virus,,,2,58,3.4,reported count,
+VEI-385,chikungunya,virus,,,2,58,3.4,reported count,
+VEI-385,mixed_infection,summary,,,1,58,1.7,reported count,dengue and JE
+VEI-385,zika,virus,,,0,58,0.0,reported count,
+VEI-385,west_nile,virus,,,0,58,0.0,reported count,
+VEI-385,scrub_typhus,bacterium,,,0,58,0.0,reported count,
+VEI-385,leptospira,bacterium,,,0,58,0.0,reported count,
+VEI-385,denv2,serotype,,,17,45,37.8,reported count,"share of positives typed, serotype determined"
+VEI-386,p_vivax,parasite,,,187,575,32.5,reported count,positives among all patients tested
+VEI-387,p_falciparum,species,,,174,202,86.14,derived from reported %,share of positives typed
+VEI-387,p_vivax,species,,,7,202,3.46,derived from reported %,share of positives typed
+VEI-387,p_mixed,species,,,21,202,10.39,derived from reported %,share of positives typed
+VEI-388,dengue,virus,,,53,600,8.8,reported count,
+VEI-389,dengue,virus,,,96,401,23.94,derived from reported %,
+VEI-390,other_arbovirus,virus,,,173,1955,8.8,reported count,Kyasanur forest disease
+VEI-390,dengue,virus,,,51,1955,2.6,derived from reported %,among KFD-negative cases
+VEI-390,chikungunya,virus,,,113,1955,5.8,approximate: derived from a rounded %,among KFD-negative cases
+VEI-390,mixed_infection,summary,,,72,1955,3.7,approximate: derived from a rounded %,"dengue and chikungunya, among KFD-negative cases"
+VEI-391,dengue,virus,,,12,347,3.5,reported count,
+VEI-392,chikungunya,virus,,ELISA,96,635,15.1,derived from reported %,"largest of separate test counts (ELISA, RT-PCR); combined count not given"
+VEI-393,dengue,virus,,RT-PCR among NS1 positive,3249,3915,83.0,reported count,
+VEI-393,denv3,serotype,,,,,63.54,percentage only,"share of positives typed, 2015"
+VEI-393,denv1,serotype,,,,,52.79,percentage only,"share of positives typed, 2016"
+VEI-393,denv2,serotype,2017,,,,73.47,percentage only,share of positives typed
+VEI-393,denv2,serotype,2018,,,,76.04,percentage only,share of positives typed
+VEI-393,denv2,serotype,2019,,,,47.15,percentage only,share of positives typed
+VEI-394,dengue,virus,,,15,564,2.7,reported count,
+VEI-395,dengue,virus,,,12292,41476,29.6,reported count,
+VEI-395,denv1,serotype,,,79,762,10.4,reported count,share of positives typed
+VEI-395,denv2,serotype,,,506,762,66.4,reported count,share of positives typed
+VEI-395,denv3,serotype,,,151,762,19.8,reported count,share of positives typed
+VEI-395,denv4,serotype,,,26,762,3.4,reported count,share of positives typed
+VEI-396,dengue,virus,,,86,589,14.6,reported count,
+VEI-397,chikungunya,virus,,IgM ELISA,178,1021,17.4,reported count,"largest of separate test counts (IgM ELISA, RT-PCR); combined count not given"
+VEI-398,malaria,parasite,,,78,561,13.9,reported count,
+VEI-398,p_falciparum,species,,,47,78,60.3,reported count,share of positives typed
+VEI-398,p_vivax,species,,,28,78,35.9,reported count,share of positives typed
+VEI-398,p_mixed,species,,,3,78,3.8,reported count,share of positives typed
+VEI-399,dengue,virus,,,126,400,31.5,derived from reported %,
+VEI-399,other_cause,other,,,74,400,18.5,derived from reported %,COVID-19
+VEI-399,salmonella_typhi,bacterium,,,51,400,12.7,derived from reported %,enteric fever
+VEI-399,scrub_typhus,bacterium,,,36,400,9.0,derived from reported %,
+VEI-399,malaria,parasite,,,24,400,6.0,derived from reported %,
+VEI-399,no_pathogen,summary,,,76,400,19.0,reported count,
+VEI-400,dengue,virus,,,367,1500,24.5,reported count,
+VEI-401,scrub_typhus,bacterium,,,38,150,25.3,derived from reported %,
+VEI-401,dengue,virus,,,23,150,15.3,derived from reported %,
+VEI-401,salmonella_typhi,bacterium,,,20,150,13.3,derived from reported %,enteric fever
+VEI-401,malaria,parasite,,,18,150,12.0,derived from reported %,
+VEI-401,p_vivax,species,,,,,12.0,percentage only,"share of positives typed, primarily P. vivax"
+VEI-402,dengue,virus,,,441,6008,7.3,reported count,
+VEI-403,zika,virus,febrile patients,real-time PCR,0,75,0.0,reported count,
+VEI-404,dengue,virus,,,49,117,41.9,reported count,
+VEI-405,denv1,serotype,,,37,126,29.4,reported count,share of positives typed
+VEI-405,denv2,serotype,,,34,126,27.0,reported count,share of positives typed
+VEI-406,dengue,virus,,,103,316,32.6,reported count,
+VEI-407,leptospira,bacterium,,,342,1629,21.0,derived from reported %,
+VEI-407,dengue,virus,,,142,1415,10.0,approximate: derived from a rounded %,
+VEI-407,mixed_infection,summary,,,21,1629,1.3,derived from reported %,
+VEI-408,dengue,virus,,,316,1019,31.0,reported count,
+VEI-409,chikungunya,virus,,,142,370,38.4,reported count,
+VEI-409,dengue,virus,,,107,370,28.9,reported count,
+VEI-409,mixed_infection,summary,,,34,370,9.2,reported count,chikungunya with dengue
+VEI-410,denv2,serotype,,,56,136,41.2,derived from reported %,share of positives typed
+VEI-410,denv1,serotype,,,31,136,22.8,derived from reported %,share of positives typed
+VEI-410,denv3,serotype,,,8,136,5.9,derived from reported %,share of positives typed
+VEI-410,denv4,serotype,,,6,136,4.4,derived from reported %,share of positives typed
+VEI-410,denv_multiple,serotype,,,34,136,25.0,derived from reported %,share of positives typed
+VEI-411,dengue,virus,,,91,936,9.7,reported count,
+VEI-412,dengue,virus,,,3014,6786,44.4,reported count,
+VEI-413,malaria,parasite,,RDT,490,322577,0.2,reported count,febrile episodes
+VEI-414,dengue,virus,,,81,214,37.9,reported count,
+VEI-415,dengue,virus,,,28092,147777,19.0,reported count,
+VEI-416,dengue,virus,,,212,536,39.6,reported count,
+VEI-417,dengue,virus,,,393,4063,9.7,reported count,"separate test counts also given: NS1, IgM"
+VEI-418,dengue,virus,,,105,812,12.9,reported count,
+VEI-418,chikungunya,virus,,,17,812,2.1,reported count,
+VEI-418,mixed_infection,summary,,,3,812,0.4,reported count,dengue with chikungunya
+VEI-418,zika,virus,,,0,812,0.0,reported count,
+VEI-419,any_pathogen,summary,,,510,802,63.6,reported count,
+VEI-419,scrub_typhus,bacterium,,,192,802,23.9,reported count,alone
+VEI-419,dengue,virus,,,189,802,23.6,reported count,
+VEI-419,chikungunya,virus,,,6,802,0.7,reported count,
+VEI-419,mixed_infection,summary,,,123,802,15.3,reported count,"dengue plus scrub typhus 121, dengue plus chikungunya 2"
+VEI-419,no_pathogen,summary,,,292,802,36.4,reported count,
+VEI-419,malaria,parasite,,,0,802,0.0,reported count,
+VEI-419,japanese_encephalitis,virus,,,0,802,0.0,reported count,
+VEI-420,denv_multiple,serotype,,,65,540,12.0,reported count,share of positives typed
+VEI-420,other_cause,other,,,11,540,2.0,reported count,single serotype DENV2 or DENV3
+VEI-421,dengue,virus,,,204,581,35.1,reported count,
+VEI-421,denv2,serotype,,,98,204,48.0,reported count,share of positives typed
+VEI-421,denv3,serotype,,,94,204,46.1,reported count,share of positives typed
+VEI-421,denv1,serotype,,,3,204,1.5,reported count,share of positives typed
+VEI-422,any_pathogen,summary,,,245,747,32.8,reported count,
+VEI-422,dengue,virus,,,135,747,18.1,reported count,
+VEI-422,other_cause,other,,,110,747,14.7,reported count,hepatitis A
+VEI-422,mixed_infection,summary,,,22,747,2.9,reported count,DENV2 and HAV
+VEI-423,dengue,virus,,IgM,135,933,14.5,reported count,"largest of separate test counts (NS1, IgM); combined count not given"
+VEI-423,denv1,serotype,,,4,51,7.8,reported count,share of positives typed
+VEI-423,denv2,serotype,,,26,51,51.0,reported count,share of positives typed
+VEI-423,denv3,serotype,,,20,51,39.2,reported count,share of positives typed
+VEI-423,denv4,serotype,,,1,51,2.0,reported count,share of positives typed
+VEI-424,dengue,virus,,,72,225,32.0,derived from reported %,
+VEI-424,malaria,parasite,,,58,225,26.0,approximate: derived from a rounded %,
+VEI-424,leptospira,bacterium,,,16,225,7.0,derived from reported %,
+VEI-424,scrub_typhus,bacterium,,,11,225,5.0,derived from reported %,
+VEI-424,no_pathogen,summary,,,61,225,27.0,derived from reported %,
+VEI-424,mixed_infection,summary,,,4,225,1.8,derived from reported %,
+VEI-425,dengue,virus,,,416,416,100.0,reported count,
+VEI-426,dengue,virus,,,32,276,11.6,reported count,
+VEI-426,chikungunya,virus,,,68,276,24.6,reported count,
+VEI-426,malaria,parasite,,,2,276,0.7,reported count,
+VEI-426,salmonella_typhi,bacterium,,,15,276,5.4,reported count,
+VEI-426,scrub_typhus,bacterium,,,4,276,1.4,reported count,
+VEI-426,leptospira,bacterium,,,24,276,8.7,reported count,
+VEI-426,mixed_infection,summary,,,43,276,15.6,reported count,
+VEI-427,zika,virus,clinically suspected cases,,63,433,14.5,reported count,
+VEI-427,zika,virus,pregnant women surveyed,,45,1615,2.8,reported count,
+VEI-428,dengue,virus,,,170,515,33.0,reported count,
+VEI-429,dengue,virus,,,78,2223,3.5,reported count,"separate test counts also given: NS1, IgM"
+VEI-430,dengue,virus,,,370,1359,27.2,reported count,
+VEI-431,dengue,virus,,RT-PCR,40,204,19.6,derived from reported %,"largest of separate test counts (RDT, CLIA, RT-PCR); combined count not given"
+VEI-432,chikungunya,virus,,,27,50,54.0,reported count,
+VEI-433,chikungunya,virus,,IgM,178,1021,17.4,reported count,"largest of separate test counts (IgM, RT-PCR); combined count not given"
+VEI-434,denv2,serotype,,,3702,4045,91.5,reported count,share of positives typed
+VEI-435,scrub_typhus,bacterium,AUFI,,593,2407,24.6,reported count,
+VEI-435,leptospira,bacterium,AUFI,,266,2151,12.4,reported count,separate test counts also given: MAT
+VEI-435,dengue,virus,AUFI,,321,1398,23.0,reported count,
+VEI-436,dengue,virus,,,71,122,58.2,reported count,
+VEI-437,denv2,serotype,,,1305,1310,99.6,reported count,share of positives typed
+VEI-438,dengue,virus,2015,,,,7.2,percentage only,
+VEI-438,dengue,virus,2019,,,,5.2,percentage only,
+VEI-438,chikungunya,virus,2015,,,,4.1,percentage only,
+VEI-438,chikungunya,virus,2019,,,,12.6,percentage only,
+VEI-439,chikungunya,virus,,real-time RT-PCR,31,646,4.8,reported count,"largest of separate test counts (real-time RT-PCR, IgM ELISA); combined count not given"
+VEI-440,chikungunya,virus,,,258,1312,19.7,reported count,
+VEI-441,dengue,virus,,DENCHIK qRT-PCR,325,903,36.0,derived from reported %,"largest of separate test counts (DENCHIK qRT-PCR, ELISA, NS1 ELISA, IgM ELISA); combined count not given"
+VEI-441,chikungunya,virus,,ELISA,207,903,22.92,derived from reported %,"largest of separate test counts (DENCHIK qRT-PCR, ELISA); combined count not given"
+VEI-441,mixed_infection,summary,,DENCHIK,72,903,8.0,derived from reported %,co-infections
+VEI-442,dengue,virus,,,663,1169,56.7,reported count,
+VEI-443,malaria,parasite,,,121,480,25.2,reported count,positive by both microscopy and PCR
+VEI-444,dengue,virus,,,800,3350,23.9,reported count,mono-infection
+VEI-444,chikungunya,virus,,,444,3350,13.3,reported count,mono-infection
+VEI-444,mixed_infection,summary,,,220,3350,6.6,reported count,dengue and chikungunya
+VEI-445,dengue,virus,,,166,1558,10.7,reported count,
+VEI-446,malaria,parasite,,RDT,1516,10290,14.7,reported count,"largest of separate test counts (RDT, microscopy); combined count not given"
+VEI-446,p_falciparum,species,,,1105,1516,72.9,reported count,share of positives typed
+VEI-446,p_vivax,species,,,290,1516,19.1,reported count,share of positives typed
+VEI-446,p_mixed,species,,,121,1516,8.0,reported count,share of positives typed
+VEI-447,dengue,virus,DF±WS,IgM,122,229,53.3,reported count,"largest of separate test counts (NS1, IgM); combined count not given"
+VEI-447,dengue,virus,severe dengue,IgM,45,89,50.6,reported count,"largest of separate test counts (NS1, IgM); combined count not given"
+VEI-447,denv2,serotype,,,14,17,82.4,reported count,share of positives typed
+VEI-447,denv4,serotype,,,3,17,17.6,reported count,share of positives typed
+VEI-448,malaria,parasite,,,8,222,3.6,reported count,
+VEI-449,malaria,parasite,,,45,1031,4.4,reported count,
+VEI-449,p_falciparum,species,,,27,45,60.0,derived from reported %,share of positives typed
+VEI-450,malaria,parasite,,PBS microscopy,30,150,20.0,reported count,"largest of separate test counts (PBS microscopy, RDT); combined count not given"
+VEI-451,salmonella_typhi,bacterium,,,4917,38869,12.65,derived from reported %,
+VEI-451,dengue,virus,,,2865,38869,7.37,approximate: derived from a rounded %,
+VEI-451,scrub_typhus,bacterium,,,560,38869,1.44,derived from reported %,
+VEI-451,malaria,parasite,,,70,38869,0.18,derived from reported %,
+VEI-452,chikungunya,virus,,,1105,1878,58.8,reported count,
+VEI-452,mixed_infection,summary,,RT-PCR,7,1878,0.4,reported count,dengue and chikungunya
+VEI-453,dengue,virus,,,2158,11618,18.6,reported count,"separate test counts also given: NS1, IgM, IgG"
+VEI-454,malaria,parasite,,,87,4259,2.0,reported count,
+VEI-455,malaria,parasite,,,11,176,6.2,reported count,
+VEI-456,chikungunya,virus,,,255,445,57.3,derived from reported %,
+VEI-457,dengue,virus,,IgM,87,89,97.8,reported count,"largest of separate test counts (NS1, IgM); combined count not given"
+VEI-457,denv2,serotype,,,21,23,91.3,derived from reported %,share of positives typed
+VEI-457,denv1,serotype,,,1,23,4.3,reported count,share of positives typed
+VEI-457,denv3,serotype,,,1,23,4.3,reported count,share of positives typed
+VEI-458,malaria,parasite,,,280,1030,27.2,reported count,
+VEI-458,p_falciparum,species,,,188,280,67.1,reported count (denominator: the study's positive patients),share of positives typed
+VEI-458,p_vivax,species,,,6,280,2.1,reported count (denominator: the study's positive patients),share of positives typed
+VEI-458,p_mixed,species,,,86,280,30.7,reported count (denominator: the study's positive patients),share of positives typed
+VEI-459,dengue,virus,,NeoDX RT-PCR,24,51,47.1,reported count,"largest of separate test counts (CDC RT-PCR, NeoDX RT-PCR); combined count not given"
+VEI-459,denv1,serotype,,,6,23,26.1,reported count,share of positives typed
+VEI-459,denv2,serotype,,,4,23,17.4,reported count,share of positives typed
+VEI-459,denv3,serotype,,,10,23,43.5,reported count,share of positives typed
+VEI-459,denv4,serotype,,,3,23,13.0,reported count,share of positives typed
+VEI-460,denv2,serotype,,,74,104,71.2,derived from reported %,share of positives typed
+VEI-460,denv3,serotype,,,28,104,26.9,derived from reported %,share of positives typed
+VEI-460,denv1,serotype,,,2,104,1.9,derived from reported %,share of positives typed
+VEI-460,denv_multiple,serotype,,,7,111,6.3,reported count,share of positives typed
+VEI-461,dengue,virus,,,1354,14783,9.2,reported count,
+VEI-462,malaria,parasite,,,58,7257,0.8,reported count,
+VEI-462,p_vivax,species,,,55,58,94.8,reported count,share of positives typed
+VEI-462,p_falciparum,species,,,2,58,3.4,reported count,share of positives typed
+VEI-463,dengue,virus,,,231,2442,9.5,reported count,"separate test counts also given: NS1, IgM, PCR"
+VEI-463,denv2,serotype,,,12,16,75.0,reported count,share of positives typed
+VEI-463,denv1,serotype,,,4,16,25.0,reported count,share of positives typed
+VEI-464,dengue,virus,,,3920,7805,50.22,approximate: derived from a rounded %,
+VEI-464,denv2,serotype,,,28,49,57.1,derived from reported %,share of positives typed
+VEI-465,dengue,virus,,,152,1119,13.6,reported count,
+VEI-466,dengue,virus,,,42,245,17.1,reported count,
+VEI-466,other_cause,other,,,24,245,9.8,reported count,primary EBV
+VEI-467,p_vivax,species,severe malaria,,8,12,66.7,reported count,share of positives typed
+VEI-467,p_falciparum,species,severe malaria,,3,12,25.0,reported count,share of positives typed
+VEI-467,p_mixed,species,severe malaria,,1,12,8.3,reported count,share of positives typed
+VEI-467,p_vivax,species,uncomplicated malaria,,35,59,59.3,reported count,share of positives typed
+VEI-468,denv2,serotype,,,150,250,60.0,derived from reported %,share of positives typed
+VEI-468,denv1,serotype,,,57,250,22.8,derived from reported %,share of positives typed
+VEI-468,denv3,serotype,,,15,250,6.0,derived from reported %,share of positives typed
+VEI-468,denv_multiple,serotype,,,24,250,9.6,derived from reported %,share of positives typed
+VEI-469,denv2,serotype,,,55,120,45.8,derived from reported %,share of positives typed
+VEI-469,denv3,serotype,,,40,120,33.3,derived from reported %,share of positives typed
+VEI-469,denv_multiple,serotype,,,24,120,20.0,derived from reported %,share of positives typed
+VEI-470,dengue,virus,,,194,1068,18.2,reported count,"serologically positive or acute, separate test counts also given: RT-PCR"
+VEI-470,denv_multiple,serotype,,,19,87,21.8,reported count,share of positives typed
+VEI-471,dengue,virus,,NS1 or IgM,90,320,28.1,reported count,
+VEI-472,dengue,virus,,,115,507,22.7,reported count,
+VEI-472,chikungunya,virus,,,33,507,6.5,reported count,
+VEI-472,japanese_encephalitis,virus,,,6,507,1.2,reported count,
+VEI-472,zika,virus,,,0,507,0.0,reported count,
+VEI-472,any_pathogen,summary,,,154,507,30.4,derived from reported %,
+VEI-473,dengue,virus,,,8,49,16.3,derived from reported %,
+VEI-474,p_vivax,parasite,,,75,7530,1.0,reported count,positives among all patients tested
+VEI-475,denv1,serotype,,,10,32,31.3,derived from reported %,share of positives typed
+VEI-475,denv2,serotype,,,10,32,31.3,derived from reported %,share of positives typed
+VEI-475,denv3,serotype,,,5,32,15.6,derived from reported %,share of positives typed
+VEI-475,denv4,serotype,,,6,32,18.8,derived from reported %,share of positives typed
+VEI-475,denv_multiple,serotype,,,1,32,3.1,derived from reported %,share of positives typed
+VEI-476,dengue,virus,,,1345,14783,9.1,derived from reported %,primary 6.6% plus secondary 2.5%
+VEI-477,dengue,virus,,qRT-PCR,91,102,89.2,reported count,
+VEI-477,denv2,serotype,,,73,91,80.2,derived from reported %,share of positives typed
+VEI-477,denv_multiple,serotype,,,18,91,19.8,derived from reported %,share of positives typed
+VEI-478,dengue,virus,,,318,1897,16.8,reported count,
+VEI-479,dengue,virus,,NS1,102,351,29.1,reported count,"largest of separate test counts (NS1, RT-PCR); combined count not given"
+VEI-479,denv2,serotype,,,31,80,38.7,derived from reported %,share of positives typed
+VEI-480,dengue,virus,,NS1,3899,30086,13.0,reported count,
+VEI-480,denv3,serotype,,,111,300,37.0,reported count,share of positives typed
+VEI-480,denv2,serotype,,,70,300,23.3,reported count,share of positives typed
+VEI-480,denv_multiple,serotype,,,28,300,9.3,reported count,share of positives typed
+VEI-481,dengue,virus,,,73,94,77.7,reported count,dengue IgM only
+VEI-481,mixed_infection,summary,,,19,94,20.2,reported count,dual dengue and chikungunya IgM
+VEI-481,chikungunya,virus,,,0,94,0.0,reported count,isolated CHIKV IgM
+VEI-481,no_pathogen,summary,,,2,94,2.1,reported count,
+VEI-482,malaria,parasite,,,239,1799,13.3,derived from reported %,
+VEI-482,p_falciparum,species,,,,,3.3,percentage only,share of positives typed
+VEI-482,p_vivax,species,,,,,10.1,percentage only,share of positives typed
+VEI-483,dengue,virus,,NS1,1156,4409,26.2,reported count,"26.2%, largest of separate test counts (NS1, pcr); combined count not given"
+VEI-483,denv2,serotype,,,920,1156,79.6,derived from reported %,share of positives typed
+VEI-483,denv3,serotype,,,123,1156,10.6,approximate: derived from a rounded %,share of positives typed
+VEI-483,denv1,serotype,,,51,1156,4.4,derived from reported %,share of positives typed
+VEI-483,denv_multiple,serotype,,,60,1156,5.2,derived from reported %,share of positives typed
+VEI-484,dengue,virus,,,4040,28028,14.4,reported count,
+VEI-485,dengue,virus,,NS1,178,1898,9.4,reported count,9.38%
+VEI-486,dengue,virus,,,2212,4325,51.1,reported count,
+VEI-487,chikungunya,virus,,,117,943,12.4,reported count,
+VEI-488,dengue,virus,,NS1 ELISA,1036,3488,29.7,reported count,
+VEI-489,dengue,virus,,,14,78,17.9,derived from reported %,
+VEI-489,scrub_typhus,bacterium,,,11,78,14.1,derived from reported %,
+VEI-489,mixed_infection,summary,,,41,78,52.6,derived from reported %,
+VEI-490,malaria,parasite,,,465,1205,38.6,reported count,
+VEI-490,p_falciparum,species,,pcr,174,422,41.2,reported count,share of positives typed
+VEI-490,p_vivax,species,,pcr,213,422,50.5,reported count,share of positives typed
+VEI-490,p_mixed,species,,pcr,35,422,8.3,reported count,share of positives typed
+VEI-491,malaria,parasite,,,21,41,51.2,reported count,
+VEI-491,p_falciparum,species,,,18,21,85.7,reported count,share of positives typed
+VEI-491,p_vivax,species,,,3,21,14.3,reported count,share of positives typed
+VEI-492,malaria,parasite,,,78053,345544,22.6,reported count,
+VEI-492,p_vivax,species,2025,,,,66.7,percentage only,share of positives typed
+VEI-492,p_falciparum,species,2025,,,,33.3,percentage only,share of positives typed
+VEI-493,other_cause,other,,IgM,52,200,26.0,reported count,Brucella
+VEI-493,scrub_typhus,bacterium,brucellosis patients,,23,52,44.2,reported count,
+VEI-493,leptospira,bacterium,brucellosis patients,,16,52,30.8,reported count,
+VEI-493,dengue,virus,brucellosis patients,,4,52,7.7,reported count,
+VEI-493,malaria,parasite,brucellosis patients,,1,52,1.9,reported count,

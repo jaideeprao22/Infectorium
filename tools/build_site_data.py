@@ -67,8 +67,12 @@ def build_evidence():
     specs = {
         'fever': ('fever_studies_v0.2.csv', 'fever_results_v0.2.csv', 'cause', 'n_enrolled', 'city'),
         'diarrhoea': ('diarrhoea_studies_v0.1.csv', 'diarrhoea_results_v0.1.csv', 'pathogen', 'n_tested', 'place'),
+        'hepatitis': ('hepatitis_studies_v0.1.csv', 'hepatitis_results_v0.1.csv', 'pathogen', 'n_tested', 'place'),
+        'vector': ('vectorborne_studies_v0.1.csv', 'vectorborne_results_v0.1.csv', 'pathogen', 'n_tested', 'place'),
     }
     for key, (sf, rf, pcol, ncol, placecol) in specs.items():
+        if not os.path.exists(os.path.join(IN, sf)):
+            continue
         st = rows(sf)
         studies = {}
         for s in st:
@@ -80,7 +84,7 @@ def build_evidence():
         for r in rows(rf):
             if r['study_id'] not in studies:
                 continue
-            res.append([r['study_id'], r[pcol], num(r['n_positive']), num(r['n_tested']), float(r['pct']) if r['pct'] else None, r['count_basis'], r.get('note', '')])
+            res.append([r['study_id'], r[pcol], num(r['n_positive']), num(r['n_tested']), float(r['pct']) if r['pct'] else None, r['count_basis'], r.get('note', ''), r.get('pathogen_group', '')])
         out[key] = {'studies': list(studies.values()), 'results': res}
     json.dump(out, open(os.path.join(OUT, 'evidence_IND.json'), 'w', encoding='utf8'), separators=(',', ':'), ensure_ascii=False)
     return {k: len(v['studies']) for k, v in out.items()}
