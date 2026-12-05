@@ -1,3 +1,4 @@
+# Infection Atlas. MIT License, Copyright (c) 2026 Jaideep Rao M.
 import pdfplumber, re, os
 from collections import OrderedDict
 

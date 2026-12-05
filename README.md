@@ -1,5 +1,7 @@
 # Infection Atlas
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 **Open data on infectious disease outbreaks and their causes — starting with India.**
 
 > **India's first open, all-disease outbreak atlas built from IDSP weekly reports · MIT License**
@@ -48,6 +50,6 @@ docs/                    methods and data dictionary
 
 Jaideep Rao M. *Infection Atlas*, version 0.1. 2026. MIT License. https://github.com/jaideeprao22/infection-atlas (see `CITATION.cff`).
 
-## Licence and sources
+## MIT License and sources
 
 Code, table structure and documents: MIT License, © 2026 Jaideep Rao M. Outbreak investigation notes are quoted from the Integrated Disease Surveillance Programme reports of the Ministry of Health and Family Welfare, Government of India; every row links to its report. Study results are facts reported in the cited papers; every row carries its DOI or PubMed ID.

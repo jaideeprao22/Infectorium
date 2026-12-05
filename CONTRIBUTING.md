@@ -13,3 +13,7 @@ Open an issue with the "Wrong outbreak row" template, giving the outbreak ID and
 
 ## Add a country
 Create `countries/<ISO2>/` with `data/`, `pipeline/` and a README naming the source, its terms of use, and how often it updates. Keep the same column names as the India tables and add `country_iso3`.
+
+## MIT License
+
+Infection Atlas is released under the MIT License (see `LICENSE`). Anything you contribute is released under the same MIT License.
