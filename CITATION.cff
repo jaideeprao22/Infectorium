@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use Infectorium, please cite it as below."
 title: "Infectorium: an all-disease infection atlas of outbreaks and their causes"
 abstract: "India's First All-Disease Infection Atlas with an MIT License. Built from IDSP weekly outbreak reports, with what published studies found when patients were tested."
-version: 1.1.0
+version: 1.2.0
 date-released: 2026-12-05
 license: MIT
 doi: 10.5281/zenodo.24855381

@@ -78,6 +78,12 @@ Dr. Jaideep Rao M. *Infectorium*, version 1.0.0. Zenodo; 2026. MIT License. http
 - Imagery: NASA GIBS (Black Marble night lights, Blue Marble, IMERG rain, MODIS land surface temperature).
 - World outbreak news: World Health Organization Disease Outbreak News, read live by the browser.
 - Weather on tap: Open-Meteo.
+- Photoreal 3D cities: Google Photorealistic 3D Tiles through Cesium ion (key in `site/config.js`).
+- Spread pulses: a ring grows from each outbreak in the week it is reported, as the time-lapse plays.
+- View modes: night vision, thermal and surveillance.
+- Districts to watch: districts ranked by vector-borne and water-borne outbreaks in the coming two months of past years, weighted by rain over the last and next 14 days (Open-Meteo).
+- District briefings: the highest-yield tests for that district's outbreaks, pooled from the study tables (state studies when enough exist, otherwise all-India).
+- Live ticker: the latest WHO Disease Outbreak News.
 - District dots: placed at the district town with the GeoNames town list (CC BY 4.0) by `tools/place_districts.py`; a name that could not be placed is drawn at the state centre. Country centres: Natural Earth (public domain). This project draws no boundaries.
 
 ## MIT License and sources
