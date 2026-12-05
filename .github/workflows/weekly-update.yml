@@ -40,7 +40,7 @@ jobs:
           python tools/build_site_data.py
       - name: Commit if data changed
         run: |
-          git config user.name "infection-atlas-bot"
+          git config user.name "infectorium-bot"
           git config user.email "actions@users.noreply.github.com"
           git add countries/IN/data countries/IN/pipeline/manifest.json site/data
           if git diff --cached --quiet; then echo "No change"; else git commit -m "Weekly outbreak update" && git push; fi
