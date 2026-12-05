@@ -49,7 +49,7 @@
     const m = META && META.countries.IND;
     const dl = f => `<a href="https://github.com/jaideeprao22/infection-atlas/raw/main/countries/IN/data/${f}">${f}</a>`;
     $('about-body').innerHTML = `
-      <p><b>India's first open, all-disease outbreak atlas built from IDSP weekly reports.</b></p>
+      <p><b>India's First All-Disease Infection Atlas with an MIT License.</b> Built from India's IDSP weekly outbreak reports.</p>
       <p>Infection Atlas joins two kinds of open evidence, coded by place and time. <b>Outbreaks</b>: every outbreak a country's surveillance system publishes, one row each. <b>Causes</b>: what published studies found when patients with a syndrome were tested. India is the first country${m ? `: ${m.outbreaks.toLocaleString()} outbreaks from ${m.first_year} to ${m.last_report}, ${m.evidence_studies.fever} fever studies and ${m.evidence_studies.diarrhoea} acute diarrhoea studies` : ''}.</p>
       <h3>Data for India</h3>
       <ul><li>${dl('idsp_outbreaks_v0.1.csv')} – IDSP weekly outbreak reports, one row per outbreak</li><li>${dl('idsp_report_index_v0.1.csv')} – the weekly reports and checks</li><li>${dl('district_points_v0.1.csv')} – where each district name is drawn, and how it was placed</li>

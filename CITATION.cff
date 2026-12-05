@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use Infection Atlas, please cite it as below."
 title: "Infection Atlas: open data on infectious disease outbreaks and their causes"
-abstract: "India's first open, all-disease outbreak atlas built from IDSP weekly reports, with what published studies found when patients were tested. MIT License."
+abstract: "India's First All-Disease Infection Atlas with an MIT License. Built from IDSP weekly outbreak reports, with what published studies found when patients were tested."
 version: 1.0.0
 date-released: 2026-12-05
 license: MIT
