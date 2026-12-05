@@ -8,21 +8,45 @@
 
   function applyText() {
     document.documentElement.lang = lang;
-    ['tag', 'nav-map', 'nav-causes', 'nav-about', 'howto2', 'howto-causes', 'syndrome', 'state', 'studies', 'about-h']
+    ['tag', 'nav-map', 'nav-causes', 'nav-about', 'howto2', 'howto-causes', 'syndrome', 'state', 'studies', 'named', 'tested', 'about-h']
       .forEach(k => { const el = $('t-' + k); if (el) el.textContent = T(k); });
-    const syn = $('c-syn'); syn.options[0].text = T('fever'); syn.options[1].text = T('diarrhoea');
-    if (EV) { fillStates(); renderCauses(); }
+    if ($('c-syn').options.length) $('c-syn').options[0].text = T('allDiseases');
+    if (EV && OB) { fillStates(); renderCauses(); }
     renderAbout();
   }
 
+  // Disease groups that also have a table of published studies.
+  const STUDY = { 'Fever, cause unspecified': 'fever', 'Diarrhoeal and foodborne': 'diarrhoea' };
+  const synKey = () => { const v = $('c-syn').value; return v === '' ? null : STUDY[OB.groups[+v]] || null; };
+  function fillGroups() {
+    $('c-syn').innerHTML = `<option value="">${esc(T('allDiseases'))}</option>` + OB.groups.map((g, i) => `<option value="${i}">${esc(g)}</option>`).join('');
+  }
   function fillStates() {
-    const syn = $('c-syn').value, sel = $('c-state'), cur = sel.value;
-    const states = [...new Set(EV[syn].studies.map(s => s.state).filter(s => s && s !== 'multiple'))].sort();
-    sel.innerHTML = `<option value="">${esc(T('allIndia'))}</option>` + states.map(s => `<option>${esc(s)}</option>`).join('');
+    const sel = $('c-state'), cur = sel.value;
+    sel.innerHTML = `<option value="">${esc(T('allIndia'))}</option>` + OB.states.map(s => `<option>${esc(s)}</option>`).join('');
     if ([...sel.options].some(o => o.value === cur)) sel.value = cur;
   }
+  function renderOutbreaks() {
+    const g = $('c-syn').value, st = $('c-state').value, si = st === '' ? -1 : OB.states.indexOf(st), agg = {};
+    let total = 0;
+    OB.rows.forEach(r => {
+      if ((g !== '' && r[3] !== +g) || (si >= 0 && r[0] !== si)) return;
+      const a = agg[r[2]] || (agg[r[2]] = { o: 0, c: 0, d: 0, p: {} });
+      a.o++; total++; a.c += +r[4] || 0; a.d += +r[5] || 0;
+      if (r[9]) String(r[9]).split(/[,;]/).forEach(x => { x = x.trim(); if (x) a.p[x] = (a.p[x] || 0) + 1; });
+    });
+    const list = Object.entries(agg).sort((a, b) => b[1].o - a[1].o);
+    $('c-obsum').textContent = T('obsum')(total.toLocaleString(), list.length);
+    $('c-ob').tHead.innerHTML = `<tr><th>${T('disease')}</th><th>${T('nOutbreaks')}</th><th>${T('nCases')}</th><th>${T('nDeaths')}</th><th>${T('posNotes')}</th></tr>`;
+    $('c-ob').tBodies[0].innerHTML = list.map(([d, a]) =>
+      `<tr><td>${esc(OB.diseases[d])}</td><td>${a.o.toLocaleString()}</td><td>${a.c.toLocaleString()}</td><td>${a.d.toLocaleString()}</td><td>` +
+      esc(Object.entries(a.p).sort((x, y) => y[1] - x[1]).slice(0, 6).map(([k, n]) => k.replace(/_/g, ' ') + ' ' + n).join(', ')) + '</td></tr>').join('');
+  }
   function renderCauses() {
-    const syn = $('c-syn').value, st = $('c-state').value, E = EV[syn];
+    renderOutbreaks();
+    const syn = synKey(), st = $('c-state').value, E = syn && EV[syn];
+    $('c-studywrap').style.display = E ? '' : 'none';
+    if (!E) return;
     const studies = E.studies.filter(s => st === '' || s.state === st), ids = new Set(studies.map(s => s.id));
     const keep = new Set(studies.filter(s => !s.duplicate_of).map(s => s.id));
     const agg = {};
@@ -70,16 +94,16 @@
   }
   // The globe's cards link here: open "What causes it" on a syndrome and a state.
   window.AtlasCauses = (syn, state) => {
-    $('c-syn').value = syn; fillStates();
+    const gi = OB.groups.findIndex(g => STUDY[g] === syn); $('c-syn').value = gi < 0 ? '' : String(gi); fillStates();
     if ([...$('c-state').options].some(o => o.value === state)) $('c-state').value = state;
     renderCauses();
   };
 
   async function init() {
     [OB, EV, META] = await Promise.all(['data/outbreaks_IND.json', 'data/evidence_IND.json', 'data/meta.json'].map(u => fetch(u).then(r => r.json())));
-    $('c-syn').addEventListener('change', () => { fillStates(); renderCauses(); });
+    $('c-syn').addEventListener('change', renderCauses);
     $('c-state').addEventListener('change', renderCauses);
-    applyText();
+    fillGroups(); applyText();
     if ($('view-map').classList.contains('on')) window.AtlasGlobe.start(OB);
   }
 
