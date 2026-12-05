@@ -2,7 +2,7 @@
 // Interface text. Add a language by adding a block with the same keys.
 window.I18N = {
   en: {
-    'tag': "India's First Infection Atlas with an MIT License", 'nav-map': 'Globe', 'nav-causes': 'What causes it', 'nav-about': 'About & data',
+    'tag': "India's First All-Disease Infection Atlas with an MIT License", 'nav-map': 'Globe', 'nav-causes': 'What causes it', 'nav-about': 'About & data',
     'howto': 'How to use', 'howto2': 'How to use',
     'howto-map': "Choose a disease group, a disease and the years. Circles show how many outbreaks each state reported to India's Integrated Disease Surveillance Programme. Tap a circle to list that state's outbreaks, each with a link to the government report it came from.",
     'howto-causes': 'Pick a syndrome and a state. The table shows, for each pathogen, how many Indian studies tested for it and what share of patients tested positive, pooled across studies. Repeat publications of the same data are counted once. Read the studies before using a number for a decision.',

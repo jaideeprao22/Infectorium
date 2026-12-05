@@ -4,7 +4,9 @@
 
 **Open data on infectious disease outbreaks and their causes — starting with India.**
 
-> **India's first open, all-disease outbreak atlas built from IDSP weekly reports · MIT License**
+> **India's First All-Disease Infection Atlas with an MIT License**
+>
+> Built from India's IDSP weekly outbreak reports, 2009 to today.
 
 **Live globe: https://infectionatlas.vercel.app**
 
