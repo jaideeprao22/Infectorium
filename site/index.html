@@ -24,8 +24,11 @@
     <div id="gLoad"><b>Infectorium</b><span id="gLoadTxt">Loading 28,000+ outbreaks and 5,198 study cohorts…</span><i></i></div>
     <div id="gDate"></div>
     <div id="gTicker" hidden></div>
+    <div id="gCaption" hidden></div>
     <button id="gPanelBtn" type="button">Layers</button>
     <aside id="gPanel">
+      <div class="gAsk"><input id="gAskIn" placeholder="Ask: dengue in Telangana 2023 monsoon" autocomplete="off"><button id="gAskGo" type="button">Ask</button></div>
+      <p id="gAskOut" class="gSmall"></p>
       <p class="gHow"><b>How to use</b> Each dot is one outbreak reported to India's Integrated Disease Surveillance Programme: colour shows the disease group, size the cases, a white rim a death. Press Play to watch 2009 to today. Tap a dot for its report. Blue pins are WHO outbreak news worldwide.</p>
       <div class="gFindRow"><input id="gFind" list="gPlaces" placeholder="Find a district" autocomplete="off"><datalist id="gPlaces"></datalist><button id="gGo" type="button">Go</button><button id="gNear" type="button">Near me</button></div>
       <label>Disease group<select id="gGroup"></select></label>
@@ -43,8 +46,16 @@
         <label><input type="checkbox" id="gSpread" checked> Spread pulses <span class="gSrc">rings mark new outbreaks as you play</span></label>
         <label><input type="checkbox" id="gRisk"> Districts to watch <span class="gSrc">past seasons + rain, river flood, heat</span></label>
         <label><input type="checkbox" id="gDis" checked> Floods and cyclones <span class="gSrc">GDACS, live</span></label>
+        <label><input type="checkbox" id="gFc"> Outbreak forecast, next 4 weeks <span class="gSrc">model on 17 years of IDSP</span></label>
+        <label><input type="checkbox" id="gAni" checked> Animal and bird outbreaks <span class="gSrc">WOAH, live</span></label>
       </div>
       <div id="gWatch"></div>
+      <div id="gFcList"></div>
+      <h4>Stories</h4>
+      <div id="gStories" class="gBtns"></div>
+      <h4>Trip check</h4>
+      <div class="gTrip"><input id="gTripS" list="gStatesL" placeholder="States, comma separated" autocomplete="off"><datalist id="gStatesL"></datalist>
+        <select id="gTripM"><option value="">Month of travel</option></select><button id="gTripGo" type="button">Check</button></div>
       <p id="gSum" class="gSum"></p>
       <div id="gLegend"></div>
       <h4>World outbreak news</h4>
