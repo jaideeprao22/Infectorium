@@ -234,10 +234,13 @@
     const EV = window.__EV, LB = window.__LABEL || {}; if (!EV) return '';
     return syns.filter(k => EV[k]).map(k => {
       const sid = {}; EV[k].studies.forEach(x => { sid[x.id] = x; });
-      const local = EV[k].studies.filter(x => x.state === state && !x.duplicate_of).length >= 2, ids = new Set(EV[k].studies.filter(x => !x.duplicate_of && (!local || x.state === state)).map(x => x.id));
-      const pool = {};
-      EV[k].results.forEach(r => { if (!ids.has(r[0]) || META_LABELS[r[1]] || !(r[3] > 0) || r[2] == null) return; const o = pool[r[1]] = pool[r[1]] || { p: 0, n: 0, s: new Set() }; o.p += +r[2]; o.n += +r[3]; o.s.add(r[0]); });
-      const top = Object.entries(pool).filter(([, o]) => o.n >= 100 && o.s.size >= 2).map(([l, o]) => [l, o, o.p / o.n]).sort((a, b) => b[2] - a[2]).slice(0, 5);
+      const rank = here => {
+        const ids = new Set(EV[k].studies.filter(x => !x.duplicate_of && (!here || x.state === state)).map(x => x.id)), pool = {};
+        EV[k].results.forEach(r => { if (!ids.has(r[0]) || META_LABELS[r[1]] || !(r[3] > 0) || r[2] == null) return; const o = pool[r[1]] = pool[r[1]] || { p: 0, n: 0, s: new Set() }; o.p += +r[2]; o.n += +r[3]; o.s.add(r[0]); });
+        return Object.entries(pool).filter(([, o]) => o.n >= 100 && o.s.size >= 2).map(([l, o]) => [l, o, o.p / o.n]).sort((a, b) => b[2] - a[2]).slice(0, 5);
+      };
+      let top = state ? rank(true) : [], local = top.length >= 3;
+      if (!local) top = rank(false);
       if (!top.length) return '';
       const name = l => esc(LB[l] || l.replace(/_/g, ' '));
       return `<h4>When ${esc(SYN_TEXT[k] || k)} patients were tested ${local ? 'in ' + esc(state) : 'across India'}</h4><ol class="gBrief">${top.map(([l, o, f]) => `<li>${name(l)}: <b>${(100 * f).toFixed(0)}%</b> <span class="gSrc">${o.n.toLocaleString()} tested, ${o.s.size} studies</span></li>`).join('')}</ol>
