@@ -1,3 +1,4 @@
+# Infection Atlas. MIT License, Copyright (c) 2026 Jaideep Rao M.
 import json, re, csv, sys
 from collections import Counter, OrderedDict, defaultdict
 
