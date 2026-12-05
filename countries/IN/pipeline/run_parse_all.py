@@ -1,4 +1,4 @@
-# Infectorium. MIT License, Copyright (c) 2026 Jaideep Rao M.
+# Infectorium. MIT License, Copyright (c) 2026 Dr. Jaideep Rao M.
 import json, os, re, sys, glob, traceback
 from concurrent.futures import ProcessPoolExecutor
 

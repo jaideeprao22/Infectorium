@@ -6,7 +6,7 @@ Usage (from this folder):
 
 RECORDS.json: {pmid: {title, abstract, journal, year, doi, first_author, pubtypes}} as fetched from PubMed.
 ANSWERS.csv: one row per record (id = PMID) with the reader's fields: status, inc, why, place, period, pop, care, size, tests, res, flags, quote.
-Part of Infectorium. MIT License, Copyright (c) 2026 Jaideep Rao M.
+Part of Infectorium. MIT License, Copyright (c) 2026 Dr. Jaideep Rao M.
 """
 import csv, json, os, re, sys
 from collections import Counter, OrderedDict, defaultdict

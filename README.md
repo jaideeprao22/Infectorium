@@ -59,7 +59,7 @@ docs/                    methods and data dictionary
 
 ## Cite
 
-Jaideep Rao M. *Infectorium*, version 1.0.0. Zenodo; 2026. MIT License. https://doi.org/10.5281/zenodo.24855381 (see `CITATION.cff`).
+Dr. Jaideep Rao M. *Infectorium*, version 1.0.0. Zenodo; 2026. MIT License. https://doi.org/10.5281/zenodo.24855381 (see `CITATION.cff`).
 
 ## The globe
 
@@ -71,4 +71,4 @@ Jaideep Rao M. *Infectorium*, version 1.0.0. Zenodo; 2026. MIT License. https://
 
 ## MIT License and sources
 
-Code, table structure and documents: MIT License, © 2026 Jaideep Rao M. Outbreak investigation notes are quoted from the Integrated Disease Surveillance Programme reports of the Ministry of Health and Family Welfare, Government of India; every row links to its report. Study results are facts reported in the cited papers; every row carries its DOI or PubMed ID.
+Code, table structure and documents: MIT License, © 2026 Dr. Jaideep Rao M. Outbreak investigation notes are quoted from the Integrated Disease Surveillance Programme reports of the Ministry of Health and Family Welfare, Government of India; every row links to its report. Study results are facts reported in the cited papers; every row carries its DOI or PubMed ID.
