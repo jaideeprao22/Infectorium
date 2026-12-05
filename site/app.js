@@ -23,6 +23,7 @@
     p_mixed: 'mixed Plasmodium species', p_other: 'other Plasmodium species', any_pathogen: 'any cause found', mixed_infection: 'two or more infections',
     no_pathogen: 'no cause found', other_or_unlisted: 'other named causes' };
   const TYPED = { serotype: 1, species: 1 };
+  const TYPE_NAMES = { denv1: 1, denv2: 1, denv3: 1, denv4: 1, denv_multiple: 1, p_falciparum: 1, p_vivax: 1, p_mixed: 1, p_other: 1 };
   const synKey = () => { const v = $('c-syn').value; return v === '' ? null : STUDY[OB.groups[+v]] || null; };
   function fillGroups() {
     $('c-syn').innerHTML = `<option value="">${esc(T('allDiseases'))}</option>` + OB.groups.map((g, i) => `<option value="${i}">${esc(g)}</option>`).join('');
@@ -65,7 +66,7 @@
     $('c-summary').textContent = T('summary')(studies.length, studies.filter(s => s.to_confirm).length);
     $('c-table').tHead.innerHTML = `<tr><th>${T('pathogen')}</th><th>${T('nStudies')}</th><th>${T('pooled')}</th><th>${T('pct')}</th><th>${T('range')}</th></tr>`;
     $('c-table').tBodies[0].innerHTML = Object.entries(agg).sort((a, b) => b[1].studies.size - a[1].studies.size).map(([p, a]) =>
-      `<tr><td>${p.endsWith('\u0001') ? esc(LABEL[p.slice(0, -1)] || p.slice(0, -1).replace(/_/g, ' ')) + ` <span class="small">(${esc(T('typed'))})</span>` : esc(LABEL[p] || p.replace(/_/g, ' '))}</td><td>${a.studies.size}</td><td>${a.n ? a.pos.toLocaleString() + ' / ' + a.n.toLocaleString() : ''}</td>` +
+      `<tr><td>${p.endsWith('\u0001') ? esc(LABEL[p.slice(0, -1)] || p.slice(0, -1).replace(/_/g, ' ')) + ` <span class="small">(${esc(T('typed'))})</span>` : esc(LABEL[p] || p.replace(/_/g, ' ')) + (TYPE_NAMES[p] ? ` <span class="small">(${esc(T('allTested'))})</span>` : '')}</td><td>${a.studies.size}</td><td>${a.n ? a.pos.toLocaleString() + ' / ' + a.n.toLocaleString() : ''}</td>` +
       `<td>${a.n ? (100 * a.pos / a.n).toFixed(1) : ''}</td><td>${a.pcts.length ? Math.min(...a.pcts).toFixed(1) + '–' + Math.max(...a.pcts).toFixed(1) + '%' : ''}</td></tr>`).join('');
     $('c-studies').tHead.innerHTML = `<tr><th>${T('study')}</th><th>${T('state')}</th><th>${T('place')}</th><th>${T('period')}</th><th>${T('n')}</th></tr>`;
     $('c-studies').tBodies[0].innerHTML = studies.sort((a, b) => (b.year || '').localeCompare(a.year || '')).map(s => {
