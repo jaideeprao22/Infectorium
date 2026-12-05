@@ -229,7 +229,9 @@
   }
 
   // ---------- briefing: what published tests found here ----------
-  const META_LABELS = { any_pathogen: 1, no_pathogen: 1, mixed_infection: 1, other_or_unlisted: 1, contaminant: 1, other_cause: 1, other_virus: 1, other_bacteria: 1, asymptomatic_bacteriuria: 1 };
+  const NAMES = { dec: 'diarrhoeagenic E. coli', etec: 'enterotoxigenic E. coli', epec: 'enteropathogenic E. coli', eaec: 'enteroaggregative E. coli', stec: 'Shiga toxin E. coli', eiec: 'enteroinvasive E. coli', etbf: 'enterotoxigenic B. fragilis',
+    vibrio_cholerae: 'Vibrio cholerae', vibrio_other: 'other Vibrio', c_difficile: 'Clostridioides difficile', scrub_typhus: 'scrub typhus', spotted_fever_or_other_rickettsia: 'spotted fever or other rickettsiae', covid19: 'COVID-19', malaria_pf: 'P. falciparum malaria', rotavirus_c: 'rotavirus C' };
+  const META_LABELS = { other: 1, no_cause_found: 1, coinfection: 1, any_cause_identified: 1, counts_pending: 1, other_diagnosis: 1, other_infection: 1, any_pathogen: 1, no_pathogen: 1, mixed_infection: 1, other_or_unlisted: 1, contaminant: 1, other_cause: 1, other_virus: 1, other_bacteria: 1, asymptomatic_bacteriuria: 1 };
   function brief(syns, state) {
     const EV = window.__EV, LB = window.__LABEL || {}; if (!EV) return '';
     return syns.filter(k => EV[k]).map(k => {
@@ -242,7 +244,7 @@
       let top = state ? rank(true) : [], local = top.length >= 3;
       if (!local) top = rank(false);
       if (!top.length) return '';
-      const name = l => esc(LB[l] || l.replace(/_/g, ' '));
+      const name = l => esc(LB[l] || NAMES[l] || l.replace(/_/g, ' '));
       return `<h4>When ${esc(SYN_TEXT[k] || k)} patients were tested ${local ? 'in ' + esc(state) : 'across India'}</h4><ol class="gBrief">${top.map(([l, o, f]) => `<li>${name(l)}: <b>${(100 * f).toFixed(0)}%</b> <span class="gSrc">${o.n.toLocaleString()} tested, ${o.s.size} studies</span></li>`).join('')}</ol>
         <p class="gSmall">Highest-yield tests in published studies: ${top.slice(0, 2).map(t => name(t[0])).join(' and ')}. Pooled positives over patients tested; studies differ in who they tested.</p>`;
     }).join('');
