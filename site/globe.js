@@ -1,5 +1,5 @@
 // Infectorium. MIT License, Copyright (c) 2026 Dr. Jaideep Rao M.
-// The 3D globe. Adapted from Health Eye (MNR.ONE) by the same author: CesiumJS engine, layer panel, pin cards,
+// The 3D globe. CesiumJS engine, layer panel, pin cards,
 // WHO outbreak news, NASA satellite overlays and weather on tap. Every live source is read by the browser itself.
 (function () {
   const CESIUM = 'https://cdn.jsdelivr.net/npm/cesium@1.147.0/Build/Cesium/';

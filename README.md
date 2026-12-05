@@ -74,7 +74,7 @@ Dr. Jaideep Rao M. *Infectorium*, version 1.0.0. Zenodo; 2026. MIT License. http
 
 ## The globe
 
-- Engine: [CesiumJS](https://cesium.com/cesiumjs/) (Apache 2.0), the engine behind God's Eye View. The globe is adapted from Health Eye on MNR.ONE, by the same author.
+- Engine: [CesiumJS](https://cesium.com/cesiumjs/) (Apache 2.0), the engine behind God's Eye View.
 - Imagery: NASA GIBS (Black Marble night lights, Blue Marble, IMERG rain, MODIS land surface temperature).
 - World outbreak news: World Health Organization Disease Outbreak News, read live by the browser.
 - Weather on tap: Open-Meteo.
