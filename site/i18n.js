@@ -13,6 +13,6 @@ window.I18N = {
     tapCircle: 'Tap a circle on the map to list outbreaks.', showing: 'Showing the latest', of: 'of',
     pathogen: 'Pathogen', nStudies: 'Studies', pooled: 'Positive / tested (pooled)', pct: 'Pooled %', range: 'Range across studies',
     study: 'Study', place: 'Place', period: 'Period', n: 'Tested', confirm: 'to confirm', repeats: 'repeats',
-    fever: 'Fever', diarrhoea: 'Acute diarrhoea', allDiseases: 'All diseases', named: 'What the outbreak reports named', tested: 'What studies found when patients were tested', disease: 'Disease', nOutbreaks: 'Outbreaks', nCases: 'Cases', nDeaths: 'Deaths', posNotes: 'Found positive in investigation notes (outbreaks)', obsum: (o, d) => `${o} outbreaks across ${d} diseases, from IDSP weekly reports since 2009.`, summary: (s, c) => `${s} studies (${c} marked to confirm).`, foundPos: 'found positive in note'
+    fever: 'Fever', diarrhoea: 'Acute diarrhoea', allDiseases: 'All diseases', named: 'What the outbreak reports named', tested: 'What studies found when patients were tested', disease: 'Disease', nOutbreaks: 'Outbreaks', nCases: 'Cases', nDeaths: 'Deaths', posNotes: 'Found positive in investigation notes (outbreaks)', obsum: (o, d) => `${o} outbreaks across ${d} ${d === 1 ? 'disease' : 'diseases'}, from IDSP weekly reports since 2009.`, summary: (s, c) => `${s} studies (${c} marked to confirm).`, foundPos: 'found positive in note'
   }
 };
