@@ -1,5 +1,5 @@
 """Indian states, their zones, and name aliases used to place studies.
-Part of Infectorium. MIT License, Copyright (c) 2026 Jaideep Rao M.
+Part of Infectorium. MIT License, Copyright (c) 2026 Dr. Jaideep Rao M.
 """
 import re
 

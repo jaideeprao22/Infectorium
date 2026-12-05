@@ -1,4 +1,4 @@
-// Infectorium. MIT License, Copyright (c) 2026 Jaideep Rao M.
+// Infectorium. MIT License, Copyright (c) 2026 Dr. Jaideep Rao M.
 // Interface text. Add a language by adding a block with the same keys.
 window.I18N = {
   en: {

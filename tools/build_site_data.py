@@ -1,6 +1,6 @@
 """Build the compact JSON the website reads, from the country CSVs.
 Run from the repository root: python tools/build_site_data.py
-Part of Infectorium. MIT License, Copyright (c) 2026 Jaideep Rao M.
+Part of Infectorium. MIT License, Copyright (c) 2026 Dr. Jaideep Rao M.
 """
 import csv, json, os, datetime
 from collections import Counter

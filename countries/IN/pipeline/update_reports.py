@@ -3,7 +3,7 @@
 1. Reads https://ncdc.mohfw.gov.in/includes/WeeklyOutbreaks.php and adds report links not yet in manifest.json.
 2. Downloads every report in manifest.json that is not yet in pdfs/.
 Prints NEW=<number of reports downloaded> on its last line.
-Part of Infectorium. MIT License, Copyright (c) 2026 Jaideep Rao M.
+Part of Infectorium. MIT License, Copyright (c) 2026 Dr. Jaideep Rao M.
 """
 import json, os, re, urllib.request
 

@@ -1,4 +1,4 @@
-// Infectorium. MIT License, Copyright (c) 2026 Jaideep Rao M.
+// Infectorium. MIT License, Copyright (c) 2026 Dr. Jaideep Rao M.
 // The 3D globe. Adapted from Health Eye (MNR.ONE) by the same author: CesiumJS engine, layer panel, pin cards,
 // WHO outbreak news, NASA satellite overlays and weather on tap. Every live source is read by the browser itself.
 (function () {
