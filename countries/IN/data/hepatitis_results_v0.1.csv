@@ -1,0 +1,378 @@
+study_id,pathogen,pathogen_group,subgroup,test,n_positive,n_tested,pct,count_basis,note
+HEI-001,salmonella_typhi,bacterium,,,11,47,23.4,reported count,
+HEI-002,hbv,virus,,HBsAg,22,50,44.0,reported count,
+HEI-003,hav,virus,,,5,83,6.0,reported count,
+HEI-003,hbv,virus,,,11,83,13.3,reported count,
+HEI-003,hcv,virus,,,1,83,1.2,reported count,
+HEI-003,hdv,virus,,,5,83,6.0,reported count,
+HEI-003,hev,virus,,,16,83,19.3,reported count,
+HEI-003,no_pathogen,summary,,,50,83,60.2,reported count,
+HEI-004,other_virus,virus,acute viral hepatitis,,5,35,14.3,reported count,HGV
+HEI-004,other_virus,virus,fulminant hepatic failure,,4,15,26.7,reported count,HGV
+HEI-005,hev,virus,,,35,50,70.0,reported count,
+HEI-005,hbv,virus,,,17,50,34.0,reported count,
+HEI-005,hav,virus,,,2,50,4.0,reported count,
+HEI-005,hcv,virus,,,8,50,16.0,reported count,
+HEI-005,mixed_infection,summary,,,16,50,32.0,reported count,
+HEI-005,no_pathogen,summary,,,8,50,16.0,reported count,
+HEI-006,hbv,virus,,,13,24,54.2,reported count,
+HEI-006,any_pathogen,summary,,,21,24,87.5,reported count,acute or persistent HBV or HCV
+HEI-007,hev,virus,,,40,75,53.3,reported count,
+HEI-007,hbv,virus,,,8,75,10.7,reported count,
+HEI-007,hcv,virus,,,6,75,8.0,reported count,
+HEI-007,hav,virus,,,4,75,5.3,reported count,
+HEI-007,no_pathogen,summary,,,17,75,22.7,reported count,
+HEI-008,hav,virus,,,51,381,13.4,reported count,
+HEI-008,hev,virus,,,66,381,17.3,reported count,
+HEI-008,mixed_infection,summary,,,3,381,0.8,reported count,HAV and HEV
+HEI-009,hev,virus,pregnant,,73,127,57.5,reported count,
+HEI-009,hev,virus,non-pregnant,,67,146,45.9,reported count,
+HEI-009,hbv,virus,pregnant,,24,127,19.0,derived from reported %,
+HEI-009,hbv,virus,non-pregnant,,26,146,18.0,derived from reported %,
+HEI-009,no_pathogen,summary,pregnant,,25,127,20.0,approximate: derived from a rounded %,
+HEI-009,no_pathogen,summary,non-pregnant,,48,146,33.0,derived from reported %,
+HEI-010,other_virus,virus,acute non-A to E hepatitis,,1,50,2.0,reported count,HGV
+HEI-010,other_virus,virus,fulminant hepatic failure,,1,28,3.6,reported count,HGV
+HEI-011,hbv,virus,acute hepatic disease,HBsAg,,,15.3,percentage only,
+HEI-011,hbv,virus,pregnancy with jaundice,HBsAg,,,9.4,percentage only,
+HEI-012,hev,virus,,,20,50,40.0,reported count,
+HEI-013,hev,virus,,IgM,10,13,76.9,reported count,"largest of separate test counts (IgM, RNA, RNA); combined count not given"
+HEI-014,leptospira,bacterium,,IgM ELISA,37,102,36.3,reported count,"largest of separate test counts (IgM ELISA, DGM); combined count not given"
+HEI-015,hev,virus,,,,,44.56,percentage only,
+HEI-015,hbv,virus,,,,,29.7,percentage only,
+HEI-015,hdv,virus,,,,,0.99,percentage only,
+HEI-015,no_pathogen,summary,,,,,1.98,percentage only,
+HEI-016,hev,virus,,,107,569,18.8,derived from reported %,
+HEI-017,hev,virus,,,46,97,47.4,derived from reported %,
+HEI-017,hav,virus,,,5,97,5.2,derived from reported %,
+HEI-017,hbv,virus,,,7,97,7.2,derived from reported %,
+HEI-017,hcv,virus,,,0,97,0.0,derived from reported %,
+HEI-017,no_pathogen,summary,,,46,97,47.4,derived from reported %,
+HEI-018,leptospira,bacterium,,,15,38,39.5,reported count,
+HEI-019,other_virus,virus,AVH,,29,36,80.6,reported count,TTV
+HEI-019,other_virus,virus,FHF,,19,25,76.0,reported count,TTV
+HEI-020,hev,virus,,,28,62,45.2,derived from reported %,
+HEI-021,leptospira,bacterium,,,33,143,23.1,reported count,number tested unstated
+HEI-022,hcv,virus,,,,,11.0,percentage only,
+HEI-023,hav,virus,,,73,546,13.4,reported count,
+HEI-023,hbv,virus,,,153,546,28.0,reported count,
+HEI-023,hcv,virus,,,57,546,10.4,reported count,
+HEI-023,hev,virus,,,153,546,28.0,reported count,
+HEI-023,no_pathogen,summary,,,136,546,24.9,reported count,
+HEI-024,hdv,virus,AVH,,1,32,3.1,derived from reported %,
+HEI-024,hdv,virus,FHF,,1,5,20.0,derived from reported %,
+HEI-025,hav,virus,,,221,1932,11.4,reported count,
+HEI-025,hbv,virus,,,321,1932,16.6,reported count,
+HEI-025,hcv,virus,,,39,1932,2.0,reported count,
+HEI-025,hev,virus,,,507,1932,26.2,reported count,
+HEI-025,no_pathogen,summary,,,844,1932,43.7,reported count,
+HEI-026,other_virus,virus,AVH,,10,37,27.1,derived from reported %,TTV
+HEI-026,other_virus,virus,FHF,,3,32,9.4,derived from reported %,TTV
+HEI-026,hav,virus,AVH,,0,37,0.0,reported count,
+HEI-026,hdv,virus,AVH,,0,37,0.0,reported count,
+HEI-027,hev,virus,,,68,116,58.6,reported count,
+HEI-027,mixed_infection,summary,,,5,68,7.4,reported count,"HEV with HCV, largest of several results given for this cause; others: HEV with HAV"
+HEI-028,mixed_infection,summary,AVH,,30,122,24.6,reported count,
+HEI-028,mixed_infection,summary,FHF,,7,27,25.9,reported count,
+HEI-028,hav,virus,AVH,,70,92,76.1,reported count,single infections
+HEI-028,hev,virus,AVH,,9,92,9.8,reported count,single infections
+HEI-028,hav,virus,FHF,,14,20,70.0,reported count,single infections
+HEI-028,hev,virus,FHF,,5,20,25.0,reported count,single infections
+HEI-029,salmonella_typhi,bacterium,ALF-ID,,1,28,3.6,reported count,
+HEI-029,other_cause,other,ALF-ID,,1,28,3.6,reported count,haemophagocytosis
+HEI-029,scrub_typhus,bacterium,ALF-ID,,2,28,7.1,reported count,
+HEI-029,other_cause,other,ALF-ID,,4,28,14.3,reported count,amoebic liver abscess
+HEI-029,leptospira,bacterium,ALF-ID,,5,28,17.9,reported count,
+HEI-029,dengue,virus,ALF-ID,,5,28,17.9,reported count,
+HEI-029,malaria,parasite,ALF-ID,,8,28,28.6,reported count,
+HEI-029,hev,virus,ALF-AVH,,18,28,64.3,reported count,
+HEI-029,hav,virus,ALF-AVH,,2,28,7.1,reported count,
+HEI-029,hbv,virus,ALF-AVH,,5,28,17.9,reported count,
+HEI-029,mixed_infection,summary,ALF-AVH,,3,28,10.7,reported count,
+HEI-030,hcv,virus,AVH,core protein,9,50,18.0,derived from reported %,"largest of separate test counts (core protein, RNA, anti-HCV); combined count not given"
+HEI-030,hcv,virus,FHF,core protein,4,20,20.0,derived from reported %,"largest of separate test counts (core protein, RNA, anti-HCV); combined count not given"
+HEI-030,hav,virus,,,0,70,0.0,reported count,
+HEI-030,hdv,virus,,,0,70,0.0,reported count,
+HEI-031,hev,virus,pregnant,serology,38,50,76.0,reported count,"largest of separate test counts (serology, RT-PCR); combined count not given"
+HEI-031,hev,virus,non-pregnant,serology,15,50,30.0,reported count,"largest of separate test counts (serology, RT-PCR); combined count not given"
+HEI-032,hev,virus,,RNA,36,137,26.3,reported count,sporadic non-A non-B cases
+HEI-033,hev,virus,,,132,220,60.0,derived from reported %,
+HEI-034,no_pathogen,summary,fulminant hepatitis,,30,100,30.0,reported count,
+HEI-034,no_pathogen,summary,acute viral hepatitis,,60,125,48.0,reported count,
+HEI-034,other_virus,virus,non-A-E fulminant hepatitis,,5,30,16.7,reported count,HGV
+HEI-034,other_virus,virus,non-A-E acute viral hepatitis,,6,60,10.0,reported count,HGV
+HEI-035,hev,virus,acute pancreatitis,,4,7,57.1,reported count,
+HEI-035,hav,virus,acute pancreatitis,,2,7,28.6,reported count,
+HEI-035,hbv,virus,acute pancreatitis,,1,7,14.3,reported count,
+HEI-036,hev,virus,AVH,,264,685,38.6,approximate: derived from a rounded %,
+HEI-036,hev,virus,FHF,,29,70,41.4,derived from reported %,
+HEI-037,hev,virus,,,429,546,78.57,derived from reported %,
+HEI-037,mixed_infection,summary,,,29,546,5.31,derived from reported %,"HEV-HAV, largest of several results given for this cause; others: HEV-HBV"
+HEI-038,any_pathogen,summary,,,30,45,66.7,reported count,hepatotropic viruses
+HEI-038,hav,virus,,,16,45,35.6,reported count,
+HEI-038,hev,virus,,,14,45,31.1,reported count,
+HEI-038,hbv,virus,,,8,45,17.8,reported count,
+HEI-039,hcv,virus,AVH,HCV core,,,18.3,percentage only,"largest of separate test counts (HCV core, HCV-RNA, anti-HCV); combined count not given"
+HEI-039,hcv,virus,FHF,HCV core,,,20.0,percentage only,"largest of separate test counts (HCV core, HCV-RNA, anti-HCV); combined count not given"
+HEI-040,hav,virus,,,80,500,16.0,reported count,
+HEI-041,hdv,virus,HBV-related AVH,,,,6.6,percentage only,
+HEI-042,hev,virus,FHF pregnant,RNA,28,50,56.0,reported count,
+HEI-042,hev,virus,FHF non-pregnant,RNA,7,50,14.0,reported count,
+HEI-042,hev,virus,AVH pregnant,RNA,22,75,29.3,reported count,
+HEI-042,hev,virus,AVH non-pregnant,RNA,8,50,16.0,reported count,
+HEI-043,hav,virus,,,10,11,90.9,reported count,
+HEI-044,hev,virus,pregnant women and girls,,,,59.4,percentage only,
+HEI-044,hev,virus,nonpregnant women and girls,,,,30.4,percentage only,
+HEI-044,hev,virus,men and boys,,,,23.1,percentage only,
+HEI-045,any_pathogen,summary,,,41,87,47.1,reported count,
+HEI-046,hev,virus,,,21,22,95.0,derived from reported %,
+HEI-047,hav,virus,,,0,294,0.0,reported count,
+HEI-047,hbv,virus,,,0,294,0.0,reported count,
+HEI-047,hev,virus,first week of illness,,,,80.2,percentage only,
+HEI-047,hev,virus,second week of illness,,,,71.4,percentage only,
+HEI-047,hev,virus,third week of illness,,,,26.8,percentage only,
+HEI-047,hev,virus,,RNA,16,19,84.2,reported count,IgM anti-HEV negative first-week patients
+HEI-048,hev,virus,,,26,30,86.7,reported count,
+HEI-049,hav,virus,,,2,20,10.0,reported count,
+HEI-049,hbv,virus,,,16,20,80.0,reported count,
+HEI-049,hev,virus,,,2,20,10.0,reported count,
+HEI-050,hav,virus,overt cases,,123,123,100.0,reported count,
+HEI-050,hav,virus,sub-clinical cases,,56,56,100.0,reported count,
+HEI-051,any_pathogen,summary,,,15,102,14.7,reported count,
+HEI-052,hav,virus,,,55,88,62.5,reported count,
+HEI-053,hev,virus,,,21,23,91.3,reported count,
+HEI-054,hev,virus,,,12,22,54.5,reported count,
+HEI-055,hev,virus,,,102,224,45.5,reported count,
+HEI-055,hav,virus,,,74,224,33.0,reported count,
+HEI-055,hbv,virus,,,28,224,12.5,reported count,
+HEI-055,hcv,virus,,,2,224,0.9,reported count,
+HEI-055,mixed_infection,summary,,,15,224,6.7,reported count,
+HEI-056,hev,virus,,,47,48,97.9,reported count,
+HEI-057,any_pathogen,summary,,,15,1223,1.2,reported count,ATT with simultaneous hepatitis virus infection
+HEI-058,other_virus,virus,AVH,,53,72,73.6,derived from reported %,TTV
+HEI-058,other_virus,virus,FHF,,29,49,59.2,derived from reported %,TTV
+HEI-059,hev,virus,,,41,141,29.1,reported count,
+HEI-060,hev,virus,,,16,17,94.1,reported count,
+HEI-061,hav,virus,,,38,104,36.5,derived from reported %,
+HEI-062,hev,virus,,IgM,80,100,80.0,reported count,"largest of separate test counts (IgM, RNA); combined count not given"
+HEI-063,hav,virus,,RT-PCR,698,1009,69.2,derived from reported %,of serologically positive
+HEI-064,hev,virus,acute viral hepatitis,,,,38.6,percentage only,separate test counts also given: RNA
+HEI-064,hev,virus,fulminant hepatic failure,,,,41.4,percentage only,separate test counts also given: RNA
+HEI-064,hev,virus,pregnant women,,,,58.3,percentage only,
+HEI-064,hev,virus,ATT-induced jaundice,,,,18.2,percentage only,
+HEI-064,no_pathogen,summary,acute viral hepatitis,,,,34.0,percentage only,
+HEI-064,no_pathogen,summary,fulminant hepatic failure,,,,16.0,percentage only,
+HEI-065,leptospira,bacterium,,,46,247,18.6,reported count,
+HEI-066,any_pathogen,summary,,,96,130,73.8,reported count,single virus infection
+HEI-066,hav,virus,,,69,130,53.1,reported count,
+HEI-067,hbv,virus,,HBsAg,664,856,77.6,reported count,
+HEI-068,hev,virus,,,366,736,49.7,derived from reported %,
+HEI-068,mixed_infection,summary,,,45,736,6.1,derived from reported %,"HEV-HBV, largest of several results given for this cause; others: HEV-HAV; HEV-HCV"
+HEI-068,no_pathogen,summary,,,236,736,32.0,approximate: derived from a rounded %,
+HEI-069,hev,virus,suspected acute hepatitis/jaundice,,273,611,44.7,reported count,
+HEI-070,any_pathogen,summary,,,34,52,66.0,approximate: derived from a rounded %,viral hepatitis
+HEI-070,other_cause,other,,,8,52,15.0,derived from reported %,anti-tubercular drugs
+HEI-070,no_pathogen,summary,,,8,52,15.0,derived from reported %,idiopathic
+HEI-071,hev,virus,,,36,40,90.0,reported count,
+HEI-072,hev,virus,,,9,94,9.6,derived from reported %,
+HEI-073,hav,virus,,,72,267,26.96,derived from reported %,
+HEI-073,hev,virus,,,48,267,17.97,derived from reported %,
+HEI-073,hbv,virus,,HBsAg,43,267,16.1,derived from reported %,
+HEI-073,hcv,virus,,,32,267,11.98,derived from reported %,
+HEI-073,mixed_infection,summary,,,34,267,12.7,reported count,
+HEI-074,hbv,virus,,,22,25,88.0,reported count,
+HEI-075,hev,virus,,,56,156,35.9,reported count,
+HEI-076,hev,virus,,,55,95,57.9,reported count,
+HEI-076,hbv,virus,diabetics,HBsAg,,,58.33,percentage only,
+HEI-076,hbv,virus,non-diabetics,HBsAg,,,25.3,percentage only,
+HEI-076,hev,virus,non-diabetics,,,,61.44,percentage only,
+HEI-077,hev,virus,,,119,285,41.8,derived from reported %,
+HEI-077,hbv,virus,,HBsAg,61,285,21.4,derived from reported %,
+HEI-077,hav,virus,,,49,285,17.2,derived from reported %,
+HEI-077,hcv,virus,,,13,285,4.6,derived from reported %,
+HEI-077,mixed_infection,summary,,,22,285,7.7,reported count,
+HEI-077,no_pathogen,summary,,,42,285,14.7,derived from reported %,
+HEI-078,hev,virus,,,10,13,76.9,reported count,
+HEI-078,mixed_infection,summary,,,3,13,23.1,reported count,HAV and HEV
+HEI-079,no_pathogen,summary,,,3,30,10.0,reported count,indeterminate aetiology
+HEI-080,hav,virus,,,185,958,19.31,derived from reported %,
+HEI-080,hev,virus,,,101,958,10.54,derived from reported %,
+HEI-080,mixed_infection,summary,,,110,958,11.5,derived from reported %,
+HEI-081,hev,virus,,,48,68,70.3,derived from reported %,acute liver failure in pregnant women
+HEI-082,hav,virus,,,69,324,21.3,reported count,
+HEI-082,mixed_infection,summary,,,2,324,0.6,reported count,HAV with HBV
+HEI-083,hav,virus,,IgM,290,1334,21.7,reported count,"largest of separate test counts (IgM, RNA); combined count not given"
+HEI-084,hdv,virus,,,0,318,0.0,reported count,"HBV-infected cohorts, including 52 acute viral hepatitis and 4 acute liver failure"
+HEI-085,hav,virus,,,44663,599605,7.4,reported count,
+HEI-085,hev,virus,,,19508,187040,10.4,reported count,
+HEI-086,hav,virus,,,27,41,65.9,reported count,
+HEI-086,hbv,virus,,HBsAg,7,44,15.9,reported count,
+HEI-087,hav,virus,,,20,78,25.6,reported count,
+HEI-088,hev,virus,,,155,295,52.5,reported count,
+HEI-088,hav,virus,,,43,295,14.6,reported count,
+HEI-088,hbv,virus,,,35,295,11.9,reported count,
+HEI-088,hcv,virus,,,1,295,0.3,reported count,
+HEI-088,mixed_infection,summary,,,30,295,10.2,reported count,
+HEI-088,other_virus,virus,,,31,295,10.5,reported count,CMV and EBV
+HEI-089,hev,virus,,,53,68,77.9,derived from reported %,
+HEI-090,other_virus,virus,hepatitis A cases,,24,31,77.4,reported count,TTV
+HEI-090,other_virus,virus,HBV-positive,,36,41,87.8,reported count,TTV
+HEI-090,other_virus,virus,HCV-positive,,10,13,76.9,reported count,TTV
+HEI-090,other_virus,virus,non-B non-C,,13,14,92.9,reported count,TTV
+HEI-091,hav,virus,,,22,59,37.3,reported count,
+HEI-091,hev,virus,,,21,59,35.6,reported count,
+HEI-091,hbv,virus,,,4,59,6.8,reported count,
+HEI-091,no_pathogen,summary,,,8,59,13.6,reported count,
+HEI-092,hev,virus,,IgM,52,60,86.7,reported count,"largest of separate test counts (IgM, HEV-Ag, RNA); combined count not given"
+HEI-093,hev,virus,AVH,,45,64,70.3,reported count,
+HEI-093,hev,virus,ALF,,22,36,61.1,reported count,
+HEI-094,hev,virus,,,36,82,43.9,reported count,
+HEI-094,hbv,virus,,HBsAg,27,82,32.9,reported count,
+HEI-094,hav,virus,,,3,82,3.7,reported count,
+HEI-094,hcv,virus,,,1,82,1.2,reported count,
+HEI-095,any_pathogen,summary,third trimester,,26,72,36.1,reported count,viral hepatitis
+HEI-095,hev,virus,viral hepatitis,,28,39,71.8,reported count,
+HEI-096,any_pathogen,summary,,,50,109,45.9,reported count,viral infections
+HEI-097,hev,virus,,,419,1462,28.7,reported count,
+HEI-097,no_pathogen,summary,,,527,1462,36.0,reported count,non-A non-E
+HEI-097,hbv,virus,,,128,1462,8.8,reported count,
+HEI-098,any_pathogen,summary,,,73,95,76.8,reported count,
+HEI-098,hev,virus,,,65,95,68.4,reported count,
+HEI-098,hav,virus,,,2,95,2.1,reported count,
+HEI-098,mixed_infection,summary,,,6,95,6.3,reported count,
+HEI-099,scrub_typhus,bacterium,,,103,170,60.6,reported count,
+HEI-099,hev,virus,,,36,170,21.2,reported count,
+HEI-099,leptospira,bacterium,,,9,170,5.3,reported count,
+HEI-100,other_virus,virus,,,1,648,0.2,reported count,KIs virus
+HEI-101,hev,virus,,,341,1369,24.9,reported count,
+HEI-102,no_pathogen,summary,,,41,265,15.5,reported count,
+HEI-103,hav,virus,,,642,1269,50.6,reported count,separate test counts also given: PCR
+HEI-104,hev,virus,outbreak jaundiced cases,,46,139,33.0,derived from reported %,
+HEI-104,hev,virus,hospital jaundiced cases,,89,495,18.0,derived from reported %,
+HEI-105,hev,virus,,,41,56,73.2,reported count,separate test counts also given: RT-PCR
+HEI-106,hev,virus,,,32,62,51.6,reported count,
+HEI-107,hev,virus,,,,,42.0,percentage only,
+HEI-108,hev,virus,,,7,23,30.4,reported count,
+HEI-109,hav,virus,,,73,98,74.5,reported count,
+HEI-109,hev,virus,,,0,98,0.0,reported count,
+HEI-110,hav,virus,,,209,431,48.6,approximate: derived from a rounded %,
+HEI-111,hev,virus,,,48,57,84.2,reported count,
+HEI-111,hav,virus,,IgM,0,57,0.0,reported count,
+HEI-112,hav,virus,,,47,675,6.96,derived from reported %,
+HEI-112,hev,virus,,,65,675,9.63,derived from reported %,
+HEI-112,mixed_infection,summary,,,14,675,2.07,derived from reported %,
+HEI-112,hev,virus,pregnant women,,,,9.4,percentage only,
+HEI-113,any_pathogen,summary,,,597,1901,31.4,reported count,
+HEI-113,mixed_infection,summary,,,42,1901,2.2,reported count,
+HEI-114,hev,virus,,,14,14,100.0,reported count,
+HEI-114,hav,virus,,,0,14,0.0,reported count,
+HEI-115,hav,virus,,,202,317,63.7,reported count,
+HEI-115,hev,virus,,,70,317,22.1,reported count,
+HEI-115,hbv,virus,,,43,317,13.6,reported count,
+HEI-115,hcv,virus,,,2,317,0.6,reported count,
+HEI-116,hav,virus,,,15,47,31.9,reported count,
+HEI-117,hev,virus,,,49,70,70.0,derived from reported %,
+HEI-117,hbv,virus,,,11,70,15.8,derived from reported %,
+HEI-117,hav,virus,,,9,70,12.8,derived from reported %,
+HEI-118,hav,virus,,,18,19,94.7,reported count,
+HEI-118,salmonella_typhi,bacterium,,,2,19,10.5,reported count,
+HEI-118,other_cause,other,,,1,19,5.3,reported count,Salmonella Poona
+HEI-119,hav,virus,,,131,285,46.0,reported count,
+HEI-120,hav,virus,,IgM,128,1615,7.9,reported count,"largest of separate test counts (IgM, RNA); combined count not given"
+HEI-121,hav,virus,,,15,70,21.4,reported count,
+HEI-121,hbv,virus,,,5,70,7.1,reported count,
+HEI-121,hev,virus,,,1,70,1.4,reported count,
+HEI-121,any_pathogen,summary,,,51,70,72.9,reported count,"identifiable etiology, including non-infectious causes"
+HEI-122,hev,virus,,,120,141,85.1,derived from reported %,
+HEI-122,hav,virus,,,18,141,12.8,derived from reported %,
+HEI-122,mixed_infection,summary,,,3,141,2.1,derived from reported %,HAV with HEV
+HEI-123,hev,virus,symptomatic,IgM,84,106,79.2,reported count,"largest of separate test counts (IgM, RNA); combined count not given"
+HEI-123,hev,virus,pregnant,IgM,6,39,15.4,reported count,"largest of separate test counts (IgM, RNA); combined count not given"
+HEI-124,hev,virus,,,459,1555,29.5,reported count,
+HEI-124,hbv,virus,,,134,1555,8.6,reported count,
+HEI-124,other_cause,other,,,115,1555,7.4,reported count,anti-tuberculosis therapy
+HEI-124,no_pathogen,summary,,,538,1555,34.6,reported count,"non-A-E, also excludes drugs, autoimmune, Wilson"
+HEI-125,hav,virus,,,5,5,100.0,reported count,5 sampled of 26 cases
+HEI-126,hav,virus,,,91,617,14.7,reported count,
+HEI-126,hev,virus,,,173,617,28.0,reported count,
+HEI-126,mixed_infection,summary,,,32,617,5.2,reported count,HAV with HEV
+HEI-127,mixed_infection,summary,,,31,584,5.31,derived from reported %,"HEV-HAV, largest of several results given for this cause; others: HEV-HBV"
+HEI-128,hav,virus,,,10,19,52.6,reported count,
+HEI-129,hev,virus,,,32,49,65.3,reported count,
+HEI-129,mixed_infection,summary,,,1,49,2.0,reported count,HAV with HEV
+HEI-130,other_cause,other,,,42,92,45.6,derived from reported %,acute viral hepatitis diagnosis
+HEI-130,dengue,virus,,,2,92,2.2,derived from reported %,
+HEI-130,malaria,parasite,,,2,92,2.2,derived from reported %,
+HEI-130,mixed_infection,summary,,,4,92,4.3,reported count,leptospira with HEV
+HEI-131,hev,virus,,IgM,204,536,38.1,reported count,"largest of separate test counts (IgM, RNA); combined count not given"
+HEI-132,other_cause,other,,,19,202,9.4,reported count,acute viral hepatitis
+HEI-133,hav,virus,,,120,1807,6.6,reported count,
+HEI-133,hev,virus,,,154,1807,8.5,reported count,
+HEI-133,mixed_infection,summary,,,11,1807,0.6,reported count,HAV-HEV coinfection
+HEI-134,any_pathogen,summary,,,40,125,32.0,derived from reported %,
+HEI-134,dengue,virus,,,22,40,55.0,derived from reported %,of infections
+HEI-135,hev,virus,,,167,172,97.1,reported count,
+HEI-136,hav,virus,,,293,300,97.6,derived from reported %,
+HEI-136,mixed_infection,summary,,,5,300,1.7,derived from reported %,A & E
+HEI-137,hav,virus,,,43,89,48.3,derived from reported %,
+HEI-137,dengue,virus,,,20,89,22.5,derived from reported %,
+HEI-137,hev,virus,,,11,89,12.4,derived from reported %,
+HEI-137,hbv,virus,,,0,89,0.0,derived from reported %,
+HEI-137,hcv,virus,,,0,89,0.0,derived from reported %,
+HEI-138,other_virus,virus,,,6,8,75.0,reported count,"SARS-CoV-2 antibodies, unknown-etiology ALF only"
+HEI-139,other_cause,other,,,46,143,32.2,derived from reported %,acute viral hepatitis aetiology
+HEI-139,other_cause,other,,,20,143,14.0,derived from reported %,tropical illness
+HEI-140,hev,virus,,,23,46,50.0,reported count,
+HEI-141,other_cause,other,,,21,71,29.5,derived from reported %,"infection, hav most common"
+HEI-142,any_pathogen,summary,,,45,336,13.4,reported count,AVH
+HEI-142,no_pathogen,summary,,,15,336,4.5,reported count,NAEH
+HEI-143,hav,virus,,,112,150,75.0,approximate: derived from a rounded %,AVH group
+HEI-143,salmonella_typhi,bacterium,,,17,50,34.0,derived from reported %,tropical group
+HEI-143,dengue,virus,,,13,50,26.0,derived from reported %,
+HEI-143,scrub_typhus,bacterium,,,10,50,20.0,derived from reported %,
+HEI-143,leptospira,bacterium,,,8,50,16.0,derived from reported %,
+HEI-144,hav,virus,,,96,140,68.6,reported count,
+HEI-145,hav,virus,,,8,32,25.0,derived from reported %,
+HEI-145,hbv,virus,,,6,32,18.7,derived from reported %,
+HEI-145,hev,virus,,,3,32,9.3,derived from reported %,
+HEI-146,other_virus,virus,,,8,22,36.4,reported count,virus-induced hepatocellular damage
+HEI-147,hav,virus,,,1144,14807,7.7,reported count,
+HEI-148,leptospira,bacterium,,,68,518,13.1,reported count,
+HEI-149,hav,virus,,,81,183,44.2,derived from reported %,
+HEI-150,hav,virus,,,142,656,21.6,reported count,
+HEI-151,hav,virus,,,56,59,94.9,reported count,
+HEI-151,hev,virus,,,3,59,5.1,reported count,
+HEI-152,hav,virus,,,7,30,23.3,reported count,
+HEI-152,leptospira,bacterium,,IgM,12,30,40.0,reported count,"largest of separate test counts (IgM, urine PCR); combined count not given"
+HEI-152,mixed_infection,summary,,,5,30,16.7,reported count,HAV+Leptospira
+HEI-153,other_virus,virus,,,11,227,4.8,reported count,adenovirus
+HEI-154,hav,virus,,,201,320,62.9,derived from reported %,
+HEI-154,hev,virus,,,83,320,25.8,approximate: derived from a rounded %,
+HEI-154,mixed_infection,summary,,,36,320,11.2,derived from reported %,
+HEI-155,hav,virus,,,346,1203,28.76,derived from reported %,
+HEI-155,hev,virus,,,38,1102,3.45,derived from reported %,
+HEI-156,hav,virus,,,150,513,29.2,reported count,
+HEI-157,other_cause,other,,,49,132,37.1,derived from reported %,"acute viral hepatitis, virus unstated"
+HEI-157,salmonella_typhi,bacterium,,,29,132,21.9,derived from reported %,enteric fever
+HEI-157,other_virus,virus,,,11,132,8.3,reported count,"influenza, adenovirus"
+HEI-158,dengue,virus,,,38,165,23.0,derived from reported %,
+HEI-158,hav,virus,,,35,165,21.2,derived from reported %,
+HEI-158,salmonella_typhi,bacterium,,,22,165,13.3,derived from reported %,enteric fever
+HEI-158,no_pathogen,summary,,,13,165,7.88,derived from reported %,idiopathic
+HEI-159,any_pathogen,summary,,,753,1168,64.5,reported count,
+HEI-159,hav,virus,,,554,1168,47.4,reported count,
+HEI-159,hev,virus,,IgM,125,1168,10.7,reported count,
+HEI-160,hav,virus,,,1567,3607,43.4,reported count,
+HEI-160,hev,virus,,,147,3607,4.1,reported count,
+HEI-160,mixed_infection,summary,,,134,3607,3.7,reported count,HAV with HEV
+HEI-160,no_pathogen,summary,,,1759,3607,48.8,reported count,
+HEI-161,hav,virus,,IgM,32,45,71.1,reported count,"largest of separate test counts (IgM, RNA, RNA); combined count not given"
+HEI-162,hav,virus,,,45,105,42.9,reported count,
+HEI-163,hav,virus,,,350,2574,13.6,reported count,
+HEI-163,hev,virus,,,319,3038,10.5,reported count,
+HEI-164,hav,virus,,IgM,50,554,9.0,reported count,"largest of separate test counts (IgM, RNA); combined count not given"
+HEI-164,hev,virus,,IgM,18,554,3.2,reported count,"largest of separate test counts (IgM, RNA); combined count not given"
+HEI-164,mixed_infection,summary,,,4,554,0.7,reported count,HAV with HEV
+HEI-165,hav,virus,,,169,203,83.3,derived from reported %,
+HEI-165,hev,virus,,,17,203,8.4,derived from reported %,
+HEI-165,mixed_infection,summary,,,17,203,8.4,derived from reported %,HAV with HEV

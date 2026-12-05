@@ -6,7 +6,9 @@
   const GIBS = 'https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/';
   const COLORS = ['#38bdf8', '#c084fc', '#f59e0b', '#fb7185', '#94a3b8', '#64748b', '#a3e635', '#22d3ee', '#f472b6', '#ef4444', '#facc15', '#34d399'];
   const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-  const FEVER = ['Fever, cause unspecified', 'Vector-borne', 'Enteric fever', 'Zoonotic', 'Encephalitis and meningitis'];
+  const FEVER = ['Fever, cause unspecified', 'Enteric fever', 'Zoonotic', 'Encephalitis and meningitis'];
+  const SYN_OF = { 'Diarrhoeal and foodborne': 'diarrhoea', 'Viral hepatitis': 'hepatitis', 'Vector-borne': 'vector' };
+  const SYN_TEXT = { fever: 'fever', diarrhoea: 'diarrhoea', hepatitis: 'acute hepatitis', vector: 'suspected dengue, chikungunya, Zika or malaria' };
   const $ = id => document.getElementById(id);
   const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   let C, viewer, OB, pts, whoPts, mark = null, started = false;
@@ -92,7 +94,7 @@
   }
   function obCard(i) {
     const r = OB.rows[i], state = OB.states[r[0]] || '', same = r[14] ? OB.rows.filter(x => x[12] === r[12] && x[13] === r[13]) : [];
-    const syn = FEVER.includes(OB.groups[r[3]]) ? 'fever' : OB.groups[r[3]] === 'Diarrhoeal and foodborne' ? 'diarrhoea' : '';
+    const syn = FEVER.includes(OB.groups[r[3]]) ? 'fever' : SYN_OF[OB.groups[r[3]]] || '';
     card(`<span class="gTag" style="background:${COLORS[r[3] % COLORS.length]}">${esc(OB.groups[r[3]])}</span>
       <h3>${esc(OB.diseases[r[2]])}</h3><p class="gSub">${esc(r[1])}${state ? ', ' + esc(state) : ''}</p>
       <p>${r[4] != null ? `<b>${r[4].toLocaleString()}</b> cases` : 'Cases not stated'}${r[5] ? ` · <b>${r[5]}</b> deaths` : ''}<br>${r[6] ? 'Started ' + esc(r[6]) + ' · ' : ''}reported in ${r[7]} week ${r[8]}</p>
@@ -100,7 +102,7 @@
       <p><a href="${esc(OB.reports[r[10]])}" target="_blank" rel="noopener">Open the government report</a> <span class="gSrc">IDSP, NCDC</span></p>
       ${r[14] ? `<h4>This district since 2009</h4><p><b>${same.length}</b> outbreaks. Most often: ${topDiseases(same)}.</p><p class="gSmall">Outbreaks by month</p>${seasonBars(same)}` : '<p class="gSmall">Drawn at the state centre: this district name could not be placed on the map.</p>'}
       <p id="gWx" class="gSmall"></p>
-      ${syn ? `<p><a href="#causes" data-syn="${syn}" data-state="${esc(state)}" class="gCause">What studies found when ${syn === 'fever' ? 'fever' : 'diarrhoea'} patients were tested${state ? ' in ' + esc(state) : ''}</a></p>` : ''}`);
+      ${syn ? `<p><a href="#causes" data-syn="${syn}" data-state="${esc(state)}" class="gCause">What studies found when ${SYN_TEXT[syn]} patients were tested${state ? ' in ' + esc(state) : ''}</a></p>` : ''}`);
     if (r[12] != null) weather(r[12], r[13], 'gWx');
   }
   function placeCard(name, lat, lon) {

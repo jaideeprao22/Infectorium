@@ -8,7 +8,9 @@
    "last_report": "2026 week 38",
    "evidence_studies": {
     "fever": 189,
-    "diarrhoea": 364
+    "diarrhoea": 364,
+    "hepatitis": 165,
+    "vector": 493
    }
   }
  }

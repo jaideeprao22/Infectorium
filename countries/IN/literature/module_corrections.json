@@ -1,0 +1,55 @@
+{
+ "results_set_by_hand": {
+  "16824209": {
+   "res": "dengue=49% (IgM alone 11% plus IgM with IgG 38%)",
+   "note": "dengue result set by hand from the abstract: IgM-positive share (IgM alone plus IgM with IgG); IgG alone (51%) is past infection"
+  },
+  "17370674": {
+   "res": "dengue=25.7%/874 (IgM alone 8.9% plus IgM with IgG 16.8%); no_pathogen=21.6%/874",
+   "note": "dengue result set by hand from the abstract: IgM-positive share (IgM alone plus IgM with IgG); IgG alone (52.6%) is past infection"
+  },
+  "24179897": {
+   "res": "dengue=412/2169 (test: IgM)",
+   "note": "dengue result set by hand from the abstract: IgM-positive count; primary and secondary categories left out"
+  },
+  "36332218": {
+   "res": "denv_multiple=15/36 (dual 14, triple 1)",
+   "note": "set by hand from the abstract: dual plus triple serotype infections"
+  },
+  "39636259": {
+   "res": "any_pathogen=510/802; scrub_typhus=192/802 (alone); dengue=189/802; chikungunya=6/802; mixed_infection=123/802 (dengue plus scrub typhus 121, dengue plus chikungunya 2); no_pathogen=292/802; malaria=0/802; japanese_encephalitis=0/802",
+   "note": "mixed infections set by hand from the abstract: the two co-infection counts added"
+  },
+  "41884452": {
+   "res": "dengue=90/320 (test: NS1 or IgM)",
+   "note": "dengue result set by hand from the abstract: recent dengue (NS1 or IgM); IgG (35%) is past infection"
+  },
+  "42128538": {
+   "res": "dengue=9.1% (primary 6.6% plus secondary 2.5%)",
+   "note": "dengue result set by hand from the abstract: primary plus secondary infection; past infection (5.5%) left out"
+  }
+ },
+ "set_aside_by_hand": {
+  "40472965": {
+   "exclude": "gametocyte carriage only, malaria positivity not given; the same patients are in another included paper (PMID 41108901)",
+   "note": ""
+  },
+  "28871471": {
+   "exclude": "retracted (the Crossref record of the DOI is marked retracted)",
+   "note": ""
+  },
+  "37916114": {
+   "exclude": "retracted (the Crossref record of the DOI is marked retracted)",
+   "note": ""
+  }
+ },
+ "repeat_cohorts": {
+  "16391444": "repeats PMID 15525913",
+  "38761865": "repeats PMID 27147091",
+  "29355145": "repeats PMID 29229871",
+  "40196062": "repeats PMID 38741833",
+  "39456035": "repeats PMID 32943065",
+  "42128538": "repeats PMID 41662429",
+  "21868185": "repeats PMID 18086624"
+ }
+}

@@ -16,7 +16,13 @@
   }
 
   // Disease groups that also have a table of published studies.
-  const STUDY = { 'Fever, cause unspecified': 'fever', 'Diarrhoeal and foodborne': 'diarrhoea' };
+  const STUDY = { 'Fever, cause unspecified': 'fever', 'Diarrhoeal and foodborne': 'diarrhoea', 'Viral hepatitis': 'hepatitis', 'Vector-borne': 'vector' };
+  const LABEL = { hav: 'hepatitis A virus', hev: 'hepatitis E virus', hbv: 'hepatitis B virus', hcv: 'hepatitis C virus', hdv: 'hepatitis D virus',
+    ebv: 'Epstein-Barr virus', cmv: 'cytomegalovirus', hsv: 'herpes simplex virus', salmonella_typhi: 'Salmonella Typhi', denv1: 'DENV-1', denv2: 'DENV-2',
+    denv3: 'DENV-3', denv4: 'DENV-4', denv_multiple: 'two or more dengue serotypes', p_falciparum: 'P. falciparum', p_vivax: 'P. vivax',
+    p_mixed: 'mixed Plasmodium species', p_other: 'other Plasmodium species', any_pathogen: 'any cause found', mixed_infection: 'two or more infections',
+    no_pathogen: 'no cause found', other_or_unlisted: 'other named causes' };
+  const TYPED = { serotype: 1, species: 1 };
   const synKey = () => { const v = $('c-syn').value; return v === '' ? null : STUDY[OB.groups[+v]] || null; };
   function fillGroups() {
     $('c-syn').innerHTML = `<option value="">${esc(T('allDiseases'))}</option>` + OB.groups.map((g, i) => `<option value="${i}">${esc(g)}</option>`).join('');
@@ -50,7 +56,8 @@
     const studies = E.studies.filter(s => st === '' || s.state === st), ids = new Set(studies.map(s => s.id));
     const keep = new Set(studies.filter(s => !s.duplicate_of).map(s => s.id));
     const agg = {};
-    E.results.forEach(([sid, p, pos, n, pct]) => {
+    E.results.forEach(([sid, p, pos, n, pct, basis, note, grp]) => {
+      if (TYPED[grp]) p = p + '\u0001';
       if (!keep.has(sid)) return;
       const a = agg[p] || (agg[p] = { studies: new Set(), pos: 0, n: 0, pcts: [] });
       a.studies.add(sid); if (pos != null && n) { a.pos += pos; a.n += n; } if (pct != null) a.pcts.push(pct);
@@ -58,7 +65,7 @@
     $('c-summary').textContent = T('summary')(studies.length, studies.filter(s => s.to_confirm).length);
     $('c-table').tHead.innerHTML = `<tr><th>${T('pathogen')}</th><th>${T('nStudies')}</th><th>${T('pooled')}</th><th>${T('pct')}</th><th>${T('range')}</th></tr>`;
     $('c-table').tBodies[0].innerHTML = Object.entries(agg).sort((a, b) => b[1].studies.size - a[1].studies.size).map(([p, a]) =>
-      `<tr><td>${esc(p.replace(/_/g, ' '))}</td><td>${a.studies.size}</td><td>${a.n ? a.pos.toLocaleString() + ' / ' + a.n.toLocaleString() : ''}</td>` +
+      `<tr><td>${p.endsWith('\u0001') ? esc(LABEL[p.slice(0, -1)] || p.slice(0, -1).replace(/_/g, ' ')) + ` <span class="small">(${esc(T('typed'))})</span>` : esc(LABEL[p] || p.replace(/_/g, ' '))}</td><td>${a.studies.size}</td><td>${a.n ? a.pos.toLocaleString() + ' / ' + a.n.toLocaleString() : ''}</td>` +
       `<td>${a.n ? (100 * a.pos / a.n).toFixed(1) : ''}</td><td>${a.pcts.length ? Math.min(...a.pcts).toFixed(1) + '–' + Math.max(...a.pcts).toFixed(1) + '%' : ''}</td></tr>`).join('');
     $('c-studies').tHead.innerHTML = `<tr><th>${T('study')}</th><th>${T('state')}</th><th>${T('place')}</th><th>${T('period')}</th><th>${T('n')}</th></tr>`;
     $('c-studies').tBodies[0].innerHTML = studies.sort((a, b) => (b.year || '').localeCompare(a.year || '')).map(s => {
@@ -74,11 +81,13 @@
     const dl = f => `<a href="https://github.com/jaideeprao22/Infectorium/raw/main/countries/IN/data/${f}">${f}</a>`;
     $('about-body').innerHTML = `
       <p><b>India's First All-Disease Infection Atlas with an MIT License.</b> Built from India's IDSP weekly outbreak reports.</p>
-      <p>Infectorium (first released on 5 December 2026) joins two kinds of open evidence, coded by place and time. <b>Outbreaks</b>: every outbreak a country's surveillance system publishes, one row each. <b>Causes</b>: what published studies found when patients with a syndrome were tested. India is the first country${m ? `: ${m.outbreaks.toLocaleString()} outbreaks from ${m.first_year} to ${m.last_report}, ${m.evidence_studies.fever} fever studies and ${m.evidence_studies.diarrhoea} acute diarrhoea studies` : ''}.</p>
+      <p>Infectorium (first released on 5 December 2026) joins two kinds of open evidence, coded by place and time. <b>Outbreaks</b>: every outbreak a country's surveillance system publishes, one row each. <b>Causes</b>: what published studies found when patients with a syndrome were tested. India is the first country${m ? `: ${m.outbreaks.toLocaleString()} outbreaks from ${m.first_year} to ${m.last_report}, ${m.evidence_studies.fever} fever studies, ${m.evidence_studies.diarrhoea} acute diarrhoea studies${m.evidence_studies.hepatitis ? `, ${m.evidence_studies.hepatitis} acute hepatitis studies` : ''}${m.evidence_studies.vector ? ` and ${m.evidence_studies.vector} vector-borne fever studies` : ''}` : ''}.</p>
       <h3>Data for India</h3>
       <ul><li>${dl('idsp_outbreaks_v0.1.csv')} – IDSP weekly outbreak reports, one row per outbreak</li><li>${dl('idsp_report_index_v0.1.csv')} – the weekly reports and checks</li><li>${dl('district_points_v0.1.csv')} – where each district name is drawn, and how it was placed</li>
       <li>${dl('fever_studies_v0.2.csv')}, ${dl('fever_results_v0.2.csv')}, ${dl('fever_screening_log_v0.2.csv')}</li>
-      <li>${dl('diarrhoea_studies_v0.1.csv')}, ${dl('diarrhoea_results_v0.1.csv')}, ${dl('diarrhoea_screening_log_v0.1.csv')}</li></ul>
+      <li>${dl('diarrhoea_studies_v0.1.csv')}, ${dl('diarrhoea_results_v0.1.csv')}, ${dl('diarrhoea_screening_log_v0.1.csv')}</li>
+      <li>${dl('hepatitis_studies_v0.1.csv')}, ${dl('hepatitis_results_v0.1.csv')}, ${dl('hepatitis_screening_log_v0.1.csv')}</li>
+      <li>${dl('vectorborne_studies_v0.1.csv')}, ${dl('vectorborne_results_v0.1.csv')}, ${dl('vectorborne_screening_log_v0.1.csv')}</li></ul>
       <p>The globe is adapted from Health Eye on MNR.ONE, by the same author. World outbreak news is read live from the World Health Organization; the satellite pictures come from NASA; weather comes from Open-Meteo. District dots sit at the district town using the GeoNames town list (CC BY 4.0), or at the state centre when a name could not be placed.</p>
       <p>The outbreak table updates every week from the National Centre for Disease Control. Methods, checks and limits are in the methods document in the repository's docs folder.</p>
       <h3>How to cite</h3><p>Jaideep Rao M. Infectorium, version 1.0.0. Zenodo; 2026. MIT License. <a href="https://doi.org/10.5281/zenodo.24855381" target="_blank" rel="noopener">https://doi.org/10.5281/zenodo.24855381</a></p>
