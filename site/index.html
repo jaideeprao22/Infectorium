@@ -51,15 +51,21 @@
 </section>
 
 <section id="view-causes" class="view">
-  <div class="howto"><b id="t-howto2">How to use</b> <span id="t-howto-causes">Pick a syndrome and a state. The table shows, for each pathogen, how many Indian studies tested for it and what share of patients tested positive, pooled across studies. Repeat publications of the same data are counted once. Read the studies before using a number for a decision.</span></div>
+  <div class="howto"><b id="t-howto2">How to use</b> <span id="t-howto-causes"></span></div>
   <div class="controls">
-    <label><span id="t-syndrome">Syndrome</span><select id="c-syn"><option value="fever">Fever</option><option value="diarrhoea">Acute diarrhoea</option></select></label>
+    <label><span id="t-syndrome">Disease group</span><select id="c-syn"></select></label>
     <label><span id="t-state">State</span><select id="c-state"></select></label>
   </div>
+  <h3 id="t-named">What the outbreak reports named</h3>
+  <p id="c-obsum" class="small"></p>
+  <table id="c-ob"><thead></thead><tbody></tbody></table>
+  <div id="c-studywrap">
+  <h3 id="t-tested">What studies found when patients were tested</h3>
   <p id="c-summary" class="small"></p>
   <table id="c-table"><thead></thead><tbody></tbody></table>
   <h3 id="t-studies">Studies</h3>
   <table id="c-studies"><thead></thead><tbody></tbody></table>
+  </div>
 </section>
 
 <section id="view-about" class="view">
