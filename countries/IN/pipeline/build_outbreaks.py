@@ -1,4 +1,4 @@
-# Infection Atlas. MIT License, Copyright (c) 2026 Jaideep Rao M.
+# Infectorium. MIT License, Copyright (c) 2026 Jaideep Rao M.
 import json, re, csv, os
 HERE = os.path.dirname(os.path.abspath(__file__))
 from collections import Counter, defaultdict
