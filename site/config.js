@@ -1,2 +1,2 @@
 // Infectorium settings. Paste your free Cesium ion key between the quotes to switch on Photoreal 3D cities.
-window.INFECTORIUM_CONFIG = { ionToken: '' };
+window.INFECTORIUM_CONFIG = { ionToken: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJub25jZSI6ImVuUjhiQVA2Xy04eHBlZEkiLCJqdGkiOiI5NTE3NmM3OS03M2U3LTRjZWYtOGU1MS00ODg1OTEzZDQ3NzEiLCJpZCI6NTYzMTU5LCJpc3MiOiJodHRwczovL2FwaS5jZXNpdW0uY29tIiwiYXVkIjoidW5kZWZpbmVkX2RlZmF1bHQiLCJpYXQiOjE3OTY0ODgxMzR9.NFCrdRdlEBflssffjstsCYquPtMs9GSKqTnv2fMWyBU' };
