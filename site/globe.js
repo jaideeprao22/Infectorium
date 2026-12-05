@@ -379,7 +379,7 @@
   }
 
   // ---------- hospitals near a place: OpenStreetMap through Overpass ----------
-  const OVP = ['https://overpass-api.de/api/interpreter', 'https://overpass.private.coffee/api/interpreter', 'https://overpass.kumi.systems/api/interpreter'];
+  const OVP = ['https://maps.mail.ru/osm/tools/overpass/api/interpreter', 'https://overpass-api.de/api/interpreter', 'https://overpass.private.coffee/api/interpreter', 'https://overpass.kumi.systems/api/interpreter'];
   async function hospitals(lat, lon, slot) {
     const q = `[out:json][timeout:20];nwr[amenity=hospital](around:25000,${lat.toFixed(4)},${lon.toFixed(4)});out center 60;`;
     let j = null;
