@@ -39,6 +39,7 @@ jobs:
           python tools/place_districts.py
           python tools/build_site_data.py
           python tools/build_forecast.py
+          python tools/build_insights.py
       - name: Commit if data changed
         run: |
           git config user.name "infectorium-bot"
