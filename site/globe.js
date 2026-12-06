@@ -233,7 +233,7 @@
   // ---------- briefing: what published tests found here ----------
   const NAMES = { dec: 'diarrhoeagenic E. coli', etec: 'enterotoxigenic E. coli', epec: 'enteropathogenic E. coli', eaec: 'enteroaggregative E. coli', stec: 'Shiga toxin E. coli', eiec: 'enteroinvasive E. coli', etbf: 'enterotoxigenic B. fragilis',
     vibrio_cholerae: 'Vibrio cholerae', vibrio_other: 'other Vibrio', c_difficile: 'Clostridioides difficile', scrub_typhus: 'scrub typhus', spotted_fever_or_other_rickettsia: 'spotted fever or other rickettsiae', covid19: 'COVID-19', malaria_pf: 'P. falciparum malaria', rotavirus_c: 'rotavirus C' };
-  const META_LABELS = { other: 1, no_cause_found: 1, coinfection: 1, any_cause_identified: 1, counts_pending: 1, other_diagnosis: 1, other_infection: 1, any_pathogen: 1, no_pathogen: 1, mixed_infection: 1, other_or_unlisted: 1, contaminant: 1, other_cause: 1, other_virus: 1, other_bacteria: 1, asymptomatic_bacteriuria: 1 };
+  const META_LABELS = { pneumonia: 1, gastroenteritis: 1, urinary_tract_infection: 1, lower_respiratory_infection: 1, upper_respiratory_infection: 1, skin_soft_tissue_infection: 1, cns_infection: 1, bacteraemia: 1, bacterial_sepsis: 1, endocarditis: 1, viral_hepatitis: 1, other_arbovirus: 1, helminths: 1, enteric_fever: 1, cryptococcal_meningitis: 1, other: 1, no_cause_found: 1, coinfection: 1, any_cause_identified: 1, counts_pending: 1, other_diagnosis: 1, other_infection: 1, any_pathogen: 1, no_pathogen: 1, mixed_infection: 1, other_or_unlisted: 1, contaminant: 1, other_cause: 1, other_virus: 1, other_bacteria: 1, asymptomatic_bacteriuria: 1 };
   function brief(syns, state) {
     const EV = window.__EV, LB = window.__LABEL || {}; if (!EV) return '';
     return syns.filter(k => EV[k]).map(k => {
