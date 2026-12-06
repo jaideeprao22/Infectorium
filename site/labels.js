@@ -28,3 +28,6 @@ window.INF_LABEL = { hav: 'hepatitis A virus', hev: 'hepatitis E virus', hbv: 'h
     cysticercosis: 'cysticercosis', other_parasite: 'another named parasite', aspergillus: 'Aspergillus', mucorales: 'Mucorales (mucormycosis)', histoplasma: 'Histoplasma',
     pneumocystis: 'Pneumocystis jirovecii', dermatophytes: 'dermatophytes', other_fungus: 'another named fungus', c_auris: 'Candida auris', c_albicans: 'Candida albicans',
     c_tropicalis: 'Candida tropicalis', c_parapsilosis: 'Candida parapsilosis', candida_other: 'other Candida species' };
+Object.assign(window.INF_LABEL, { dec: 'diarrhoeagenic E. coli', etec: 'enterotoxigenic E. coli', epec: 'enteropathogenic E. coli', eaec: 'enteroaggregative E. coli', stec: 'Shiga toxin E. coli',
+  eiec: 'enteroinvasive E. coli', etbf: 'enterotoxigenic B. fragilis', vibrio_cholerae: 'Vibrio cholerae', vibrio_other: 'other Vibrio', c_difficile: 'Clostridioides difficile', scrub_typhus: 'scrub typhus',
+  spotted_fever_or_other_rickettsia: 'spotted fever or other rickettsiae', covid19: 'COVID-19', malaria_pf: 'P. falciparum malaria', rotavirus_c: 'rotavirus C', typhoid: 'typhoid' });
