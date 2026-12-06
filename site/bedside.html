@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Infectorium bedside · likely causes and first tests</title>
+<meta name="description" content="For a district, month and syndrome: what Indian studies found when patients were tested, what has been reported nearby, and which tests to order first.">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:#0b1220;color:#e5e9f0;line-height:1.45}
+header{padding:14px 16px;background:#1f3864}header b{font-size:19px}header a{color:#f2c14e;float:right;font-size:13px;margin-top:4px}
+main{max-width:620px;margin:0 auto;padding:14px}
+label{display:block;font-size:12px;font-weight:700;margin:10px 0 4px;color:#cbd5e1}
+input,select{width:100%;padding:11px;border-radius:10px;border:1px solid #334155;background:#111a2c;color:#e5e9f0;font-size:16px}
+.row{display:flex;gap:8px}.row>*{flex:1}
+button{width:100%;margin-top:12px;padding:13px;border:0;border-radius:10px;background:#f2c14e;color:#111;font-weight:800;font-size:16px}
+.box{background:#111a2c;border:1px solid #1e293b;border-radius:12px;padding:12px 14px;margin-top:12px}
+.box h3{margin:0 0 6px;font-size:15px;color:#f2c14e}.small{font-size:12px;color:#94a3b8}
+ol{margin:4px 0;padding-left:20px}li{margin:3px 0}.pct{font-weight:800;color:#fde68a}
+.bar{height:8px;background:#1e293b;border-radius:6px;overflow:hidden}.bar i{display:block;height:100%;background:#fb923c}
+</style>
+</head>
+<body>
+<header><b>Infectorium · bedside</b><a href="index.html">Open the atlas</a></header>
+<main>
+  <p class="small">Pick where the patient lives, the month and the syndrome. You get what Indian studies found when such patients were tested, what has been reported nearby, and which tests gave a cause most often.</p>
+  <label>District<input id="bDist" list="bDists" placeholder="Start typing a district" autocomplete="off"></label><datalist id="bDists"></datalist>
+  <button id="bNear" type="button" style="background:#1e293b;color:#e5e9f0;margin-top:6px">Use my location</button>
+  <div class="row"><div><label>Month<select id="bMon"></select></label></div><div><label>Syndrome<select id="bSyn"></select></label></div></div>
+  <button id="bGo" type="button">Show likely causes</button>
+  <div id="bOut"></div>
+  <p class="small" style="margin-top:18px">For clinicians. Study results are pooled positives over patients tested; studies differ in whom they tested and how. Use with clinical judgement and local laboratory advice. Infectorium, MIT License, © 2026 Dr. Jaideep Rao M.</p>
+</main>
+<script src="labels.js"></script>
+<script>
+(async function () {
+  const $ = id => document.getElementById(id), esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+  const SYN = [['fever', 'Acute fever'], ['diarrhoea', 'Acute diarrhoea'], ['hepatitis', 'Acute jaundice / hepatitis'], ['encephalitis', 'Encephalitis or meningitis'], ['vaccinepreventable', 'Fever with rash'],
+    ['respiratory', 'Respiratory infection'], ['entericfever', 'Suspected enteric fever'], ['sepsis', 'Sepsis or bloodstream infection'], ['urinary', 'Urinary tract infection'], ['zoonotic', 'Suspected zoonotic infection']];
+  const GROUPS = { fever: ['Fever, cause unspecified', 'Vector-borne', 'Zoonotic'], diarrhoea: ['Diarrhoeal and foodborne'], hepatitis: ['Viral hepatitis'], encephalitis: ['Encephalitis and meningitis'], vaccinepreventable: ['Vaccine-preventable and rash'],
+    respiratory: ['Respiratory'], entericfever: ['Enteric fever'], sepsis: [], urinary: [], zoonotic: ['Zoonotic'] };
+  const META = { any_pathogen: 1, no_pathogen: 1, mixed_infection: 1, other_or_unlisted: 1, contaminant: 1, other_cause: 1, other_virus: 1, other_bacteria: 1, asymptomatic_bacteriuria: 1, other: 1, no_cause_found: 1, coinfection: 1, any_cause_identified: 1, counts_pending: 1, other_diagnosis: 1, other_infection: 1 };
+  const [OB, EV, FC, LABS] = await Promise.all(['data/outbreaks_IND.json', 'data/evidence_IND.json', 'data/forecast_IND.json', 'data/vrdl_IND.json'].map(u => fetch(u).then(r => r.json())));
+  const km = (a, b, c, d) => { const p = Math.PI / 180, x = (d - b) * p * Math.cos(((a + c) / 2) * p), y = (c - a) * p; return 6371 * Math.sqrt(x * x + y * y); };
+  const places = new Map(); OB.rows.forEach(r => { if (r[14]) { const k = `${r[1]}, ${OB.states[r[0]]}`; if (!places.has(k)) places.set(k, { n: r[1], s: OB.states[r[0]], lat: r[12], lon: r[13] }); } });
+  $('bDists').innerHTML = [...places.keys()].sort().map(k => `<option value="${esc(k)}">`).join('');
+  $('bMon').innerHTML = MONTHS.map((m, i) => `<option value="${i}" ${i === new Date().getMonth() ? 'selected' : ''}>${m}</option>`).join('');
+  $('bSyn').innerHTML = SYN.map(([k, v]) => `<option value="${k}">${v}</option>`).join('');
+  const month = r => (r[6] && r[6].length >= 7 ? +r[6].slice(5, 7) - 1 : Math.min(11, Math.floor((r[8] - 1) / 4.35)));
+  function causes(k, state) {
+    const rank = here => { const ids = new Set(EV[k].studies.filter(x => !x.duplicate_of && (!here || x.state === state)).map(x => x.id)), pool = {};
+      EV[k].results.forEach(r => { if (!ids.has(r[0]) || META[r[1]] || !(r[3] > 0) || r[2] == null) return; const o = pool[r[1]] = pool[r[1]] || { p: 0, n: 0, s: new Set() }; o.p += +r[2]; o.n += +r[3]; o.s.add(r[0]); });
+      return Object.entries(pool).filter(([, o]) => o.n >= 100 && o.s.size >= 2).map(([l, o]) => [l, o, o.p / o.n]).sort((a, b) => b[2] - a[2]).slice(0, 6); };
+    let top = rank(true), local = top.length >= 3; if (!local) top = rank(false); return { top, local };
+  }
+  function show(pl) {
+    const m = +$('bMon').value, k = $('bSyn').value, syn = SYN.find(s => s[0] === k)[1], groups = GROUPS[k].map(g => OB.groups.indexOf(g)).filter(i => i >= 0);
+    const near = OB.rows.filter(r => r[14] && Math.abs(r[12] - pl.lat) < 1 && km(pl.lat, pl.lon, r[12], r[13]) <= 75 && month(r) === m && (!groups.length || groups.includes(r[3])));
+    const t = {}; near.forEach(r => { t[OB.diseases[r[2]]] = (t[OB.diseases[r[2]]] || 0) + 1; });
+    const nearTop = Object.entries(t).sort((a, b) => b[1] - a[1]).slice(0, 6);
+    const { top, local } = causes(k, pl.s), name = l => esc((window.INF_LABEL || {})[l] || l.replace(/_/g, ' '));
+    const f = FC.rows.find(o => Math.abs(o.lat - pl.lat) < 0.02 && Math.abs(o.lon - pl.lon) < 0.02);
+    const labs = LABS.map(l => [km(pl.lat, pl.lon, l.lat, l.lon), l]).sort((a, b) => a[0] - b[0]).slice(0, 2);
+    $('bOut').innerHTML = `
+      <div class="box"><h3>${esc(syn)} · ${esc(pl.n)}, ${esc(pl.s)} · ${MONTHS[m]}</h3>
+        <p><b>Tests that most often found the cause</b> ${local ? 'in ' + esc(pl.s) : 'across India'} (published studies):</p>
+        ${top.length ? `<ol>${top.map(([l, o, p]) => `<li>${name(l)} <span class="pct">${Math.round(p * 100)}%</span> <span class="small">${o.n.toLocaleString()} tested, ${o.s.size} studies</span></li>`).join('')}</ol>
+        <p>Order first: <b>${top.slice(0, 2).map(x => name(x[0])).join(' and ')}</b>${top[2] ? `, then ${name(top[2][0])}` : ''}.</p>` : '<p class="small">Too few studies for this syndrome.</p>'}</div>
+      <div class="box"><h3>Reported within 75 km in ${MONTHS[m]}, 2009 onward</h3>${nearTop.length ? `<ol>${nearTop.map(([d, n]) => `<li>${esc(d)}: <b>${n}</b> outbreak${n > 1 ? 's' : ''}</li>`).join('')}</ol>` : '<p class="small">No outbreak of this kind on record for this month nearby.</p>'}</div>
+      ${f ? `<div class="box"><h3>Outbreak forecast for this district</h3><p><span class="pct">${Math.round(f.p * 100)}%</span> chance of an outbreak report from ${esc(FC.from)} to ${esc(FC.to)}.</p><div class="bar"><i style="width:${Math.round(f.p * 100)}%"></i></div><p class="small">Usually reported here at this time: ${f.d.map(esc).join(', ')}. Model AUC ${FC.auc_model} on 2022 onward.</p></div>` : ''}
+      <div class="box"><h3>Nearest ICMR virology labs</h3>${labs.map(([d, l]) => `<p>${esc(l.name)}, ${esc(l.city)} <span class="small">${l.level} VRDL · ${Math.round(d)} km</span></p>`).join('')}</div>
+      <div class="box"><p class="small">Open this place on the atlas: <a style="color:#f2c14e" href="index.html#map?lat=${pl.lat}&lon=${pl.lon}&h=600000">globe view</a></p></div>`;
+  }
+  const pick = () => { const v = $('bDist').value.trim().toLowerCase(); return [...places.entries()].find(([k]) => k.toLowerCase() === v) || [...places.entries()].find(([k]) => k.toLowerCase().startsWith(v)); };
+  $('bGo').onclick = () => { const p = pick(); if (!p) { $('bOut').innerHTML = '<div class="box">Pick a district from the list as you type.</div>'; return; } show(p[1]); };
+  $('bNear').onclick = () => navigator.geolocation && navigator.geolocation.getCurrentPosition(pos => { const { latitude: a, longitude: b } = pos.coords; const p = [...places.values()].sort((x, y) => km(a, b, x.lat, x.lon) - km(a, b, y.lat, y.lon))[0]; $('bDist').value = `${p.n}, ${p.s}`; show(p); });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,166 @@
+level,name,city,state,lat,lon
+Regional,Jawaharlal Institute of Postgraduate Medical Education and Research,Puducherry,Puducherry,11.934,79.83
+Regional,All India Institute of Medical Sciences,Bhopal,Madhya Pradesh,23.255,77.403
+Regional,ICMR-Regional Medical Research Centre,Dibrugarh,Assam,27.48,94.908
+Regional,ICMR-Regional Medical Research Centre,Bhubaneswar,Odisha,20.272,85.834
+Regional,ICMR-National Institute for Research in Bacterial Infections,Kolkata,West Bengal,22.563,88.363
+Regional,Post Graduate Institute of Medical Education & Research,Chandigarh,Chandigarh,30.736,76.788
+Regional,All India Institute of Medical Sciences,New Delhi,Delhi,28.621,77.215
+Regional,Government Medical College,Kozhikode,Kerala,11.248,75.78
+Regional,All India Institute of Medical Sciences,Patna,Bihar,25.594,85.136
+Regional,All India Institute of Medical Sciences,Jodhpur,Rajasthan,26.268,73.006
+Regional,All India Institute of Medical Sciences,Bilaspur,Himachal Pradesh,28.887,79.27
+State,King George's Medical University,Lucknow,Uttar Pradesh,26.839,80.923
+State,Sawai Man Singh Medical College,Jaipur,Rajasthan,26.92,75.788
+State,Gauhati Medical College,Guwahati,Assam,26.184,91.746
+State,Armed Forces Medical College,Pune,Maharashtra,18.52,73.855
+State,All India Institute of Medical Sciences,Bhubaneswar,Odisha,20.272,85.834
+State,King Institute of Preventive Medicine and Research,Chennai,Tamil Nadu,13.088,80.278
+State,All India Institute of Medical Sciences,Raipur,Chhattisgarh,30.311,78.09
+State,ICMR-National Institute for Research in Tribal Health,Jabalpur,Madhya Pradesh,23.167,79.95
+State,ICMR-Regional Medical Research Centre,Gorakhpur,Uttar Pradesh,29.448,75.672
+State,Bangalore Medical College & Research Institute,Bengaluru,Karnataka,12.972,77.594
+State,Sher-i-Kashmir Institute of Medical Sciences,Srinagar,Jammu and Kashmir,34.086,74.806
+State,ICMR-National Institute of Virology Kerala Unit,Alappuzha,Kerala,9.49,76.326
+State,B.J. Medical College,Ahmedabad,Gujarat,23.026,72.587
+State,Guntur Medical College,Guntur,Andhra Pradesh,16.3,80.457
+State,Maulana Azad Medical College,New Delhi,Delhi,28.621,77.215
+State,Government Medical College,Nagpur,Maharashtra,21.146,79.085
+State,Gandhi Medical College,Secunderabad,Telangana,17.504,78.543
+State,Banaras Hindu University,Varanasi,Uttar Pradesh,25.317,83.01
+State,Sri Venkateswara Institute of Medical Sciences,Tirupati,Andhra Pradesh,13.636,79.42
+State,ICMR-Regional Medical Research Centre,Port Blair,Andaman and Nicobar Islands,11.666,92.746
+State,All India Institute of Medical Sciences,Rishikesh,Uttarakhand,30.108,78.293
+State,North Eastern Indira Gandhi Regional Institute of Health & Medical Sciences,Shillong,Meghalaya,25.569,91.883
+State,Coimbatore Medical College,Coimbatore,Tamil Nadu,11.006,76.966
+State,Srirama Chandra Bhanja Medical College,Cuttack,Odisha,20.465,85.879
+State,Indira Gandhi Medical College,Shimla,Himachal Pradesh,31.104,77.167
+State,All India Institute of Medical Sciences,Deoghar,Jharkhand,24.49,86.699
+State,Regional Institute of Medical Sciences,Imphal,Manipur,24.808,93.944
+Medical college,Government Medical College,Amritsar,Punjab,31.622,74.875
+Medical college,ICMR-Rajendra Memorial Research Institute of Medical Sciences,Patna,Bihar,25.594,85.136
+Medical college,Institute of Post Graduate Medical Education & Research,Kolkata,West Bengal,22.563,88.363
+Medical college,Government Mohan Kumaramangalam Medical College,Salem,Tamil Nadu,11.654,78.155
+Medical college,Zoram Medical College,Aizawl,Mizoram,23.729,92.718
+Medical college,Government Medical College,Aurangabad,Maharashtra,24.752,84.374
+Medical college,Government Medical College,Surat,Gujarat,21.196,72.83
+Medical college,Shyam Shah Medical College,Rewa,Madhya Pradesh,24.533,81.292
+Medical college,Dr Vaishampayan Memorial Government Medical College,Solapur,Maharashtra,17.672,75.91
+Medical college,Government Medical College,Miraj (Sangli),Maharashtra,16.854,74.564
+Medical college,Seth GS Medical College & KEM Hospital,Mumbai,Maharashtra,19.073,72.883
+Medical college,Madurai Medical College,Madurai,Tamil Nadu,9.919,78.12
+Medical college,Dr. Ram Manohar Lohia Hospital and ABVIMS,New Delhi,Delhi,28.621,77.215
+Medical college,Post Graduate Institute of Medical Sciences,Rohtak,Haryana,28.894,76.589
+Medical college,Tirunelveli Medical College,Tirunelveli,Tamil Nadu,8.727,77.684
+Medical college,All India Institute of Medical Sciences,Nagpur,Maharashtra,21.146,79.085
+Medical college,Siddhartha Medical College,Vijayawada,Andhra Pradesh,16.507,80.647
+Medical college,Kasturba Hospital for Infectious Diseases,Mumbai,Maharashtra,19.073,72.883
+Medical college,Ranga Raya Medical College,Kakinada,Andhra Pradesh,16.96,82.238
+Medical college,Jawaharlal Nehru Institute of Medical Sciences,Imphal,Manipur,24.808,93.944
+Medical college,Shimoga Institute of Medical Sciences,Shimoga,Karnataka,13.932,75.568
+Medical college,Osmania Medical College,Hyderabad,Telangana,17.384,78.456
+Medical college,All India Institute of Medical Sciences,Rae Bareli,Uttar Pradesh,26.231,81.233
+Medical college,Rabindranath Tagore Medical College,Udaipur,Rajasthan,27.723,75.472
+Medical college,Government Medical College,Theni,Tamil Nadu,10.011,77.478
+Medical college,Madras Medical College,Chennai,Tamil Nadu,13.088,80.278
+Medical college,Lady Hardinge Medical College,New Delhi,Delhi,28.621,77.215
+Medical college,Agartala Government Medical College,Agartala,Tripura,23.836,91.279
+Medical college,Vijayanagar Institute of Medical Sciences,Bellary,Karnataka,15.142,76.924
+Medical college,Sardar Patel Medical College,Bikaner,Rajasthan,28.018,73.315
+Medical college,Government Medical College,Jammu,Jammu and Kashmir,32.735,74.862
+Medical college,Government Medical College,Srinagar,Jammu and Kashmir,34.086,74.806
+Medical college,University College of Medical Sciences & GTB Hospital,New Delhi,Delhi,28.621,77.215
+Medical college,Rajendra Institute of Medical Sciences,Ranchi,Jharkhand,23.343,85.309
+Medical college,Midnapore Medical College & Hospital,Medinipur,West Bengal,22.421,87.323
+Medical college,Government Medical College & Hospital,Chandigarh,Chandigarh,30.736,76.788
+Medical college,Malda Medical College,English Bazar,West Bengal,25.004,88.146
+Medical college,All India Institute of Medical Sciences,Bibinagar,Telangana,17.515,78.886
+Medical college,Pandit Deendayal Upadhyay Medical College,Rajkot,Gujarat,22.292,70.793
+Medical college,Government Medical College,Patiala,Punjab,30.336,76.392
+Medical college,Diamond Harbour Government Medical College & Hospital,Diamond Harbour,West Bengal,22.193,88.19
+Medical college,All India Institute of Medical Sciences,Kalyani,West Bengal,22.976,88.434
+Medical college,Andhra Medical College,Visakhapatnam,Andhra Pradesh,17.68,83.202
+Medical college,Late Baliram Kashyap Memorial Government Medical College,Jagdalpur,Chhattisgarh,19.081,82.021
+Medical college,Shri M.P. Shah Medical College,Jamnagar,Gujarat,22.473,70.067
+Medical college,Gajra Raja Medical College,Gwalior,Madhya Pradesh,26.23,78.173
+Medical college,Government Medical College,Thrissur,Kerala,10.517,76.217
+Medical college,Government Thiruvarur Medical College,Thiruvarur,Tamil Nadu,10.773,79.637
+Medical college,Mysore Medical College & Research Institute,Mysore,Karnataka,12.298,76.639
+Medical college,Kakatiya Medical College,Warangal,Telangana,18.0,79.583
+Medical college,Government Medical College,Vadodara,Gujarat,22.299,73.208
+Medical college,Bundelkhand Medical College,Sagar,Madhya Pradesh,23.839,78.739
+Medical college,Karnataka Medical College & Research Institute,Hubli,Karnataka,15.348,75.134
+Medical college,Government Medical College,Akola,Maharashtra,20.71,76.998
+Medical college,Jorhat Medical College,Jorhat,Assam,26.758,94.203
+Medical college,Government Medical College,Bhavnagar,Gujarat,21.763,72.153
+Medical college,Government Institute of Medical Sciences,Greater Noida,Uttar Pradesh,28.496,77.536
+Medical college,Dr. Rajendra Prasad Government Medical College,Tanda (Kangra),Himachal Pradesh,32.22,76.32
+Medical college,Silchar Medical College,Silchar,Assam,24.827,92.798
+Medical college,All India Institute of Medical Sciences,Mangalagiri,Andhra Pradesh,16.431,80.568
+Medical college,Hassan Institute of Medical Sciences,Hassan,Karnataka,13.007,76.096
+Medical college,Government Medical College,Thiruvananthapuram,Kerala,8.486,76.949
+Medical college,Indira Gandhi Medical College & Research Institute,Puducherry,Puducherry,11.934,79.83
+Medical college,ICMR-National Institute for Research in Tuberculosis,Chennai,Tamil Nadu,13.088,80.278
+Medical college,Indira Gandhi Government Medical College,Nagpur,Maharashtra,21.146,79.085
+Medical college,Patna Medical College,Patna,Bihar,25.594,85.136
+Medical college,Mahatma Gandhi Memorial Medical College,Jamshedpur,Jharkhand,22.803,86.185
+Medical college,Government Medical College,Haldwani,Uttarakhand,29.223,79.529
+Medical college,Jawaharlal Nehru Medical College,Aligarh,Uttar Pradesh,28.03,78.286
+Medical college,Uttar Pradesh University of Medical Sciences,Saifai,Uttar Pradesh,26.776,79.021
+Medical college,Rajiv Gandhi Institute of Medical Sciences,Kadapa,Andhra Pradesh,14.48,78.823
+Medical college,Government Medical College,Kannur,Kerala,11.868,75.358
+Medical college,Government Doon Medical College,Dehradun,Uttarakhand,30.324,78.034
+Medical college,Andaman & Nicobar Islands Institute of Medical Sciences,Port Blair,Andaman and Nicobar Islands,11.666,92.746
+Medical college,Mahatma Gandhi Memorial Medical College,Indore,Madhya Pradesh,22.718,75.833
+Medical college,Government Medical College,Anantapur,Andhra Pradesh,14.678,77.608
+Medical college,North Bengal Medical College,Siliguri,West Bengal,26.71,88.429
+Medical college,Saheed Laxman Nayak Medical College & Hospital,Koraput,Odisha,18.812,82.71
+Medical college,Shri Lal Bahadur Shastri Government Medical College,Mandi,Himachal Pradesh,31.712,76.933
+Medical college,R.G. Kar Medical College,Kolkata,West Bengal,22.563,88.363
+Medical college,Gulbarga Institute of Medical Sciences,Gulbarga,Karnataka,17.336,76.838
+Medical college,Jhalawar Medical College,Jhalawar,Rajasthan,24.596,76.165
+Medical college,Government Medical College,Baramula,Jammu and Kashmir,28.641,77.014
+Medical college,Goa Medical College,Panaji,Goa,15.496,73.826
+Medical college,Murshidabad Medical College & Hospital,Baharampur,West Bengal,24.105,88.252
+Medical college,MKCG Medical College,Brahmapur,Odisha,19.312,84.793
+Medical college,Government Villupuram Medical College,Villupuram,Tamil Nadu,11.94,79.492
+Medical college,Guru Gobind Singh Medical College,Faridkot,Punjab,30.674,74.756
+Medical college,Tezpur Medical College,Tezpur,Assam,26.633,92.8
+Medical college,Burdwan Medical College,Barddhaman,West Bengal,23.256,87.857
+Medical college,Government Medical College,Kota,Rajasthan,25.183,75.839
+Medical college,BPS Government Medical College for Women,Sonipat,Haryana,28.995,77.019
+Medical college,Fakhruddin Ali Ahmed Medical College,Barpeta,Assam,26.323,91.006
+Medical college,Darbhanga Medical College,Darbhanga,Bihar,26.152,85.897
+Medical college,Shree Krishna Medical College,Muzaffarpur,Bihar,26.123,85.391
+Medical college,VIMSAR,Sambalpur,Odisha,21.465,83.976
+Medical college,Dr. Sampurnanand Medical College,Jodhpur,Rajasthan,26.268,73.006
+Medical college,Pt. JLN Government Medical College,Chamba,Himachal Pradesh,32.555,76.126
+Medical college,JLN Medical College & Hospital,Bhagalpur,Bihar,25.244,86.972
+Medical college,Shri Bhausaheb Hire Government Medical College,Dhule,Maharashtra,20.901,74.777
+Medical college,LLRM Medical College,Meerut,Uttar Pradesh,28.98,77.706
+Medical college,All India Institute of Medical Sciences,Rajkot,Gujarat,22.292,70.793
+Medical college,Kalpana Chawla Government Medical College,Karnal,Haryana,29.692,76.984
+Medical college,Government Medical College,Anantnag,Jammu and Kashmir,33.731,75.154
+Medical college,ICMR-National Institute of Traditional Medicine,Belgaum,Karnataka,15.852,74.504
+Medical college,NIMHANS,Bengaluru,Karnataka,12.972,77.594
+Medical college,Kodagu Institute of Medical Sciences,Madikeri,Karnataka,12.426,75.738
+Medical college,Government Medical College,Manjeri,Kerala,11.12,76.12
+Medical college,Government Medical College,Ernakulam,Kerala,9.94,76.26
+Medical college,SCTIMST,Thiruvananthapuram,Kerala,8.486,76.949
+Medical college,Dr. Laxmi Narayan Pandey Government Medical College,Ratlam,Madhya Pradesh,23.33,75.04
+Medical college,Military Hospital,Jodhpur,Rajasthan,26.268,73.006
+Medical college,SGPGIMS,Lucknow,Uttar Pradesh,26.839,80.923
+Medical college,Kurnool Medical College,Kurnool,Andhra Pradesh,15.829,78.036
+Medical college,Tomo Riba Institute of Health and Medical Sciences,Naharlagun,Arunachal Pradesh,27.087,93.61
+Medical college,Diphu Medical College & Hospital,Diphu,Assam,25.843,93.431
+Medical college,All India Institute of Medical Sciences,Guwahati,Assam,26.184,91.746
+Medical college,Lakhimpur Medical College,North Lakhimpur,Assam,27.235,94.104
+Medical college,Nagaon Medical College & Hospital,Nagaon,Assam,26.35,92.667
+Medical college,Pt. JNM Medical College,Raipur,Chhattisgarh,30.311,78.09
+Medical college,Chhattisgarh Institute of Medical Sciences,Bilaspur,Chhattisgarh,28.887,79.27
+Medical college,Late Smt. Indira Gandhi Memorial Government Medical College,Kanker,Chhattisgarh,20.272,81.492
+Medical college,Chandulal Chandrakar Memorial Government Medical College,Durg,Chhattisgarh,21.191,81.276
+Medical college,Army Hospital Research and Referral,New Delhi,Delhi,28.621,77.215
+Medical college,Vallabhbhai Patel Chest Institute,New Delhi,Delhi,28.621,77.215
+Medical college,All India Institute of Medical Sciences,Bathinda,Punjab,30.207,74.939
+Medical college,Dr. B.R. Ambedkar State Institute of Medical Sciences,Mohali,Punjab,30.68,76.722
