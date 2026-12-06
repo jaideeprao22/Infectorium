@@ -436,7 +436,7 @@
     const byYear = {}; rows.forEach(([r]) => { byYear[r[7]] = byYear[r[7]] || { n: 0, c: 0, dd: 0, dist: {} }; const o = byYear[r[7]]; o.n++; o.c += r[4] || 0; o.dd += r[5] || 0; o.dist[r[1]] = (o.dist[r[1]] || 0) + 1; });
     const yrs = Object.keys(byYear).map(Number).sort(), peak = yrs.reduce((a, b) => (byYear[b].n > byYear[a].n ? b : a), yrs[0]);
     st.group = String(rows[0][0][3]); $('gGroup').value = st.group; $('gGroup').dispatchEvent(new Event('change')); $('gDisease').value = String(d); st.disease = String(d); refilter();
-    const cap = $('gCaption'), say = (h, ms) => new Promise(ok => { cap.innerHTML = h; cap.hidden = false; setTimeout(ok, ms); });
+    const cap = $('gCaption'), say = (h, ms) => new Promise(ok => { cap.innerHTML = h; cap.hidden = false; if (window.AtlasVoice) window.AtlasVoice(cap.innerText); setTimeout(ok, window.AtlasVoice ? Math.max(ms, cap.innerText.length * 75) : ms); });
     const tot = rows.reduce((a, [r]) => [a[0] + (r[4] || 0), a[1] + (r[5] || 0)], [0, 0]);
     const c = state && OB.centre[state] ? OB.centre[state] : [21, 80];
     viewer.camera.flyTo({ destination: C.Cartesian3.fromDegrees(c[1], c[0] - (state ? 4 : 12), state ? 1200000 : 4200000), orientation: { heading: 0, pitch: C.Math.toRadians(-55), roll: 0 }, duration: 2.5 });
@@ -530,6 +530,12 @@
     viewer.camera.setView({ destination: C.Cartesian3.fromDegrees(80, 20, 2.2e7) });
     viewer.camera.flyTo({ destination: C.Cartesian3.fromDegrees(80.5, 3.5, 3600000), orientation: { heading: 0, pitch: C.Math.toRadians(-62), roll: 0 }, duration: 3 });
     loadDisasters().then(loadWho); loadAnimal();
+    window.AtlasAPI = { C, viewer, OB, card, placeCard, render, esc, km, MONTHS, rowMonth, weekLabel, brief, synsFor, SYN_OF, FEVER, COLORS,
+      get cur() { return cur; }, get win() { return win; }, get weeks() { return weeks; }, st, get pass() { return pass; }, inWin: i => inWin(i),
+      setView(o) { if (o.g != null) { st.group = String(o.g); $('gGroup').value = st.group; $('gGroup').dispatchEvent(new Event('change')); } if (o.d != null) { st.disease = String(o.d); $('gDisease').value = st.disease; refilter(); }
+        if (o.k != null) { cur = Math.max(0, Math.min(weeks.length - 1, +o.k)); $('gSlider').value = cur; } if (o.w != null) { win = +o.w; $('gWin').value = String(win); } redraw(); },
+      fly(lat, lon, h) { viewer.camera.flyTo({ destination: C.Cartesian3.fromDegrees(lon, lat - h / 2.2e5, h), orientation: { heading: 0, pitch: C.Math.toRadians(-58), roll: 0 }, duration: 1.6 }); } };
+    document.dispatchEvent(new Event('atlas-ready'));
   }
   window.AtlasGlobe = { start, resize: () => { if (viewer) { viewer.resize(); render(); } } };
 })();

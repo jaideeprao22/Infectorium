@@ -83,3 +83,4 @@ body.globeOn footer{color:#8b97ab;max-width:none}body.globeOn footer a{color:#7d
 .gBtns{display:flex;flex-wrap:wrap;gap:6px}.gBtns button{background:#1e293b;color:#e5e9f0;border:1px solid #334155;font-weight:600;font-size:12px}
 #gFcList a{display:flex;justify-content:space-between;gap:6px;padding:4px 0;border-bottom:1px solid #1e293b;color:#e5e9f0;text-decoration:none;font-size:12px;cursor:pointer}#gFcList a span{color:#fdba74}
 #gCaption{position:absolute;left:50%;bottom:96px;transform:translateX(-50%);max-width:min(720px,86vw);background:#0b1220e8;border:1px solid #f2c14e;border-radius:12px;padding:10px 14px;color:#e5e9f0;font-size:15px;z-index:4;text-align:center}
+#iList a{display:block;padding:4px 0;border-bottom:1px solid #1e293b;color:#e5e9f0;text-decoration:none;font-size:12px;cursor:pointer}#iList a span{float:right;color:#fca5a5}

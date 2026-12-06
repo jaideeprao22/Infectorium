@@ -133,6 +133,7 @@
   }
 
   function show(view) {
+    view = String(view).split("?")[0] || "map";
     if (!['map', 'causes', 'about'].includes(view)) view = 'map';
     ['map', 'causes', 'about'].forEach(v => { $('view-' + v).classList.toggle('on', v === view); document.querySelector(`nav a[data-view=${v}]`).classList.toggle('on', v === view); });
     document.body.classList.toggle('globeOn', view === 'map');

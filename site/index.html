@@ -51,6 +51,18 @@
       </div>
       <div id="gWatch"></div>
       <div id="gFcList"></div>
+      <h4>Insights</h4>
+      <div class="gChecks">
+        <label><input type="checkbox" id="iUnu"> Unusual in the latest reports <span class="gSrc">new to the place, out of season or very large</span></label>
+        <label><input type="checkbox" id="iSil"> Districts that stopped reporting <span class="gSrc">regular before 2019, silent since</span></label>
+        <label><input type="checkbox" id="iRate"> Outbreaks per 100,000 people <span class="gSrc">Census 2011</span></label>
+        <label><input type="checkbox" id="iMosq"> Dengue mosquito weather today <span class="gSrc">temperature suitability, live</span></label>
+        <label><input type="checkbox" id="iAir"> Air quality, PM2.5 now <span class="gSrc">Open-Meteo, live</span></label>
+        <label><input type="checkbox" id="iWorld"> World outbreak notices since 2004 <span class="gSrc">WHO, follows the time slider</span></label>
+      </div>
+      <label>Survey layer (NFHS-5)<select id="iNfhs"><option value="">None</option><option value="vacc">Children fully vaccinated</option><option value="water">Improved drinking water</option><option value="sanit">Improved sanitation</option><option value="diarr">Child diarrhoea, last 2 weeks</option><option value="stunt">Children stunted</option></select></label>
+      <div id="iList"></div>
+      <div class="gBtns"><button id="iDelay" type="button">Reporting delay</button><button id="iQuiz" type="button">Outbreak quiz</button><button id="iShare" type="button">Copy link to this view</button><button id="iRec" type="button">Record video</button><label class="gSmall"><input type="checkbox" id="iVoice"> Voice for stories</label></div>
       <h4>Stories</h4>
       <div id="gStories" class="gBtns"></div>
       <h4>Trip check</h4>
@@ -103,5 +115,6 @@
 <script src="i18n.js"></script>
 <script src="globe.js"></script>
 <script src="app.js"></script>
+<script src="insights.js"></script>
 </body>
 </html>
