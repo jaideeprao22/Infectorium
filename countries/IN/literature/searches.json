@@ -1,0 +1,61 @@
+{
+ "macros": {
+  "POS": "(positive[tiab] OR positivity[tiab] OR seropositive[tiab] OR seropositivity[tiab] OR seroprevalence[tiab] OR prevalence[tiab] OR IgM[tiab] OR PCR[tiab] OR \"RT-PCR\"[tiab] OR culture[tiab] OR isolated[tiab] OR detected[tiab] OR confirmed[tiab] OR etiology[tiab] OR aetiology[tiab] OR etiological[tiab] OR aetiological[tiab])",
+  "PTS": "(suspected[tiab] OR febrile[tiab] OR fever[tiab] OR patients[tiab] OR cases[tiab] OR children[tiab] OR samples[tiab] OR outbreak[tiab] OR outbreaks[tiab] OR epidemic[tiab])",
+  "IN": "(India[MeSH Terms] OR India[tiab] OR India[ad])",
+  "X": "NOT (review[pt] OR \"systematic review\"[pt] OR meta-analysis[pt] OR editorial[pt] OR comment[pt] OR news[pt]) NOT (animals[mh] NOT humans[mh])"
+ },
+ "modules": {
+  "hepatitis": {
+   "hep_HAV_HEV": "(\"hepatitis A\"[tiab] OR \"hepatitis E\"[tiab] OR \"hepatitis A\"[MeSH Terms] OR \"hepatitis E\"[MeSH Terms] OR HEV[tiab] OR HAV[tiab]) AND (acute[tiab] OR jaundice[tiab] OR icteric[tiab] OR outbreak[tiab] OR outbreaks[tiab] OR epidemic[tiab] OR \"liver failure\"[tiab] OR fulminant[tiab] OR sporadic[tiab]) AND IN X",
+   "hep_acute_aetiology": "(\"acute viral hepatitis\"[tiab] OR \"acute hepatitis\"[tiab] OR \"acute liver failure\"[tiab] OR \"fulminant hepatic failure\"[tiab] OR \"fulminant hepatitis\"[tiab] OR \"acute liver injury\"[tiab]) AND (viral[tiab] OR virus[tiab] OR viruses[tiab] OR etiology[tiab] OR aetiology[tiab] OR etiological[tiab] OR aetiological[tiab] OR etiologic[tiab] OR causes[tiab] OR cause[tiab] OR IgM[tiab] OR seroprevalence[tiab] OR prevalence[tiab] OR \"hepatitis A\"[tiab] OR \"hepatitis E\"[tiab] OR \"hepatitis B\"[tiab] OR \"hepatitis C\"[tiab]) AND IN X",
+   "hep_jaundice": "(jaundice[tiab] OR icterus[tiab]) AND (viral[tiab] OR virus[tiab] OR hepatitis[tiab] OR outbreak[tiab] OR epidemic[tiab]) AND IN NOT (neonatal[tiab] OR newborn[tiab] OR neonates[tiab]) X",
+   "hep_BCD_acute": "(\"hepatitis B\"[tiab] OR \"hepatitis C\"[tiab] OR \"hepatitis D\"[tiab] OR \"hepatitis delta\"[tiab]) AND (\"acute viral hepatitis\"[tiab] OR \"acute hepatitis\"[tiab] OR \"acute liver failure\"[tiab] OR fulminant[tiab] OR \"acute infection\"[tiab]) AND IN X"
+  },
+  "vectorborne": {
+   "vb_dengue": "dengue[tiab] AND (suspected[tiab] OR febrile[tiab] OR fever[tiab] OR patients[tiab] OR cases[tiab] OR samples[tiab] OR outbreak[tiab] OR outbreaks[tiab] OR epidemic[tiab]) AND (positive[tiab] OR positivity[tiab] OR seropositive[tiab] OR seropositivity[tiab] OR seroprevalence[tiab] OR prevalence[tiab] OR IgM[tiab] OR \"RT-PCR\"[tiab] OR PCR[tiab] OR \"co-infection\"[tiab] OR coinfection[tiab] OR tested[tiab] OR NS1[tiab] OR serotype[tiab] OR serotypes[tiab] OR \"co-circulation\"[tiab]) AND IN X",
+   "vb_chik": "chikungunya[tiab] AND (suspected[tiab] OR febrile[tiab] OR fever[tiab] OR patients[tiab] OR cases[tiab] OR samples[tiab] OR outbreak[tiab] OR outbreaks[tiab] OR epidemic[tiab]) AND (positive[tiab] OR positivity[tiab] OR seropositive[tiab] OR seropositivity[tiab] OR seroprevalence[tiab] OR prevalence[tiab] OR IgM[tiab] OR \"RT-PCR\"[tiab] OR PCR[tiab] OR \"co-infection\"[tiab] OR coinfection[tiab] OR tested[tiab]) AND IN X",
+   "vb_zika": "zika[tiab] AND (suspected[tiab] OR febrile[tiab] OR fever[tiab] OR patients[tiab] OR cases[tiab] OR samples[tiab] OR outbreak[tiab] OR outbreaks[tiab] OR epidemic[tiab] OR pregnant[tiab]) AND (positive[tiab] OR positivity[tiab] OR seropositive[tiab] OR seropositivity[tiab] OR seroprevalence[tiab] OR prevalence[tiab] OR IgM[tiab] OR \"RT-PCR\"[tiab] OR PCR[tiab] OR \"co-infection\"[tiab] OR coinfection[tiab] OR tested[tiab]) AND IN X",
+   "vb_malaria": "malaria[tiab] AND (febrile[tiab] OR fever[tiab] OR suspected[tiab] OR \"slide positivity\"[tiab]) AND (prevalence[tiab] OR positivity[tiab] OR positive[tiab] OR microscopy[tiab] OR \"rapid diagnostic\"[tiab] OR RDT[tiab] OR PCR[tiab] OR \"Plasmodium vivax\"[tiab] OR falciparum[tiab]) AND IN X"
+  },
+  "encephalitis": {
+   "enc_aes": "(\"acute encephalitis syndrome\"[tiab] OR \"acute encephalitis\"[tiab] OR \"viral encephalitis\"[tiab] OR meningoencephalitis[tiab] OR \"Japanese encephalitis\"[tiab] OR \"Chandipura\"[tiab] OR \"Nipah\"[tiab]) AND POS AND IN X",
+   "enc_menin": "(meningitis[tiab] OR \"central nervous system infection\"[tiab] OR \"CNS infection\"[tiab] OR \"CNS infections\"[tiab]) AND POS AND PTS AND IN X"
+  },
+  "zoonotic": {
+   "zoo_lepto": "(leptospirosis[tiab] OR leptospira[tiab]) AND PTS AND POS AND IN X",
+   "zoo_rick": "(\"scrub typhus\"[tiab] OR \"Orientia tsutsugamushi\"[tiab] OR rickettsial[tiab] OR rickettsiosis[tiab] OR \"spotted fever\"[tiab] OR \"Q fever\"[tiab] OR \"Coxiella\"[tiab]) AND PTS AND POS AND IN X",
+   "zoo_other": "(brucellosis[tiab] OR brucella[tiab] OR anthrax[tiab] OR \"Crimean-Congo\"[tiab] OR \"Kyasanur\"[tiab] OR \"monkey fever\"[tiab] OR hantavirus[tiab] OR plague[tiab] OR \"human rabies\"[tiab]) AND PTS AND POS AND IN X"
+  },
+  "vaccinepreventable": {
+   "vpd_mr": "(measles[tiab] OR rubella[tiab] OR \"fever with rash\"[tiab] OR \"fever and rash\"[tiab] OR exanthem[tiab] OR \"rash illness\"[tiab]) AND PTS AND POS AND IN X",
+   "vpd_other": "(mumps[tiab] OR varicella[tiab] OR chickenpox[tiab] OR diphtheria[tiab] OR pertussis[tiab] OR \"whooping cough\"[tiab]) AND PTS AND POS AND IN X"
+  },
+  "respiratory": {
+   "resp_syn": "(\"influenza-like illness\"[tiab] OR \"severe acute respiratory infection\"[tiab] OR SARI[tiab] OR \"acute respiratory infection\"[tiab] OR \"acute respiratory infections\"[tiab] OR \"lower respiratory tract infection\"[tiab] OR \"community-acquired pneumonia\"[tiab] OR bronchiolitis[tiab]) AND POS AND IN X",
+   "resp_flu": "(influenza[tiab] OR \"respiratory syncytial virus\"[tiab] OR RSV[tiab] OR metapneumovirus[tiab]) AND (surveillance[tiab] OR the terms of POS) AND PTS AND IN NOT (COVID-19[ti] OR SARS-CoV-2[ti]) X"
+  },
+  "entericfever": {
+   "ent_typh": "(typhoid[tiab] OR \"enteric fever\"[tiab] OR paratyphi[tiab] OR \"Salmonella Typhi\"[tiab]) AND PTS AND (the terms of POS OR \"blood culture\"[tiab] OR Widal[tiab] OR bacteremia[tiab] OR bacteraemia[tiab]) AND IN X"
+  },
+  "tuberculosis": {
+   "tb_yield": "(tuberculosis[tiab] OR \"Mycobacterium tuberculosis\"[tiab]) AND (presumptive[tiab] OR suspected[tiab] OR \"chest symptomatic\"[tiab] OR \"chest symptomatics\"[tiab] OR symptomatic[tiab] OR screening[tiab] OR \"case finding\"[tiab]) AND (Xpert[tiab] OR GeneXpert[tiab] OR CBNAAT[tiab] OR Truenat[tiab] OR smear[tiab] OR culture[tiab] OR yield[tiab] OR positivity[tiab] OR positive[tiab] OR detected[tiab]) AND IN X"
+  },
+  "sepsis": {
+   "sep_bsi": "(sepsis[tiab] OR septicemia[tiab] OR septicaemia[tiab] OR bacteremia[tiab] OR bacteraemia[tiab] OR \"bloodstream infection\"[tiab] OR \"bloodstream infections\"[tiab] OR \"blood culture\"[tiab] OR \"blood cultures\"[tiab]) AND (positivity[tiab] OR \"culture positive\"[tiab] OR \"culture-positive\"[tiab] OR isolated[tiab] OR isolates[tiab] OR organisms[tiab] OR etiology[tiab] OR aetiology[tiab] OR \"causative\"[tiab]) AND PTS AND IN X"
+  },
+  "urinary": {
+   "uti": "(\"urinary tract infection\"[tiab] OR \"urinary tract infections\"[tiab] OR UTI[tiab] OR uropathogen[tiab] OR uropathogens[tiab] OR bacteriuria[tiab] OR \"urine culture\"[tiab] OR \"urine cultures\"[tiab]) AND (positivity[tiab] OR \"culture positive\"[tiab] OR \"significant bacteriuria\"[tiab] OR prevalence[tiab] OR isolated[tiab] OR etiology[tiab] OR aetiology[tiab]) AND IN X"
+  },
+  "sti": {
+   "sti": "(syphilis[tiab] OR gonorrhoea[tiab] OR gonorrhea[tiab] OR \"Chlamydia trachomatis\"[tiab] OR \"sexually transmitted\"[tiab] OR \"reproductive tract infection\"[tiab] OR \"reproductive tract infections\"[tiab] OR trichomoniasis[tiab] OR \"Trichomonas vaginalis\"[tiab] OR \"genital ulcer\"[tiab] OR \"vaginal discharge\"[tiab] OR \"urethral discharge\"[tiab]) AND POS AND IN X"
+  },
+  "parasitic": {
+   "par_vector": "(\"kala-azar\"[tiab] OR \"visceral leishmaniasis\"[tiab] OR \"post kala-azar\"[tiab] OR \"lymphatic filariasis\"[tiab] OR filariasis[tiab] OR microfilaraemia[tiab] OR microfilaremia[tiab]) AND PTS AND POS AND IN X",
+   "par_gut": "(\"intestinal parasites\"[tiab] OR \"intestinal parasitic\"[tiab] OR \"intestinal parasitosis\"[tiab] OR helminth[tiab] OR helminths[tiab] OR helminthic[tiab] OR \"soil-transmitted\"[tiab] OR Giardia[tiab] OR giardiasis[tiab] OR amoebiasis[tiab] OR amebiasis[tiab] OR \"Entamoeba histolytica\"[tiab] OR Cryptosporidium[tiab] OR Cyclospora[tiab] OR neurocysticercosis[tiab] OR toxoplasmosis[tiab]) AND PTS AND POS AND IN X"
+  },
+  "fungal": {
+   "par_fungal": "(mucormycosis[tiab] OR candidemia[tiab] OR candidaemia[tiab] OR \"invasive fungal\"[tiab] OR aspergillosis[tiab] OR histoplasmosis[tiab] OR cryptococcosis[tiab] OR \"Candida auris\"[tiab] OR \"fungal infection\"[tiab] OR \"fungal infections\"[tiab]) AND PTS AND POS AND IN X"
+  }
+ }
+}
