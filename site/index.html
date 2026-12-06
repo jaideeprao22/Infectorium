@@ -63,6 +63,14 @@
       <label>Survey layer (NFHS-5)<select id="iNfhs"><option value="">None</option><option value="vacc">Children fully vaccinated</option><option value="water">Improved drinking water</option><option value="sanit">Improved sanitation</option><option value="diarr">Child diarrhoea, last 2 weeks</option><option value="stunt">Children stunted</option></select></label>
       <div id="iList"></div>
       <div class="gBtns"><button id="iDelay" type="button">Reporting delay</button><button id="iQuiz" type="button">Outbreak quiz</button><button id="iShare" type="button">Copy link to this view</button><button id="iRec" type="button">Record video</button><label class="gSmall"><input type="checkbox" id="iVoice"> Voice for stories</label></div>
+      <h4>Patterns</h4>
+      <label>Where outbreaks start<select id="pTag"><option value="">None</option></select></label>
+      <div class="gChecks">
+        <label><input type="checkbox" id="pLabs"> ICMR virology labs (165) <span class="gSrc">VRDL network, 2025</span></label>
+        <label><input type="checkbox" id="pGat"> Kumbh Melas and outbreaks nearby <span class="gSrc">2010–2025</span></label>
+      </div>
+      <div id="pList"></div>
+      <div class="gBtns"><button id="pTrend" type="button">17-year trends</button><button id="pFollow" type="button">What follows what</button><button id="pProg" type="button">National programme numbers</button><a class="gBtnLink" href="bedside.html">Bedside mode</a></div>
       <h4>Stories</h4>
       <div id="gStories" class="gBtns"></div>
       <h4>Trip check</h4>
@@ -112,9 +120,11 @@
   <span>Globe: CesiumJS. Imagery: NASA GIBS (Black Marble, Blue Marble, IMERG, MODIS). World news: WHO. Weather: Open-Meteo. Town positions: GeoNames (CC BY 4.0). Dots sit at the district town, or the state centre when the name could not be placed; this project draws no boundaries.</span>
 </footer>
 <script src="config.js"></script>
+<script src="labels.js"></script>
 <script src="i18n.js"></script>
 <script src="globe.js"></script>
 <script src="app.js"></script>
 <script src="insights.js"></script>
+<script src="patterns.js"></script>
 </body>
 </html>

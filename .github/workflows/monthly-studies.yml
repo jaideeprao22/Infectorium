@@ -1,0 +1,28 @@
+# Infectorium. MIT License, Copyright (c) 2026 Dr. Jaideep Rao M.
+name: Monthly new studies (PubMed)
+
+on:
+  schedule:
+    - cron: '0 4 1 * *'   # 1st of every month, 09:30 IST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run the saved searches for new records
+        run: python tools/watch_studies.py
+      - name: Commit the queue
+        run: |
+          git config user.name "infectorium-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add countries/IN/literature/new_candidates.csv countries/IN/literature/watch_state.json
+          if git diff --cached --quiet; then echo "No change"; else git commit -m "Monthly study queue" && git push; fi
