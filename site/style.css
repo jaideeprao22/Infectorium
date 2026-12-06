@@ -91,3 +91,4 @@ body.globeOn footer{color:#8b97ab;max-width:none}body.globeOn footer a{color:#7d
 .gBtnLink{background:#1e293b;color:#e5e9f0;border:1px solid #334155;border-radius:8px;padding:7px 10px;font-weight:600;font-size:12px;text-decoration:none}
 #gCard{max-width:min(520px,calc(100vw - 24px))}
 #gCard:has(.pTab){width:520px}
+#rList a{display:block;padding:4px 0;border-bottom:1px solid #1e293b;color:#e5e9f0;text-decoration:none;font-size:12px}#rList a span{float:right;color:#fdba74}
