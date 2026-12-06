@@ -114,10 +114,8 @@
     if (whoEnt) { viewer.entities.remove(whoEnt); whoEnt = null; } clearInterval(whoTick); A.render(); if (!on) return;
     if (!whoAll) {
       list('<p class="gSmall">Reading all WHO notices since 2004…</p>'); whoAll = [];
-      for (let skip = 0; skip < 4000; skip += 1000) {
-        const j = await fetch(`https://www.who.int/api/news/diseaseoutbreaknews?$orderby=PublicationDate%20asc&$top=1000&$skip=${skip}&$select=Title,PublicationDate,ItemDefaultUrl`).then(r => r.json()).catch(() => ({ value: [] }));
-        whoAll = whoAll.concat(j.value || []); if (!(j.value || []).length) break;
-      }
+      const pages = await Promise.all(Array.from({ length: 40 }, (_, p) => fetch(`https://www.who.int/api/news/diseaseoutbreaknews?$orderby=PublicationDate%20asc&$top=100&$skip=${p * 100}&$select=Title,PublicationDate,ItemDefaultUrl`).then(r => r.json()).catch(() => ({ value: [] }))));
+      pages.forEach(j => { whoAll = whoAll.concat(j.value || []); });
       const cj = await fetch('data/countries.json').then(r => r.json()), names = Object.keys(cj).sort((a, b) => b.length - a.length);
       whoAll = whoAll.map(v => { const t = ' ' + String(v.Title || '').toLowerCase() + ' ', hit = names.find(n => t.includes(' ' + n + ' ') || t.includes(' ' + n + ',') || t.includes(' ' + n + '-'));
         return hit ? { y: +String(v.PublicationDate).slice(0, 4), d: String(v.PublicationDate).slice(0, 10), title: String(v.Title || '').replace(/<[^>]+>/g, ''), c: cj[hit], url: v.ItemDefaultUrl ? 'https://www.who.int/emergencies/disease-outbreak-news/item' + v.ItemDefaultUrl : '' } : null; }).filter(Boolean);
