@@ -1,0 +1,146 @@
+# Infectorium. MIT License, Copyright (c) 2026 Dr. Jaideep Rao M.
+# Current outbreak alerts for India, within hours instead of weeks.
+# IDSP weekly reports arrive weeks late and WHO posts after a country notifies it, so this job reads news and official
+# statements every 3 hours (Google News search, which carries PIB, state health departments and newspapers), keeps the
+# headlines that name an infectious disease, an outbreak word and an Indian district or state, and groups them into one
+# alert per disease and place. Alerts confirmed by an official statement are entered by hand in
+# countries/IN/reference/alerts_manual.json and are marked verified; the rest are marked as news reports.
+import csv, json, os, re, sys, time, urllib.parse, urllib.request
+import xml.etree.ElementTree as ET
+from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
+
+ROOT = os.path.join(os.path.dirname(__file__), '..')
+OUT = os.path.join(ROOT, 'site', 'data', 'alerts_IND.json')
+MANUAL = os.path.join(ROOT, 'countries', 'IN', 'reference', 'alerts_manual.json')
+KEEP_DAYS = 30
+
+DISEASES = {  # canonical name: words that name it in a headline
+    'Nipah': ['nipah'], 'Cholera': ['cholera'], 'Dengue': ['dengue'], 'Chikungunya': ['chikungunya'], 'Malaria': ['malaria'],
+    'Zika': ['zika'], 'Japanese encephalitis': ['japanese encephalitis'], 'Acute encephalitis syndrome': ['acute encephalitis', 'aes ', 'chandipura'],
+    'Bird flu (H5N1)': ['bird flu', 'avian influenza', 'h5n1'], 'Influenza': ['h1n1', 'swine flu', 'h3n2', 'influenza'],
+    'Measles': ['measles'], 'Diphtheria': ['diphtheria'], 'Mpox': ['mpox', 'monkeypox'], 'Scrub typhus': ['scrub typhus'],
+    'Leptospirosis': ['leptospirosis'], 'Hepatitis A or E': ['hepatitis a', 'hepatitis e', 'jaundice outbreak', 'jaundice cases'],
+    'Typhoid': ['typhoid'], 'Diarrhoea': ['diarrhoea', 'diarrhea', 'gastroenteritis', 'food poisoning'], 'Anthrax': ['anthrax'],
+    'Kyasanur forest disease': ['kyasanur', 'monkey fever'], 'Rabies': ['rabies'], 'Meningitis': ['meningitis'],
+    'Plague': ['plague'], 'Ebola': ['ebola'], 'Covid-19': ['covid', 'coronavirus'], 'Amoebic meningoencephalitis': ['amoebic', 'naegleria'],
+    'West Nile fever': ['west nile'], 'Brucellosis': ['brucellosis'], 'Mumps': ['mumps'], 'Chickenpox': ['chickenpox'],
+}
+EVENT = re.compile(r'\b(outbreak|cases?|deaths?|died|dies|dead|positive|confirmed|suspected|alert|cluster|spread|infections?|patients?|hospitali[sz]ed|quarantine|containment|toll)\b', re.I)
+QUERIES = [
+    'Nipah OR cholera OR "bird flu" OR "avian influenza" OR anthrax OR diphtheria OR mpox India when:2d',
+    'dengue OR chikungunya OR malaria OR "scrub typhus" OR leptospirosis outbreak India when:2d',
+    '"Japanese encephalitis" OR "acute encephalitis" OR Chandipura OR "Kyasanur" OR "monkey fever" OR meningitis India when:2d',
+    'measles OR "jaundice outbreak" OR "hepatitis A" OR typhoid OR "food poisoning" OR diarrhoea outbreak India when:2d',
+    'outbreak village "health department" India when:2d',
+    'site:pib.gov.in outbreak OR Nipah OR virus when:7d',
+]
+OFFICIAL = re.compile(r'(press information bureau|pib|ministry of health|ncdc|icmr|world health organization|who\b|government of|health department|dme|dph)', re.I)
+
+
+def places():
+    """District and state names with coordinates, from the outbreak table's own gazetteer."""
+    dist, states = {}, {}
+    for r in csv.DictReader(open(os.path.join(ROOT, 'countries', 'IN', 'data', 'district_points_v0.1.csv'))):
+        if not r['lat'] or not r['state']:
+            continue
+        lat, lon = float(r['lat']), float(r['lon'])
+        states.setdefault(r['state'], []).append((lat, lon))
+        name = r['district_as_written'].strip()
+        if len(name) >= 4 and name.lower() not in ('north', 'south', 'east', 'west', 'central', 'city', 'rural', 'urban'):
+            dist.setdefault(name.lower(), (name, r['state'], lat, lon))
+    st = {s: (sum(p[0] for p in v) / len(v), sum(p[1] for p in v) / len(v)) for s, v in states.items()}
+    return dist, st
+
+
+def fetch(q):
+    url = 'https://news.google.com/rss/search?' + urllib.parse.urlencode({'q': q, 'hl': 'en-IN', 'gl': 'IN', 'ceid': 'IN:en'})
+    req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 (Infectorium alerts; +https://infectorium.jaideeprao.com)'})
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=40) as r:
+                return ET.fromstring(r.read())
+        except Exception as e:
+            print('fetch failed', q[:40], e, file=sys.stderr)
+            time.sleep(5 * (attempt + 1))
+    return None
+
+
+def main():
+    dist, st = places()
+    names = sorted(dist, key=len, reverse=True)
+    dist_re = re.compile(r'\b(' + '|'.join(re.escape(n) for n in names) + r')\b', re.I)
+    state_re = re.compile(r'\b(' + '|'.join(re.escape(s) for s in sorted(st, key=len, reverse=True)) + r')\b', re.I)
+    now = datetime.now(timezone.utc)
+    old = {}
+    if os.path.exists(OUT):
+        for a in json.load(open(OUT)).get('alerts', []):
+            if not a.get('verified'):
+                old[a['key']] = a
+    seen_links = {i['url'] for a in old.values() for i in a['items']}
+    got = 0
+    for q in QUERIES:
+        root = fetch(q)
+        if root is None:
+            continue
+        for it in root.iter('item'):
+            title = (it.findtext('title') or '').strip()
+            link = (it.findtext('link') or '').strip()
+            src = (it.findtext('source') or '').strip()
+            try:
+                when = parsedate_to_datetime(it.findtext('pubDate'))
+            except Exception:
+                continue
+            if when < now - timedelta(days=KEEP_DAYS) or link in seen_links:
+                continue
+            text = ' ' + title.lower() + ' '
+            dis = next((d for d, ws in DISEASES.items() if any(w in text for w in ws)), None)
+            if not dis or not EVENT.search(title):
+                continue
+            m = dist_re.search(title)
+            if m:
+                name, state, lat, lon = dist[m.group(1).lower()]
+                place, level = f'{name}, {state}', 'district'
+            else:
+                s = state_re.search(title)
+                if not s:
+                    continue
+                state = next(k for k in st if k.lower() == s.group(1).lower())
+                (lat, lon), place, level = st[state], state, 'state'
+            key = f'{dis}|{place}'
+            a = old.setdefault(key, {'key': key, 'disease': dis, 'place': place, 'level': level, 'lat': round(lat, 3), 'lon': round(lon, 3),
+                                     'verified': False, 'first': when.strftime('%Y-%m-%d'), 'items': []})
+            a['items'].append({'title': re.sub(r'\s+-\s+[^-]+$', '', title), 'source': src, 'date': when.strftime('%Y-%m-%d'), 'url': link,
+                               'official': bool(OFFICIAL.search(src + ' ' + title))})
+            a['first'] = min(a['first'], when.strftime('%Y-%m-%d'))
+            seen_links.add(link)
+            got += 1
+    cutoff = (now - timedelta(days=KEEP_DAYS)).strftime('%Y-%m-%d')
+    alerts = []
+    for a in old.values():
+        a['items'] = sorted(a['items'], key=lambda i: i['date'], reverse=True)[:12]
+        a['last'] = a['items'][0]['date'] if a['items'] else a['first']
+        if a['last'] >= cutoff:
+            alerts.append(a)
+    manual = json.load(open(MANUAL)) if os.path.exists(MANUAL) else []
+    for m in manual:
+        if m.get('last', m.get('first', '')) >= cutoff or m.get('active'):
+            m = dict(m, verified=True, key=f"{m['disease']}|{m['place']}")
+            news = next((a for a in alerts if a['disease'] == m['disease'] and a['place'] == m['place']), None)
+            if news:  # fold matching news into the verified alert
+                alerts.remove(news)
+                urls = {i['url'] for i in m['items']}
+                m['items'] = m['items'] + [i for i in news['items'] if i['url'] not in urls][:8]
+                m['last'] = max(m.get('last', ''), news['last'])
+            alerts.append(m)
+    alerts.sort(key=lambda a: a['last'], reverse=True)
+    alerts.sort(key=lambda a: not a['verified'])
+    res = {'updated': now.strftime('%Y-%m-%dT%H:%MZ'), 'keep_days': KEEP_DAYS,
+           'source': 'Google News search of Indian news and official statements, read every 3 hours; verified alerts entered from official statements',
+           'alerts': alerts}
+    json.dump(res, open(OUT, 'w'), ensure_ascii=False, separators=(',', ':'))
+    print('new headlines', got, '| alerts', len(alerts), '| verified', sum(a['verified'] for a in alerts))
+
+
+if __name__ == '__main__':
+    main()
