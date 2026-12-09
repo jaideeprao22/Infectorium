@@ -99,6 +99,8 @@ def main():
             title = (it.findtext('title') or '').strip()
             link = (it.findtext('link') or '').strip()
             src = (it.findtext('source') or '').strip()
+            if src and title.endswith(' - ' + src):
+                title = title[: -len(' - ' + src)].strip()  # the outlet's name is not a place
             try:
                 when = parsedate_to_datetime(it.findtext('pubDate'))
             except Exception:
@@ -107,13 +109,16 @@ def main():
                 continue
             text = ' ' + title.lower() + ' '
             dis = next((d for d, ws in DISEASES.items() if any(w in text for w in ws)), None)
-            if not dis or not EVENT.search(title) or re.search(r'reliv|memor|anxiet|explainer|what is|what to know|symptoms', text):
+            if not dis or not EVENT.search(title) or re.search(r'reliv|memor|anxiet|explainer|what is|what to know|symptoms|outbreak risk|risk as|study finds|icar study', text):
                 continue
             named = [next(k for k in st if k.lower() == x.lower()) for x in dict.fromkeys(g.lower() for g in state_re.findall(title))]
             m = dist_re.search(title)
             if m:
                 name, state, lat, lon, _ = pick(dist[m.group(1).lower()], named)
                 place, level = f'{name}, {state}', 'district'
+                v = next((a for a in manual_now if a['disease'] == dis and a['place'].endswith(', ' + state)), None)
+                if v and v['place'] != place and not re.search(r'\b(positive|suspected|cases?|deaths?|died|toll|quarantin)', text):
+                    place, lat, lon = v['place'], v['lat'], v['lon']  # an advisory or lab in another town of the same state joins the open alert
             else:
                 if not named:
                     continue
@@ -126,7 +131,7 @@ def main():
             key = f'{dis}|{place}'
             a = old.setdefault(key, {'key': key, 'disease': dis, 'place': place, 'level': level, 'lat': round(lat, 3), 'lon': round(lon, 3),
                                      'verified': False, 'first': when.strftime('%Y-%m-%d'), 'items': []})
-            a['items'].append({'title': re.sub(r'\s+-\s+[^-]+$', '', title), 'source': src, 'date': when.strftime('%Y-%m-%d'), 'url': link,
+            a['items'].append({'title': title, 'source': src, 'date': when.strftime('%Y-%m-%d'), 'url': link,
                                'official': bool(OFFICIAL.search(src + ' ' + title))})
             a['first'] = min(a['first'], when.strftime('%Y-%m-%d'))
             seen_links.add(link)
