@@ -1,0 +1,21 @@
+[
+  {
+    "disease": "Nipah",
+    "place": "Jagtial, Telangana",
+    "level": "district",
+    "lat": 18.795,
+    "lon": 78.917,
+    "active": true,
+    "first": "2026-12-02",
+    "last": "2026-12-07",
+    "status": "Initial cases confirmed on 2 December 2026 (Union Health Ministry). Telangana reported positive tests among people in Jagtial district who drank date palm or palm toddy, and two deaths on 7 December; samples from the deaths were sent for re-testing. Illness reported from Atmakur and Raikal villages; contacts in hospital quarantine.",
+    "response": "National Joint Outbreak Response Team notified 2 December; ICMR-NIV mobile BSL-3 laboratory stationed near Hyderabad; testing laboratory at Gandhi Hospital, Hyderabad; IDSP-NCDC emergency operations centre monitoring; six state committees.",
+    "items": [
+      {"title": "Union Health Minister reviews Nipah situation in Telangana; directs all necessary central support", "source": "Press Information Bureau, Ministry of Health and Family Welfare", "date": "2026-12-07", "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2346644", "official": true},
+      {"title": "Nipah in Telangana, 2 deaths confirmed; government sets up six committees", "source": "Siasat", "date": "2026-12-07", "url": "https://www.siasat.com/nipah-in-telangana-few-test-positive-govt-sets-up-six-committees-3595789/", "official": false},
+      {"title": "Nipah confirmed in two deaths in Telangana; health department sends samples for re-test", "source": "Deccan Chronicle", "date": "2026-12-07", "url": "https://www.deccanchronicle.com/amp/southern-states/telangana/nipah-confirmed-in-two-deaths-in-telangana-health-dept-sends-samples-for-re-test-2011805", "official": false},
+      {"title": "Nipah alert in Telangana: samples from Jagtial sent to Hyderabad", "source": "Siasat", "date": "2026-12-06", "url": "https://siasat.com/nipah-alert-in-telangana-samples-from-jagtial-sent-to-hyderabad-3595015", "official": false},
+      {"title": "Telangana on high alert after Nipah case, Centre deploys outbreak response team", "source": "Telangana Today", "date": "2026-12-06", "url": "https://telanganatoday.com/telangana-on-high-alert-after-nipah-case-centre-deploys-outbreak-response-team", "official": false}
+    ]
+  }
+]
