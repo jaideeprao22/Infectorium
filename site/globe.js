@@ -154,7 +154,7 @@
           properties: { t: 'who', key } });
       }));
       viewer.__who = seen;
-      const fresh = who.slice(0, 10).concat(disList.filter(d => d.now).map(d => ({ url: d.url, date: d.from, src: 'GDACS', title: `${HZ[d.type] || ''} ${d.name} (${d.level} alert)` }))); let ti = 0; const showT = () => { const all = fresh.concat(window.__TICKX || []), v = all[ti++ % all.length]; $('gTicker').innerHTML = `<em>LIVE</em><a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.src || 'WHO')} · ${esc(v.date)} · ${esc(v.title)}</a>`; };
+      const fresh = who.slice(0, 10).concat(disList.filter(d => d.now).map(d => ({ url: d.url, date: d.from, src: 'GDACS', title: `${HZ[d.type] || ''} ${d.name} (${d.level} alert)` }))); let ti = 0; const showT = () => { const all = (window.__TICKA || []).concat(fresh, window.__TICKX || []), v = all[ti++ % all.length]; $('gTicker').innerHTML = `<em>LIVE</em><a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.src || 'WHO')} · ${esc(v.date)} · ${esc(v.title)}</a>`; };
       if (fresh.length) { $('gTicker').hidden = false; showT(); clearInterval(tick); tick = setInterval(showT, 6000); }
       $('gWhoList').innerHTML = who.slice(0, 8).map((v, k) => `<a href="${esc(v.url)}" target="_blank" rel="noopener"><b>${esc(v.date)}</b> ${esc(v.title)}</a>`).join('') + '<p class="gSrc">WHO Disease Outbreak News, read live</p>';
       render();
