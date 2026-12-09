@@ -1,8 +1,8 @@
 # Infectorium. MIT License, Copyright (c) 2026 Dr. Jaideep Rao M.
-# Reads ReliefWeb (UN OCHA) every few hours and writes site/data/reliefweb.json for the globe:
+# Reads ReliefWeb (UN OCHA) every 6 hours and writes site/data/reliefweb.json for the globe:
 #   1. every humanitarian crisis ReliefWeb lists as current or on alert, worldwide;
-#   2. every crisis ReliefWeb has recorded for India since 2009 (epidemics, floods, cyclones and the rest);
-#   3. the latest reports about India, and the latest epidemic reports worldwide.
+#   2. every crisis ReliefWeb has recorded for India (epidemics, floods, cyclones and the rest);
+#   3. the latest reports about India, and the latest outbreak reports worldwide (titles naming an outbreak or disease).
 # ReliefWeb asks every caller to send an approved appname; this one was approved for Infectorium on 8 Dec 2026.
 import json, os, sys, time, urllib.request, urllib.error
 
@@ -64,7 +64,7 @@ def disaster(row):
         'id': row.get('id'), 'name': f.get('name', ''), 'status': f.get('status', ''), 'glide': f.get('glide', ''),
         'type': g(f, 'primary_type.name') or g(f, 'type.name', ''), 'types': [t.get('name') for t in f.get('type', []) if t.get('name')],
         'date': str(g(f, 'date.event', ''))[:10], 'country': pc.get('name', ''), 'iso3': pc.get('iso3', ''),
-        'lat': loc.get('lat'), 'lon': loc.get('lon'), 'countries': [c.get('name') for c in f.get('country', []) if c.get('name')],
+        'lat': loc.get('lat'), 'lon': loc.get('lon'), 'countries': [[c.get('name'), (c.get('location') or {}).get('lat'), (c.get('location') or {}).get('lon')] for c in f.get('country', []) if c.get('name')],
         'url': f.get('url_alias') or f.get('url') or f'https://reliefweb.int/node/{row.get("id")}',
     }
 
@@ -81,18 +81,18 @@ def report(row):
     }
 
 
-DIS_FIELDS = {'include': ['name', 'status', 'glide', 'date.event', 'type.name', 'primary_type.name', 'primary_country.name',
-                          'primary_country.iso3', 'primary_country.location', 'country.name', 'url', 'url_alias']}
+DIS_FIELDS = {'include': ['name', 'status', 'glide', 'date.event', 'type.name', 'primary_type.name', 'primary_country', 'country', 'url', 'url_alias']}
 REP_FIELDS = {'include': ['title', 'date.created', 'source.shortname', 'source.name', 'format.name', 'disaster_type.name',
                           'disaster.name', 'primary_country.name', 'url', 'url_alias']}
 
 world = page_all('disasters', {'filter': {'field': 'status', 'value': ['alert', 'current'], 'operator': 'OR'},
                                'fields': DIS_FIELDS, 'sort': ['date.event:desc']}, 1000)
-india = page_all('disasters', {'filter': {'operator': 'AND', 'conditions': [
-                     {'field': 'country.iso3', 'value': 'ind'}, {'field': 'date.event', 'value': {'from': '2009-01-01T00:00:00+00:00'}}]},
-                 'fields': DIS_FIELDS, 'sort': ['date.event:desc']}, 2000)
-rep_in = page_all('reports', {'filter': {'field': 'country.iso3', 'value': 'ind'}, 'fields': REP_FIELDS, 'sort': ['date.created:desc']}, 120)
-rep_epi = page_all('reports', {'filter': {'field': 'disaster_type.name', 'value': 'Epidemic'}, 'fields': REP_FIELDS, 'sort': ['date.created:desc']}, 60)
+india = page_all('disasters', {'filter': {'field': 'country.iso3', 'value': 'ind'}, 'fields': DIS_FIELDS, 'sort': ['date.event:desc']}, 2000)
+rep_in = page_all('reports', {'filter': {'field': 'primary_country.iso3', 'value': 'ind'}, 'fields': REP_FIELDS, 'sort': ['date.created:desc']}, 120)
+DISEASES = ('outbreak OR epidemic OR cholera OR dengue OR measles OR mpox OR monkeypox OR Ebola OR Marburg OR diphtheria OR Nipah OR '
+            'malaria OR chikungunya OR Zika OR yellow fever OR meningitis OR polio OR Lassa OR plague OR anthrax OR influenza OR '
+            'Oropouche OR hepatitis OR typhoid OR leptospirosis OR encephalitis OR pertussis OR rabies')
+rep_epi = page_all('reports', {'query': {'value': f'title:({DISEASES})'}, 'fields': REP_FIELDS, 'sort': ['date.created:desc']}, 150)
 
 res = {
     'updated': time.strftime('%Y-%m-%dT%H:%MZ', time.gmtime()),
