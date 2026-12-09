@@ -54,7 +54,7 @@
   function count(from, to, set) { const D = days(); let n = 0; for (let i = 0; i < D.length; i++) if (D[i] >= from && D[i] < to && (!set || set.includes(OB.rows[i][3]))) n++; return n; }
   function followed(ev) {
     const d0 = Math.floor(Date.parse(ev.date) / 864e5), W = 56, G = GROUPS(), first = Math.floor(Date.parse('2009-01-01') / 864e5);
-    days(); if (isNaN(d0) || d0 < first || d0 + W > LAST) return null;
+    days(); if (isNaN(d0) || d0 < first || d0 + W + 112 > LAST) return null;
     const res = {};
     [['all', null], ['water', G.water], ['vector', G.vector]].forEach(([k, set]) => {
       const obs = count(d0, d0 + W, set), base = [];
@@ -80,7 +80,7 @@
       <p>Each event is compared with the same 8 calendar weeks two years before and after, which cancels out season and the long-term rise in reporting. Pooled over ${ev.length} events: all outbreaks <b>${fmt(P.all.x)}</b>, water and food-borne <b>${fmt(P.water.x)}</b>, vector-borne <b>${fmt(P.vector.x)}</b> against the usual for those weeks.</p>
       <table class="pTab"><tr><th>Event</th><th>Date</th><th>All</th><th>Usual</th><th>Water and food</th><th>Vector</th></tr>
       ${ev.map(({ d, f }) => `<tr><td>${link(d.url, d.name.replace(/^India:\s*/, ''))}</td><td>${esc(d.date)}</td><td><b>${f.all.obs}</b></td><td>${f.all.base == null ? '–' : f.all.base.toFixed(0)}</td><td>${f.water.obs} <span class="gSrc">${fmt(r(f.water.obs, f.water.base))}</span></td><td>${f.vector.obs} <span class="gSrc">${fmt(r(f.vector.obs, f.vector.base))}</span></td></tr>`).join('')}</table>
-      <p class="gSmall">National counts: ReliefWeb names the country, not the districts, for most events. Events whose 8 weeks run past the latest IDSP report are left out. A rise can come from more disease or from more testing and reporting after a disaster; both matter for planning.</p>
+      <p class="gSmall">National counts: ReliefWeb names the country, not the districts, for most events. Events from the 16 weeks before the latest IDSP report are left out, because late reports are still arriving for them. A rise can come from more disease or from more testing and reporting after a disaster; both matter for planning.</p>
       <h4>Latest reports on India</h4>${RW.india_reports.slice(0, 15).map(x => `<p>${link(x.url, x.title)} <span class="gSrc">${esc(x.date)} · ${esc(x.source)} · ${esc(x.format)}</span></p>`).join('')}${SRC()}`);
   }
 
