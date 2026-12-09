@@ -28,18 +28,20 @@ DISEASES = {  # canonical name: words that name it in a headline
 }
 EVENT = re.compile(r'\b(outbreak|cases?|deaths?|died|dies|dead|positive|confirmed|suspected|alert|cluster|spread|infections?|patients?|hospitali[sz]ed|quarantine|containment|toll)\b', re.I)
 QUERIES = [
-    'Nipah OR cholera OR "bird flu" OR "avian influenza" OR anthrax OR diphtheria OR mpox India when:2d',
-    'dengue OR chikungunya OR malaria OR "scrub typhus" OR leptospirosis outbreak India when:2d',
-    '"Japanese encephalitis" OR "acute encephalitis" OR Chandipura OR "Kyasanur" OR "monkey fever" OR meningitis India when:2d',
-    'measles OR "jaundice outbreak" OR "hepatitis A" OR typhoid OR "food poisoning" OR diarrhoea outbreak India when:2d',
-    'outbreak village "health department" India when:2d',
+    'Nipah OR cholera OR "bird flu" OR "avian influenza" OR anthrax OR diphtheria OR mpox India when:7d',
+    'dengue OR chikungunya OR malaria OR "scrub typhus" OR leptospirosis outbreak India when:7d',
+    '"Japanese encephalitis" OR "acute encephalitis" OR Chandipura OR "Kyasanur" OR "monkey fever" OR meningitis India when:7d',
+    'measles OR "jaundice outbreak" OR "hepatitis A" OR typhoid OR "food poisoning" OR diarrhoea outbreak India when:7d',
+    'outbreak village "health department" India when:7d',
     'site:pib.gov.in outbreak OR Nipah OR virus when:7d',
 ]
 OFFICIAL = re.compile(r'(press information bureau|pib|ministry of health|ncdc|icmr|world health organization|who\b|government of|health department|dme|dph)', re.I)
 
 
 def places():
-    """District and state names with coordinates, from the outbreak table's own gazetteer."""
+    """District and state names with coordinates, from the outbreak table's own gazetteer.
+    A district name can appear under more than one state (typing slips in the reports, and Telangana's districts were
+    in Andhra Pradesh before 2014), so every entry is kept with its outbreak count and the right one is chosen per headline."""
     dist, states = {}, {}
     for r in csv.DictReader(open(os.path.join(ROOT, 'countries', 'IN', 'data', 'district_points_v0.1.csv'))):
         if not r['lat'] or not r['state']:
@@ -48,9 +50,18 @@ def places():
         states.setdefault(r['state'], []).append((lat, lon))
         name = r['district_as_written'].strip()
         if len(name) >= 4 and name.lower() not in ('north', 'south', 'east', 'west', 'central', 'city', 'rural', 'urban'):
-            dist.setdefault(name.lower(), (name, r['state'], lat, lon))
+            dist.setdefault(name.lower(), []).append((name, r['state'], lat, lon, int(r['outbreaks'] or 0)))
     st = {s: (sum(p[0] for p in v) / len(v), sum(p[1] for p in v) / len(v)) for s, v in states.items()}
     return dist, st
+
+
+def pick(entries, named_states):
+    """The gazetteer entry for a district: the state the headline names, else Telangana over Andhra Pradesh, else the most reported."""
+    c = [e for e in entries if e[1] in named_states] or entries
+    ts = [e for e in c if e[1] == 'Telangana']
+    if ts and any(e[1] == 'Andhra Pradesh' for e in c):
+        return ts[0]
+    return max(c, key=lambda e: e[4])
 
 
 def fetch(q):
@@ -78,6 +89,7 @@ def main():
             if not a.get('verified'):
                 old[a['key']] = a
     seen_links = {i['url'] for a in old.values() for i in a['items']}
+    manual_now = json.load(open(MANUAL)) if os.path.exists(MANUAL) else []
     got = 0
     for q in QUERIES:
         root = fetch(q)
@@ -95,18 +107,22 @@ def main():
                 continue
             text = ' ' + title.lower() + ' '
             dis = next((d for d, ws in DISEASES.items() if any(w in text for w in ws)), None)
-            if not dis or not EVENT.search(title):
+            if not dis or not EVENT.search(title) or re.search(r'reliv|memor|anxiet|explainer|what is|what to know|symptoms', text):
                 continue
+            named = [next(k for k in st if k.lower() == x.lower()) for x in dict.fromkeys(g.lower() for g in state_re.findall(title))]
             m = dist_re.search(title)
             if m:
-                name, state, lat, lon = dist[m.group(1).lower()]
+                name, state, lat, lon, _ = pick(dist[m.group(1).lower()], named)
                 place, level = f'{name}, {state}', 'district'
             else:
-                s = state_re.search(title)
-                if not s:
+                if not named:
                     continue
-                state = next(k for k in st if k.lower() == s.group(1).lower())
+                # an advisory in one state about cases in another belongs to the state with the cases
+                state = next((x for x in named if any(a['disease'] == dis and a['place'].endswith(x) for a in list(old.values()) + manual_now)), named[-1] if len(named) > 1 else named[0])
                 (lat, lon), place, level = st[state], state, 'state'
+                home = next((a for a in manual_now + list(old.values()) if a['disease'] == dis and a['level'] == 'district' and a['place'].endswith(', ' + state)), None)
+                if home:  # fold state-level news into the district alert already open in that state
+                    place, level, lat, lon = home['place'], 'district', home['lat'], home['lon']
             key = f'{dis}|{place}'
             a = old.setdefault(key, {'key': key, 'disease': dis, 'place': place, 'level': level, 'lat': round(lat, 3), 'lon': round(lon, 3),
                                      'verified': False, 'first': when.strftime('%Y-%m-%d'), 'items': []})
