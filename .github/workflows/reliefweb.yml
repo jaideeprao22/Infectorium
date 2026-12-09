@@ -1,0 +1,29 @@
+# Infectorium. MIT License, Copyright (c) 2026 Dr. Jaideep Rao M.
+# Reads ReliefWeb (UN OCHA) every 6 hours and saves the crises and reports the globe shows.
+name: ReliefWeb feed
+
+on:
+  schedule:
+    - cron: '41 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Read ReliefWeb
+        run: python tools/fetch_reliefweb.py
+      - name: Commit
+        run: |
+          git config user.name "infectorium-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add site/data/reliefweb.json
+          if git diff --cached --quiet; then echo "No change"; else git commit -m "ReliefWeb feed" && git pull --rebase && git push; fi
