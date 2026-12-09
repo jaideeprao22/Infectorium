@@ -29,7 +29,7 @@
     <aside id="gPanel">
       <div class="gAsk"><input id="gAskIn" placeholder="Ask: dengue in Telangana 2023 monsoon" autocomplete="off"><button id="gAskGo" type="button">Ask</button></div>
       <p id="gAskOut" class="gSmall"></p>
-      <p class="gHow"><b>How to use</b> Each dot is one outbreak reported to India's Integrated Disease Surveillance Programme: colour shows the disease group, size the cases, a white rim a death. Press Play to watch 2009 to today. Tap a dot for its report. Blue pins are WHO outbreak news worldwide.</p>
+      <p class="gHow"><b>How to use</b> Each dot is one outbreak reported to India's Integrated Disease Surveillance Programme: colour shows the disease group, size the cases, a white rim a death. Press Play to watch 2009 to today. Tap a dot for its report. Blue pins are WHO outbreak news worldwide; amber-rimmed pins are humanitarian crises from ReliefWeb.</p>
       <div class="gFindRow"><input id="gFind" list="gPlaces" placeholder="Find a district" autocomplete="off"><datalist id="gPlaces"></datalist><button id="gGo" type="button">Go</button><button id="gNear" type="button">Near me</button></div>
       <label>Disease group<select id="gGroup"></select></label>
       <label>Disease<select id="gDisease"></select></label>
@@ -48,6 +48,7 @@
         <label><input type="checkbox" id="gDis" checked> Floods and cyclones <span class="gSrc">GDACS, live</span></label>
         <label><input type="checkbox" id="gFc"> Outbreak forecast, next 4 weeks <span class="gSrc">model on 17 years of IDSP</span></label>
         <label><input type="checkbox" id="gAni" checked> Animal and bird outbreaks <span class="gSrc">WOAH, live</span></label>
+        <label><input type="checkbox" id="rwOn" checked> Humanitarian crises worldwide <span class="gSrc">ReliefWeb (UN OCHA), every 6 hours</span></label>
       </div>
       <div id="gWatch"></div>
       <div id="gFcList"></div>
@@ -76,6 +77,8 @@
       <div class="gChecks"><label><input type="checkbox" id="rClim"> Climate 2050: change in outbreak risk <span class="gSrc">model on 2012–2026 weather, CMIP6</span></label></div>
       <div id="rList"></div>
       <div class="gBtns"><button id="rNow" type="button">Early warning</button><button id="rMissed" type="button">Missed outbreaks</button><button id="rWorked" type="button">What worked</button></div>
+      <h4>ReliefWeb</h4>
+      <div class="gBtns"><button id="rwIndia" type="button">India: crises and outbreaks after</button><button id="rwOut" type="button">Outbreak reports worldwide</button></div>
       <h4>Stories</h4>
       <div id="gStories" class="gBtns"></div>
       <h4>Trip check</h4>
@@ -85,6 +88,7 @@
       <div id="gLegend"></div>
       <h4>World outbreak news</h4>
       <div id="gWhoList"><p class="gSmall">Reading WHO…</p></div>
+      <div id="rwList"><p class="gSmall">Reading ReliefWeb…</p></div>
     </aside>
     <aside id="gCard" hidden></aside>
     <div id="gTime">
@@ -132,5 +136,6 @@
 <script src="insights.js"></script>
 <script src="patterns.js"></script>
 <script src="research.js"></script>
+<script src="reliefweb.js"></script>
 </body>
 </html>
