@@ -30,6 +30,9 @@
       <div class="gAsk"><input id="gAskIn" placeholder="Ask: dengue in Telangana 2023 monsoon" autocomplete="off"><button id="gAskGo" type="button">Ask</button></div>
       <p id="gAskOut" class="gSmall"></p>
       <p class="gHow"><b>How to use</b> Each dot is one outbreak reported to India's Integrated Disease Surveillance Programme: colour shows the disease group, size the cases, a white rim a death. Press Play to watch 2009 to today. Tap a dot for its report. Blue pins are WHO outbreak news worldwide; amber-rimmed pins are humanitarian crises from ReliefWeb.</p>
+      <h4 class="aHead">Current alerts, India</h4>
+      <div class="gChecks"><label><input type="checkbox" id="aOn" checked> Show on the globe <span class="gSrc">official statements and news, every 3 hours</span></label></div>
+      <div id="aList"><p class="gSmall">Reading alerts…</p></div>
       <div class="gFindRow"><input id="gFind" list="gPlaces" placeholder="Find a district" autocomplete="off"><datalist id="gPlaces"></datalist><button id="gGo" type="button">Go</button><button id="gNear" type="button">Near me</button></div>
       <label>Disease group<select id="gGroup"></select></label>
       <label>Disease<select id="gDisease"></select></label>
@@ -137,5 +140,6 @@
 <script src="patterns.js"></script>
 <script src="research.js"></script>
 <script src="reliefweb.js"></script>
+<script src="alerts.js"></script>
 </body>
 </html>
