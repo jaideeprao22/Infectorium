@@ -44,6 +44,8 @@ QUERIES = [
 OFFICIAL = re.compile(r'(press information bureau|\bpib\b|ministry of health|mohfw|\bncdc\b|\bicmr\b|world health organi[sz]ation|\bwho\b|government of|govt\. of|health department|directorate of|\.gov\.in|\.nic\.in)', re.I)
 PRIORITY = {'Nipah', 'Cholera', 'Bird flu (H5N1)', 'Anthrax', 'Plague', 'Ebola', 'Mpox', 'Diphtheria', 'Kyasanur forest disease',
             'Acute encephalitis syndrome', 'Japanese encephalitis', 'Amoebic meningoencephalitis', 'Zika', 'Measles', 'Meningitis', 'West Nile fever'}
+EXCLUDE = re.compile(r'reliv|memor|anxiet|explainer|what is|what to know|symptoms|outbreak risk|risk as|study finds|icar study', re.I)
+ADVISORY = re.compile(r'\b(advisory|advisories|precaution|precautions|guidelines|prepared|preparedness|on alert|high alert|issues alert|vigil)\b', re.I)
 TIER_RANK = {'official': 0, 'confirmed': 1, 'priority': 2, 'news': 3}
 
 
@@ -118,7 +120,7 @@ def main():
                 continue
             text = ' ' + title.lower() + ' '
             dis = next((d for d, ws in DISEASES.items() if any(w in text for w in ws)), None)
-            if not dis or not EVENT.search(title) or re.search(r'reliv|memor|anxiet|explainer|what is|what to know|symptoms|outbreak risk|risk as|study finds|icar study', text):
+            if not dis or not EVENT.search(title) or EXCLUDE.search(text):
                 continue
             named = [next(k for k in st if k.lower() == x.lower()) for x in dict.fromkeys(g.lower() for g in state_re.findall(title))]
             m = dist_re.search(title)
@@ -129,8 +131,8 @@ def main():
                 if v and v['place'] != place and not re.search(r'\b(positive|suspected|cases?|deaths?|died|toll|quarantin)', text):
                     place, lat, lon = v['place'], v['lat'], v['lon']  # an advisory or lab in another town of the same state joins the open alert
             else:
-                if not named:
-                    continue
+                if not named or ADVISORY.search(title):
+                    continue  # a state-wide advisory or precaution is not an outbreak in that state
                 # an advisory in one state about cases in another belongs to the state with the cases
                 state = next((x for x in named if any(a['disease'] == dis and a['place'].endswith(x) for a in list(old.values()) + manual_now)), named[-1] if len(named) > 1 else named[0])
                 (lat, lon), place, level = st[state], state, 'state'
@@ -141,10 +143,18 @@ def main():
             a = old.setdefault(key, {'key': key, 'disease': dis, 'place': place, 'level': level, 'lat': round(lat, 3), 'lon': round(lon, 3),
                                      'verified': False, 'first': when.strftime('%Y-%m-%d'), 'items': []})
             a['items'].append({'title': title, 'source': src, 'date': when.strftime('%Y-%m-%d'), 'url': link,
-                               'official': bool(OFFICIAL.search(src + ' ' + link))})
+                               'official': bool(OFFICIAL.search(src))})
             a['first'] = min(a['first'], when.strftime('%Y-%m-%d'))
             seen_links.add(link)
             got += 1
+    for k in [k for k, a in old.items() if a['level'] == 'state']:
+        old[k]['items'] = [i for i in old[k]['items'] if not ADVISORY.search(i['title'])]
+        if not old[k]['items']:
+            del old[k]
+    cfg = {'diseases': DISEASES, 'event': EVENT.pattern, 'exclude': EXCLUDE.pattern, 'advisory': ADVISORY.pattern, 'official': OFFICIAL.pattern,
+           'priority': sorted(PRIORITY), 'queries': QUERIES, 'keep_days': KEEP_DAYS}
+    json.dump({'config': cfg, 'dist': dist, 'states': {k: [round(v[0], 3), round(v[1], 3)] for k, v in st.items()}},
+              open(os.path.join(ROOT, 'site', 'data', 'gazetteer_IND.json'), 'w'), separators=(',', ':'))
     cutoff = (now - timedelta(days=KEEP_DAYS)).strftime('%Y-%m-%d')
     alerts = []
     for a in old.values():
@@ -166,6 +176,9 @@ def main():
     week = (now - timedelta(days=7)).strftime('%Y-%m-%d')
     for a in alerts:
         recent = {i['source'] for i in a['items'] if i['date'] >= week and i['source']}
+        if not a.get('verified'):
+            for i in a['items']:
+                i['official'] = bool(OFFICIAL.search(i.get('source', '')))
         if a.get('verified') or any(i.get('official') for i in a['items']):
             a['tier'] = 'official'
         elif len(recent) >= 3:

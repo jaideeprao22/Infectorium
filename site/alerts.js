@@ -5,7 +5,8 @@
   const $ = id => document.getElementById(id);
   let A, C, viewer, AL = null, layer = null, pulse = null;
   const esc = s => A.esc(s);
-  const load = async () => (AL = AL || await fetch('data/alerts_IND.json', { cache: 'no-store' }).then(r => r.json()));
+  const load = async () => (AL = AL || await fetch('/api/alerts').then(r => { if (!r.ok) throw r; return r.json(); })
+    .catch(() => fetch('data/alerts_IND.json', { cache: 'no-store' }).then(r => r.json())));
   const TIER = { official: ['#ff1744', 'ALERT', 'Official'], confirmed: ['#ff5252', 'ALERT', 'Confirmed by several outlets'], priority: ['#ff6d00', 'Watch', 'High-risk disease, news reports'], news: ['#fb923c', 'News', 'News reports'] };
   const tier = a => TIER[a.tier || (a.verified ? 'official' : 'news')];
   const big = a => (a.tier || (a.verified ? 'official' : 'news')) !== 'news';
@@ -33,7 +34,7 @@
       ${a.status ? `<p>${esc(a.status)}</p>` : ''}${a.response ? `<h4>Response</h4><p>${esc(a.response)}</p>` : ''}
       <p class="gSmall">${{ official: 'Raised automatically: an official body published a report on it.', confirmed: `Raised automatically: ${a.sources_7d} separate outlets reported it in the last 7 days.`, priority: 'Raised automatically: a high-risk disease, from news reports; an official statement or more outlets will confirm it.', news: 'From news headlines that name this disease and place; a signal to check.' }[a.tier || (a.verified ? 'official' : 'news')]}</p>
       <h4>Sources</h4>${a.items.map(x => `<p>${link(x.url, x.title)} <span class="gSrc">${esc(x.date)} · ${esc(x.source)}${x.official ? ' · official' : ''}</span></p>`).join('')}
-      <p class="gSrc">Infectorium current alerts, read ${esc(AL.updated.replace('T', ' ').replace('Z', ' UTC'))}; refreshed every 3 hours. IDSP weekly reports confirm outbreaks weeks later.</p>`);
+      <p class="gSrc">Infectorium current alerts, read ${esc(AL.updated.replace('T', ' ').replace('Z', ' UTC'))}; ${AL.live ? 'read live, refreshed at most every 30 minutes' : 'refreshed every 3 hours'}. IDSP weekly reports confirm outbreaks weeks later.</p>`);
     A.fly(a.lat, a.lon, 9e5);
   }
 
