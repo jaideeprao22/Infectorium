@@ -140,7 +140,7 @@
   }
   async function loadWho() {
     try {
-      const [cj, wj] = await Promise.all([fetch('data/countries.json').then(r => r.json()), fetch('https://www.who.int/api/news/diseaseoutbreaknews?$orderby=PublicationDate%20desc&$top=60&$select=Title,OverrideTitle,PublicationDate,ItemDefaultUrl').then(r => r.json())]);
+      const [cj, wj] = await Promise.all([fetch('data/countries.json').then(r => r.json()), fetch('https://www.who.int/api/news/diseaseoutbreaknews?$orderby=PublicationDate%20desc&$top=60&$select=Title,OverrideTitle,PublicationDate,ItemDefaultUrl', { signal: AbortSignal.timeout(20000) }).then(r => r.json())]);
       countries = cj;
       who = (wj.value || []).map(v => ({ title: String(v.Title || v.OverrideTitle || '').replace(/<[^>]+>/g, '').trim(), date: String(v.PublicationDate || '').slice(0, 10), url: v.ItemDefaultUrl ? 'https://www.who.int/emergencies/disease-outbreak-news/item' + v.ItemDefaultUrl : 'https://www.who.int/emergencies/disease-outbreak-news' })).filter(v => v.title);
       who.forEach(v => { v.places = countriesIn(v.title); });
@@ -155,7 +155,7 @@
       }));
       viewer.__who = seen;
       const fresh = who.slice(0, 10).concat(disList.filter(d => d.now).map(d => ({ url: d.url, date: d.from, src: 'GDACS', title: `${HZ[d.type] || ''} ${d.name} (${d.level} alert)` }))); let ti = 0; const showT = () => { const all = (window.__TICKA || []).concat(fresh, window.__TICKX || []), v = all[ti++ % all.length]; $('gTicker').innerHTML = `<em>LIVE</em><a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.src || 'WHO')} · ${esc(v.date)} · ${esc(v.title)}</a>`; };
-      if (fresh.length) { $('gTicker').hidden = false; showT(); clearInterval(tick); tick = setInterval(showT, 6000); }
+      window.__TICKW = fresh;
       $('gWhoList').innerHTML = who.slice(0, 8).map((v, k) => `<a href="${esc(v.url)}" target="_blank" rel="noopener"><b>${esc(v.date)}</b> ${esc(v.title)}</a>`).join('') + '<p class="gSrc">WHO Disease Outbreak News, read live</p>';
       render();
     } catch (e) { $('gWhoList').innerHTML = '<p class="gSmall">World outbreak news could not be read just now.</p>'; }
@@ -299,7 +299,7 @@
   async function loadDisasters() {
     try {
       const from = new Date(Date.now() - 365 * 864e5).toISOString().slice(0, 10);
-      const j = await fetch(`https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH?eventlist=FL;TC;DR&country=India&fromDate=${from}`).then(r => r.json());
+      const j = await fetch(`https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH?eventlist=FL;TC;DR&country=India&fromDate=${from}`, { signal: AbortSignal.timeout(12000) }).then(r => r.json());
       disList = (j.features || []).map(f => { const p = f.properties || {}; return { type: p.eventtype, name: p.name || HZ[p.eventtype] || 'Event', level: p.alertlevel || 'Green', from: String(p.fromdate || '').slice(0, 10), to: String(p.todate || '').slice(0, 10), now: String(p.iscurrent) === 'true', url: (p.url && p.url.report) || 'https://www.gdacs.org', lon: f.geometry.coordinates[0], lat: f.geometry.coordinates[1] }; })
         .filter(d => d.lat >= 5 && d.lat <= 38 && d.lon >= 66 && d.lon <= 99).sort((a, b) => (a.from < b.from ? 1 : -1));
       dis = viewer.entities.add(new C.Entity()); dis.show = $('gDis').checked;
@@ -529,7 +529,10 @@
     refilter();
     viewer.camera.setView({ destination: C.Cartesian3.fromDegrees(80, 20, 2.2e7) });
     viewer.camera.flyTo({ destination: C.Cartesian3.fromDegrees(80.5, 3.5, 3600000), orientation: { heading: 0, pitch: C.Math.toRadians(-62), roll: 0 }, duration: 3 });
-    loadDisasters().then(loadWho); loadAnimal();
+    loadDisasters().catch(() => {}).then(loadWho); loadAnimal();
+    // the ticker runs on whatever has arrived (alerts, WHO, GDACS, ReliefWeb), so one slow source cannot blank it
+    let tk = 0; setInterval(() => { const all = (window.__TICKA || []).concat(window.__TICKW || [], window.__TICKX || []); if (!all.length) return; const v = all[tk++ % all.length];
+      $('gTicker').hidden = false; $('gTicker').innerHTML = `<em>LIVE</em><a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.src || 'WHO')} · ${esc(v.date)} · ${esc(v.title)}</a>`; }, 6000);
     window.AtlasAPI = { C, viewer, OB, card, placeCard, render, esc, km, MONTHS, rowMonth, weekLabel, brief, synsFor, SYN_OF, FEVER, COLORS,
       get cur() { return cur; }, get win() { return win; }, get weeks() { return weeks; }, st, get pass() { return pass; }, inWin: i => inWin(i),
       setView(o) { if (o.g != null) { st.group = String(o.g); $('gGroup').value = st.group; $('gGroup').dispatchEvent(new Event('change')); } if (o.d != null) { st.disease = String(o.d); $('gDisease').value = st.disease; refilter(); }
