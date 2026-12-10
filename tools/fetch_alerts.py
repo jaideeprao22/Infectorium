@@ -3,8 +3,8 @@
 # IDSP weekly reports arrive weeks late and WHO posts after a country notifies it, so this job reads news and official
 # statements every 3 hours (Google News search, which carries PIB, state health departments and newspapers), keeps the
 # headlines that name an infectious disease, an outbreak word and an Indian district or state, and groups them into one
-# alert per disease and place. Alerts confirmed by an official statement are entered by hand in
-# countries/IN/reference/alerts_manual.json and are marked verified; the rest are marked as news reports.
+# alert per disease and place, ranked automatically: official (an official body published it), confirmed (3 or more
+# outlets in 7 days), priority (a high-risk disease) or news. countries/IN/reference/alerts_manual.json can add detail by hand.
 import csv, json, os, re, sys, time, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
@@ -34,8 +34,17 @@ QUERIES = [
     'measles OR "jaundice outbreak" OR "hepatitis A" OR typhoid OR "food poisoning" OR diarrhoea outbreak India when:7d',
     'outbreak village "health department" India when:7d',
     'site:pib.gov.in outbreak OR Nipah OR virus when:7d',
+    'site:pib.gov.in cholera OR "bird flu" OR dengue OR measles OR "health ministry" outbreak when:14d',
+    'site:mohfw.gov.in OR site:ncdc.mohfw.gov.in outbreak OR alert when:30d',
+    'site:who.int India outbreak when:30d',
+    '"health department" confirms cases village India when:3d',
+    '"Collector" OR "DMHO" OR "district medical" outbreak cases village when:3d',
 ]
-OFFICIAL = re.compile(r'(press information bureau|pib|ministry of health|ncdc|icmr|world health organization|who\b|government of|health department|dme|dph)', re.I)
+# official only by who published it, never by words in a newspaper headline
+OFFICIAL = re.compile(r'(press information bureau|\bpib\b|ministry of health|mohfw|\bncdc\b|\bicmr\b|world health organi[sz]ation|\bwho\b|government of|govt\. of|health department|directorate of|\.gov\.in|\.nic\.in)', re.I)
+PRIORITY = {'Nipah', 'Cholera', 'Bird flu (H5N1)', 'Anthrax', 'Plague', 'Ebola', 'Mpox', 'Diphtheria', 'Kyasanur forest disease',
+            'Acute encephalitis syndrome', 'Japanese encephalitis', 'Amoebic meningoencephalitis', 'Zika', 'Measles', 'Meningitis', 'West Nile fever'}
+TIER_RANK = {'official': 0, 'confirmed': 1, 'priority': 2, 'news': 3}
 
 
 def places():
@@ -132,7 +141,7 @@ def main():
             a = old.setdefault(key, {'key': key, 'disease': dis, 'place': place, 'level': level, 'lat': round(lat, 3), 'lon': round(lon, 3),
                                      'verified': False, 'first': when.strftime('%Y-%m-%d'), 'items': []})
             a['items'].append({'title': title, 'source': src, 'date': when.strftime('%Y-%m-%d'), 'url': link,
-                               'official': bool(OFFICIAL.search(src + ' ' + title))})
+                               'official': bool(OFFICIAL.search(src + ' ' + link))})
             a['first'] = min(a['first'], when.strftime('%Y-%m-%d'))
             seen_links.add(link)
             got += 1
@@ -154,13 +163,28 @@ def main():
                 m['items'] = m['items'] + [i for i in news['items'] if i['url'] not in urls][:8]
                 m['last'] = max(m.get('last', ''), news['last'])
             alerts.append(m)
+    week = (now - timedelta(days=7)).strftime('%Y-%m-%d')
+    for a in alerts:
+        recent = {i['source'] for i in a['items'] if i['date'] >= week and i['source']}
+        if a.get('verified') or any(i.get('official') for i in a['items']):
+            a['tier'] = 'official'
+        elif len(recent) >= 3:
+            a['tier'] = 'confirmed'
+        elif a['disease'] in PRIORITY:
+            a['tier'] = 'priority'
+        else:
+            a['tier'] = 'news'
+        a['sources_7d'] = len(recent)
+        a['important'] = a['tier'] != 'news'
+        if not a.get('status') and a['items']:
+            a['status'] = 'Latest report: ' + a['items'][0]['title']
     alerts.sort(key=lambda a: a['last'], reverse=True)
-    alerts.sort(key=lambda a: not a['verified'])
+    alerts.sort(key=lambda a: TIER_RANK[a['tier']])
     res = {'updated': now.strftime('%Y-%m-%dT%H:%MZ'), 'keep_days': KEEP_DAYS,
            'source': 'Google News search of Indian news and official statements, read every 3 hours; verified alerts entered from official statements',
            'alerts': alerts}
     json.dump(res, open(OUT, 'w'), ensure_ascii=False, separators=(',', ':'))
-    print('new headlines', got, '| alerts', len(alerts), '| verified', sum(a['verified'] for a in alerts))
+    print('new headlines', got, '| alerts', len(alerts), '| by tier', {t: sum(a['tier'] == t for a in alerts) for t in TIER_RANK})
 
 
 if __name__ == '__main__':
