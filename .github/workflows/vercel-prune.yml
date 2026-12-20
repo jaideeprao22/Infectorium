@@ -1,0 +1,76 @@
+name: Prune Vercel deployments
+
+# Keeps the newest 5 deployments of the infectionatlas Vercel project and
+# deletes all older ones. Runs daily, and can be run by hand (dry run available).
+
+on:
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'List what would be deleted without deleting anything'
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+env:
+  VERCEL_TEAM_ID: team_r60RQJ7lX3OJo5kh0vzZhV7Z
+  VERCEL_PROJECT_ID: prj_FZ3WHnquVaRuLBR34OxOrNC0cdTR
+  KEEP: '5'
+
+jobs:
+  prune:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Delete all but the newest 5 deployments
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+          DRY_RUN: ${{ inputs.dry_run || 'false' }}
+        run: |
+          set -uo pipefail
+          if [ -z "${VERCEL_TOKEN:-}" ]; then
+            echo "The VERCEL_TOKEN secret is missing or empty."
+            exit 1
+          fi
+          api="https://api.vercel.com"
+          : > ids.txt
+          until_ts=""
+          while :; do
+            url="$api/v6/deployments?teamId=$VERCEL_TEAM_ID&projectId=$VERCEL_PROJECT_ID&limit=100"
+            if [ -n "$until_ts" ]; then url="$url&until=$until_ts"; fi
+            resp=$(curl -sS -f -H "Authorization: Bearer $VERCEL_TOKEN" "$url") || { echo "Listing deployments failed."; exit 1; }
+            echo "$resp" | jq -r '.deployments[] | [.created, (.uid // .id)] | @tsv' >> ids.txt
+            next=$(echo "$resp" | jq -r '.pagination.next // empty')
+            if [ -z "$next" ]; then break; fi
+            until_ts="$next"
+          done
+
+          total=$(wc -l < ids.txt)
+          sort -k1,1nr ids.txt | awk -v k="$KEEP" 'NR>k {print $2}' > delete.txt
+          to_delete=$(wc -l < delete.txt)
+          echo "Deployments found: $total. Keeping newest $KEEP. To delete: $to_delete."
+
+          if [ "$DRY_RUN" = "true" ]; then
+            echo "Dry run: nothing deleted. IDs that would be deleted:"
+            cat delete.txt
+            exit 0
+          fi
+
+          failed=0
+          while read -r id; do
+            [ -z "$id" ] && continue
+            code=$(curl -sS -o body.txt -w '%{http_code}' -X DELETE \
+              -H "Authorization: Bearer $VERCEL_TOKEN" \
+              "$api/v13/deployments/$id?teamId=$VERCEL_TEAM_ID")
+            if [ "$code" = "200" ]; then
+              echo "Deleted $id"
+            else
+              echo "Failed $id (HTTP $code): $(cat body.txt)"
+              failed=1
+            fi
+          done < delete.txt
+          exit $failed
