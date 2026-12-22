@@ -6,7 +6,7 @@
   let A, C, viewer, AL = null, layer = null, pulse = null;
   const esc = s => A.esc(s);
   const load = async () => (AL = AL || await fetch('/api/alerts').then(r => { if (!r.ok) throw r; return r.json(); })
-    .catch(() => fetch('data/alerts_IND.json', { cache: 'no-store' }).then(r => r.json())));
+    .catch(() => window.INF_LIVE('alerts_IND.json')));
   const TIER = { official: ['#ff1744', 'ALERT', 'Official'], confirmed: ['#ff5252', 'ALERT', 'Confirmed by several outlets'], priority: ['#ff6d00', 'Watch', 'High-risk disease, news reports'], news: ['#fb923c', 'News', 'News reports'] };
   const tier = a => TIER[a.tier || (a.verified ? 'official' : 'news')];
   const big = a => (a.tier || (a.verified ? 'official' : 'news')) !== 'news';
