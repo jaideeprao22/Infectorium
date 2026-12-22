@@ -47,9 +47,9 @@ Together they answer two questions for a district and a month: *what has broken 
 
 Checks: in the 422 weekly reports that state their own outbreak count, the parsed count matches exactly in 90% and is within 2 in 99%. Methods, checks and limits: `docs/Infectorium India v0.1 Methods and Data Dictionary.docx`.
 
-## Weekly update
+## Outbreak update
 
-`.github/workflows/weekly-update.yml` runs every Tuesday (and on demand). It reads the National Centre for Disease Control's weekly outbreaks page, downloads new reports, reads their tables (`countries/IN/pipeline/`), rebuilds the outbreak table and the website data, and commits only when something changed.
+`.github/workflows/weekly-update.yml` runs every Tuesday, Thursday and Saturday (and on demand). It reads the National Centre for Disease Control's weekly outbreaks page, downloads new reports, reads their tables (`countries/IN/pipeline/`), rebuilds the outbreak table and the website data, and commits only when something changed.
 
 ## Website
 
