@@ -37,13 +37,13 @@
 
   // ---------- nowcast, climate, what worked: shown when their data files exist ----------
   async function nowcast() {
-    const n = await json('data/nowcast_IND.json');
+    const n = await window.INF_LIVE('nowcast_IND.json').catch(() => null);
     if (!n) return A.card('<h3>Early warning</h3><p>The early-warning model is being trained on page-view and weather data collected by the research job. It appears here once validated.</p>');
     A.card(n.html);
   }
   async function climate(on) {
     clear(); list(''); if (!on) return;
-    const c = await json('data/climate_IND.json');
+    const c = await window.INF_LIVE('climate_IND.json').catch(() => null);
     if (!c) { list('<p class="gSmall">The climate model is waiting for the weather and climate data being collected by the research job.</p>'); return; }
     layer = viewer.entities.add(new C.Entity());
     c.cells.forEach(o => { const t = Math.max(-1, Math.min(1, o.change / 50)), col = t >= 0 ? C.Color.fromHsl(0.02, 0.9, 0.5, 0.25 + 0.6 * t) : C.Color.fromHsl(0.6, 0.8, 0.5, 0.25 - 0.6 * t);

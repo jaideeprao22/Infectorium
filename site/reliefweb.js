@@ -9,7 +9,7 @@
   const COL = { Epidemic: '#ef4444', Flood: '#3b82f6', 'Flash Flood': '#60a5fa', Drought: '#d97706', Earthquake: '#a8a29e', 'Tropical Cyclone': '#8b5cf6',
     'Land Slide': '#a16207', 'Wild Fire': '#f97316', 'Cold Wave': '#67e8f9', 'Heat Wave': '#fb7185', 'Volcano': '#dc2626', 'Complex Emergency': '#e879f9' };
   const col = t => COL[t] || '#14b8a6';
-  const load = async () => (RW = RW || await fetch('data/reliefweb.json').then(r => r.json()));
+  const load = async () => (RW = RW || await window.INF_LIVE('reliefweb.json'));
   const link = (u, t) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`;
   const SRC = () => `<p class="gSrc">ReliefWeb, UN OCHA (reliefweb.int). Read ${esc(RW.updated.replace('T', ' ').replace('Z', ' UTC'))}; refreshed every 6 hours.</p>`;
   const tag = (t) => `<span class="gTag" style="background:${col(t)};color:#111">${esc(t || 'Crisis')}</span>`;

@@ -14,8 +14,9 @@ function items(xml) {
 }
 
 module.exports = async (req, res) => {
-  // the saved files ship inside the function (every commit of new alerts redeploys the site)
-  const saved = require('../data/alerts_IND.json'), G = require('../data/gazetteer_IND.json');
+  // newest saved files from the live-data branch; the copies shipped inside the function are the fallback
+  const live = (f, own) => fetch('https://raw.githubusercontent.com/jaideeprao22/Infectorium/live-data/site/data/' + f, { signal: AbortSignal.timeout(6000) }).then(r => { if (!r.ok) throw r; return r.json(); }).catch(() => own);
+  const [saved, G] = await Promise.all([live('alerts_IND.json', require('../data/alerts_IND.json')), live('gazetteer_IND.json', require('../data/gazetteer_IND.json'))]);
   const C = G.config, now = Date.now(), day = t => new Date(t).toISOString().slice(0, 10);
   const re = p => new RegExp(p, 'i'), EVENT = re(C.event), EXCLUDE = re(C.exclude), ADVISORY = re(C.advisory), OFFICIAL = re(C.official);
   const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
