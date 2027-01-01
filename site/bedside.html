@@ -29,6 +29,7 @@ ol{margin:4px 0;padding-left:20px}li{margin:3px 0}.pct{font-weight:800;color:#fd
   <button id="bGo" type="button">Show likely causes</button>
   <div id="bOut"></div>
   <p class="small" style="margin-top:18px">For clinicians. Study results are pooled positives over patients tested; studies differ in whom they tested and how. Use with clinical judgement and local laboratory advice. Infectorium, MIT License, © 2026 Dr. Jaideep Rao M.</p>
+  <details class="small"><summary style="cursor:pointer;padding:6px 0">Visit counts</summary><p style="margin:2px 0 0">This website counts visits with Cloudflare Web Analytics. It records the page opened, the website you came from, your country, your browser and type of device, and how fast the page loaded. It uses no cookies and stores nothing on your device. Cloudflare receives your internet address when a page opens and then discards it. I see totals only.</p></details>
 </main>
 <script src="labels.js"></script>
 <script>
@@ -95,5 +96,6 @@ ol{margin:4px 0;padding-left:20px}li{margin:3px 0}.pct{font-weight:800;color:#fd
   $('bNear').onclick = () => navigator.geolocation && navigator.geolocation.getCurrentPosition(pos => { const { latitude: a, longitude: b } = pos.coords; const p = [...places.values()].sort((x, y) => km(a, b, x.lat, x.lon) - km(a, b, y.lat, y.lon))[0]; $('bDist').value = `${p.n}, ${p.s}`; show(p); });
 })();
 </script>
+<script src="visits.js" defer></script>
 </body>
 </html>
